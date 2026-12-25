@@ -1,0 +1,162 @@
+{
+  "goal": "Know when what we say is called «كلام» by the scholars of نحو.",
+  "cards": [
+    {
+      "title": "What is كلام?",
+      "body": "For the scholars of نحو, كلام is what meets four conditions: **لفظ**, **تركيب**, **إفادة**, and **وضع**. If even one is missing, it is not كلام."
+    },
+    {
+      "title": "اللفظ والمركب",
+      "body": "**لفظ**: a sound that contains some of the letters of the alphabet. So gestures and writing are not لفظ.\n**مركب**: what is made up of two words or more, even if one of them is understood and not said (مقدَّر), as in «اِجْلِسْ», which means: «اجلس أنت»."
+    },
+    {
+      "title": "المفيد بالوضع",
+      "body": "**مفيد**: what you can properly stop at, so that the listener is not waiting for anything more.\n**بالوضع**: its words are among those the Arabs assigned to a meaning."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "knowledge",
+      "(is) light"
+    ],
+    "e2": [
+      "arrived",
+      "the teacher"
+    ],
+    "e3": [
+      "read",
+      "the student",
+      "the book"
+    ],
+    "e4": [
+      "the sky",
+      "(is) clear"
+    ],
+    "e5": [
+      "sit!"
+    ],
+    "e6": [
+      "when",
+      "has risen",
+      "the sun",
+      "goes away",
+      "the night"
+    ]
+  },
+  "why": {
+    "q1": "It is مركب and مفيد, and you can stop at it. With the others, the listener is waiting for the rest.",
+    "q2": "It is an Arabic لفظ and it is مركب, but the listener is waiting for the جواب الشرط.",
+    "q3": "The gesture did give a meaning, but it is not a sound that contains letters.",
+    "q4": "The تركيب may be spoken or understood (مقدَّر). In full it is: «قم أنت».",
+    "q5": "This is the definition given by the author of الآجرومية, with its four conditions.",
+    "q6": "The opposite of مركب is مفرد, and مفيد is what leaves the listener waiting for nothing more.",
+    "q7": "This is the first of the conditions of كلام.",
+    "q8": "The listener is waiting for the جواب الشرط, for example: «ذهب الليل».",
+    "q9": "You cannot stop at «الطالب المجتهد» alone. Once we add «ناجح», the meaning is complete.",
+    "q10": "اللفظ, التركيب, الإفادة, and الوضع.",
+    "q11": "«باب المسجد» is two words, but you cannot stop at it, while «مسجد» is مفرد, not مركب."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which of these is كلام for the scholars of نحو?"
+    },
+    "q2": {
+      "prompt": "Why is «إِنْ حَضَرَ المُعَلِّمُ» not counted as كلام?",
+      "correct": "Because it is not مفيد",
+      "wrong": [
+        "Because it is not مركب",
+        "Because it is not لفظ",
+        "Because it is not Arabic"
+      ]
+    },
+    "q3": {
+      "prompt": "Your friend waves to you, meaning «تعال». Why is the gesture not كلام in نحو?",
+      "correct": "Because it is not لفظ",
+      "wrong": [
+        "Because it gave no meaning",
+        "Because it cannot be understood",
+        "Because it is made of two words"
+      ]
+    },
+    "q4": {
+      "prompt": "The word «قُمْ» is complete كلام. So where is its تركيب?",
+      "correct": "In the فعل and the hidden فاعل, which is «أنت»",
+      "wrong": [
+        "In the two letters القاف and الميم",
+        "In the فعل and an omitted مفعول",
+        "There is no تركيب in it, so it is not كلام"
+      ]
+    },
+    "q5": {
+      "text": "كلام is the {اللفظ} that is مركب and {المفيد} by {الوضع}",
+      "extra": [
+        "الإشارة",
+        "الطويل",
+        "الكتابة"
+      ]
+    },
+    "q6": {
+      "text": "What is made up of two words or more is called {مركبًا}, and what you can properly stop at is called {مفيدًا}"
+    },
+    "q7": {
+      "text": "A sound that contains some of the letters of the alphabet is called {لفظ/لفظا/اللفظ}"
+    },
+    "q8": {
+      "text": "You cannot stop at «إِذَا أَشْرَقَتِ الشَّمْسُ», so it is a لفظ that is مركب but not {مفيد}"
+    },
+    "q9": {
+      "prompt": "Tap the word that completes the meaning and makes the sentence مفيد"
+    },
+    "q10": {
+      "prompt": "How many conditions does كلام have for the scholars of نحو?",
+      "correct": "Four",
+      "wrong": [
+        "Two",
+        "Three",
+        "Five"
+      ]
+    },
+    "q11": {
+      "prompt": "Which of these is مركب but not مفيد?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Condition",
+          "Its meaning",
+          "What it leaves out"
+        ],
+        "rows": [
+          [
+            "اللفظ",
+            "a sound with letters",
+            "gestures and writing"
+          ],
+          [
+            "التركيب",
+            "two words or more",
+            "زَيْدٌ"
+          ],
+          [
+            "الإفادة",
+            "you can stop at it",
+            "إِنْ حَضَرَ زَيْدٌ"
+          ],
+          [
+            "الوضع",
+            "assigned by the Arabs",
+            "what is not Arabic"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "If one condition is missing, it is not كلام for the scholars of نحو.",
+        "One of the words may be hidden: «قُمْ», meaning «قم أنت»."
+      ]
+    }
+  ]
+}

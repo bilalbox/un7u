@@ -1,0 +1,134 @@
+{
+  "goal": "Recognise a فعل by its signs, and a حرف by having none.",
+  "cards": [
+    {
+      "title": "قد",
+      "body": "It comes before two kinds of فعل:\nماضٍ, with the meaning of **تحقيق** (certainty) or تقريب (nearness in time): «قَدْ نَجَحَ»\nمضارع, usually with the meaning of **تقليل** (seldom): «قَدْ يَصْدُقُ الكَذُوبُ»"
+    },
+    {
+      "title": "السين وسوف",
+      "body": "Both come only before a **مضارع** and turn it to the future. السين is for the near future, and «سوف» for what is further away: «سَأَقْرَأُ، سَوْفَ أَقْرَأُ»."
+    },
+    {
+      "title": "تاء التأنيث الساكنة",
+      "body": "It is attached only to the end of a **ماضٍ**: «كَتَبَتْ». If the التاء carries a vowel, it is not the one meant here, as in «فَاطِمَةٌ»."
+    },
+    {
+      "title": "علامة الحرف",
+      "body": "Its sign is that it **accepts none** of the signs of the اسم or the فعل. So its sign is to have no sign."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "indeed",
+      "has begun",
+      "the prayer"
+    ],
+    "e2": [
+      "will return",
+      "the traveller"
+    ],
+    "e3": [
+      "will",
+      "rise",
+      "the sun"
+    ],
+    "e4": [
+      "memorised",
+      "Maryam",
+      "the Qur'an"
+    ],
+    "e5": [
+      "sometimes",
+      "is generous",
+      "the miser"
+    ],
+    "e6": [
+      "did",
+      "return",
+      "your brother"
+    ]
+  },
+  "why": {
+    "q1": "«قد» is used with both ماضٍ and مضارع, while السين and سوف are for the مضارع.",
+    "q2": "السين and سوف come only before a مضارع.",
+    "q3": "It comes before a ماضٍ, so it means that the thing certainly happened.",
+    "q4": "It has a سكون at the end of a فعل ماضٍ, while the التاء of «كتبتُ» is a ضمير that carries a vowel.",
+    "q5": "التاء with a سكون at the end of a ماضٍ shows that its فاعل is مؤنث.",
+    "q6": "«في» is a حرف, and its sign is that it accepts no sign.",
+    "q7": "السين comes only before a مضارع.",
+    "q8": "This is the rule of the حرف in the matn.",
+    "q9": "The time of «سوف» is further away than that of السين.",
+    "q10": "«قد» is one of the signs of the فعل.",
+    "q11": "It comes before a مضارع, and the meaning is that he seldom tells the truth."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which sign belongs only to the فعل ماضٍ?"
+    },
+    "q2": {
+      "prompt": "Which expression is correct?"
+    },
+    "q3": {
+      "prompt": "What does «قد» mean here?"
+    },
+    "q4": {
+      "prompt": "In which word is التاء the تاء التأنيث الساكنة?"
+    },
+    "q5": {
+      "prompt": "Tap the word we know to be a فعل by its تاء التأنيث"
+    },
+    "q6": {
+      "prompt": "Tap the word that accepts no sign of the اسم or the فعل"
+    },
+    "q7": {
+      "text": "«سَأُسَافِرُ غَدًا»: السين is a حرف {استقبال}, and its presence proves that the word is a {فعل} {مضارع}"
+    },
+    "q8": {
+      "text": "A حرف is a word that accepts neither the sign of {^الاسم} nor the sign of {^الفعل}"
+    },
+    "q9": {
+      "text": "Make it the distant future: «{سوف} أَزُورُ البَيْتَ الحَرَامَ»"
+    },
+    "q10": {
+      "text": "«قد» can come before the word «نَجَحَ», so that word is a {فعل/فعل ماض}"
+    },
+    "q11": {
+      "prompt": "«قَدْ يَصْدُقُ الكَذُوبُ»: what does «قد» mean?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sign",
+          "Comes with",
+          "Example"
+        ],
+        "rows": [
+          [
+            "قد",
+            "ماضٍ and مضارع",
+            "قَدْ نَجَحَ، قَدْ يَصْدُقُ"
+          ],
+          [
+            "السين and سوف",
+            "المضارع",
+            "سَأَقْرَأُ، سَوْفَ أَقْرَأُ"
+          ],
+          [
+            "تاء التأنيث الساكنة",
+            "الماضي",
+            "كَتَبَتْ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "«قد» with a ماضٍ is for تحقيق or تقريب, and with a مضارع usually for تقليل.",
+        "The sign of the **حرف** is that it accepts no sign of the اسم or the فعل."
+      ]
+    }
+  ]
+}

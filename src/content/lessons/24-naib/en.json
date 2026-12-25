@@ -1,0 +1,138 @@
+{
+  "goal": "Turn a sentence into the مبني للمجهول and give the إعراب of the مفعول whose فاعل is not mentioned.",
+  "cards": [
+    {
+      "title": "What happens?",
+      "body": "The فاعل is dropped, and the مفعول به takes its place and becomes **مرفوع**:\n«كَتَبَ الطَّالِبُ **الدَّرْسَ**»\n«كُتِبَ **الدَّرْسُ**»"
+    },
+    {
+      "title": "How the فعل changes",
+      "body": "**الماضي**: its first letter takes a ضمة and the letter before the last a كسرة: «كَتَبَ» → «كُتِبَ».\n**المضارع**: its first letter takes a ضمة and the letter before the last a فتحة: «يَكْتُبُ» → «يُكْتَبُ»."
+    },
+    {
+      "title": "If there is an ألف in the middle",
+      "body": "In the ماضٍ the ألف turns into a ياء: «قَالَ» → «قِيلَ», «بَاعَ» → «بِيعَ». In the مضارع it stays an ألف: «يُقَالُ، يُبَاعُ»."
+    },
+    {
+      "title": "ظاهر ومضمر",
+      "body": "**الظاهر**: «أُكْرِمَ الضَّيْفُ».\n**المضمر**: «أُكْرِمْتُ، أُكْرِمْنَا»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "was opened",
+      "the door"
+    ],
+    "e2": [
+      "is respected",
+      "the scholar"
+    ],
+    "e3": [
+      "were rewarded",
+      "the winners"
+    ],
+    "e4": [
+      "was told",
+      "the truth"
+    ],
+    "e5": [
+      "was created",
+      "man",
+      "weak"
+    ],
+    "e6": [
+      "we were commanded",
+      "to be truthful"
+    ]
+  },
+  "why": {
+    "q1": "It was «زرع الفلاحُ الأرضَ قمحًا», then the مفعول took the place of the فاعل.",
+    "q2": "Its first letter takes a ضمة and the letter before the last a كسرة.",
+    "q3": "Its first letter takes a ضمة and the letter before the last a فتحة.",
+    "q4": "The فاعل is dropped and the مفعول به becomes مرفوع.",
+    "q5": "Its فعل is مبني للمجهول, and the مثنى is مرفوع with ألف.",
+    "q6": "The first letter of the فعل has a ضمة and the letter before the last a فتحة.",
+    "q7": "This is the rule in the matn: the letter before the last has a كسرة in the ماضٍ and a فتحة in the مضارع.",
+    "q8": "The ألف turns into a ياء and the letter before it takes a كسرة.",
+    "q9": "It becomes مرفوع, and its sign of رفع is the واو.",
+    "q10": "الأسماء الخمسة are مرفوع with واو.",
+    "q11": "Its first letter has a ضمة and the letter before the last a كسرة.",
+    "q12": "التاء is a ضمير متصل في محل رفع نائب فاعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the نائب الفاعل"
+    },
+    "q2": {
+      "prompt": "What is the مبني للمجهول of «شَرِبَ»?"
+    },
+    "q3": {
+      "prompt": "What is the مبني للمجهول of «يَفْهَمُ»?"
+    },
+    "q4": {
+      "prompt": "Which is the correct form of «قَطَعَ الوَلَدُ الغُصْنَ» after its فاعل is dropped?"
+    },
+    "q5": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q8": {
+      "text": "Turn «بَاعَ» into the مبني للمجهول: «{بيع/بيعت} البَيْتُ»"
+    },
+    "q9": {
+      "text": "Turn the مفعول into a نائب فاعل: «كَرَّمَ المُدِيرُ المُعَلِّمِينَ» → «كُرِّمَ {المعلمون}»"
+    },
+    "q10": {
+      "text": "Turn the مفعول into a نائب فاعل: «دَعَا زَيْدٌ أَخَاكَ» → «دُعِيَ {أخوك}»"
+    },
+    "q11": {
+      "prompt": "Tap the فعل that is مبني للمجهول"
+    },
+    "q12": {
+      "prompt": "What is the نائب الفاعل in «ضُرِبْتُ ظُلْمًا»?",
+      "correct": "التاء",
+      "wrong": [
+        "ظُلْمًا",
+        "a ضمير مستتر",
+        "It is omitted (محذوف)"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "الفعل",
+          "المعلوم",
+          "المجهول",
+          "Change"
+        ],
+        "rows": [
+          [
+            "الماضي",
+            "كَتَبَ",
+            "كُتِبَ",
+            "ضمة on the first, كسرة before the last"
+          ],
+          [
+            "المضارع",
+            "يَكْتُبُ",
+            "يُكْتَبُ",
+            "ضمة on the first, فتحة before the last"
+          ],
+          [
+            "ألف in the middle",
+            "قَالَ",
+            "قِيلَ",
+            "the ألف becomes a ياء"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The فاعل is dropped, and the مفعول به takes its place and becomes **مرفوع**.",
+        "«كَتَبَ الطَّالِبُ الدَّرْسَ» → «كُتِبَ **الدَّرْسُ**»."
+      ]
+    }
+  ]
+}

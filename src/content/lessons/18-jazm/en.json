@@ -1,0 +1,153 @@
+{
+  "goal": "Know when the مضارع is مجزوم with a سكون and when with حذف.",
+  "cards": [
+    {
+      "title": "السكون",
+      "body": "The sign of جزم for a مضارع that is **صحيح الآخر**, meaning that it does not end in ألف, واو, or ياء: «لَمْ يَكْتُبْ»."
+    },
+    {
+      "title": "حذف حرف العلة",
+      "body": "The sign of جزم for a مضارع that is **معتل الآخر**, while the vowel mark before it stays to point to it:\n«يَخْشَى» → «لَمْ يَخْشَ»\n«يَدْعُو» → «لَمْ يَدْعُ»\n«يَرْمِي» → «لَمْ يَرْمِ»"
+    },
+    {
+      "title": "حذف النون",
+      "body": "The sign of جزم for **الأفعال الخمسة**, just like their sign of نصب: «يَكْتُبَانِ» → «لَمْ يَكْتُبَا»."
+    },
+    {
+      "title": "One rule for all of them",
+      "body": "الأفعال الخمسة: they are مرفوع with ثبوت النون, and منصوب and مجزوم with حذف النون."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "was not",
+      "late",
+      "the train"
+    ],
+    "e2": [
+      "did not",
+      "forget",
+      "the student",
+      "his promise"
+    ],
+    "e3": [
+      "did not",
+      "complain of",
+      "the patient",
+      "the pain"
+    ],
+    "e4": [
+      "do not",
+      "walk",
+      "arrogantly"
+    ],
+    "e5": [
+      "do not",
+      "despair"
+    ],
+    "e6": [
+      "did not",
+      "you (female) lie"
+    ]
+  },
+  "why": {
+    "q1": "It was «يقضي», and the كسرة points to the ياء that was dropped.",
+    "q2": "The واو is dropped because of جزم, and the ضمة stays to point to it.",
+    "q3": "It ends in لام, which is not a حرف علة. The همزة is not a حرف علة either.",
+    "q4": "«لن يكتبوا» and «لم يكتبوا».",
+    "q5": "«لم» comes before it, and its sign of جزم is the سكون on the راء.",
+    "q6": "It was «يسعى».",
+    "q7": "There are two signs, سكون and حذف, and حذف is of two kinds.",
+    "q8": "The ياء is dropped because of جزم.",
+    "q9": "The نون is dropped because of جزم, and the ألف is the فاعل.",
+    "q10": "The ألف is dropped because of جزم, and the فتحة on the هاء points to it.",
+    "q11": "It is one of الأفعال الخمسة, so its جزم is with حذف النون.",
+    "q12": "«ينام» ends in a ميم, which is صحيح. The ألف in the middle was dropped because two سكون met, not because of جزم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the sign of جزم of the marked فعل?"
+    },
+    "q2": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q3": {
+      "prompt": "Which فعل is صحيح الآخر?"
+    },
+    "q4": {
+      "prompt": "In what are نصب and جزم the same for الأفعال الخمسة?"
+    },
+    "q5": {
+      "prompt": "Tap the فعل that is مجزوم"
+    },
+    "q7": {
+      "text": "What is صحيح الآخر is مجزوم with the {السكون}, what is معتل الآخر by dropping the {حرف العلة}, and الأفعال الخمسة by dropping the {النون}"
+    },
+    "q8": {
+      "text": "Put «لم» before «يَرْمِي»: «لَمْ {يرم} اللَّاعِبُ الكُرَةَ»"
+    },
+    "q9": {
+      "text": "Put «لم» before «يَلْعَبَانِ»: «الوَلَدَانِ لَمْ {يلعبا}»"
+    },
+    "q10": {
+      "text": "Put «لم» before «يَنْهَى»: «لَمْ {ينه} زَيْدٌ أَخَاهُ»"
+    },
+    "q11": {
+      "text": "Put «لا» الناهية before «تُسْرِعِينَ»: «لَا {تسرعي} فِي الكَلَامِ»"
+    },
+    "q12": {
+      "prompt": "Which فعل is مجزوم with a سكون?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "المضارع المجزوم",
+        "children": [
+          {
+            "text": "صحيح الآخر",
+            "note": "السكون",
+            "children": [
+              {
+                "text": "لَمْ يَكْتُبْ"
+              }
+            ]
+          },
+          {
+            "text": "معتل الآخر",
+            "note": "حذف حرف العلة",
+            "children": [
+              {
+                "text": "لَمْ يَخْشَ",
+                "note": "ألف dropped"
+              },
+              {
+                "text": "لَمْ يَدْعُ",
+                "note": "واو dropped"
+              },
+              {
+                "text": "لَمْ يَرْمِ",
+                "note": "ياء dropped"
+              }
+            ]
+          },
+          {
+            "text": "الأفعال الخمسة",
+            "note": "حذف النون",
+            "children": [
+              {
+                "text": "لَمْ يَكْتُبُوا"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "The vowel mark before the dropped letter stays to point to it.",
+        "In الأفعال الخمسة, نصب and جزم are the same: both are with حذف النون."
+      ]
+    }
+  ]
+}

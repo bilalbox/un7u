@@ -1,0 +1,175 @@
+{
+  "goal": "Know the ten حروف العطف and what they mean.",
+  "cards": [
+    {
+      "title": "عطف النسق",
+      "body": "A تابع separated from its متبوع by a **حرف عطف**: «جَاءَ زَيْدٌ **وَعَمْرٌو**». The first is called the **معطوف عليه** and the second the **معطوف**. Their إعراب is the same."
+    },
+    {
+      "title": "Order and joining",
+      "body": "«**الواو**» for joining only.\n«**الفاء**» for order right away, with no delay.\n«**ثُمَّ**» for order with a delay.\n«**حَتَّى**» for the end point (غاية)."
+    },
+    {
+      "title": "Choosing and picking out",
+      "body": "«**أَوْ**» for a choice or for doubt.\n«**أَمْ**» for asking which one, after همزة الاستفهام.\n«**إِمَّا**» has the same meaning as «أو»."
+    },
+    {
+      "title": "Turning away and negating",
+      "body": "«**بَلْ**» for إضراب, which is leaving the first and turning to the second.\n«**لَا**» for denying the ruling for the second.\n«**لَكِنْ**» for affirming the ruling for the second after نفي or نهي."
+    },
+    {
+      "title": "عطف البيان",
+      "body": "Another kind, with no حرف: a تابع that is جامد and makes its متبوع clear: «أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "were present",
+      "the father",
+      "and the son"
+    ],
+    "e2": [
+      "I prayed",
+      "the dawn prayer",
+      "then",
+      "the noon prayer"
+    ],
+    "e3": [
+      "eat",
+      "dates",
+      "or",
+      "grapes"
+    ],
+    "e4": [
+      "I passed",
+      "by the teachers",
+      "and the students"
+    ],
+    "e5": [
+      "did not",
+      "come",
+      "Khalid",
+      "but rather",
+      "his brother"
+    ],
+    "e6": [
+      "did not",
+      "he eat",
+      "and (did not) drink"
+    ]
+  },
+  "why": {
+    "q1": "The students came in right after him.",
+    "q2": "«ثم» is for order with a delay.",
+    "q3": "It affirms passing for the first and denies it for the second.",
+    "q4": "What is معطوف to a منصوب is منصوب, and الأسماء الخمسة are منصوب with ألف.",
+    "q5": "«أم» is a حرف عطف, and what comes after it is the معطوف.",
+    "q6": "«لكنْ» with a سكون is a حرف عطف. Its نون has a كسرة here because two سكون met.",
+    "q7": "The معطوف follows the إعراب of the معطوف عليه.",
+    "q8": "Each حرف has a meaning: joining, order with a delay, choice, and turning away.",
+    "q9": "It is معطوف to something مرفوع, so it is مرفوع.",
+    "q10": "It is معطوف to something منصوب. Because it is مثنى, it is منصوب with ياء.",
+    "q11": "«أم» comes after همزة الاستفهام to ask which one.",
+    "q12": "عطف works on a فعل just as it does on an اسم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What does الفاء mean here?",
+      "correct": "Order right away (ترتيب وتعقيب)",
+      "wrong": [
+        "Order with a delay (ترتيب وتراخٍ)",
+        "Joining only (مطلق الجمع)",
+        "A choice (تخيير)"
+      ]
+    },
+    "q2": {
+      "prompt": "Which حرف fits when a long time passes between the two?"
+    },
+    "q3": {
+      "prompt": "What does «لا» mean here?",
+      "correct": "It denies the ruling for the معطوف",
+      "wrong": [
+        "It forbids an act",
+        "نفي الجنس",
+        "إضراب"
+      ]
+    },
+    "q4": {
+      "prompt": "Choose the correct vowel marks:"
+    },
+    "q5": {
+      "prompt": "Tap the معطوف"
+    },
+    "q6": {
+      "prompt": "Tap the حرف العطف"
+    },
+    "q8": {
+      "text": "الواو is {لمطلق الجمع}, ثم is {للترتيب مع التراخي}, أو is {للتخيير}, and بل is {للإضراب}"
+    },
+    "q9": {
+      "text": "Complete from «المُهَنْدِس»: «حَضَرَ العُمَّالُ وَ{المهندسون/المهندس}»"
+    },
+    "q10": {
+      "text": "Complete from «فَرَس»: «رَكِبْتُ نَاقَةً وَ{فرسين} اثْنَيْنِ»"
+    },
+    "q11": {
+      "text": "Complete with a حرف عطف that asks which one: «أَقَمْحًا زَرَعْتَ {أم} شَعِيرًا؟»"
+    },
+    "q12": {
+      "prompt": "What is the إعراب of the marked فعل?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "الواو",
+            "joining"
+          ],
+          [
+            "الفاء",
+            "order with no delay"
+          ],
+          [
+            "ثُمَّ",
+            "order with a delay"
+          ],
+          [
+            "حَتَّى",
+            "end point"
+          ],
+          [
+            "أَوْ، إِمَّا",
+            "choice or doubt"
+          ],
+          [
+            "أَمْ",
+            "asking which one"
+          ],
+          [
+            "بَلْ",
+            "turning away"
+          ],
+          [
+            "لَا",
+            "denying it for the second"
+          ],
+          [
+            "لَكِنْ",
+            "affirming it for the second after نفي"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The معطوف follows the إعراب of the معطوف عليه, whether اسم or فعل."
+      ]
+    }
+  ]
+}

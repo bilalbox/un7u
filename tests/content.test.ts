@@ -37,6 +37,10 @@ it('has the chapters in order, each with a unique id', () => {
   expect(lessons.map((l) => l.unit)).toEqual(lessons.map((l) => l.unit).toSorted((a, b) => a - b));
 });
 
+it('is translated into every language of the app', () => {
+  expect(locales.toSorted()).toEqual(['ar', 'en', 'id']);
+});
+
 describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
   it('has enough material', () => {
     expect(lesson.examples.length).toBeGreaterThanOrEqual(5);
@@ -93,10 +97,20 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
 
   it.each(locales)('is explained completely in %s', async (locale) => {
     const { locale: used, content } = await loadExplanation(lesson.id, locale);
-    if (used !== locale) return; // not translated yet: Arabic is shown
+    expect(used).toBe(locale);
     const arabic = (await loadExplanation(lesson.id, 'ar')).content;
     expect(content.goal).toBeTruthy();
     expect(content.cards.length).toBe(arabic.cards.length);
+    // Every word of every example is translated; the examples are already in Arabic.
+    if (locale === 'ar') expect(content.glosses).toBeUndefined();
+    else {
+      expect(Object.keys(content.glosses ?? {})).toEqual(lesson.examples.map((e) => e.id));
+      for (const e of lesson.examples) {
+        const glosses = content.glosses![e.id]!;
+        expect(glosses.length, e.id).toBe(e.words.length);
+        for (const g of glosses) expect(g, e.id).toMatch(/^[^\u0600-\u06ff]*[a-z][^\u0600-\u06ff]*$/i);
+      }
+    }
     // The summary is there, with the same tables, diagrams and points in every language.
     const shape = (blocks: SummaryBlock[]) =>
       blocks.map((b) =>

@@ -1,0 +1,195 @@
+{
+  "goal": "Tell apart the meanings of one أداة by its place.",
+  "cards": [
+    {
+      "title": "Why does it matter?",
+      "body": "The meaning and the effect of one أداة can change. So the إعراب cannot be right until you know which kind it is."
+    },
+    {
+      "title": "ما الاسمية",
+      "body": "**موصولة**: «أَعْجَبَنِي مَا قُلْتَ», meaning «الذي».\n**شرطية**: «مَا تَزْرَعْ تَحْصُدْ».\n**استفهامية**: «مَا اسْمُكَ؟».\n**تعجبية**: «مَا أَجْمَلَ السَّمَاءَ!»."
+    },
+    {
+      "title": "ما الحرفية",
+      "body": "**نافية**: «مَا قَامَ زَيْدٌ».\n**مصدرية**: «سَرَّنِي مَا اجْتَهَدْتَ», meaning «اجتهادك».\n**كافّة**: «إِنَّمَا زَيْدٌ قَائِمٌ», which stops the effect of «إنّ».\n**زائدة**: «إِذَا مَا جِئْتَ أَكْرَمْتُكَ»."
+    },
+    {
+      "title": "أنْ",
+      "body": "**مصدرية** that gives نصب: «أُحِبُّ أَنْ أَقْرَأَ».\n**مخففة** from «أنّ» after a word that means knowing: «عَلِمْتُ أَنْ سَيَقُومُ زَيْدٌ».\n**مفسِّرة** after a word that means saying: «أَشَرْتُ إِلَيْهِ أَنِ اجْلِسْ»."
+    },
+    {
+      "title": "إنْ",
+      "body": "**شرطية**: «إِنْ تَصْدُقْ تَنْجُ».\n**نافية** with the meaning of «ما»: «إِنْ هَذَا إِلَّا كِتَابٌ».\n**مخففة** from «إنّ»: «إِنْ زَيْدٌ لَقَائِمٌ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "whatever",
+      "you sow",
+      "you will reap"
+    ],
+    "e2": [
+      "how",
+      "beautiful",
+      "(is) spring"
+    ],
+    "e3": [
+      "only",
+      "knowledge",
+      "(is) a treasure"
+    ],
+    "e4": [
+      "not",
+      "this",
+      "(is) but",
+      "news"
+    ],
+    "e5": [
+      "I knew",
+      "that",
+      "will return",
+      "the absent one"
+    ]
+  },
+  "why": {
+    "q1": "It negates the فعل, and it is a حرف.",
+    "q2": "It means: what my mother cooked.",
+    "q3": "The form of تعجب is «ما أفعلَ».",
+    "q4": "The اسم goes back to being a مبتدأ, مرفوع with واو.",
+    "q5": "After it comes «إلا», and the meaning is «ما أنت إلا صديق».",
+    "q6": "«ناديته» has the meaning of saying without the word itself, and after it comes an أمر.",
+    "q7": "The first is موصولة, meaning: what you want.",
+    "q8": "المصدر المؤول is the فاعل of «يسرّ».",
+    "q9": "The first gives جزم to two فعل, and after the second comes «إلا».",
+    "q10": "Because it stops the effect of «إنّ».",
+    "q11": "It gives جزم to two فعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of «ما» is it?"
+    },
+    "q2": {
+      "prompt": "Which kind of «ما» is it?"
+    },
+    "q3": {
+      "prompt": "Which kind of «ما» is it?"
+    },
+    "q4": {
+      "prompt": "Why is «المؤمنون» مرفوع in «إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ»?",
+      "correct": "Because «ما» stops the effect of «إنّ»",
+      "wrong": [
+        "Because «إنّ» gives the اسم its رفع",
+        "Because «ما» is موصولة",
+        "Because it is a خبر مقدم"
+      ]
+    },
+    "q5": {
+      "prompt": "Which kind of «إنْ» is it?"
+    },
+    "q6": {
+      "prompt": "Which kind of «أنْ» is it?"
+    },
+    "q7": {
+      "prompt": "Tap «ما» النافية"
+    },
+    "q9": {
+      "text": "«إنْ» in «إِنْ تَدْرُسْ تَنْجَحْ» is {شرطية}, and in «إِنْ هُوَ إِلَّا بَشَرٌ» it is {نافية}"
+    },
+    "q10": {
+      "text": "«ما» in «إِنَّمَا» is called {كافة/الكافة}"
+    },
+    "q11": {
+      "text": "«مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ»: «ما» is an اسم {شرط/شرط جازم}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الأداة",
+        "children": [
+          {
+            "text": "«ما» as an اسم",
+            "children": [
+              {
+                "text": "موصولة",
+                "note": "أَعْجَبَنِي **مَا** قُلْتَ"
+              },
+              {
+                "text": "شرطية",
+                "note": "**مَا** تَزْرَعْ تَحْصُدْ"
+              },
+              {
+                "text": "استفهامية",
+                "note": "**مَا** اسْمُكَ؟"
+              },
+              {
+                "text": "تعجبية",
+                "note": "**مَا** أَجْمَلَ السَّمَاءَ"
+              }
+            ]
+          },
+          {
+            "text": "«ما» as a حرف",
+            "children": [
+              {
+                "text": "نافية",
+                "note": "**مَا** قَامَ زَيْدٌ"
+              },
+              {
+                "text": "مصدرية",
+                "note": "سَرَّنِي **مَا** اجْتَهَدْتَ"
+              },
+              {
+                "text": "كافّة",
+                "note": "إِنَّ**مَا** زَيْدٌ قَائِمٌ"
+              },
+              {
+                "text": "زائدة",
+                "note": "إِذَا **مَا** جِئْتَ"
+              }
+            ]
+          },
+          {
+            "text": "أَنْ",
+            "children": [
+              {
+                "text": "مصدرية",
+                "note": "أُحِبُّ **أَنْ** أَقْرَأَ"
+              },
+              {
+                "text": "مخففة",
+                "note": "عَلِمْتُ **أَنْ** سَيَقُومُ"
+              },
+              {
+                "text": "مفسِّرة",
+                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ"
+              }
+            ]
+          },
+          {
+            "text": "إِنْ",
+            "children": [
+              {
+                "text": "شرطية",
+                "note": "**إِنْ** تَصْدُقْ تَنْجُ"
+              },
+              {
+                "text": "نافية",
+                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ"
+              },
+              {
+                "text": "مخففة",
+                "note": "**إِنْ** زَيْدٌ لَقَائِمٌ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Decide which kind of أداة it is before you give the إعراب, because its effect changes with its meaning."
+      ]
+    }
+  ]
+}

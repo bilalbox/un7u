@@ -1,0 +1,156 @@
+{
+  "goal": "Tell apart اسم, فعل, and حرف in any sentence.",
+  "cards": [
+    {
+      "title": "الاسم",
+      "body": "A word that has a meaning in itself and is **not tied to a time**, such as «مُحَمَّد، شَجَرَة، صِدْق»."
+    },
+    {
+      "title": "الفعل",
+      "body": "A word that has a meaning in itself and is **tied to a time**:\nماضٍ: «كَتَبَ»\nمضارع: «يَكْتُبُ»\nأمر: «اُكْتُبْ»"
+    },
+    {
+      "title": "الحرف",
+      "body": "A word whose meaning appears only **with another word**, such as «مِنْ، هَلْ، لَمْ». The letters that words are built from, such as الزاي in «زيد», are not what is meant here."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "travelled",
+      "Khalid",
+      "to",
+      "Makkah"
+    ],
+    "e2": [
+      "play",
+      "the children",
+      "in",
+      "the garden"
+    ],
+    "e3": [
+      "did",
+      "succeed",
+      "Umar"
+    ],
+    "e4": [
+      "write",
+      "the lesson"
+    ],
+    "e5": [
+      "did not",
+      "attend",
+      "Zayd"
+    ]
+  },
+  "why": {
+    "q1": "«يُحِبُّ» shows a meaning and a time, and it is مضارع.",
+    "q2": "The meaning of «إلى» appears only with another word.",
+    "q3": "«الطفل» names a being, with no time.",
+    "q4": "Both have a meaning in themselves. The difference is that a فعل is tied to one of the three times.",
+    "q5": "«أمانة» is an اسم معنى, «فاطمة» is an اسم علم, and «بيت» is an اسم ذات.",
+    "q6": "It asks for listening to take place in the future.",
+    "q7": "This is the division given by the author of the matn.",
+    "q8": "Every word has its kind.",
+    "q9": "Its meaning of being \"on\" appears only with another word.",
+    "q10": "It shows a meaning that is not tied to a time.",
+    "q11": "They are «من» and «إلى»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the فعل"
+    },
+    "q2": {
+      "prompt": "Tap the حرف"
+    },
+    "q3": {
+      "prompt": "Tap the اسم"
+    },
+    "q4": {
+      "prompt": "What is the difference between an اسم and a فعل?",
+      "correct": "A فعل is tied to a time and an اسم is not",
+      "wrong": [
+        "A فعل has a meaning and an اسم does not",
+        "An اسم is only understood with another word",
+        "An اسم is tied to a time and a فعل is not"
+      ]
+    },
+    "q5": {
+      "prompt": "In which group is every word an اسم?"
+    },
+    "q6": {
+      "prompt": "What kind of word is «اِسْمَعْ»?"
+    },
+    "q7": {
+      "text": "Words are of three kinds: اسم, {فعل}, and {حرف} that comes for a meaning"
+    },
+    "q8": {
+      "text": "«قَدْ خَرَجَ سَعِيدٌ»: «قد» is a {حرف}, «خرج» is a {فعل}, and «سعيد» is an {اسم}"
+    },
+    "q9": {
+      "text": "The word «عَلَى» in «جَلَسْتُ عَلَى الكُرْسِيِّ» is of the kind {حرف/حرف خفض/حرف جر}"
+    },
+    "q10": {
+      "text": "The word «الصَّبْر» in «الصَّبْرُ جَمِيلٌ» is of the kind {اسم/الاسم}"
+    },
+    "q11": {
+      "prompt": "How many حرف خفض are there in «خَرَجْنَا مِنَ البَيْتِ إِلَى المَسْجِدِ»?",
+      "correct": "Two",
+      "wrong": [
+        "One",
+        "Three",
+        "None"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الكلمة",
+        "children": [
+          {
+            "text": "الاسم",
+            "note": "a meaning without a time",
+            "children": [
+              {
+                "text": "مُحَمَّد، شَجَرَة، صِدْق"
+              }
+            ]
+          },
+          {
+            "text": "الفعل",
+            "note": "a meaning with a time",
+            "children": [
+              {
+                "text": "ماضٍ",
+                "note": "كَتَبَ"
+              },
+              {
+                "text": "مضارع",
+                "note": "يَكْتُبُ"
+              },
+              {
+                "text": "أمر",
+                "note": "اُكْتُبْ"
+              }
+            ]
+          },
+          {
+            "text": "الحرف",
+            "note": "a meaning with another word",
+            "children": [
+              {
+                "text": "مِنْ، هَلْ، لَمْ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "First ask: does it have a meaning in itself? If not, it is a حرف.",
+        "Then ask: is it tied to a time? If so, it is a فعل. If not, it is an اسم."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "goal": "Know the اسم that gives the reason why the فعل happened.",
+  "cards": [
+    {
+      "title": "المفعول من أجله",
+      "body": "A مصدر that is منصوب and gives the **reason** for the فعل. It answers the question **why?** and is also called المفعول له and المفعول لأجله."
+    },
+    {
+      "title": "Its conditions",
+      "body": "It must be a **مصدر**.\n**قلبي**, meaning an act of the heart: wanting, fearing, loving, respecting.\nIt is the **reason** for what comes before it.\nIt shares the **time** and the **فاعل** of its فعل."
+    },
+    {
+      "title": "Its forms",
+      "body": "**Without «ال» and without إضافة**, usually نصب: «قُمْتُ إِجْلَالًا لَهُ».\n**مضاف**, both نصب and خفض with a حرف are allowed: «ابْتِغَاءَ الأَجْرِ».\n**With «ال»**, usually خفض: «قُمْتُ لِلْإِجْلَالِ»."
+    },
+    {
+      "title": "مطلق or لأجله?",
+      "body": "«خَافَ **خَوْفًا**»: it shares the letters of its فعل, so it is a مفعول **مطلق**.\n«هَرَبَ **خَوْفًا**»: it gives the reason for fleeing, so it is a مفعول **لأجله**."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "fled",
+      "the thief",
+      "out of fear"
+    ],
+    "e2": [
+      "I give charity",
+      "seeking",
+      "the reward"
+    ],
+    "e3": [
+      "stood",
+      "the pupils",
+      "out of respect",
+      "for the teacher"
+    ],
+    "e4": [
+      "travel",
+      "the young people",
+      "in search",
+      "of knowledge"
+    ],
+    "e5": [
+      "was silent",
+      "the boy",
+      "out of shyness",
+      "before",
+      "his father"
+    ]
+  },
+  "why": {
+    "q1": "It answers: why did you visit him?",
+    "q2": "Fear is the reason for weeping.",
+    "q3": "It shares the letters of its فعل and shows its kind.",
+    "q4": "It gives the reason why the فعل happened.",
+    "q5": "الحرص (care) is the reason for teaching him manners. As for «تأديبًا», it is a مفعول مطلق, «صباحًا» is a ظرف, and «صغيرًا» is a حال.",
+    "q6": "المفعول لأجله is a مصدر قلبي. The correct way is «جئتك لكتابٍ».",
+    "q7": "And it must be the reason for what comes before it.",
+    "q8": "It answers: why did you fast?",
+    "q9": "It is a مفعول لأجله without «ال» and without إضافة, and it is منصوب.",
+    "q10": "Love is the reason for the service.",
+    "q11": "It is a مفعول لأجله that is مضاف.",
+    "q12": "What is without «ال» and without إضافة is usually منصوب with تنوين."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap المفعول لأجله"
+    },
+    "q2": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q4": {
+      "prompt": "Which question does المفعول لأجله answer?",
+      "correct": "Why?",
+      "wrong": [
+        "How?",
+        "When?",
+        "How many?"
+      ]
+    },
+    "q5": {
+      "prompt": "Which sentence has a مفعول لأجله?"
+    },
+    "q6": {
+      "prompt": "Why can «كتابًا» not be a مفعول لأجله in «جِئْتُكَ كِتَابًا»?",
+      "correct": "Because it is not a مصدر",
+      "wrong": [
+        "Because it is a نكرة",
+        "Because it is منصوب",
+        "Because it is مفرد"
+      ]
+    },
+    "q7": {
+      "text": "The conditions of المفعول لأجله: it must be {^مصدرًا} and {^قلبيًّا}, and share with its فعل the time and {الفاعل}"
+    },
+    "q9": {
+      "text": "Complete with the مصدر of «أَكْرَمَ»: «وَقَفْتُ {إكراما} لِلضَّيْفِ»"
+    },
+    "q10": {
+      "text": "Complete with the مصدر of «حَبَّ»: «يَخْدُمُ الجُنْدِيُّ وَطَنَهُ {حبا} لَهُ»"
+    },
+    "q11": {
+      "text": "The author of the matn said: «قَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ»"
+    },
+    "q12": {
+      "prompt": "Which vowel marks are the most usual?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "المفعول لأجله",
+          "المفعول المطلق"
+        ],
+        "rows": [
+          [
+            "Question",
+            "Why?",
+            "How? How many times?"
+          ],
+          [
+            "Relation to the فعل",
+            "its reason",
+            "same letters or same meaning"
+          ],
+          [
+            "Example",
+            "هَرَبَ **خَوْفًا**",
+            "خَافَ **خَوْفًا**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Its conditions: a مصدر, قلبي, the reason, and sharing the time and the فاعل of its فعل.",
+        "What is without «ال» and without إضافة is usually منصوب, and what has «ال» is usually مخفوض."
+      ]
+    }
+  ]
+}

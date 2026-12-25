@@ -1,0 +1,155 @@
+{
+  "goal": "Know توكيد لفظي, توكيد معنوي, and their words.",
+  "cards": [
+    {
+      "title": "Two kinds",
+      "body": "**اللفظي**: by repeating the same word: «جَاءَ جَاءَ زَيْدٌ».\n**المعنوي**: with particular words."
+    },
+    {
+      "title": "النفس والعين",
+      "body": "They remove the possibility of a figurative meaning: «جَاءَ المَلِكُ **نَفْسُهُ**» means the king himself, not his messenger.\nThey take the plurals «أَنْفُس» and «أَعْيُن» with a مثنى and a جمع: «جَاءَ الطُّلَّابُ أَنْفُسُهُمْ»."
+    },
+    {
+      "title": "كل وأجمع",
+      "body": "They remove the possibility that only **some** are meant: «حَضَرَ الطُّلَّابُ **كُلُّهُمْ**», «حَضَرَ القَوْمُ **أَجْمَعُونَ**»."
+    },
+    {
+      "title": "The ضمير it needs",
+      "body": "«نفس», «عين», and «كل» must be مضاف to a **ضمير that refers back to المؤكَّد**. So «كُلُّ» in «كُلُّ الطُّلَّابِ نَاجِحُونَ» is a مبتدأ, not a توكيد. «أجمع», however, does not need a ضمير."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "was present",
+      "the minister",
+      "himself"
+    ],
+    "e2": [
+      "I read",
+      "the book",
+      "all of it"
+    ],
+    "e3": [
+      "I greeted",
+      "(to)",
+      "the guests",
+      "all together"
+    ],
+    "e4": [
+      "patience",
+      "patience"
+    ],
+    "e5": [
+      "wrote",
+      "the poet",
+      "himself",
+      "the poem"
+    ],
+    "e6": [
+      "yes",
+      "yes",
+      "I understood",
+      "the lesson"
+    ]
+  },
+  "why": {
+    "q1": "The same word is repeated.",
+    "q2": "It means that I met him in person, not someone acting for him.",
+    "q3": "المؤكَّد comes before it, and it is مضاف to its ضمير.",
+    "q4": "The توكيد follows المؤكَّد in نصب.",
+    "q5": "Its ضمير refers back to «الدار», so that is المؤكَّد.",
+    "q6": "The word before the توكيد is المؤكَّد.",
+    "q7": "It is a تابع of «القاضي», which is مرفوع with a ضمة مقدرة.",
+    "q8": "As explained in the lesson.",
+    "q9": "Its ضمير refers back to «المدينة».",
+    "q10": "It is a توكيد, مرفوع with واو.",
+    "q11": "It takes the form «أنفس» with a جمع.",
+    "q12": "It takes the same إعراب as جمع المذكر السالم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of توكيد is it?",
+      "correct": "لفظي",
+      "wrong": [
+        "معنوي",
+        "It is a نعت",
+        "It is a معطوف"
+      ]
+    },
+    "q2": {
+      "prompt": "What does the marked word do?",
+      "correct": "It removes the possibility that someone else is meant",
+      "wrong": [
+        "It removes the possibility that only some are meant",
+        "It shows the state of الأمير",
+        "It describes الأمير as generous"
+      ]
+    },
+    "q3": {
+      "prompt": "In which sentence is «كل» a توكيد?"
+    },
+    "q4": {
+      "prompt": "Which one has the correct vowel marks?"
+    },
+    "q5": {
+      "prompt": "Tap the توكيد"
+    },
+    "q6": {
+      "prompt": "Tap المؤكَّد"
+    },
+    "q8": {
+      "text": "There are two kinds of توكيد: {لفظي} by repeating the word, and {معنوي} with particular words such as {النفس}, العين, and كل"
+    },
+    "q9": {
+      "text": "Complete with «كل» and the ضمير that fits: «زُرْتُ المَدِينَةَ {كلها}»"
+    },
+    "q10": {
+      "text": "Complete from «أَجْمَع»: «حَضَرَ النَّاسُ {أجمعون}»"
+    },
+    "q11": {
+      "text": "Complete with the جمع of «نفس» and a ضمير: «جَاءَ المُدِيرُونَ {أنفسهم}»"
+    },
+    "q12": {
+      "prompt": "What is the sign of خفض of the marked word?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "التوكيد",
+        "children": [
+          {
+            "text": "لفظي",
+            "note": "repeating the word",
+            "children": [
+              {
+                "text": "جَاءَ جَاءَ زَيْدٌ"
+              }
+            ]
+          },
+          {
+            "text": "معنوي",
+            "note": "particular words",
+            "children": [
+              {
+                "text": "النفس، العين",
+                "note": "really that one"
+              },
+              {
+                "text": "كل، أجمع",
+                "note": "all of it"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "«نفس», «عين», and «كل» are مضاف to a ضمير of المؤكَّد, while «أجمع» does not need one.",
+        "The توكيد follows the إعراب of المؤكَّد.",
+        "«**كُلُّ** الطُّلَّابِ نَاجِحُونَ» has a مبتدأ, not a توكيد."
+      ]
+    }
+  ]
+}

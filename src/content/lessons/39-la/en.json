@@ -1,0 +1,140 @@
+{
+  "goal": "Know when «لا» does the same as «إنّ» and when its effect is cancelled.",
+  "cards": [
+    {
+      "title": "Its meaning and what it does",
+      "body": "It denies the ruling for **the whole kind**: «لَا رَجُلَ فِي الدَّارِ» means that there is not a single man. It does the same as **إنّ**: it gives نصب to the اسم and رفع to the خبر."
+    },
+    {
+      "title": "Its conditions",
+      "body": "Its اسم must be a **نكرة**.\nIts اسم must come **directly after it**.\nIt is not repeated. If it is repeated, it may have its effect or not."
+    },
+    {
+      "title": "When its اسم is مفرد",
+      "body": "This means that it is not مضاف and not شبيه بالمضاف. It is **مبني with its own sign of نصب**:\n«لَا رَجُلَ»: with a فتحة\n«لَا رَجُلَيْنِ»: with ياء\n«لَا مُسْلِمَاتِ»: with a كسرة"
+    },
+    {
+      "title": "When its اسم is مضاف",
+      "body": "**المضاف** and الشبيه بالمضاف are منصوب: «لَا **طَالِبَ عِلْمٍ** مَذْمُومٌ», «لَا **طَالِعًا جَبَلًا** حَاضِرٌ»."
+    },
+    {
+      "title": "If a condition is missing",
+      "body": "If something separates the two, or its اسم is a معرفة, رفع is required and «لا» is repeated: «لَا زَيْدٌ حَاضِرٌ وَلَا عَمْرٌو»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "(there is) no",
+      "doubt",
+      "about",
+      "the matter"
+    ],
+    "e2": [
+      "no",
+      "seeker",
+      "(of) knowledge",
+      "(is) deprived"
+    ],
+    "e3": [
+      "no",
+      "two opposites",
+      "(are) together"
+    ],
+    "e4": [
+      "(there is) not",
+      "in",
+      "the house",
+      "food",
+      "nor",
+      "drink"
+    ],
+    "e5": [
+      "no",
+      "believers",
+      "(are) liars"
+    ]
+  },
+  "why": {
+    "q1": "It is مفرد, meaning not مضاف and not شبيه بالمضاف, so it is مبني.",
+    "q2": "A مضاف is منصوب, not مبني.",
+    "q3": "The خبر «عندنا» comes first and separates the two.",
+    "q4": "The اسم of a «لا» that has its effect is a نكرة. A معرفة is مرفوع, with «لا» repeated.",
+    "q5": "In «لا تكذبْ» it is ناهية, in «لا يكذبُ» it negates a فعل, and in «لا عمرٌو» it is عاطفة.",
+    "q6": "It is a نكرة directly after it, and it is مبني على الفتح.",
+    "q7": "Its خبر is مرفوع, like the خبر of «إنّ».",
+    "q8": "Its conditions: its اسم is a نكرة, it comes directly after it, and «لا» is not repeated. If it is repeated, it may have its effect or not.",
+    "q9": "It is مبني with its own sign of نصب.",
+    "q10": "It is a جمع مذكر سالم that is مبني على الياء.",
+    "q11": "The اسم of «لا» is مبني على الفتح في محل نصب, and its خبر is omitted, understood as «حقّ»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q2": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q3": {
+      "prompt": "Why is the effect of «لا» cancelled?",
+      "correct": "Because it is separated from its اسم",
+      "wrong": [
+        "Because its اسم is a معرفة",
+        "Because its خبر is omitted",
+        "Because it is «لا» الناهية"
+      ]
+    },
+    "q4": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q5": {
+      "prompt": "Which «لا» is نافية للجنس?"
+    },
+    "q6": {
+      "prompt": "Tap the اسم of «لا»"
+    },
+    "q7": {
+      "prompt": "Tap the خبر of «لا»"
+    },
+    "q10": {
+      "text": "Complete from «مُجْتَهِد»: «لَا {مجتهدين} خَائِبُونَ»"
+    },
+    "q11": {
+      "text": "The declaration of tawhid: «لَا {إله} إِلَّا اللهُ»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "The اسم of «لا»",
+          "Ruling",
+          "Example"
+        ],
+        "rows": [
+          [
+            "مفرد",
+            "مبني with its own sign of نصب",
+            "لَا **رَجُلَ** فِي الدَّارِ"
+          ],
+          [
+            "مضاف",
+            "منصوب",
+            "لَا **طَالِبَ** عِلْمٍ مَذْمُومٌ"
+          ],
+          [
+            "شبيه بالمضاف",
+            "منصوب",
+            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "It does the same as «إنّ» when its اسم is a **نكرة that comes directly after it**.",
+        "If it is separated, or its اسم is a معرفة: رفع, and it is repeated.",
+        "If it is repeated, it may have its effect or not: «لَا حَوْلَ وَلَا قُوَّةَ»."
+      ]
+    }
+  ]
+}

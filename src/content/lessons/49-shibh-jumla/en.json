@@ -1,0 +1,164 @@
+{
+  "goal": "Know what الجار والمجرور and الظرف are attached to (تعلّق).",
+  "cards": [
+    {
+      "title": "شبه الجملة",
+      "body": "This means **الظرف** and **الجار والمجرور**. They are called this because they often take the place of a فعل or a وصف: «زَيْدٌ فِي الدَّارِ» means «مستقر فيها»."
+    },
+    {
+      "title": "التعلّق",
+      "body": "The meaning of a شبه الجملة does not stand alone, so it must be attached to a **فعل** or to a **word that has the meaning of a فعل**:\n«كَتَبْتُ **بِالقَلَمِ**»: attached to «كتب».\n«أَنَا رَاغِبٌ **فِي العِلْمِ**»: attached to «راغب»."
+    },
+    {
+      "title": "المتعلَّق المحذوف",
+      "body": "It must be omitted when the شبه الجملة is a خبر, a نعت, a حال, or a صلة, and it is understood as «كائن» or «استقر»: «الكِتَابُ **عَلَى المَكْتَبِ**»."
+    },
+    {
+      "title": "After a نكرة and after a معرفة",
+      "body": "The rule is the same as for the جملة:\n«رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**»: a نعت.\n«رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**»: a حال."
+    },
+    {
+      "title": "What has no متعلَّق",
+      "body": "A حرف خفض that is **زائد**, and one that is شبيه بالزائد: «كَفَى بِاللهِ شَهِيدًا», «رُبَّ رَجُلٍ لَقِيتُهُ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "travelled",
+      "the delegation",
+      "to",
+      "the capital"
+    ],
+    "e2": [
+      "the water",
+      "(is) in",
+      "the jug"
+    ],
+    "e3": [
+      "I picked",
+      "a flower",
+      "from",
+      "the garden"
+    ],
+    "e4": [
+      "I",
+      "(am) careful",
+      "about",
+      "time"
+    ],
+    "e5": [
+      "I saw",
+      "the moon",
+      "among",
+      "the clouds"
+    ]
+  },
+  "why": {
+    "q1": "It is the going that ends at the school.",
+    "q2": "The شبه الجملة is the خبر.",
+    "q3": "It comes after a نكرة.",
+    "q4": "It is زائدة for توكيد. The original is «كفى اللهُ».",
+    "q5": "«مشتاقة» is an اسم فاعل that has the meaning of a فعل.",
+    "q6": "It is the patience that is there in facing the trial.",
+    "q7": "Both must have a متعلَّق.",
+    "q8": "In all three the متعلَّق is omitted.",
+    "q9": "Or «استقر» for those who understand it as a فعل.",
+    "q10": "The شبه الجملة comes after a نكرة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is الجار والمجرور attached to?",
+      "correct": "To the فعل «ذهب»",
+      "wrong": [
+        "To «الطفل»",
+        "To an omitted خبر",
+        "It has no متعلَّق"
+      ]
+    },
+    "q2": {
+      "prompt": "What is the ظرف attached to?",
+      "correct": "To an omitted خبر, understood as «كائن»",
+      "wrong": [
+        "To «المسجد»",
+        "To «البيت»",
+        "To a فعل that is mentioned"
+      ]
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the شبه الجملة?"
+    },
+    "q4": {
+      "prompt": "Which حرف خفض is not attached to anything?",
+      "correct": "الباء in «كَفَى بِاللهِ شَهِيدًا»",
+      "wrong": [
+        "الباء in «كَتَبْتُ بِالقَلَمِ»",
+        "«في» in «جَلَسْتُ فِي البَيْتِ»",
+        "«من» in «خَرَجْتُ مِنَ البَيْتِ»"
+      ]
+    },
+    "q5": {
+      "prompt": "What is الجار والمجرور attached to?",
+      "correct": "To «مشتاقة»",
+      "wrong": [
+        "To «الأم»",
+        "To an omitted خبر",
+        "It has no متعلَّق"
+      ]
+    },
+    "q6": {
+      "prompt": "Tap the word that is the متعلَّق of الجار والمجرور"
+    },
+    "q7": {
+      "text": "There are two kinds of شبه الجملة: {^الظرف} and {^الجار والمجرور}"
+    },
+    "q8": {
+      "text": "A شبه الجملة after a نكرة is a {نعت}, after a معرفة it is a {حال}, and after a مبتدأ it is a {خبر}"
+    },
+    "q9": {
+      "text": "The omitted متعلَّق in «العُصْفُورُ فَوْقَ الشَّجَرَةِ» is understood as «{كائن/مستقر/موجود/استقر/يستقر}»"
+    },
+    "q10": {
+      "text": "«هَذِهِ هَدِيَّةٌ مِنْ أَخِي»: الجار والمجرور is attached to a محذوف that is a {نعت/صفة}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Its place",
+          "متعلَّق",
+          "Example"
+        ],
+        "rows": [
+          [
+            "after a فعل or a وصف",
+            "mentioned",
+            "كَتَبْتُ **بِالقَلَمِ**"
+          ],
+          [
+            "خبر",
+            "omitted",
+            "الكِتَابُ **عَلَى المَكْتَبِ**"
+          ],
+          [
+            "نعت after a نكرة",
+            "omitted",
+            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**"
+          ],
+          [
+            "حال after a معرفة",
+            "omitted",
+            "رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "شبه الجملة: **الظرف** and **الجار والمجرور**.",
+        "What is omitted is understood as «كائن» or «استقر».",
+        "A حرف الخفض that is زائد is not attached to anything: «كَفَى **بِاللهِ** شَهِيدًا»."
+      ]
+    }
+  ]
+}

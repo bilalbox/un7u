@@ -1,0 +1,128 @@
+{
+  "goal": "Know المفعول المطلق and its three purposes.",
+  "cards": [
+    {
+      "title": "المصدر",
+      "body": "What comes third in the تصريف: «كَتَبَ يَكْتُبُ **كِتَابَةً**». When its فعل gives it نصب, it is called **المفعول المطلق**."
+    },
+    {
+      "title": "Three purposes",
+      "body": "**توكيد الفعل** (stressing the act): «حَفِظْتُ الدَّرْسَ حِفْظًا».\n**بيان النوع** (showing the kind): «سِرْتُ سَيْرَ الصَّالِحِينَ».\n**بيان العدد** (showing the number): «سَجَدْتُ سَجْدَتَيْنِ»."
+    },
+    {
+      "title": "لفظي ومعنوي",
+      "body": "**اللفظي**: it shares the letters of its فعل: «فَرِحَ فَرَحًا».\n**المعنوي**: it has the meaning of its فعل but different letters: «جَلَسْتُ قُعُودًا»."
+    },
+    {
+      "title": "Not every مصدر is a مفعول مطلق",
+      "body": "In «**العِلْمُ** نَافِعٌ» it is a مبتدأ, and in «أُحِبُّ **الصِّدْقَ**» it is a مفعول به. A مفعول مطلق must get its نصب from a فعل with the same letters or the same meaning."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "rejoiced",
+      "the successful one",
+      "with (real) joy"
+    ],
+    "e2": [
+      "leapt",
+      "the soldier",
+      "the leap",
+      "(of) a lion"
+    ],
+    "e3": [
+      "struck",
+      "the clock",
+      "two strokes"
+    ],
+    "e4": [
+      "I stood up",
+      "standing"
+    ],
+    "e5": [
+      "was patient",
+      "the patient",
+      "(with) patience",
+      "beautiful"
+    ]
+  },
+  "why": {
+    "q1": "It shows the number of blows.",
+    "q2": "The مصدر is described, so it shows the kind of effort.",
+    "q3": "It comes alone, with no description, إضافة, or number.",
+    "q4": "«قعودًا» has the meaning of its فعل but a different wording.",
+    "q5": "It is a مصدر that shares the letters of its فعل. As for «الغني», it is a مفعول به.",
+    "q6": "It is a مصدر, but it has neither the wording nor the meaning of «يحب». It is what the liking falls on.",
+    "q7": "The مصدر is مضاف, so it shows its kind.",
+    "q8": "As in the matn.",
+    "q9": "«أكرم يُكرم إكرامًا».",
+    "q10": "«انطلق ينطلق انطلاقًا».",
+    "q11": "It is a مفعول مطلق that shows the number, منصوب with ياء."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the purpose of المفعول المطلق here?"
+    },
+    "q2": {
+      "prompt": "What is the purpose of المفعول المطلق here?"
+    },
+    "q3": {
+      "prompt": "What is the purpose of المفعول المطلق here?"
+    },
+    "q4": {
+      "prompt": "Which sentence has a مفعول مطلق معنوي?"
+    },
+    "q5": {
+      "prompt": "Tap المفعول المطلق"
+    },
+    "q6": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q8": {
+      "text": "If the مصدر matches the {لفظ} of its فعل, it is لفظي. If it matches only its {معناه}, it is {معنوي}"
+    },
+    "q9": {
+      "text": "Write the مصدر of this فعل: «أَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}»"
+    },
+    "q10": {
+      "text": "Write the مصدر of this فعل: «انْطَلَقَ العَدَّاءُ {انطلاقا}»"
+    },
+    "q11": {
+      "text": "Make «سَجْدَة» مثنى: «سَجَدَ المُصَلِّي {سجدتين}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Purpose",
+          "How to know it",
+          "Example"
+        ],
+        "rows": [
+          [
+            "توكيد الفعل",
+            "the مصدر is alone",
+            "حَفِظْتُ **حِفْظًا**"
+          ],
+          [
+            "بيان النوع",
+            "described or مضاف",
+            "سِرْتُ **سَيْرَ** الصَّالِحِينَ"
+          ],
+          [
+            "بيان العدد",
+            "shows a number",
+            "سَجَدْتُ **سَجْدَتَيْنِ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**لفظي**: it shares the letters of its فعل. **معنوي**: it shares only the meaning: «جَلَسْتُ **قُعُودًا**».",
+        "Not every مصدر is a مفعول مطلق: in «أُحِبُّ **الصِّدْقَ**» it is a مفعول به."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "goal": "Know when an اسم is منصوب with ألف, كسرة, or ياء, and when a فعل is منصوب with حذف النون.",
+  "cards": [
+    {
+      "title": "الألف والكسرة",
+      "body": "**الألف** in الأسماء الخمسة: «أَكْرَمْتُ أَبَاكَ».\n**الكسرة** in جمع المؤنث السالم: «كَرَّمْتُ المُعَلِّمَاتِ»."
+    },
+    {
+      "title": "الياء",
+      "body": "In two places, and what separates them is the vowel marks:\n**المثنى**: a فتحة before the ياء, and a كسرة on the نون after it: «الطَّالِبَيْنِ»\n**جمع المذكر السالم**: a كسرة before the ياء, and a فتحة on the نون after it: «المُسْلِمِينَ»"
+    },
+    {
+      "title": "حذف النون",
+      "body": "In **الأفعال الخمسة** when a ناصب comes before them: «يَكْتُبُونَ» → «لَنْ يَكْتُبُوا», «تَكْتُبِينَ» → «لَنْ تَكْتُبِي»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "honoured",
+      "Zayd",
+      "your brother"
+    ],
+    "e2": [
+      "created",
+      "Allah",
+      "the heavens"
+    ],
+    "e3": [
+      "read",
+      "the pupil",
+      "two stories"
+    ],
+    "e4": [
+      "loves",
+      "Allah",
+      "those who do good"
+    ],
+    "e5": [
+      "the believers",
+      "will never",
+      "despair"
+    ],
+    "e6": [
+      "it is upon you",
+      "to",
+      "be patient"
+    ]
+  },
+  "why": {
+    "q1": "It is a مفعول به that is a جمع مؤنث سالم, so it is منصوب with a كسرة.",
+    "q2": "A مفعول به from الأسماء الخمسة is منصوب with ألف.",
+    "q3": "Compare «المُعَلِّمَيْنِ» and «المُعَلِّمِينَ».",
+    "q4": "It was «تسمعان», and the ألف is a ضمير that is the فاعل, not a sign of إعراب.",
+    "q5": "It is a جمع مؤنث سالم, while «الجوائز» is a جمع تكسير, منصوب with a فتحة.",
+    "q6": "الأسماء الخمسة: their رفع is with واو, their نصب with ألف, and their خفض with ياء.",
+    "q7": "Three signs that stand in for the فتحة.",
+    "q8": "A مفعول به that is مثنى is منصوب with ياء.",
+    "q9": "The نون is dropped because of نصب, and in writing an ألف is added after واو الجماعة.",
+    "q10": "It is a مفعول به, منصوب with ياء.",
+    "q11": "The نون is dropped because of نصب, and ياء المخاطبة stays as the فاعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the sign of نصب of the marked word?",
+      "correct": "A كسرة in place of the فتحة",
+      "wrong": [
+        "الفتحة الظاهرة",
+        "A ياء in place of the فتحة",
+        "It is مخفوض, not منصوب"
+      ]
+    },
+    "q2": {
+      "prompt": "Which one has the correct vowel marks?"
+    },
+    "q3": {
+      "prompt": "How do we tell the مثنى from جمع المذكر السالم when they are منصوب?",
+      "correct": "The letter before the ياء has a فتحة in the مثنى and a كسرة in the جمع",
+      "wrong": [
+        "The letter before the ياء has a كسرة in the مثنى and a فتحة in the جمع",
+        "The مثنى is منصوب with ألف and the جمع with ياء",
+        "There is no difference between them in speech or in writing"
+      ]
+    },
+    "q4": {
+      "prompt": "What is the إعراب of the marked فعل?"
+    },
+    "q5": {
+      "prompt": "Tap the word that is منصوب with a كسرة"
+    },
+    "q7": {
+      "text": "جمع المؤنث السالم is منصوب with {الكسرة}, المثنى with {الياء}, and الأفعال الخمسة with {حذف النون}"
+    },
+    "q8": {
+      "text": "Make «كِتَاب» مثنى: «اشْتَرَيْتُ {كتابين}»"
+    },
+    "q9": {
+      "text": "Put «لن» before «يَكْذِبُونَ»: «الصَّادِقُونَ لَنْ {يكذبوا}»"
+    },
+    "q10": {
+      "text": "Turn «المُعَلِّم» into a جمع مذكر سالم: «أَحْتَرِمُ {المعلمين/معلمين}»"
+    },
+    "q11": {
+      "text": "Put «أن» before «تَجْلِسِينَ»: «أُحِبُّ أَنْ {تجلسي} هُنَا»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sign",
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الألف",
+            "الأسماء الخمسة",
+            "أَكْرَمْتُ **أَبَاكَ**"
+          ],
+          [
+            "الكسرة",
+            "جمع المؤنث السالم",
+            "كَرَّمْتُ **المُعَلِّمَاتِ**"
+          ],
+          [
+            "الياء",
+            "المثنى",
+            "رَأَيْتُ **الطَّالِبَيْنِ**"
+          ],
+          [
+            "الياء",
+            "جمع المذكر السالم",
+            "رَأَيْتُ **المُسْلِمِينَ**"
+          ],
+          [
+            "حذف النون",
+            "الأفعال الخمسة",
+            "لَنْ **يَكْتُبُوا**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "مثنى: the letter before the ياء has a فتحة «ـَيْنِ». جمع: the letter before it has a كسرة «ـِينَ»."
+      ]
+    }
+  ]
+}

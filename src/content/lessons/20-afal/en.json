@@ -1,0 +1,153 @@
+{
+  "goal": "Know the ruling for the end of the فعل ماضٍ, the مضارع, and the أمر.",
+  "cards": [
+    {
+      "title": "الماضي",
+      "body": "It is مبني, by default with a **فتحة**: «كَتَبَ».\nIt ends in a ضمة with واو الجماعة: «كَتَبُوا».\nIt ends in a سكون with a ضمير رفع that carries a vowel: «كَتَبْتُ، كَتَبْنَا، كَتَبْنَ»."
+    },
+    {
+      "title": "مفتوح الآخر أبدًا",
+      "body": "For the author of the matn, the فتحة never leaves the ماضٍ. If it does not appear in «كَتَبُوا» and «كَتَبْتُ», it is understood (مقدَّر). In the إعراب here we follow the common way: «**مبني على الضم**» or «**مبني على السكون**», and what is meant is the same."
+    },
+    {
+      "title": "الأمر",
+      "body": "It is مبني with the sign that gives its مضارع its جزم:\nالسكون: «اُكْتُبْ»\nحذف حرف العلة: «اُدْعُ»\nحذف النون: «اُكْتُبُوا»\nBecause of this likeness the author of the matn said: «مجزوم أبدًا»."
+    },
+    {
+      "title": "المضارع",
+      "body": "It begins with one of the letters of «**أَنَيْتُ**»: الهمزة in «أَكْتُبُ», النون in «نَكْتُبُ», الياء in «يَكْتُبُ», and التاء in «تَكْتُبُ».\nIt is **مرفوع** as long as no ناصب or جازم comes before it."
+    },
+    {
+      "title": "When does the مضارع become مبني?",
+      "body": "With نون النسوة it is مبني with a سكون: «يَكْتُبْنَ».\nWith نون التوكيد attached directly to it, it is مبني with a فتحة: «لَيَكْتُبَنَّ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "built",
+      "the workers",
+      "the bridge"
+    ],
+    "e2": [
+      "they went",
+      "to",
+      "the market"
+    ],
+    "e3": [
+      "call upon",
+      "your Lord"
+    ],
+    "e4": [
+      "we worship",
+      "Allah"
+    ],
+    "e5": [
+      "the mothers",
+      "raise",
+      "their children"
+    ],
+    "e6": [
+      "be truthful (all of you)",
+      "always"
+    ]
+  },
+  "why": {
+    "q1": "It is joined to a ضمير رفع that carries a vowel, which is the «نا» that is the فاعل.",
+    "q2": "Its نون is added, from the letters of «أنيت», while the نون in «ندم» is original. «أكرم» and «تعلّم» are ماضٍ.",
+    "q3": "Being free of any ناصب or جازم is what gives it its رفع.",
+    "q4": "Its مضارع is «يرمي», which is مجزوم by dropping the ياء.",
+    "q5": "It begins with the همزة for المتكلم, one of the letters of «أنيت».",
+    "q6": "It is a ماضٍ joined to واو الجماعة.",
+    "q7": "A ضمير رفع that carries a vowel gives the end of the ماضٍ a سكون.",
+    "q8": "الهمزة, النون, الياء, and التاء.",
+    "q9": "It is a فعل أمر that is مبني على السكون.",
+    "q10": "It is مبني على حذف حرف العلة, namely the ألف.",
+    "q11": "The مضارع for الغائب begins with a ياء.",
+    "q12": "نون النسوة makes the مضارع مبني على السكون, and it is not the نون of الأفعال الخمسة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "With what is the marked فعل مبني?"
+    },
+    "q2": {
+      "prompt": "Which of these is a فعل مضارع?"
+    },
+    "q3": {
+      "prompt": "What is the ruling for a فعل مضارع when no ناصب or جازم comes before it?"
+    },
+    "q4": {
+      "prompt": "With what is the marked فعل أمر مبني?"
+    },
+    "q5": {
+      "prompt": "Tap the فعل مضارع"
+    },
+    "q6": {
+      "prompt": "Tap the فعل that is مبني على الضم"
+    },
+    "q8": {
+      "text": "There are three kinds of فعل: ماضٍ, {^مضارع}, and {^أمر}. The مضارع is known by the letters of «{أنيت}»"
+    },
+    "q9": {
+      "text": "Turn «يَجْلِسُ» into an أمر for المخاطب المفرد: «{اجلس} هُنَا»"
+    },
+    "q10": {
+      "text": "Turn «يَسْعَى» into an أمر for المخاطب المفرد: «{اسع} فِي الخَيْرِ»"
+    },
+    "q11": {
+      "text": "Turn «كَتَبَ» into a مضارع: «{يكتب} الطَّالِبُ دَرْسَهُ»"
+    },
+    "q12": {
+      "prompt": "What is the إعراب of the marked فعل?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "الفعل",
+          "Ruling",
+          "Sign",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الماضي",
+            "مبني",
+            "الفتح",
+            "كَتَبَ"
+          ],
+          [
+            "",
+            "",
+            "الضم with الواو",
+            "كَتَبُوا"
+          ],
+          [
+            "",
+            "",
+            "السكون with a ضمير رفع that carries a vowel",
+            "كَتَبْتُ"
+          ],
+          [
+            "الأمر",
+            "مبني",
+            "the sign of جزم of its مضارع",
+            "اُكْتُبْ، اُدْعُ"
+          ],
+          [
+            "المضارع",
+            "معرب",
+            "مرفوع if it has no عامل",
+            "يَكْتُبُ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The مضارع begins with one of the letters of «أَنَيْتُ».",
+        "The مضارع is مبني على السكون with نون النسوة, and مبني على الفتح with نون التوكيد attached directly to it."
+      ]
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 import type { Locale } from '../content/types';
 import { settings } from '../lib/settings.svelte';
 import { ar } from './ar';
+import { en } from './en';
 import { id } from './id';
 
 export type Strings = typeof ar;
 
-const dictionaries: Partial<Record<Locale, Strings>> = { ar, id };
+const dictionaries: Partial<Record<Locale, Strings>> = { ar, en, id };
 
 export const LANGUAGE_NAMES: Record<Locale, string> = {
   ar: 'العربية',

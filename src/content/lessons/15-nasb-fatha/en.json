@@ -1,0 +1,147 @@
+{
+  "goal": "Know the three places where the فتحة is the sign of نصب.",
+  "cards": [
+    {
+      "title": "Five signs",
+      "body": "The فتحة is the original sign, and four others stand in for it: **الألف**, **الكسرة**, **الياء**, and **حذف النون**."
+    },
+    {
+      "title": "The places of the فتحة",
+      "body": "There are three:\n**الاسم المفرد**: «رَأَيْتُ القَمَرَ»\n**جمع التكسير**: «رَأَيْتُ النُّجُومَ»\n**المضارع** when a ناصب comes before it and nothing is attached to its end: «لَنْ يَنَامَ»"
+    },
+    {
+      "title": "Compare it with the ضمة",
+      "body": "The places of the فتحة are the same as the places of the ضمة, except for **جمع المؤنث السالم**, which is منصوب with a كسرة, as you will see later."
+    },
+    {
+      "title": "When it appears and when it is understood",
+      "body": "The فتحة appears on ياء and واو because it is light: «لَنْ يَدْعُوَ، رَأَيْتُ الدَّاعِيَ», and it is understood (مقدَّر) on ألف: «لَنْ يَرْضَى»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "wrote",
+      "the student",
+      "the letter"
+    ],
+    "e2": [
+      "I read",
+      "the stories"
+    ],
+    "e3": [
+      "will not",
+      "I neglect",
+      "my duty"
+    ],
+    "e4": [
+      "I like",
+      "to",
+      "invite",
+      "my friends"
+    ],
+    "e5": [
+      "heard",
+      "those present",
+      "the caller"
+    ],
+    "e6": [
+      "will never",
+      "accept",
+      "the sensible person",
+      "injustice"
+    ]
+  },
+  "why": {
+    "q1": "Its مفرد is «زهرة», and its form changed in the plural.",
+    "q2": "جمع المؤنث السالم is منصوب with a كسرة.",
+    "q3": "«لن» gives the مضارع its نصب, and «الحق» is the فاعل and is مرفوع.",
+    "q4": "It ends in ألف, which cannot carry a vowel mark.",
+    "q5": "It is a مفعول به that is مفرد.",
+    "q6": "«أن» comes before it and gives it نصب.",
+    "q7": "There is a ناصب, and nothing is attached to its end.",
+    "q8": "The فتحة is the original sign, and the other four stand in for it.",
+    "q9": "It is an اسم مفرد that is منصوب.",
+    "q10": "Its مفرد is «جبل», and its form changed.",
+    "q11": "The فتحة is light, so it appears on واو, but it is impossible on ألف."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the sign of نصب of the marked word?",
+      "correct": "A فتحة, because it is a جمع تكسير",
+      "wrong": [
+        "A كسرة, because it is a جمع مؤنث سالم",
+        "A ياء, because it is a جمع مذكر سالم",
+        "An ألف, because it is one of الأسماء الخمسة"
+      ]
+    },
+    "q2": {
+      "prompt": "In which place is the ضمة the sign of رفع, but the فتحة not the sign of نصب?",
+      "correct": "جمع المؤنث السالم",
+      "wrong": [
+        "الاسم المفرد",
+        "جمع التكسير",
+        "المضارع with nothing attached to its end"
+      ]
+    },
+    "q3": {
+      "prompt": "Which one has the correct vowel marks?"
+    },
+    "q4": {
+      "prompt": "With what is the فعل in «لَنْ يَنْهَى» منصوب?"
+    },
+    "q5": {
+      "prompt": "Tap the اسم that is منصوب with a فتحة"
+    },
+    "q6": {
+      "prompt": "Tap the فعل that is منصوب"
+    },
+    "q8": {
+      "text": "نصب has five signs: الفتحة, {^الألف}, {^الكسرة}, {^الياء}, and {^حذف النون}"
+    },
+    "q9": {
+      "text": "«قَابَلْتُ المُدِيرَ»: the sign of نصب of «المدير» is {الفتحة/الفتحة الظاهرة}"
+    },
+    "q10": {
+      "text": "«رَأَيْتُ الجِبَالَ»: the word «الجبال» is a جمع {تكسير/التكسير}"
+    },
+    "q11": {
+      "prompt": "On which letter does the فتحة appear?",
+      "correct": "the واو in «لَنْ يَدْنُوَ»",
+      "wrong": [
+        "the ألف in «لَنْ يَسْعَى»",
+        "the ألف in «رَأَيْتُ الفَتَى»",
+        "the ياء in «أَكْرَمْتُ أَخِي»"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الاسم المفرد",
+            "رَأَيْتُ **القَمَرَ**"
+          ],
+          [
+            "جمع التكسير",
+            "رَأَيْتُ **النُّجُومَ**"
+          ],
+          [
+            "المضارع after a ناصب",
+            "لَنْ **يَنَامَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The places of the فتحة are the places of the ضمة, except for جمع المؤنث السالم.",
+        "It appears on واو and ياء, and is مقدَّر on ألف."
+      ]
+    }
+  ]
+}

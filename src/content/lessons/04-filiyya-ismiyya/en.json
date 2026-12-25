@@ -1,0 +1,154 @@
+{
+  "goal": "Know the kind of sentence from its beginning, and what it needs to be complete.",
+  "cards": [
+    {
+      "title": "الجملة الفعلية",
+      "body": "It begins with a **فعل** and needs a **فاعل**. Sometimes a مفعول به comes with them: «حَضَرَ الضَّيْفُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
+    },
+    {
+      "title": "الجملة الاسمية",
+      "body": "It begins with an **اسم** and is made of a **مبتدأ** and a **خبر**: «الضَّيْفُ حَاضِرٌ»."
+    },
+    {
+      "title": "From one kind to the other",
+      "body": "One meaning can be put in both kinds of sentence:\n«نَجَحَ الطَّالِبُ» is a جملة فعلية, made of a فعل and a فاعل.\n«الطَّالِبُ نَاجِحٌ» is a جملة اسمية, made of a مبتدأ and a خبر."
+    },
+    {
+      "title": "What do you know so far?",
+      "body": "What is **مرفوع**: the فاعل, the مبتدأ, and the خبر.\nWhat is **منصوب**: the مفعول به.\nThe coming chapters of نحو are built on this foundation."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "arrived",
+      "the guest"
+    ],
+    "e2": [
+      "the guest",
+      "(is) present"
+    ],
+    "e3": [
+      "writes",
+      "the student",
+      "the lesson"
+    ],
+    "e4": [
+      "the lesson",
+      "(is) written"
+    ],
+    "e5": [
+      "has drawn near",
+      "the Hour"
+    ],
+    "e6": [
+      "and Allah",
+      "(is) All-Forgiving",
+      "Most Merciful"
+    ]
+  },
+  "why": {
+    "q1": "It begins with a فعل, which is «نجح».",
+    "q2": "It begins with an اسم, and it has a مبتدأ and a خبر.",
+    "q3": "We begin with the اسم, then say something about it with a خبر that agrees with it.",
+    "q4": "There is no فعل in it, so it is a جملة اسمية.",
+    "q5": "النجار did the making, and الباب was made.",
+    "q6": "It is the مفعول به, and it ends in a فتحة.",
+    "q7": "This is a جملة اسمية: it begins with that word, then says something about it.",
+    "q8": "This is a جملة فعلية, and its فاعل is the one that is مرفوع.",
+    "q9": "We look at how the sentence begins.",
+    "q10": "These two complete the meaning of each sentence.",
+    "q11": "It begins with a فعل مضارع.",
+    "q12": "It begins with an اسم."
+  },
+  "notice": {
+    "e1": "Is the first word a فعل or an اسم?",
+    "e2": "The meaning is close to the previous example. What has changed at the beginning?",
+    "e3": "Which word begins it? Which is the فاعل? What is the مفعول به?",
+    "e4": "«الدرس» was the مفعول به before. What is it now?",
+    "e5": "Is this a جملة فعلية or a جملة اسمية?",
+    "e6": "Is this a جملة فعلية or a جملة اسمية? How many خبر does it have?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which of these is a جملة فعلية?"
+    },
+    "q2": {
+      "prompt": "Which of these is a جملة اسمية?"
+    },
+    "q3": {
+      "prompt": "Turn «نَضِجَتِ الثَّمَرَةُ» into a جملة اسمية"
+    },
+    "q4": {
+      "prompt": "What is the sentence «العِلْمُ نُورٌ» made of?"
+    },
+    "q5": {
+      "prompt": "What is the sentence «صَنَعَ النَّجَّارُ البَابَ» made of?",
+      "correct": "فعل وفاعل ومفعول به",
+      "wrong": [
+        "مبتدأ وخبر",
+        "only فعل وفاعل",
+        "only فعل ومفعول به"
+      ]
+    },
+    "q6": {
+      "prompt": "Tap the word that is منصوب"
+    },
+    "q7": {
+      "prompt": "Tap the مبتدأ"
+    },
+    "q8": {
+      "prompt": "Tap the فاعل"
+    },
+    "q9": {
+      "text": "A sentence that begins with a فعل is called جملة {فعلية}, and a sentence that begins with an اسم is called جملة {اسمية}"
+    },
+    "q10": {
+      "text": "الجملة الفعلية needs a فعل and a {فاعل}, while الجملة الاسمية needs a مبتدأ and a {خبر}"
+    },
+    "q11": {
+      "text": "«يَلْعَبُ الأَوْلَادُ» is a جملة {فعلية}"
+    },
+    "q12": {
+      "text": "«الحَقُّ وَاضِحٌ» is a جملة {اسمية}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الجملة",
+        "children": [
+          {
+            "text": "الجملة الفعلية",
+            "note": "begins with a فعل",
+            "children": [
+              {
+                "text": "فعل + فاعل",
+                "note": "حَضَرَ الضَّيْفُ"
+              },
+              {
+                "text": "فعل + فاعل + مفعول به",
+                "note": "يَكْتُبُ الطَّالِبُ الدَّرْسَ"
+              }
+            ]
+          },
+          {
+            "text": "الجملة الاسمية",
+            "note": "begins with an اسم",
+            "children": [
+              {
+                "text": "مبتدأ + خبر",
+                "note": "الضَّيْفُ حَاضِرٌ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "What is **مرفوع**: the فاعل, the مبتدأ, and the خبر.",
+        "What is **منصوب**: the مفعول به."
+      ]
+    }
+  ]
+}

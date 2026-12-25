@@ -1,7 +1,7 @@
 # اُنْحُ (Unhu, un7u)
 
 A minimal, offline-first PWA for learning Arabic grammar, in Arabic or with
-Indonesian explanations. It opens with a
+English or Indonesian explanations. It opens with a
 unit of simple sentences, examples first, then follows the chapter order of *al-Ājurrūmiyyah* (with
 definite and indefinite nouns, and inflected and fixed words, brought forward), and ends with a unit on
 sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 292 examples
@@ -47,7 +47,9 @@ Any other static host works too, from a subfolder if needed: upload
 Each lesson is a folder in `src/content/lessons/`, numbered in teaching order:
 
 - `core.json` is **Arabic only**: title, matn, examples with i'rab, questions.
-- `ar.json` and `id.json` hold the **explanations**: goal, cards, and why each answer is right (`why`, by question id).
+- `ar.json`, `en.json` and `id.json` hold the **explanations**: goal, cards, and why each answer is right (`why`, by question id).
+- `en.json` and `id.json` also translate the examples word by word (`glosses`, by example id: one string for
+  each word, in order). The app shows them below the words. What Arabic leaves unsaid is in brackets: `(is) light`.
 
 Every example has a `tree`: the part of its syntax that shows the lesson's point, not a full parse. It
 follows the conventions of the NoorBayan Quranic treebank (words in a row with their kind below, an arc
@@ -55,12 +57,12 @@ from each word to the one it depends on, brackets for phrases, hidden words in d
 no data from it. Arcs are coloured by i'rab state. `src/lib/tree.ts` places it and
 `src/components/Tree.svelte` draws it; quizzes and drills never show it.
 
-Every lesson ends with a `summary` in `ar.json` and `id.json`, made of tables, branching diagrams and
+Every lesson ends with a `summary` in each language file, made of tables, branching diagrams and
 points. Its shape must be the same in every language.
 
 Two optional fields in `core.json` change how a lesson runs. `early` marks a lesson that comes before
 i'rab is taught, so no i'rab questions are built from its examples. `examplesFirst` shows the examples
-before the rule; `ar.json` then has a question to think about for each one (`notice`, by example id).
+before the rule; each language file then has a question to think about for each one (`notice`, by example id).
 
 Write the genitive as خفض everywhere. Learners who choose الجر in the settings see it converted by
 `toJarr` in `src/lib/text.ts`; the matn stays as its author wrote it, and typed answers accept both.
@@ -79,7 +81,7 @@ right: `أخوك` is not `أخاك`.
 
 Keep question ids stable, because saved progress refers to them. `npm test` checks every lesson for
 at least 5 examples and 10 questions, one right answer per question, an explanation for each answer,
-and that each word's final vowel agrees with its written i'rab.
+and that each word's final vowel agrees with its written i'rab. It also checks that every example word has a gloss.
 
 ## I'rab drills
 
@@ -108,15 +110,16 @@ The app opens in the device's first language if it is translated into it, and ot
 (`src/lib/locale.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
 matn and i'rab stay in Arabic, and so do lesson and unit titles.
 
-To add English:
+To add another language, such as French (`fr`):
 
-1. Copy `id.json` to `en.json` in each lesson folder and translate the values. Keep the keys, the
-   number of cards and the shape of the summary. `questions` holds only what differs from `core.json`: a `prompt`, a `text` with the
+1. Copy `en.json` to `fr.json` in each lesson folder and translate the values. Keep the keys, the
+   number of cards, one gloss for each example word, and the shape of the summary. `questions` holds only what differs from `core.json`: a `prompt`, a `text` with the
    same `{blanks}`, or reworded choices. A question that is pure i'rab needs no entry.
-2. Copy `src/ui/id.ts` to `en.ts` and register it in `src/ui/index.ts`.
+2. Copy `src/ui/en.ts` to `fr.ts` and register it in `src/ui/index.ts`, with the language's name.
+3. Add it to `Locale` in `src/content/types.ts` and to the languages expected in `tests/content.test.ts`.
 
-The language choice appears, and English devices start in English, as soon as one file exists: add the
-lessons and the interface text together. Lessons without a file fall back to Arabic.
+The language joins the choice in the settings, and devices in that language start in it, as soon as one
+file exists: add the lessons and the interface text together. Lessons without a file fall back to Arabic.
 `npm test` checks that every lesson is complete and that blanks still accept the same answers.
 
 Inside a left-to-right sentence, `mixed` and `clozeGroups` set each Arabic run apart, so write `«…»`

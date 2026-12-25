@@ -1,0 +1,167 @@
+{
+  "goal": "Know the words that give the فعل مضارع its نصب, and what they mean.",
+  "cards": [
+    {
+      "title": "Four that give نصب by themselves",
+      "body": "**أَنْ**: مصدرية, «أُحِبُّ أَنْ أَقْرَأَ» means «أُحِبُّ القِرَاءَةَ».\n**لَنْ**: negates the future.\n**إِذَنْ**: for a reply and a result.\n**كَيْ**: gives the reason (تعليل)."
+    },
+    {
+      "title": "اللام وحتى",
+      "body": "The مضارع after them is منصوب by an «أن» that is **مضمرة** (hidden):\n**لام كي** for the reason: «جِئْتُ لِأَتَعَلَّمَ»\n**لام الجحود** after a negated «كان»: «مَا كَانَ زَيْدٌ لِيَكْذِبَ»\n**حتى** for the end point (غاية): «اِجْلِسْ حَتَّى يَأْذَنَ لَكَ»"
+    },
+    {
+      "title": "الفاء والواو وأو",
+      "body": "**الفاء** for سببية and **الواو** for معية, when نفي or طلب comes before them: «اِجْتَهِدْ فَتَنْجَحَ».\n**أو** with the meaning of «إلى أن» or «إلا أن»: «لَأَلْزَمَنَّكَ أَوْ تَقْضِيَنِي حَقِّي»."
+    },
+    {
+      "title": "How do you tell the two لام apart?",
+      "body": "If «ما كان» or «لم يكن» comes before it, it is **لام الجحود**. If it gives the reason, it is **لام كي**."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I want",
+      "to",
+      "learn",
+      "Arabic"
+    ],
+    "e2": [
+      "work hard",
+      "so that",
+      "you succeed"
+    ],
+    "e3": [
+      "I came",
+      "to visit you"
+    ],
+    "e4": [
+      "never",
+      "was",
+      "the friend",
+      "to betray",
+      "his friend"
+    ],
+    "e5": [
+      "wait",
+      "until",
+      "returns",
+      "your father"
+    ],
+    "e6": [
+      "do not",
+      "be careless",
+      "lest you regret it"
+    ]
+  },
+  "why": {
+    "q1": "A negated «كان» comes before it, namely «ما كان».",
+    "q2": "It gives the reason for going.",
+    "q3": "«إذن» is a حرف جواب وجزاء. It gives the مضارع after it نصب because it stands at the beginning of the reply, and because the فعل refers to the future and follows it directly.",
+    "q4": "An أمر comes before the فاء, and an أمر is a kind of طلب.",
+    "q5": "It is «أن» المصدرية, and the meaning is: «يسرني نجاحك».",
+    "q6": "«لن» negates the future.",
+    "q7": "A negated «كان» comes before the second.",
+    "q8": "It is one of الأفعال الخمسة, so its نصب is with حذف النون.",
+    "q9": "«لن» is for negating the future.",
+    "q10": "It means: «إلى أن تبلغ».",
+    "q11": "«أرى» is منصوب with a فتحة مقدرة on the ألف, while the others should have a فتحة ظاهرة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of لام is on the marked فعل?"
+    },
+    "q2": {
+      "prompt": "Which kind of لام is on the marked فعل?"
+    },
+    "q3": {
+      "prompt": "Your friend says: «سَأَجْتَهِدُ». What do you reply?"
+    },
+    "q4": {
+      "prompt": "Why is the marked فعل منصوب?",
+      "correct": "Because it comes after فاء السببية with a طلب before it",
+      "wrong": [
+        "Because it is معطوف to the فعل أمر",
+        "Because «كي» comes before it in speech",
+        "Because it is a فعل ماضٍ"
+      ]
+    },
+    "q5": {
+      "prompt": "Tap the word that gives نصب"
+    },
+    "q7": {
+      "text": "The لام in «جِئْتُ لِأَتَعَلَّمَ» is لام {كي}, and in «مَا كُنْتُ لِأَكْذِبَ» it is لام {الجحود}"
+    },
+    "q8": {
+      "text": "Put «أن» before «يُسَافِرُونَ»: «يُرِيدُونَ أَنْ {يسافروا}»"
+    },
+    "q9": {
+      "text": "Fill in the حرف نصب that negates the future: «{لن} أَكْذِبَ أَبَدًا»"
+    },
+    "q10": {
+      "text": "Fill in the حرف نصب that shows the end point (غاية): «سِرْ {حتى} تَبْلُغَ المَسْجِدَ»"
+    },
+    "q11": {
+      "prompt": "Which sentence has the correct vowel marks?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "نواصب المضارع",
+        "children": [
+          {
+            "text": "give نصب by themselves",
+            "children": [
+              {
+                "text": "أَنْ",
+                "note": "مصدرية"
+              },
+              {
+                "text": "لَنْ",
+                "note": "negates the future"
+              },
+              {
+                "text": "إِذَنْ",
+                "note": "reply and result"
+              },
+              {
+                "text": "كَيْ",
+                "note": "the reason"
+              }
+            ]
+          },
+          {
+            "text": "with an «أن» that is مضمرة",
+            "children": [
+              {
+                "text": "لام كي",
+                "note": "جِئْتُ لِأَتَعَلَّمَ"
+              },
+              {
+                "text": "لام الجحود",
+                "note": "مَا كَانَ لِيَكْذِبَ"
+              },
+              {
+                "text": "حتى",
+                "note": "حَتَّى يَأْذَنَ"
+              },
+              {
+                "text": "الفاء والواو",
+                "note": "after نفي or طلب"
+              },
+              {
+                "text": "أو",
+                "note": "meaning «إلى أن» or «إلا أن»"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "A negated «كان» comes before لام الجحود, while لام كي gives the reason."
+      ]
+    }
+  ]
+}

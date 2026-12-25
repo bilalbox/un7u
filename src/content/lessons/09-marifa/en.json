@@ -1,0 +1,163 @@
+{
+  "goal": "Tell apart the اسم that points to something specific and the اسم that is general to its kind.",
+  "cards": [
+    {
+      "title": "النكرة والمعرفة",
+      "body": "**نكرة**: a general اسم that does not point to anything specific: «رَجُلٌ، مَدِينَةٌ».\n**معرفة**: an اسم that points to something specific: «زَيْدٌ، المَدِينَةُ»."
+    },
+    {
+      "title": "Five kinds of معرفة",
+      "body": "**ضمير**: «أَنَا، هُوَ».\n**علم**: «زَيْد، مَكَّة».\n**مبهم**: the اسم إشارة «هَذَا» and the اسم موصول «الَّذِي».\n**What has «ال»**: «الرَّجُلُ».\n**What is مضاف to one of these**, meaning an اسم joined to the اسم after it: «كِتَابُ زَيْدٍ»."
+    },
+    {
+      "title": "How do you recognise a نكرة?",
+      "body": "Try adding **ال**: «كِتَابٌ» → «الكِتَابُ», so it is a نكرة. We do not say «الأنا» or «الهذا»."
+    },
+    {
+      "title": "مضاف to a نكرة",
+      "body": "«كِتَابُ **طَالِبٍ**» stays a نكرة because it is joined to a نكرة, while «كِتَابُ **الطَّالِبِ**» is a معرفة."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "you",
+      "(are) a friend",
+      "loyal"
+    ],
+    "e2": [
+      "Makkah",
+      "(is) a city",
+      "blessed"
+    ],
+    "e3": [
+      "this",
+      "(is) the car",
+      "(of) the manager"
+    ],
+    "e4": [
+      "came",
+      "the one who",
+      "succeeded"
+    ],
+    "e5": [
+      "I met",
+      "a man",
+      "and recognised me",
+      "the man"
+    ]
+  },
+  "why": {
+    "q1": "مبهم covers أسماء الإشارة and الأسماء الموصولة.",
+    "q2": "It is general and accepts «ال».",
+    "q3": "It is joined to a معرفة, so it becomes a معرفة.",
+    "q4": "What is مضاف to a نكرة does not become a معرفة.",
+    "q5": "It points to a specific person by name, while «بلد» and «بعيد» are نكرة.",
+    "q6": "It accepts «ال», while «حديقتنا» became a معرفة by being joined to a ضمير.",
+    "q7": "The ضمير is one of the kinds of معرفة.",
+    "q8": "مبهم means the اسم إشارة and the اسم موصول.",
+    "q9": "This is how the author of the matn makes it easy for beginners.",
+    "q10": "Adding «ال» turns a نكرة into a معرفة.",
+    "q11": "The author of the matn counts them all as مبهم.",
+    "q12": "The ضمير, the علم, and the اسم إشارة are all معرفة, even when the علم has تنوين."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of معرفة is the marked word?",
+      "correct": "مبهم, namely an اسم إشارة",
+      "wrong": [
+        "علم",
+        "ضمير",
+        "معرفة by إضافة"
+      ]
+    },
+    "q2": {
+      "prompt": "Which اسم is a نكرة?"
+    },
+    "q3": {
+      "prompt": "Which اسم became a معرفة by إضافة?"
+    },
+    "q4": {
+      "prompt": "Why does «قَلَم» stay a نكرة in «قَلَمُ طَالِبٍ»?",
+      "correct": "Because it is joined to a نكرة",
+      "wrong": [
+        "Because it has no تنوين",
+        "Because it is مرفوع",
+        "Because it is a علم"
+      ]
+    },
+    "q5": {
+      "prompt": "Tap the علم"
+    },
+    "q6": {
+      "prompt": "Tap the نكرة"
+    },
+    "q7": {
+      "prompt": "Tap the ضمير منفصل"
+    },
+    "q8": {
+      "text": "There are five kinds of معرفة: ضمير, {^العلم}, {^المبهم}, what has «ال», and what is مضاف to a {معرفة}"
+    },
+    "q9": {
+      "text": "A نكرة is every اسم that is {شائع} within its kind, and it is known by accepting {الألف واللام}"
+    },
+    "q10": {
+      "text": "Make it a معرفة: «كِتَابٌ» → {الكتاب}"
+    },
+    "q11": {
+      "text": "«الَّذِي», «الَّتِي», and «الَّذِينَ» are among the أسماء {موصولة/موصول}"
+    },
+    "q12": {
+      "prompt": "From معرفة to نكرة: which pair is in the right order?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الاسم",
+        "children": [
+          {
+            "text": "النكرة",
+            "note": "general, accepts «ال»",
+            "children": [
+              {
+                "text": "رَجُلٌ، مَدِينَةٌ"
+              }
+            ]
+          },
+          {
+            "text": "المعرفة",
+            "note": "specific",
+            "children": [
+              {
+                "text": "الضمير",
+                "note": "أَنَا، هُوَ"
+              },
+              {
+                "text": "العلم",
+                "note": "زَيْد، مَكَّة"
+              },
+              {
+                "text": "المبهم",
+                "note": "هَذَا، الَّذِي"
+              },
+              {
+                "text": "المعرّف بـ«ال»",
+                "note": "الرَّجُلُ"
+              },
+              {
+                "text": "المضاف إلى معرفة",
+                "note": "كِتَابُ زَيْدٍ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "What is مضاف to a نكرة stays a نكرة: «كِتَابُ طَالِبٍ».",
+        "تنوين does not always mean نكرة: «زَيْدٌ» is a معرفة."
+      ]
+    }
+  ]
+}

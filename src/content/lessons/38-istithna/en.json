@@ -1,0 +1,158 @@
+{
+  "goal": "Know the ruling for the اسم after «إلا» and its sisters (أخوات).",
+  "cards": [
+    {
+      "title": "The parts of استثناء",
+      "body": "«حَضَرَ **القَوْمُ** **إِلَّا** **زَيْدًا**»:\nالقوم: **المستثنى منه**\nإلا: **أداة الاستثناء**\nزيدًا: **المستثنى**"
+    },
+    {
+      "title": "تام موجب",
+      "body": "المستثنى منه is mentioned and there is no نفي before it, so the مستثنى **must be منصوب**: «حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا»."
+    },
+    {
+      "title": "تام منفي",
+      "body": "المستثنى منه is mentioned and نفي comes before it, so two ways are allowed: **نصب** as استثناء, or **following** المستثنى منه as a بدل: «مَا حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا» or «إِلَّا خَالِدٌ»."
+    },
+    {
+      "title": "ناقص منفي",
+      "body": "المستثنى منه is not mentioned, so the word after «إلا» takes its إعراب **from its عامل**, as if «إلا» were not there: in «مَا حَضَرَ إِلَّا خَالِدٌ» it is the فاعل, and in «مَا رَأَيْتُ إِلَّا خَالِدًا» it is the مفعول به."
+    },
+    {
+      "title": "The other words of استثناء",
+      "body": "After **غير** and **سوى** the مستثنى is always مخفوض because of إضافة, while «غير» itself takes the إعراب that the مستثنى would take after «إلا».\nAfter **خلا**, **عدا**, and **حاشا** both نصب and خفض are allowed. If «**ما**» comes before «خلا» and «عدا», نصب is required."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "passed",
+      "the students",
+      "except",
+      "one student"
+    ],
+    "e2": [
+      "not",
+      "was absent",
+      "anyone",
+      "except",
+      "Sa'id"
+    ],
+    "e3": [
+      "did not",
+      "succeed",
+      "except",
+      "the hard-working one"
+    ],
+    "e4": [
+      "I read",
+      "the books",
+      "except",
+      "one book"
+    ],
+    "e5": [
+      "I visited",
+      "the mosques",
+      "(what is)",
+      "other than",
+      "one mosque"
+    ]
+  },
+  "why": {
+    "q1": "المستثنى منه is mentioned, and no نفي comes before it.",
+    "q2": "The sentence is ناقص, so it is like saying «قرأت كتابًا».",
+    "q3": "«ما نجح إلا المجتهدُ» is ناقص, so the word after «إلا» is the فاعل. As for «نجح القوم إلا زيدًا», it is تام موجب, where نصب is required.",
+    "q4": "The sentence is تام منفي: it may follow as a بدل, or take نصب as استثناء.",
+    "q5": "It is always مخفوض because it is a مضاف إليه.",
+    "q6": "It is the word that comes after «إلا».",
+    "q7": "It is the general word from which the مستثنى is taken out.",
+    "q8": "The first is sometimes omitted, and then the sentence is ناقص.",
+    "q9": "These are the cases of the مستثنى with «إلا».",
+    "q10": "It is a مستثنى that is مثنى, منصوب with ياء.",
+    "q11": "The word after «غير» and «سوى» is always مخفوض, and خفض is allowed after «خلا», «عدا», and «حاشا».",
+    "q12": "The sentence is ناقص, so it is a فاعل, مرفوع with واو."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Why must the مستثنى be منصوب here?",
+      "correct": "Because the sentence is تام موجب",
+      "wrong": [
+        "Because the sentence is تام منفي",
+        "Because the sentence is ناقص منفي",
+        "Because it is a مفعول به"
+      ]
+    },
+    "q2": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q3": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q4": {
+      "prompt": "Which two forms are allowed in «مَا جَاءَ الضُّيُوفُ إِلَّا ...»?",
+      "correct": "«زَيْدٌ» or «زَيْدًا»",
+      "wrong": [
+        "«زَيْدٌ» or «زَيْدٍ»",
+        "«زَيْدًا» or «زَيْدٍ»",
+        "«زَيْدًا» only"
+      ]
+    },
+    "q5": {
+      "prompt": "What vowel mark does the اسم after «سوى» take?"
+    },
+    "q6": {
+      "prompt": "Tap the مستثنى"
+    },
+    "q7": {
+      "prompt": "Tap المستثنى منه"
+    },
+    "q8": {
+      "text": "The parts of استثناء: {^المستثنى منه}, {^أداة الاستثناء}, and {^المستثنى}"
+    },
+    "q9": {
+      "text": "تام موجب: {النصب} is required. تام منفي: النصب or {الإتباع} is allowed. ناقص منفي: according to {العوامل}"
+    },
+    "q10": {
+      "text": "Complete from «مُسَافِر»: «وَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ»"
+    },
+    "q11": {
+      "text": "Complete with an أداة استثناء after which the word is مخفوض: «جَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ»"
+    },
+    "q12": {
+      "text": "Complete from «أَخ» as مضاف to الكاف: «مَا جَاءَ إِلَّا {أخوك}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sentence",
+          "Ruling after «إلا»",
+          "Example"
+        ],
+        "rows": [
+          [
+            "تام موجب",
+            "نصب is required",
+            "حَضَرَ الطُّلَّابُ إِلَّا **خَالِدًا**"
+          ],
+          [
+            "تام منفي",
+            "نصب or بدل",
+            "مَا حَضَرَ الطُّلَّابُ إِلَّا **خَالِدٌ**"
+          ],
+          [
+            "ناقص منفي",
+            "according to the عامل",
+            "مَا حَضَرَ إِلَّا **خَالِدٌ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**تام**: المستثنى منه is mentioned. **موجب**: there is no نفي.",
+        "After «غير» and «سوى»: always خفض.",
+        "After «خلا», «عدا», and «حاشا»: نصب or خفض. If «ما» comes before them, نصب is required."
+      ]
+    }
+  ]
+}

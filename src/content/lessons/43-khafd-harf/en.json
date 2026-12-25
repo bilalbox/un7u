@@ -1,0 +1,171 @@
+{
+  "goal": "Know حروف الخفض and what they mean.",
+  "cards": [
+    {
+      "title": "Three causes of خفض",
+      "body": "**الحرف**: «مِنَ البَيْتِ».\n**الإضافة**: «بَابُ البَيْتِ».\n**التبعية** to what is مخفوض: «مِنَ البَيْتِ الكَبِيرِ»."
+    },
+    {
+      "title": "What حروف الخفض mean (1)",
+      "body": "**مِنْ** for ابتداء (the starting point).\n**إِلَى** for انتهاء (the end point).\n**عَنْ** for مجاوزة (moving away).\n**عَلَى** for استعلاء (being on top).\n**فِي** for ظرفية (being inside)."
+    },
+    {
+      "title": "What حروف الخفض mean (2)",
+      "body": "**رُبَّ** for تقليل or تكثير (few or many), and it gives خفض only to a نكرة.\n**الباء** for تعدية and استعانة (by means of).\n**الكاف** for تشبيه (like).\n**اللام** for ملك and استحقاق (belonging)."
+    },
+    {
+      "title": "القسم, واو رُبَّ, مُذْ, and مُنْذُ",
+      "body": "**الواو**, **الباء**, and **التاء** for an oath.\n**واو رُبَّ**: «وَلَيْلٍ كَمَوْجِ البَحْرِ».\n**مُذْ** and **مُنْذُ** for time: «مَا رَأَيْتُهُ مُنْذُ يَوْمِ الجُمُعَةِ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "travelled",
+      "the pilgrim",
+      "from",
+      "Madinah",
+      "to",
+      "Makkah"
+    ],
+    "e2": [
+      "knowledge",
+      "(is) like light"
+    ],
+    "e3": [
+      "praise",
+      "(belongs) to Allah"
+    ],
+    "e4": [
+      "I wrote",
+      "with the pen"
+    ],
+    "e5": [
+      "by the pen",
+      "indeed",
+      "knowledge",
+      "(is) an honour"
+    ],
+    "e6": [
+      "not",
+      "I have slept",
+      "for",
+      "two days"
+    ]
+  },
+  "why": {
+    "q1": "Zayd is likened to a lion in courage.",
+    "q2": "The house belongs to him.",
+    "q3": "«رُبَّ» comes only before a نكرة and gives it خفض.",
+    "q4": "The starting point is with «من» and the end point with «إلى».",
+    "q5": "The حرف خفض «في» gives it خفض.",
+    "q6": "It is a علم that is مؤنث, so it is لا ينصرف.",
+    "q7": "These are the original meanings of these حروف.",
+    "q8": "This is how the matn divides them.",
+    "q9": "جمع المذكر السالم is مخفوض with ياء.",
+    "q10": "الأسماء الخمسة are مخفوض with ياء.",
+    "q11": "«عن» is for مجاوزة (moving away).",
+    "q12": "It is the جواب القسم, and التاء in «تالله» is a حرف قسم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What does الكاف mean?"
+    },
+    "q2": {
+      "prompt": "What does اللام mean?"
+    },
+    "q3": {
+      "prompt": "Which اسم is correct after «رُبَّ»?"
+    },
+    "q4": {
+      "prompt": "Which حرف fits the gap?"
+    },
+    "q5": {
+      "prompt": "Tap the اسم that is مخفوض"
+    },
+    "q6": {
+      "prompt": "Tap the اسم that is مخفوض with a فتحة"
+    },
+    "q7": {
+      "text": "من is {للابتداء}, إلى is {للانتهاء}, على is {للاستعلاء}, and في is {للظرفية}"
+    },
+    "q8": {
+      "text": "There are three المخفوضات: what is مخفوض {^بالحرف}, what is مخفوض {^بالإضافة}, and what is {تابع} to a مخفوض"
+    },
+    "q9": {
+      "text": "Complete with the جمع of «المُعَلِّم»: «سَلَّمْتُ عَلَى {المعلمين/معلمين}»"
+    },
+    "q10": {
+      "text": "Complete from «أَب» as مضاف to الهاء: «أَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}»"
+    },
+    "q11": {
+      "text": "Complete with the حرف خفض that means مجاوزة: «رَمَيْتُ السَّهْمَ {عن} القَوْسِ»"
+    },
+    "q12": {
+      "prompt": "What is the إعراب of the marked word?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "مِنْ",
+            "الابتداء",
+            "مِنَ البَيْتِ"
+          ],
+          [
+            "إِلَى",
+            "الانتهاء",
+            "إِلَى المَسْجِدِ"
+          ],
+          [
+            "عَنْ",
+            "المجاوزة",
+            "عَنِ القَوْسِ"
+          ],
+          [
+            "عَلَى",
+            "الاستعلاء",
+            "عَلَى الكُرْسِيِّ"
+          ],
+          [
+            "فِي",
+            "الظرفية",
+            "فِي الدَّارِ"
+          ],
+          [
+            "رُبَّ",
+            "التقليل, التكثير",
+            "رُبَّ رَجُلٍ"
+          ],
+          [
+            "الباء",
+            "الاستعانة, التعدية",
+            "بِالقَلَمِ"
+          ],
+          [
+            "الكاف",
+            "التشبيه",
+            "كَالأَسَدِ"
+          ],
+          [
+            "اللام",
+            "الملك, الاستحقاق",
+            "لِزَيْدٍ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "حروف القسم: الواو, الباء, and التاء. For time: مُذْ and مُنْذُ.",
+        "There are three causes of خفض: الحرف, الإضافة, and التبعية."
+      ]
+    }
+  ]
+}

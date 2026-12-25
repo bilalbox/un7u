@@ -1,0 +1,154 @@
+{
+  "goal": "Know the تابع that describes the word before it, and in what it follows it.",
+  "cards": [
+    {
+      "title": "التوابع",
+      "body": "Four things that follow the إعراب of the word before them: **النعت**, **العطف**, **التوكيد**, and **البدل**. They close the chapters of المرفوعات, المنصوبات, and المخفوضات alike."
+    },
+    {
+      "title": "النعت",
+      "body": "It is a description. It makes a معرفة clear and narrows down a نكرة. The word before it is called **المنعوت**: «هَذَا كِتَابٌ **مُفِيدٌ**»."
+    },
+    {
+      "title": "In what does it follow?",
+      "body": "It always follows in **الإعراب** and in **التعريف والتنكير**.\nA نعت that is **حقيقي** also follows in gender and number: «طَالِبَتَانِ مُجْتَهِدَتَانِ»."
+    },
+    {
+      "title": "النعت السببي",
+      "body": "It describes an اسم **after it** that is connected to the منعوت: «جَاءَ رَجُلٌ **كَرِيمَةٌ** أُمُّهُ». It follows the word before it in الإعراب and التعريف, follows the word after it in التذكير and التأنيث, and always stays مفرد."
+    },
+    {
+      "title": "نعت or خبر?",
+      "body": "«الطَّالِبُ **المُجْتَهِدُ**»: the two match in التعريف, so this is a نعت, and the listener is still waiting for the خبر.\n«الطَّالِبُ **مُجْتَهِدٌ**»: the two differ, so this is a خبر."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "this",
+      "(is) a day",
+      "happy"
+    ],
+    "e2": [
+      "I like",
+      "the student",
+      "well-mannered"
+    ],
+    "e3": [
+      "we lived",
+      "in",
+      "a house",
+      "spacious"
+    ],
+    "e4": [
+      "won",
+      "the two players",
+      "skilful"
+    ],
+    "e5": [
+      "honoured",
+      "the school",
+      "the girl students",
+      "outstanding"
+    ],
+    "e6": [
+      "visited us",
+      "a man",
+      "(who is) learned",
+      "his father"
+    ]
+  },
+  "why": {
+    "q1": "It describes «ثوبًا» and matches it in النصب and التنكير.",
+    "q2": "What is described is called the منعوت.",
+    "q3": "It matches «الولد» in التعريف, and its خبر is «نائم».",
+    "q4": "It is a نكرة after a معرفة, and it completes the meaning.",
+    "q5": "A نعت follows its منعوت in الخفض and التنكير.",
+    "q6": "It describes the rooms, not the house, so it follows them in التأنيث.",
+    "q7": "A نعت سببي, however, always stays مفرد.",
+    "q8": "A نعت follows its منعوت in نصب.",
+    "q9": "It is a معرفة and is مرفوع with واو, like its منعوت.",
+    "q10": "It is a نكرة, مؤنث, and مثنى, and is منصوب with ياء.",
+    "q11": "Its منعوت is a معرفة, so the نعت is a معرفة too."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the نعت"
+    },
+    "q2": {
+      "prompt": "Tap the منعوت"
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q4": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q5": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q6": {
+      "prompt": "Which sentence has a نعت سببي?"
+    },
+    "q7": {
+      "text": "A نعت follows its منعوت in {الإعراب}, and in {التعريف} and التنكير, while a نعت حقيقي also follows in gender and {العدد}"
+    },
+    "q9": {
+      "text": "Complete with a نعت from «مُخْلِص»: «جَاءَ العَامِلُونَ {المخلصون}»"
+    },
+    "q10": {
+      "text": "Complete with a نعت from «نَاضِج»: «أَكَلْتُ تُفَّاحَتَيْنِ {ناضجتين}»"
+    },
+    "q11": {
+      "text": "Complete with a نعت from «بَارِد»: «شَرِبْتُ المَاءَ {البارد}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "النعت الحقيقي",
+          "النعت السببي"
+        ],
+        "rows": [
+          [
+            "Describes",
+            "the word before it",
+            "the word after it"
+          ],
+          [
+            "الإعراب",
+            "follows what is before",
+            "follows what is before"
+          ],
+          [
+            "التعريف, التنكير",
+            "follows what is before",
+            "follows what is before"
+          ],
+          [
+            "التذكير, التأنيث",
+            "follows what is before",
+            "follows what is after"
+          ],
+          [
+            "العدد",
+            "follows what is before",
+            "always مفرد"
+          ],
+          [
+            "Example",
+            "رَجُلٌ **كَرِيمٌ**",
+            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "There are four التوابع: النعت, العطف, التوكيد, and البدل.",
+        "«الطَّالِبُ **المُجْتَهِدُ**» is a نعت, while «الطَّالِبُ **مُجْتَهِدٌ**» is a خبر."
+      ]
+    }
+  ]
+}

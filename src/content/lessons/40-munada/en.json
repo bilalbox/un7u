@@ -1,0 +1,146 @@
+{
+  "goal": "Know the five kinds of منادى, which are مبني and which are منصوب.",
+  "cards": [
+    {
+      "title": "النداء",
+      "body": "Asking the one you call to turn to you, with a حرف such as **يَا**, **أَيَا**, **هَيَا**, **أَيْ**, and الهمزة: «يَا زَيْدُ»."
+    },
+    {
+      "title": "مبني with its own sign of رفع",
+      "body": "**المفرد العلم**: «يَا زَيْدُ، يَا زَيْدَانِ، يَا زَيْدُونَ».\n**النكرة المقصودة**: calling a particular person in front of you, «يَا رَجُلُ».\nBoth are في محل نصب."
+    },
+    {
+      "title": "Only منصوب",
+      "body": "**النكرة غير المقصودة**: as when a blind person says «يَا رَجُلًا خُذْ بِيَدِي».\n**المضاف**: «يَا طَالِبَ العِلْمِ».\n**الشبيه بالمضاف**: what is joined to something that completes its meaning, «يَا طَالِعًا جَبَلًا»."
+    },
+    {
+      "title": "What مفرد means here",
+      "body": "What is not مضاف and not شبيه بالمضاف. So the مثنى and the جمع are included in it."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "O",
+      "Khalid",
+      "come here"
+    ],
+    "e2": [
+      "O",
+      "people",
+      "(of) the Book"
+    ],
+    "e3": [
+      "O",
+      "young man",
+      "say the name",
+      "(of) Allah"
+    ],
+    "e4": [
+      "O",
+      "heedless one",
+      "wake up"
+    ],
+    "e5": [
+      "O",
+      "you who memorize",
+      "the Qur'an",
+      "rejoice"
+    ],
+    "e6": [
+      "O",
+      "Muslims",
+      "unite"
+    ]
+  },
+  "why": {
+    "q1": "After it there is a مضاف إليه that is مخفوض.",
+    "q2": "It gives «كتبًا» its نصب, so it is joined to what completes its meaning, without إضافة.",
+    "q3": "It is a نكرة مقصودة, so it is مبني على الضم with no تنوين.",
+    "q4": "It is مبني with its own sign of رفع, and the مثنى is مرفوع with ألف.",
+    "q5": "A مضاف is منصوب.",
+    "q6": "It is a مفرد علم that is مبني على الضم في محل نصب.",
+    "q7": "A منادى is originally منصوب, so in form it is مبني and its محل is نصب.",
+    "q8": "Five kinds: المفرد العلم and النكرة المقصودة are مبني, while the other three are منصوب.",
+    "q9": "It is a منادى مضاف from الأسماء الخمسة, so it is منصوب with ألف.",
+    "q10": "It is منصوب with ياء because it is a جمع مذكر سالم, and its نون is dropped because of إضافة.",
+    "q11": "«يا» is the main one of حروف النداء.",
+    "q12": "The منادى is «عبد», which is مضاف, and لفظ الجلالة is the مضاف إليه."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of منادى is it?"
+    },
+    "q2": {
+      "prompt": "Which kind of منادى is it?"
+    },
+    "q3": {
+      "prompt": "You see a police officer in front of you and call that officer in particular. Which vowel marks do you choose?"
+    },
+    "q4": {
+      "prompt": "With what is the منادى مبني?"
+    },
+    "q5": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q6": {
+      "prompt": "Tap the منادى"
+    },
+    "q9": {
+      "text": "Put in the word «أَب» as مضاف to «بكر»: «يَا {أبا} بَكْرٍ»"
+    },
+    "q10": {
+      "text": "Call «مُعَلِّمُونَ» as مضاف to «الخير»: «يَا {معلمي} الخَيْرِ»"
+    },
+    "q11": {
+      "text": "Complete with the best known حرف النداء: «{يا} عَبْدَ اللهِ»"
+    },
+    "q12": {
+      "prompt": "What is the إعراب of the marked word?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "المنادى",
+        "children": [
+          {
+            "text": "مبني with its own sign of رفع",
+            "children": [
+              {
+                "text": "المفرد العلم",
+                "note": "يَا **زَيْدُ**"
+              },
+              {
+                "text": "النكرة المقصودة",
+                "note": "يَا **رَجُلُ**"
+              }
+            ]
+          },
+          {
+            "text": "منصوب",
+            "children": [
+              {
+                "text": "النكرة غير المقصودة",
+                "note": "يَا **رَجُلًا**"
+              },
+              {
+                "text": "المضاف",
+                "note": "يَا **طَالِبَ** العِلْمِ"
+              },
+              {
+                "text": "الشبيه بالمضاف",
+                "note": "يَا **طَالِعًا** جَبَلًا"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "A منادى that is مبني is في محل نصب.",
+        "The مثنى is مبني على الألف, and جمع المذكر السالم is مبني على الواو: «يَا مُسْلِمُونَ»."
+      ]
+    }
+  ]
+}

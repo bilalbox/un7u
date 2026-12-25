@@ -1,0 +1,148 @@
+{
+  "goal": "Know the فعل that give نصب to both the مبتدأ and the خبر.",
+  "cards": [
+    {
+      "title": "What they do",
+      "body": "They come before a مبتدأ and a خبر after taking their فاعل, and **give نصب to both** as two مفعول:\n«الأَمْرُ سَهْلٌ»\n«ظَنَنْتُ **الأَمْرَ سَهْلًا**»"
+    },
+    {
+      "title": "What they mean",
+      "body": "**الرجحان** (thinking likely): «ظَنَنْتُ، حَسِبْتُ، خِلْتُ، زَعَمْتُ».\n**اليقين** (being certain): «رَأَيْتُ، عَلِمْتُ، وَجَدْتُ».\n**التصيير** (turning into): «اتَّخَذْتُ، جَعَلْتُ».\nThe author of the matn also counts «**سَمِعْتُ**» among them."
+    },
+    {
+      "title": "«رأى» with the heart and «رأى» with the eye",
+      "body": "«رَأَيْتُ العِلْمَ نَافِعًا»: a رؤية **قلبية**, meaning I knew, and it takes two مفعول.\n«رَأَيْتُ زَيْدًا»: a رؤية **بصرية**, meaning I saw with my eyes, and it takes one مفعول."
+    },
+    {
+      "title": "The three النواسخ",
+      "body": "«**كان**»: رفع then نصب.\n«**إنّ**»: نصب then رفع.\n«**ظنّ**»: نصب for both."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I thought",
+      "the road",
+      "(to be) near"
+    ],
+    "e2": [
+      "took",
+      "the man",
+      "the mirage",
+      "(for) water"
+    ],
+    "e3": [
+      "I found",
+      "patience",
+      "(to be) beneficial"
+    ],
+    "e4": [
+      "made",
+      "the carpenter",
+      "the wood",
+      "(into) a chair"
+    ],
+    "e5": [
+      "took",
+      "Salim",
+      "your brother",
+      "(as) a companion"
+    ],
+    "e6": [
+      "I think",
+      "the two students",
+      "(are) absent"
+    ]
+  },
+  "why": {
+    "q1": "It gives نصب to both the مبتدأ and the خبر.",
+    "q2": "Truthfulness is not seen with the eye, so this is قلبية, which gives نصب to two مفعول.",
+    "q3": "«جَعَلْتُ الطِّينَ إِبْرِيقًا» means that I turned the clay into a jug.",
+    "q4": "الهلال is seen with the eye.",
+    "q5": "It was a خبر: «الكذبُ مذمومٌ».",
+    "q6": "It was a مبتدأ: «الثمنُ مرتفعٌ».",
+    "q7": "The two of them were a مبتدأ and a خبر.",
+    "q8": "These are the three النواسخ: «كان» gives رفع then نصب, «إنّ» does the opposite, and «ظنّ» gives نصب to both.",
+    "q9": "It is the second مفعول, منصوب with ياء.",
+    "q10": "It is the first مفعول and one of الأسماء الخمسة, so it is منصوب with ألف.",
+    "q11": "It is the second مفعول and a جمع مذكر سالم, so it is منصوب with ياء.",
+    "q12": "«المالُ دائمٌ» is a sound sentence, while «الفقيرُ ثوبٌ» makes no sense."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Choose what is correct after «ظننت» comes before «البَابُ مَفْتُوحٌ»:"
+    },
+    "q2": {
+      "prompt": "What does «رأى» mean here?",
+      "correct": "I knew with my heart",
+      "wrong": [
+        "I saw with my eyes",
+        "I dreamt in my sleep",
+        "I changed"
+      ]
+    },
+    "q3": {
+      "prompt": "Which فعل means تصيير (turning into)?"
+    },
+    "q4": {
+      "prompt": "In which sentence does «رأى» give نصب to only one مفعول?"
+    },
+    "q5": {
+      "prompt": "Tap the second مفعول"
+    },
+    "q6": {
+      "prompt": "Tap the first مفعول"
+    },
+    "q9": {
+      "text": "Put «ظننت» before «الحَارِسَانِ نَائِمَانِ»: «ظَنَنْتُ الحَارِسَيْنِ {نائمين}»"
+    },
+    "q10": {
+      "text": "Put «علمت» before «أَخُوكَ صَادِقٌ»: «عَلِمْتُ {أخاك} صَادِقًا»"
+    },
+    "q11": {
+      "text": "Complete from «مُخْلِص»: «وَجَدْتُ العَامِلِينَ {مخلصين}»"
+    },
+    "q12": {
+      "prompt": "In which sentence were the two مفعول a مبتدأ and a خبر?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "ناسخ",
+          "المبتدأ",
+          "الخبر",
+          "Example"
+        ],
+        "rows": [
+          [
+            "كان",
+            "مرفوع",
+            "منصوب",
+            "كَانَ الجَوُّ بَارِدًا"
+          ],
+          [
+            "إنّ",
+            "منصوب",
+            "مرفوع",
+            "إِنَّ الجَوَّ بَارِدٌ"
+          ],
+          [
+            "ظنّ",
+            "منصوب",
+            "منصوب",
+            "ظَنَنْتُ الجَوَّ بَارِدًا"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**الرجحان** (thinking likely): «ظَنَّ، حَسِبَ، خَالَ، زَعَمَ».",
+        "**اليقين** (being certain): «رَأَى، عَلِمَ، وَجَدَ».",
+        "**التصيير** (turning into): «اِتَّخَذَ، جَعَلَ».",
+        "«رأى» with the heart takes two مفعول, and with the eye one مفعول."
+      ]
+    }
+  ]
+}

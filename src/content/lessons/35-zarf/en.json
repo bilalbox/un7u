@@ -1,0 +1,138 @@
+{
+  "goal": "Know المفعول فيه: when and where the فعل happened.",
+  "cards": [
+    {
+      "title": "ظرف الزمان",
+      "body": "It answers the question **when?** Its meaning contains «في»: «سَافَرْتُ **لَيْلًا**», meaning «في الليل»."
+    },
+    {
+      "title": "ظرف المكان",
+      "body": "It answers the question **where?**: «وَقَفْتُ **أَمَامَ** البَابِ». The اسم after it is usually a **مضاف إليه** that is مخفوض."
+    },
+    {
+      "title": "It needs the meaning of «في»",
+      "body": "If its meaning does not contain «في», it is not a ظرف: in «**يَوْمُ** الجُمُعَةِ مُبَارَكٌ» it is a مبتدأ, and in «أُحِبُّ **يَوْمَ** الجُمُعَةِ» it is a مفعول به."
+    },
+    {
+      "title": "A ظرف that is مبني",
+      "body": "Some ظرف words are مبني في محل نصب, such as «**هُنَا، ثَمَّ، حَيْثُ، الآنَ، أَمْسِ**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I fasted",
+      "(on the) day",
+      "(of) Monday"
+    ],
+    "e2": [
+      "sat",
+      "the bird",
+      "on top of",
+      "the branch"
+    ],
+    "e3": [
+      "return",
+      "the workers",
+      "(in the) evening"
+    ],
+    "e4": [
+      "slept",
+      "the cat",
+      "under",
+      "the table"
+    ],
+    "e5": [
+      "sit",
+      "here",
+      "(for) an hour"
+    ],
+    "e6": [
+      "I will visit you",
+      "tomorrow"
+    ]
+  },
+  "why": {
+    "q1": "It answers the question: when?",
+    "q2": "It answers the question: where?",
+    "q3": "It means: I travelled on Thursday.",
+    "q4": "The اسم after a ظرف is a مضاف إليه.",
+    "q5": "«أمس» is مبني على الكسر في محل نصب when it means the day before today.",
+    "q6": "«أبدًا» is a ظرف that covers all of the future.",
+    "q7": "This ظرف answers the question: where?",
+    "q8": "If that meaning cannot be understood in it, it is not a ظرف.",
+    "q9": "It is a ظرف مكان, منصوب with a فتحة.",
+    "q10": "It is a ظرف زمان that is منصوب.",
+    "q11": "Because the فعل happens in it."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the ظرف الزمان"
+    },
+    "q2": {
+      "prompt": "Tap the ظرف المكان"
+    },
+    "q3": {
+      "prompt": "In which sentence is «يوم» a ظرف زمان?"
+    },
+    "q4": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q5": {
+      "prompt": "Which word is a ظرف that is مبني?"
+    },
+    "q6": {
+      "prompt": "Which ظرف fits the gap?"
+    },
+    "q8": {
+      "text": "A ظرف is an اسم of time or place that is {منصوب} and contains the meaning of «{في}»"
+    },
+    "q9": {
+      "text": "Fill in the ظرف مكان that is the opposite of «فَوْقَ»: «دَفَنَ الكَنْزَ {تحت} الأَرْضِ»"
+    },
+    "q10": {
+      "text": "Complete with a ظرف زمان for the day after today: «سَنَلْتَقِي {غدا}»"
+    },
+    "q11": {
+      "text": "The ظرف is also called «المفعول {فيه}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "ظرف الزمان",
+          "ظرف المكان"
+        ],
+        "rows": [
+          [
+            "Question",
+            "When?",
+            "Where?"
+          ],
+          [
+            "Example",
+            "سَافَرْتُ **لَيْلًا**",
+            "وَقَفْتُ **أَمَامَ** البَابِ"
+          ],
+          [
+            "Its words",
+            "يَوْمَ، مَسَاءً، غَدًا، أَبَدًا",
+            "فَوْقَ، تَحْتَ، أَمَامَ، عِنْدَ"
+          ],
+          [
+            "What is مبني",
+            "الآنَ، أَمْسِ",
+            "هُنَا، ثَمَّ، حَيْثُ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "It is منصوب with the meaning of «**في**». If that meaning does not fit, it is not a ظرف.",
+        "The word after a ظرف is usually a مضاف إليه that is مخفوض."
+      ]
+    }
+  ]
+}

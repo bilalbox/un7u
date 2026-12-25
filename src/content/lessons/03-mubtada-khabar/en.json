@@ -1,0 +1,147 @@
+{
+  "goal": "Build a sentence without a فعل: name something, then say something about it.",
+  "cards": [
+    {
+      "title": "المبتدأ",
+      "body": "The اسم we **begin the sentence with** in order to say something about it, and it is **مرفوع**: «**السَّمَاءُ** صَافِيَةٌ»."
+    },
+    {
+      "title": "الخبر",
+      "body": "What we say about the مبتدأ. **It completes the meaning**, and it is also **مرفوع**: «السَّمَاءُ **صَافِيَةٌ**»."
+    },
+    {
+      "title": "How do you find them?",
+      "body": "**What are we talking about?** That is the مبتدأ.\n**What do we say about it?** That is the خبر."
+    },
+    {
+      "title": "The خبر follows the مبتدأ",
+      "body": "If the مبتدأ is مذكر, so is its خبر: «الطَّالِبُ **مُجْتَهِدٌ**».\nIf the مبتدأ is مؤنث, so is its خبر: «الطَّالِبَةُ **مُجْتَهِدَةٌ**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "the sky",
+      "(is) clear"
+    ],
+    "e2": [
+      "the house",
+      "(is) big"
+    ],
+    "e3": [
+      "the book",
+      "(is) useful"
+    ],
+    "e4": [
+      "the (female) student",
+      "(is) hardworking"
+    ],
+    "e5": [
+      "the door",
+      "(is) open"
+    ],
+    "e6": [
+      "and reconciliation",
+      "(is) better"
+    ]
+  },
+  "why": {
+    "q1": "The sentence begins with it, and then we say something about it.",
+    "q2": "It completes the meaning, and it is مرفوع like the مبتدأ.",
+    "q3": "Ask: what do we say about الحديقة?",
+    "q4": "The خبر is مرفوع, and here it is مؤنث because its مبتدأ is مؤنث.",
+    "q5": "الماء is the مبتدأ, and we say about it that it is عذب.",
+    "q6": "It begins with an اسم, while the others begin with a فعل.",
+    "q7": "The مبتدأ and the خبر are both مرفوع.",
+    "q8": "A مبتدأ needs a خبر to complete its meaning.",
+    "q9": "There is no فعل in this sentence, so there is no فاعل.",
+    "q10": "They are the two parts this sentence stands on.",
+    "q11": "It is مرفوع.",
+    "q12": "It is what we say about الصبر."
+  },
+  "notice": {
+    "e1": "What are we talking about? What do we say about it?",
+    "e2": "Which vowel mark is at the end of both words?",
+    "e3": "If the second word is removed, is the meaning still complete?",
+    "e4": "«الطالبة» is مؤنث. What form does the word after it take?",
+    "e5": "Is there a فعل in this sentence?",
+    "e6": "What does Allah tell us about الصلح?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the مبتدأ"
+    },
+    "q2": {
+      "prompt": "Tap the خبر"
+    },
+    "q3": {
+      "prompt": "Tap the خبر"
+    },
+    "q4": {
+      "prompt": "Complete the sentence"
+    },
+    "q5": {
+      "prompt": "What are we talking about in «المَاءُ عَذْبٌ»?"
+    },
+    "q6": {
+      "prompt": "Which sentence begins with a مبتدأ?"
+    },
+    "q7": {
+      "prompt": "Which sentence has the correct vowel marks?"
+    },
+    "q8": {
+      "prompt": "Why is the word «المَدْرَسَةُ» not enough for a sentence on its own?",
+      "correct": "Because we have not said anything about it",
+      "wrong": [
+        "Because it is مؤنث",
+        "Because it begins with «ال»",
+        "Because its ending is مرفوع"
+      ]
+    },
+    "q9": {
+      "text": "«الصِّدْقُ نَجَاةٌ»: «الصدق» is the {مبتدأ}, and «نجاة» is the {خبر}"
+    },
+    "q10": {
+      "text": "We talk about the {المبتدأ}, the meaning is completed by the {الخبر}, and both are {مرفوع}"
+    },
+    "q11": {
+      "text": "The اسم we begin the sentence with in order to say something about it is called {المبتدأ/مبتدأ}"
+    },
+    "q12": {
+      "text": "The خبر in «الصَّبْرُ جَمِيلٌ» is {جميل}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "المبتدأ",
+          "الخبر"
+        ],
+        "rows": [
+          [
+            "Question",
+            "About what?",
+            "What about it?"
+          ],
+          [
+            "Ruling",
+            "**مرفوع**",
+            "**مرفوع**"
+          ],
+          [
+            "Example",
+            "**السَّمَاءُ** صَافِيَةٌ",
+            "السَّمَاءُ **صَافِيَةٌ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The خبر follows the مبتدأ in being مذكر or مؤنث.",
+        "The meaning is complete only with both of them."
+      ]
+    }
+  ]
+}

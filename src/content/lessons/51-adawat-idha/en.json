@@ -1,0 +1,164 @@
+{
+  "goal": "Give the إعراب of the best known أدوات with care.",
+  "cards": [
+    {
+      "title": "إذْ وإذا",
+      "body": "**إِذْ**: a ظرف for the past: «جِئْتُكَ إِذْ طَلَعَتِ الشَّمْسُ».\n**إِذَا** الظرفية الشرطية: a ظرف for the future, غير جازم.\n**إِذَا الفجائية**: a حرف that comes before الجملة الاسمية and shows surprise: «خَرَجْتُ فَإِذَا المَطَرُ نَازِلٌ»."
+    },
+    {
+      "title": "لمّا",
+      "body": "With a مضارع it is **نافية جازمة**: «لَمَّا يَحْضُرْ».\nWith a ماضٍ it is **حينية**: «لَمَّا جَاءَ زَيْدٌ أَكْرَمْتُهُ», that is, a حرف وجود لوجود, or a ظرف with the meaning of «حين»."
+    },
+    {
+      "title": "حتى",
+      "body": "**خافضة**: «سِرْتُ حَتَّى الفَجْرِ».\n**عاطفة**: «مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ».\n**ابتدائية**, with a جملة مستأنفة after it.\nAs for the مضارع after it, it is منصوب by an «أن» that is مضمرة."
+    },
+    {
+      "title": "لو ولولا",
+      "body": "**لَوْ**: a حرف امتناع لامتناع (one thing did not happen because the other did not): «لَوْ زُرْتَنِي لَأَكْرَمْتُكَ».\n**لَوْلَا**: a حرف امتناع لوجود (one thing did not happen because the other is there). After it comes a مبتدأ whose خبر is omitted: «لَوْلَا العِلْمُ لَهَلَكَ النَّاسُ»."
+    },
+    {
+      "title": "نعم وبلى",
+      "body": "**نَعَمْ** confirms what comes before it.\n**بَلَى** cancels the نفي: «أَلَمْ تَحْضُرْ؟ بَلَى» means I was present. If you answered «نعم», it would mean: I was not present."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I went out",
+      "and suddenly",
+      "the rain",
+      "(was) falling"
+    ],
+    "e2": [
+      "when",
+      "arrived",
+      "the guest",
+      "we rejoiced"
+    ],
+    "e3": [
+      "I stayed up",
+      "until",
+      "dawn"
+    ],
+    "e4": [
+      "if not for",
+      "air",
+      "would die",
+      "human beings"
+    ],
+    "e5": [
+      "were present",
+      "the students",
+      "even",
+      "the sick one"
+    ]
+  },
+  "why": {
+    "q1": "After it comes a جملة اسمية, and it means surprise.",
+    "q2": "After it comes a مضارع that is مجزوم, and it means: it has not ripened yet.",
+    "q3": "After it comes a فعل ماضٍ.",
+    "q4": "«بلى» cancels the نفي, while «نعم» confirms it.",
+    "q5": "It is understood as «لولا الأمل موجود».",
+    "q6": "The person did not study, and so did not pass.",
+    "q7": "Ignorance did not happen because there is a teacher.",
+    "q8": "«إذ» is for the past, «إذا» for the future. Both are مضاف to the جملة after them.",
+    "q9": "It means: «إلى المساء».",
+    "q10": "As for «لولا», it is امتناع لوجود.",
+    "q11": "It cancels the نفي and affirms the فعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of «إذا» is it?"
+    },
+    "q2": {
+      "prompt": "Which kind of «لمّا» is it?"
+    },
+    "q3": {
+      "prompt": "Which kind of «لمّا» is it?"
+    },
+    "q4": {
+      "prompt": "You are asked: «أَلَيْسَ العِلْمُ نَافِعًا؟» and want to say that it is beneficial. What do you answer?"
+    },
+    "q5": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q6": {
+      "prompt": "What does «لو» mean?",
+      "correct": "Did not pass, because of not studying",
+      "wrong": [
+        "Did not pass, because of studying",
+        "Passed, because of studying",
+        "Certainty about the future"
+      ]
+    },
+    "q7": {
+      "prompt": "Tap the أداة that shows امتناع لوجود"
+    },
+    "q8": {
+      "text": "«إذ» is a ظرف for what {مضى}, and «إذا» is a ظرف for what {يُستقبل}"
+    },
+    "q9": {
+      "text": "«سِرْتُ حَتَّى المَسَاءِ»: «حتى» is a حرف {خفض}, and «المساء» is an اسم that is {مخفوض}"
+    },
+    "q10": {
+      "text": "The حرف امتناع لامتناع is {لو}"
+    },
+    "q11": {
+      "text": "Answer to say that you did do it: «أَلَمْ تُصَلِّ؟» The answer: «{بلى}، صَلَّيْتُ»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "أداة",
+          "After it",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "إِذْ",
+            "usually a جملة ماضية",
+            "a ظرف for the past"
+          ],
+          [
+            "إِذَا الشرطية",
+            "جملة فعلية",
+            "a ظرف for the future"
+          ],
+          [
+            "إِذَا الفجائية",
+            "جملة اسمية",
+            "surprise"
+          ],
+          [
+            "لَمَّا الجازمة",
+            "مضارع",
+            "نفي until now"
+          ],
+          [
+            "لَمَّا الحينية",
+            "ماضٍ",
+            "when"
+          ],
+          [
+            "لَوْ",
+            "جملة فعلية",
+            "امتناع لامتناع"
+          ],
+          [
+            "لَوْلَا",
+            "a مبتدأ, its خبر omitted",
+            "امتناع لوجود"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "«**نعم**» confirms what comes before it, and «**بلى**» cancels the نفي: «أَلَمْ تَحْضُرْ؟ بَلَى».",
+        "«حتى» may be خافضة, عاطفة, or ابتدائية, and the مضارع after it is منصوب by an «أن» that is مضمرة."
+      ]
+    }
+  ]
+}

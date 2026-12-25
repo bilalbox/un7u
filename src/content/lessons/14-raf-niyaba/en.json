@@ -1,0 +1,146 @@
+{
+  "goal": "Know the three signs that stand in for the ضمة.",
+  "cards": [
+    {
+      "title": "الواو",
+      "body": "It stands in for the ضمة in two places:\n**جمع المذكر السالم**: «فَازَ المُجْتَهِدُونَ»\n**الأسماء الخمسة**: «أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ»"
+    },
+    {
+      "title": "The conditions of الأسماء الخمسة",
+      "body": "They are مرفوع with واو when they are **مفرد, not in the تصغير form, and مضاف to something other than ياء المتكلم**. In «جَاءَ أَبٌ» the sign is a ضمة because it is not مضاف, and in «أَبِي» it is a ضمة مقدرة."
+    },
+    {
+      "title": "الألف",
+      "body": "It stands in for the ضمة only in the **مثنى**: «حَضَرَ الطَّالِبَانِ»."
+    },
+    {
+      "title": "ثبوت النون",
+      "body": "The نون stands in for the ضمة in **الأفعال الخمسة**, which are every مضارع joined to ألف الاثنين, واو الجماعة, or ياء المخاطبة: «يَكْتُبَانِ، تَكْتُبَانِ، يَكْتُبُونَ، تَكْتُبُونَ، تَكْتُبِينَ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "have succeeded",
+      "the believers"
+    ],
+    "e2": [
+      "travelled",
+      "your brother"
+    ],
+    "e3": [
+      "the two boys",
+      "(are) well-mannered"
+    ],
+    "e4": [
+      "the soldiers",
+      "protect",
+      "the homeland"
+    ],
+    "e5": [
+      "you (female)",
+      "do well",
+      "(in) reading"
+    ],
+    "e6": [
+      "Muhammad",
+      "(is) a possessor",
+      "(of) character",
+      "noble"
+    ]
+  },
+  "why": {
+    "q1": "It is a جمع مذكر سالم. Its نون is there in place of the تنوين and is not the sign of رفع.",
+    "q2": "It is one of الأفعال الخمسة, and its واو is the فاعل, not a sign of إعراب.",
+    "q3": "«أب» is not مضاف, so one of the conditions of الأسماء الخمسة is missing.",
+    "q4": "It is joined to ياء المخاطبة. «يسمعن» is joined to نون النسوة and so is مبني, and «سمعوا» is ماضٍ.",
+    "q5": "It is مثنى, so its sign of رفع is the ألف.",
+    "q6": "It is مفرد, not in the تصغير form, and مضاف to something other than ياء المتكلم.",
+    "q7": "Each sign stands in for the ضمة in its own place.",
+    "q8": "A فاعل that is مثنى is مرفوع with ألف.",
+    "q9": "It is a فاعل from الأسماء الخمسة, so it is مرفوع with واو.",
+    "q10": "A فاعل that is a جمع مذكر سالم is مرفوع with واو.",
+    "q11": "It is joined to ياء المخاطبة, so it is مرفوع with ثبوت النون.",
+    "q12": "So it is مرفوع with a ضمة مقدرة on the letter before the ياء."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the sign of رفع of the marked word?"
+    },
+    "q2": {
+      "prompt": "What is the sign of رفع of the marked word?"
+    },
+    "q3": {
+      "prompt": "What is the sign of رفع of the marked word?"
+    },
+    "q4": {
+      "prompt": "Which فعل is one of الأفعال الخمسة?"
+    },
+    "q5": {
+      "prompt": "Tap the اسم that is مرفوع with ألف"
+    },
+    "q7": {
+      "text": "الواو is for «جمع {المذكر} السالم», الألف for the {المثنى}, and ثبوت النون for {الأفعال الخمسة}"
+    },
+    "q8": {
+      "text": "Make «المُعَلِّم» مثنى: «حَضَرَ {المعلمان/معلمان} مُبَكِّرَيْنِ»"
+    },
+    "q9": {
+      "text": "Put in the word «أَخ» as مضاف to الكاف: «نَجَحَ {أخوك} فِي الِامْتِحَانِ»"
+    },
+    "q10": {
+      "text": "Turn «المُسْلِم» into a جمع مذكر سالم: «صَامَ {المسلمون/مسلمون} رَمَضَانَ»"
+    },
+    "q11": {
+      "text": "Change «يَكْتُبُ» to address a مخاطبة: «أَنْتِ {تكتبين} الرِّسَالَةَ»"
+    },
+    "q12": {
+      "prompt": "Why does «أَبِي» in «جَاءَ أَبِي» not take its إعراب with واو?",
+      "correct": "Because it is مضاف to ياء المتكلم",
+      "wrong": [
+        "Because it is مؤنث",
+        "Because it is a جمع",
+        "Because it is in the تصغير form"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sign",
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الواو",
+            "جمع المذكر السالم",
+            "**المُجْتَهِدُونَ**"
+          ],
+          [
+            "الواو",
+            "الأسماء الخمسة",
+            "**أَبُوكَ**"
+          ],
+          [
+            "الألف",
+            "المثنى",
+            "**الطَّالِبَانِ**"
+          ],
+          [
+            "ثبوت النون",
+            "الأفعال الخمسة",
+            "**يَكْتُبُونَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "الأسماء الخمسة: «أَب، أَخ، حَم، فُو، ذُو».",
+        "Their conditions: مفرد, not تصغير, and مضاف to something other than ياء المتكلم.",
+        "الواو, الألف, and الياء in الأفعال الخمسة are the **فاعل**, while the sign is النون."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "goal": "Understand what changes the end of a word, when the vowel mark appears, and when it is only understood (مقدَّر).",
+  "cards": [
+    {
+      "title": "الإعراب",
+      "body": "Look at the end of the word:\n«حَضَرَ **زَيْدٌ**»\n«رَأَيْتُ **زَيْدًا**»\n«مَرَرْتُ بِـ**زَيْدٍ**»\nIts ending changed because its **عامل** changed. This is إعراب."
+    },
+    {
+      "title": "العامل",
+      "body": "What causes the إعراب at the end of a word:\nIn «حَضَرَ زَيْدٌ», the فعل «حضر» gives «زيد» its **رفع**.\nIn «مَرَرْتُ بِزَيْدٍ», الباء gives it its **خفض**.\nSo when you give the إعراب of a word, ask: what is its عامل?"
+    },
+    {
+      "title": "لفظًا أو تقديرًا",
+      "body": "The vowel mark sometimes appears and is sometimes only understood (مقدَّر):\non ألف because of **تعذر** (it is impossible to pronounce): «جَاءَ الفَتَى»\non ياء and واو because of **ثقل** (it is heavy to pronounce): «جَاءَ القَاضِي، يَدْعُو»\nbefore ياء المتكلم because of **مناسبة** (it has to match): «هَذَا كِتَابِي»"
+    },
+    {
+      "title": "البناء",
+      "body": "The opposite of إعراب: the end of the word **always stays the same**, even when its عامل changes.\nWhen you give the إعراب of a word that is مبني, say what it is مبني على and that it is **في محل** رفع, نصب, or خفض, because its vowel mark does not change."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "arrived",
+      "the young man"
+    ],
+    "e2": [
+      "judged",
+      "the judge",
+      "with justice"
+    ],
+    "e3": [
+      "I saw",
+      "the judge"
+    ],
+    "e4": [
+      "this",
+      "(is) my book"
+    ],
+    "e5": [
+      "I greeted",
+      "(upon)",
+      "these (people)"
+    ],
+    "e6": [
+      "fears",
+      "the believer",
+      "his Lord"
+    ]
+  },
+  "why": {
+    "q1": "إعراب is at the end of the word, and its cause is the change of عامل.",
+    "q2": "It ends in ألف, and ألف can never carry a vowel mark.",
+    "q3": "It could be pronounced on the ياء, but it is heavy.",
+    "q4": "The فتحة is light, so we say «رأيتُ القاضيَ».",
+    "q5": "It always ends in a كسرة, while «القاضي» and «الفتى» are معرب with vowel marks that are مقدَّر.",
+    "q6": "الأسماء الموصولة are مبني, and «الذي» is in محل رفع as the فاعل.",
+    "q7": "The ياء requires a كسرة before it, so the end of the word is already taken by it.",
+    "q8": "بناء is the opposite of إعراب.",
+    "q9": "Because ألف cannot carry a vowel mark.",
+    "q10": "It is hard to pronounce, so it is only understood (مقدَّر).",
+    "q11": "«جاء» needs a فاعل, while «رأيت» needs a مفعول به."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is إعراب?",
+      "correct": "The change at the end of a word because of a change of عامل",
+      "wrong": [
+        "The end of a word always staying the same",
+        "The change at the beginning of a word because of a change of meaning",
+        "Knowing what words mean"
+      ]
+    },
+    "q2": {
+      "prompt": "Why does the ضمة not appear here?"
+    },
+    "q3": {
+      "prompt": "Why does the ضمة not appear here?"
+    },
+    "q4": {
+      "prompt": "Which vowel mark appears on the ياء of «القاضي»?",
+      "correct": "الفتحة",
+      "wrong": [
+        "الضمة",
+        "الكسرة",
+        "No vowel mark appears"
+      ]
+    },
+    "q5": {
+      "prompt": "Which word is مبني?"
+    },
+    "q6": {
+      "prompt": "Tap the اسم that is مبني"
+    },
+    "q8": {
+      "text": "The end of a word always staying the same is called {البناء}, and its change because of a change of عامل is called {الإعراب}"
+    },
+    "q9": {
+      "text": "What prevents the vowel mark from appearing on the ألف of «الهُدَى» is {التعذر/تعذر}"
+    },
+    "q10": {
+      "text": "What prevents the ضمة from appearing on the ياء of «الدَّاعِي» is {الثقل/ثقل}"
+    },
+    "q11": {
+      "prompt": "What makes the end of «محمد» different in «جَاءَ مُحَمَّدٌ» and «رَأَيْتُ مُحَمَّدًا»?",
+      "correct": "The change of عامل",
+      "wrong": [
+        "The change of its dictionary meaning",
+        "The change in the number of letters",
+        "Because it is مبني"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "It ends in",
+          "What is مقدَّر",
+          "Cause",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ألف",
+            "all of them",
+            "التعذر",
+            "الفَتَى"
+          ],
+          [
+            "ياء",
+            "ضمة, كسرة",
+            "الثقل",
+            "القَاضِي"
+          ],
+          [
+            "واو",
+            "الضمة",
+            "الثقل",
+            "يَدْعُو"
+          ],
+          [
+            "before ياء المتكلم",
+            "all of them",
+            "المناسبة",
+            "كِتَابِي"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "إعراب: the end of the word changes because of the **عامل**.",
+        "بناء: the end of the word always stays the same, so we say «في محل كذا».",
+        "The فتحة appears on ياء and واو because it is light."
+      ]
+    }
+  ]
+}

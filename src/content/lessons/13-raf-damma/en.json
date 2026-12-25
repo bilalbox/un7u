@@ -1,0 +1,146 @@
+{
+  "goal": "Know the four places where the ضمة is the sign of رفع.",
+  "cards": [
+    {
+      "title": "Four places",
+      "body": "The ضمة is the original sign of رفع, and it is found in:\n**الاسم المفرد**: «حَضَرَ الطَّالِبُ»\n**جمع التكسير**: «حَضَرَ الطُّلَّابُ»\n**جمع المؤنث السالم**: «حَضَرَتِ الطَّالِبَاتُ»\n**المضارع** with nothing attached to its end: «يَحْضُرُ»"
+    },
+    {
+      "title": "المفرد وجمع التكسير",
+      "body": "**مفرد** here means what is not مثنى, not جمع, and not one of الأسماء الخمسة.\n**جمع التكسير**: a plural in which the form of the مفرد has changed: «كِتَاب» → «كُتُب»."
+    },
+    {
+      "title": "جمع المؤنث السالم",
+      "body": "A plural made by **adding ألف and تاء**: «مُسْلِمَة» → «مُسْلِمَات». But «أَبْيَات» is a جمع تكسير because its تاء is original, from «بَيْت», and «قُضَاة» is also a جمع تكسير because its ألف is original."
+    },
+    {
+      "title": "Nothing attached to its end",
+      "body": "This means it is not joined to ألف الاثنين, واو الجماعة, ياء المخاطبة, نون التوكيد, or نون النسوة."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "fell",
+      "the rain"
+    ],
+    "e2": [
+      "books",
+      "(are) friends"
+    ],
+    "e3": [
+      "arrived",
+      "the (female) teachers"
+    ],
+    "e4": [
+      "cultivates",
+      "the farmer",
+      "the land"
+    ],
+    "e5": [
+      "attended",
+      "the judges"
+    ],
+    "e6": [
+      "strive",
+      "the mothers",
+      "for good"
+    ]
+  },
+  "why": {
+    "q1": "Its ألف and تاء are added. The تاء in «أبيات» and «أصوات» is original, and so is the ألف in «قضاة».",
+    "q2": "Its مفرد is «حديقة», and its form changed in the plural.",
+    "q3": "Nothing is attached to its end, while the others are مرفوع with ثبوت النون.",
+    "q4": "Its مفرد is «مسجد» and its form changed, while «المسلمات» is a جمع مؤنث سالم.",
+    "q5": "«تحرس» is a مضارع not joined to any of the things mentioned, and الهاء is the مفعول به.",
+    "q6": "These are the four places in the matn.",
+    "q7": "ألف and تاء were added to «طالبة».",
+    "q8": "The form of its مفرد changed, so it is a جمع تكسير.",
+    "q9": "The تاء of the مفرد is dropped, then ألف and تاء are added.",
+    "q10": "The ضمة is the original sign, while الواو, الألف, and النون stand in for it.",
+    "q11": "The فعل ends in ألف, and ألف cannot carry a vowel mark."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which word is a جمع مؤنث سالم?"
+    },
+    "q2": {
+      "prompt": "Why is the marked word مرفوع with a ضمة?",
+      "correct": "Because it is a جمع تكسير",
+      "wrong": [
+        "Because it is an اسم مفرد",
+        "Because it is a جمع مؤنث سالم",
+        "Because it is a فعل مضارع"
+      ]
+    },
+    "q3": {
+      "prompt": "Which فعل is مرفوع with a ضمة?"
+    },
+    "q4": {
+      "prompt": "Tap the جمع التكسير"
+    },
+    "q5": {
+      "prompt": "Tap the فعل that is مرفوع with a ضمة"
+    },
+    "q6": {
+      "text": "The ضمة is a sign of رفع in: the اسم that is {المفرد}, جمع {التكسير}, «جمع {المؤنث} السالم», and the فعل {المضارع}"
+    },
+    "q8": {
+      "text": "Turn «كِتَاب» into a جمع تكسير: «هَذِهِ {كتب} مُفِيدَةٌ»"
+    },
+    "q9": {
+      "text": "Turn «مُؤْمِنَة» into a جمع مؤنث سالم: «{المؤمنات/مؤمنات} صَابِرَاتٌ»"
+    },
+    "q10": {
+      "prompt": "How many signs does رفع have?",
+      "correct": "Four",
+      "wrong": [
+        "Three",
+        "Five",
+        "One"
+      ]
+    },
+    "q11": {
+      "prompt": "In «يَرْضَى الأَبُ», what about the ضمة of the فعل «يرضى»?",
+      "correct": "مقدرة because of تعذر",
+      "wrong": [
+        "مقدرة because of ثقل",
+        "It appears (ظاهرة)",
+        "There is no ضمة because the فعل is مبني"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الاسم المفرد",
+            "حَضَرَ **الطَّالِبُ**"
+          ],
+          [
+            "جمع التكسير",
+            "حَضَرَ **الطُّلَّابُ**"
+          ],
+          [
+            "جمع المؤنث السالم",
+            "حَضَرَتِ **الطَّالِبَاتُ**"
+          ],
+          [
+            "المضارع with nothing attached",
+            "**يَحْضُرُ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "In a جمع التكسير the form of the مفرد changes, while in a جمع المؤنث السالم ألف and تاء are added.",
+        "«أَبْيَات» and «قُضَاة» are جمع تكسير because one of their letters is original."
+      ]
+    }
+  ]
+}

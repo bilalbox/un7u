@@ -1,0 +1,149 @@
+{
+  "goal": "Know the حروف that do the opposite of «كان».",
+  "cards": [
+    {
+      "title": "What they do",
+      "body": "They are حروف that come before a مبتدأ and a خبر, **give نصب** to the اسم, and **give رفع** to the خبر:\n«اللهُ غَفُورٌ»\n«إِنَّ **اللهَ** غَفُورٌ»"
+    },
+    {
+      "title": "What they mean",
+      "body": "**إِنَّ** and **أَنَّ** for توكيد (stressing).\n**لَكِنَّ** for استدراك (correcting).\n**كَأَنَّ** for تشبيه (likening).\n**لَيْتَ** for تمنٍّ (wishing).\n**لَعَلَّ** for ترجٍّ (hoping) and توقع (fearing)."
+    },
+    {
+      "title": "التمني والترجي",
+      "body": "**التمني**: wanting what is impossible or far off, «لَيْتَ الشَّبَابَ يَعُودُ».\n**الترجي**: hoping for something good that can happen, «لَعَلَّ اللهَ يَرْحَمُنَا». As for **التوقع**, it is expecting something unwelcome, «لَعَلَّ العَدُوَّ قَرِيبٌ»."
+    },
+    {
+      "title": "Do not let the order mislead you",
+      "body": "The خبر sometimes comes first when it is a شبه جملة. The اسم stays **منصوب** even though it comes later: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "indeed",
+      "knowledge",
+      "(is) light"
+    ],
+    "e2": [
+      "as if",
+      "the moon",
+      "(were) a lamp"
+    ],
+    "e3": [
+      "perhaps",
+      "the travellers",
+      "(are) near"
+    ],
+    "e4": [
+      "the weather",
+      "(is) cloudy",
+      "but",
+      "the rain",
+      "(is) little"
+    ],
+    "e5": [
+      "if only",
+      "your brother",
+      "(were) present"
+    ],
+    "e6": [
+      "indeed",
+      "with",
+      "hardship",
+      "(comes) ease"
+    ]
+  },
+  "why": {
+    "q1": "«كَأَنَّ زَيْدًا أَسَدٌ» means that Zayd resembles a lion.",
+    "q2": "Youth cannot come back, so تمنٍّ is what fits. As for «كان», it gives رفع to its اسم.",
+    "q3": "Its اسم is منصوب with ياء, and its خبر stays مرفوع with ألف.",
+    "q4": "The خبر, which is the شبه جملة «في السماء», comes first.",
+    "q5": "It completes the meaning, and it is مرفوع.",
+    "q6": "It is منصوب with a فتحة.",
+    "q7": "They do opposite things: «إنّ» gives the اسم its نصب, and «كان» gives it رفع.",
+    "q8": "These are their meanings in the matn.",
+    "q9": "The اسم of «إنّ» here is one of الأسماء الخمسة, so it is منصوب with ألف.",
+    "q10": "The اسم of «إنّ» here is a جمع مذكر سالم, so it is منصوب with ياء.",
+    "q11": "The خبر of «لكنّ» is مرفوع, and it follows its اسم in جمع and تأنيث.",
+    "q12": "جمع المؤنث السالم is منصوب with a كسرة in place of the فتحة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What does «كأنّ» mean?"
+    },
+    "q2": {
+      "prompt": "Which حرف fits the gap?"
+    },
+    "q3": {
+      "prompt": "Choose what is correct after «إنّ» comes before «المُجْتَهِدَانِ فَائِزَانِ»:"
+    },
+    "q4": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q5": {
+      "prompt": "Tap the خبر of «إنّ»"
+    },
+    "q6": {
+      "prompt": "Tap the اسم of «لعلّ»"
+    },
+    "q8": {
+      "text": "إنّ and أنّ are for {التوكيد}, لكنّ for {الاستدراك}, ليت for {التمني}, and لعلّ for {الترجي}"
+    },
+    "q9": {
+      "text": "Put «إنّ» before «أَبُوكَ كَرِيمٌ»: «إِنَّ {أباك} كَرِيمٌ»"
+    },
+    "q10": {
+      "text": "Put «إنّ» before «المُؤْمِنُونَ مُتَحَابُّونَ»: «إِنَّ {المؤمنين} مُتَحَابُّونَ»"
+    },
+    "q11": {
+      "text": "Complete from «صَابِر»: «لَكِنَّ الأُمَّهَاتِ {صابرات}»"
+    },
+    "q12": {
+      "prompt": "What is the sign of نصب of the marked word?",
+      "correct": "الكسرة",
+      "wrong": [
+        "الفتحة",
+        "الياء",
+        "It is مخفوض"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "إِنَّ، أَنَّ",
+            "التوكيد"
+          ],
+          [
+            "لَكِنَّ",
+            "الاستدراك"
+          ],
+          [
+            "كَأَنَّ",
+            "التشبيه"
+          ],
+          [
+            "لَيْتَ",
+            "التمني"
+          ],
+          [
+            "لَعَلَّ",
+            "الترجي, التوقع"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "They **give نصب** to the اسم and **give رفع** to the خبر: «إِنَّ اللهَ غَفُورٌ», the opposite of «كان».",
+        "When the خبر is a شبه جملة and comes first, the اسم stays منصوب: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+      ]
+    }
+  ]
+}

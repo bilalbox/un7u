@@ -1,0 +1,151 @@
+{
+  "goal": "Move from the إعراب of words to the إعراب of sentences, and tell الجملة الكبرى from الجملة الصغرى.",
+  "cards": [
+    {
+      "title": "Why do we study the جملة?",
+      "body": "A whole جملة may stand in the place of a single word: «زَيْدٌ **كَرِيمٌ**» and «زَيْدٌ **يُكْرِمُ الضَّيْفَ**». The first خبر is a word, and the second خبر is a جملة."
+    },
+    {
+      "title": "اسمية وفعلية",
+      "body": "What counts is the word that is originally the **beginning** of the جملة:\n«زَيْدٌ قَائِمٌ» is a جملة اسمية.\n«قَامَ زَيْدٌ» is a جملة فعلية.\n«هَلْ قَامَ زَيْدٌ» is a جملة فعلية, because the حرف before it does not change it.\n«زَيْدًا أَكْرَمْتُ» is a جملة فعلية, because its مفعول was only put first."
+    },
+    {
+      "title": "كبرى وصغرى",
+      "body": "**الكبرى**: a جملة whose مبتدأ has a خبر that is a جملة.\n**الصغرى**: a جملة that is a خبر.\n«زَيْدٌ أَبُوهُ مُنْطَلِقٌ»: the whole is كبرى, and «أَبُوهُ مُنْطَلِقٌ» is صغرى."
+    },
+    {
+      "title": "الكلام والجملة",
+      "body": "Every كلام is a جملة, but not every جملة is a كلام. The جملة الشرط «إِنْ قَامَ زَيْدٌ» is a جملة, but it is not a كلام because it is not مفيد by itself."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "the teacher",
+      "his character",
+      "(is) good"
+    ],
+    "e2": [
+      "the bird",
+      "builds",
+      "its nest"
+    ],
+    "e3": [
+      "has",
+      "arrived",
+      "the traveller"
+    ],
+    "e4": [
+      "the truth",
+      "I said"
+    ],
+    "e5": [
+      "used to",
+      "the man",
+      "advise",
+      "his children"
+    ]
+  },
+  "why": {
+    "q1": "It was «قرأت الكتاب», and what counts is the original form.",
+    "q2": "Its beginning is originally a مبتدأ.",
+    "q3": "The خبر of «الشجرة» is the جملة «ثمرها ناضج».",
+    "q4": "This is what is the خبر of «المؤمن».",
+    "q5": "It has a فعل and a فاعل, but it is not مفيد by itself. As for «ماء المطر», it is not a جملة at all.",
+    "q6": "«شوارعها واسعة» is a جملة صغرى that is the خبر of «المدينة».",
+    "q7": "The حروف that come before it do not count.",
+    "q8": "A جملة fills the place of the خبر, which is مرفوع.",
+    "q9": "What is the خبر is الصغرى.",
+    "q10": "«هل» is a حرف that does not change the kind of جملة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of جملة is this?",
+      "correct": "فعلية, because its مفعول was only put first",
+      "wrong": [
+        "اسمية, because it begins with an اسم",
+        "كبرى, because it contains two جملة",
+        "It is not a جملة"
+      ]
+    },
+    "q2": {
+      "prompt": "Which kind of جملة is this?",
+      "correct": "اسمية, and the حرف before it does not affect its kind",
+      "wrong": [
+        "فعلية, because «إنّ» resembles a فعل",
+        "شبه جملة",
+        "حرفية, because it begins with a حرف"
+      ]
+    },
+    "q3": {
+      "prompt": "Which of these is a جملة كبرى?"
+    },
+    "q4": {
+      "prompt": "Which is الجملة الصغرى here?",
+      "correct": "لِسَانُهُ صَادِقٌ",
+      "wrong": [
+        "المُؤْمِنُ لِسَانُهُ",
+        "المُؤْمِنُ صَادِقٌ",
+        "The whole جملة"
+      ]
+    },
+    "q5": {
+      "prompt": "Which of these is a جملة but not a كلام?"
+    },
+    "q6": {
+      "prompt": "Tap the second مبتدأ"
+    },
+    "q7": {
+      "text": "الجملة الاسمية originally begins with an {اسم}, and الجملة الفعلية begins with a {فعل}"
+    },
+    "q8": {
+      "text": "«العِلْمُ يَرْفَعُ أَهْلَهُ»: the whole is a جملة {كبرى}, and «يرفع أهله» is a جملة {صغرى} in the محل of {رفع} as a خبر"
+    },
+    "q9": {
+      "text": "A جملة whose مبتدأ has a خبر that is a جملة is called {كبرى/الكبرى}"
+    },
+    "q10": {
+      "text": "«هَلْ يَنَامُ الطِّفْلُ؟» is a جملة {فعلية}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الجملة",
+        "children": [
+          {
+            "text": "by its beginning",
+            "children": [
+              {
+                "text": "اسمية",
+                "note": "زَيْدٌ قَائِمٌ"
+              },
+              {
+                "text": "فعلية",
+                "note": "قَامَ زَيْدٌ"
+              }
+            ]
+          },
+          {
+            "text": "by its خبر",
+            "children": [
+              {
+                "text": "كبرى",
+                "note": "its خبر is a جملة"
+              },
+              {
+                "text": "صغرى",
+                "note": "it is a خبر"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "What counts is the original form: «زَيْدًا أَكْرَمْتُ» and «هَلْ قَامَ زَيْدٌ» are فعلية.",
+        "Every كلام is a جملة, but not every جملة is a كلام."
+      ]
+    }
+  ]
+}

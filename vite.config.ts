@@ -52,7 +52,7 @@ function standalone(): Plugin {
           .replace(/^\s*<link .*\n/gm, '')
           .replace(
             '</title>',
-            '</title>\n    <meta name="claude:search" content="An Arabic grammar (nahw) course that follows the chapters of al-Ajurrumiyyah, in Arabic or with Indonesian explanations. The learner reads short lesson cards, taps the words of example sentences to see their i\'rab, takes quizzes with multiple choice, word bank and typed blanks, and drills i\'rab on Qur\'an verses, hadith and proverbs that open as lessons are completed. Minimal right-to-left layout with coloured i\'rab dots; works like a language-learning app." />',
+            '</title>\n    <meta name="claude:search" content="An Arabic grammar (nahw) course that follows the chapters of al-Ajurrumiyyah, in Arabic or with English or Indonesian explanations and word-by-word translations of the examples. The learner reads short lesson cards, taps the words of example sentences to see their i\'rab, takes quizzes with multiple choice, word bank and typed blanks, and drills i\'rab on Qur\'an verses, hadith and proverbs that open as lessons are completed. Minimal right-to-left layout with coloured i\'rab dots; works like a language-learning app." />',
           ),
     },
   };

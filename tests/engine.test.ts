@@ -25,19 +25,20 @@ describe('typed answers', () => {
 });
 
 describe('starting language', () => {
-  const now = ['ar', 'id'] as const;
+  const now = ['ar', 'en', 'id'] as const;
   it('is Indonesian on an Indonesian device', () => {
     expect(deviceLocale('id-ID', now)).toBe('id');
     expect(deviceLocale('id', now)).toBe('id');
   });
   it('is Arabic on any device the app is not translated for', () => {
     expect(deviceLocale('ar-SA', now)).toBe('ar');
-    expect(deviceLocale('en-US', now)).toBe('ar');
+    expect(deviceLocale('fr-FR', now)).toBe('ar');
     expect(deviceLocale('idu', now)).toBe('ar');
     expect(deviceLocale(undefined, now)).toBe('ar');
   });
-  it('is English on an English device once English is added', () => {
-    expect(deviceLocale('en-GB', ['ar', 'en', 'id'])).toBe('en');
+  it('is English on an English device', () => {
+    expect(deviceLocale('en-GB', now)).toBe('en');
+    expect(deviceLocale('en', now)).toBe('en');
   });
 });
 

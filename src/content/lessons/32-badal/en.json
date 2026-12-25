@@ -1,0 +1,150 @@
+{
+  "goal": "Know the تابع that is what the speech is really about, and its four kinds.",
+  "cards": [
+    {
+      "title": "البدل",
+      "body": "A تابع that is **what the speech is really about**, with nothing in between: «جَاءَ الخَلِيفَةُ **عُمَرُ**». If «الخليفة» were removed, the meaning would still be complete."
+    },
+    {
+      "title": "كل من كل",
+      "body": "The بدل is **exactly the same** as المبدل منه: «حَضَرَ أَخُوكَ **زَيْدٌ**»."
+    },
+    {
+      "title": "بعض من كل",
+      "body": "The بدل is an **actual part** of المبدل منه: «أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**»."
+    },
+    {
+      "title": "اشتمال",
+      "body": "The بدل and المبدل منه have **a connection, but not as a part**, and they are not the same thing either: «أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**»."
+    },
+    {
+      "title": "الغلط",
+      "body": "The tongue slips and says the first, while the second is what was meant: «رَأَيْتُ زَيْدًا **الفَرَسَ**». The speaker meant «الفرس» and made a mistake."
+    },
+    {
+      "title": "الضمير",
+      "body": "بدل **البعض** and بدل **الاشتمال** must have a ضمير that refers back to المبدل منه."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "conquered",
+      "the commander",
+      "Khalid",
+      "the city"
+    ],
+    "e2": [
+      "I memorized",
+      "the Qur'an",
+      "half of it"
+    ],
+    "e3": [
+      "pleased me",
+      "the student",
+      "his manners"
+    ],
+    "e4": [
+      "I bought",
+      "a book",
+      "(I mean) a pen"
+    ],
+    "e5": [
+      "I passed",
+      "by your brother",
+      "Sa'id"
+    ],
+    "e6": [
+      "I read",
+      "this",
+      "book"
+    ]
+  },
+  "why": {
+    "q1": "The leg is a part of the chair.",
+    "q2": "The voice is not a part of the nightingale, but it is connected to it.",
+    "q3": "الفاروق is Umar himself.",
+    "q4": "As in «نصفَهُ» and «أدبُهُ».",
+    "q5": "الشافعي is what the speech is really about.",
+    "q6": "«نصحه» is a بدل اشتمال of «المعلم».",
+    "q7": "Your father is Muhammad himself.",
+    "q8": "The four kinds in the matn.",
+    "q9": "It is a بدل بعض من كل that is منصوب, and الهاء refers back to «الكتاب».",
+    "q10": "This is how it differs from the معطوف, because there is a حرف between the معطوف and its متبوع.",
+    "q11": "It is a بدل بعض من كل, منصوب with ياء because it is مثنى, and its نون is dropped because of إضافة.",
+    "q12": "It follows المبدل منه in خفض."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of بدل is it?"
+    },
+    "q2": {
+      "prompt": "Which kind of بدل is it?"
+    },
+    "q3": {
+      "prompt": "Which kind of بدل is it?"
+    },
+    "q4": {
+      "prompt": "Which two kinds of بدل need a ضمير that refers back to المبدل منه?"
+    },
+    "q5": {
+      "prompt": "Tap the بدل"
+    },
+    "q6": {
+      "prompt": "Tap المبدل منه"
+    },
+    "q8": {
+      "text": "The kinds of بدل: {^كل من كل}, {^بعض من كل}, {^اشتمال}, and {^غلط}"
+    },
+    "q9": {
+      "text": "Complete from «رُبُع» with a ضمير: «قَرَأْتُ الكِتَابَ {ربعه}»"
+    },
+    "q10": {
+      "text": "The تابع that is what the speech is really about, with nothing in between, is the {البدل/بدل}"
+    },
+    "q11": {
+      "text": "Complete from «ثُلُثَانِ» as مضاف to الهاء: «أَكَلْتُ الرَّغِيفَ {ثلثيه}»"
+    },
+    "q12": {
+      "prompt": "What vowel mark does the marked word take?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Kind",
+          "Connection",
+          "Example"
+        ],
+        "rows": [
+          [
+            "كل من كل",
+            "exactly the same",
+            "حَضَرَ أَخُوكَ **زَيْدٌ**"
+          ],
+          [
+            "بعض من كل",
+            "a part of it",
+            "أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**"
+          ],
+          [
+            "الاشتمال",
+            "connected, not a part",
+            "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**"
+          ],
+          [
+            "الغلط",
+            "a slip of the tongue",
+            "رَأَيْتُ زَيْدًا **الفَرَسَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The بدل is what the speech is really about, and it follows the إعراب of المبدل منه with no حرف.",
+        "بدل البعض and بدل الاشتمال have a ضمير that refers back to المبدل منه."
+      ]
+    }
+  ]
+}

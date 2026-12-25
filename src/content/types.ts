@@ -2,8 +2,8 @@
  * Two kinds of files describe a lesson:
  *
  * - `core.json`: Arabic only. Examples, i'rab, questions and terminology.
- * - `<locale>.json`: the explanations, one file per language (`ar.json`, `id.json`;
- *   `en.json` may come later). See README for how to add one.
+ * - `<locale>.json`: the explanations, one file per language (`ar.json`, `en.json`,
+ *   `id.json`). See README for how to add one.
  */
 
 import type { State } from '../lib/irab';
@@ -154,6 +154,11 @@ export interface Explanation {
   goal: string;
   cards: { title: string; body: string }[];
   summary: SummaryBlock[];
+  /**
+   * The meaning of each word of each example, by example id: one gloss per word,
+   * in the order of the words. Left out of `ar.json`.
+   */
+  glosses?: Record<string, string[]>;
   /** What to look for in an example, by example id; for `examplesFirst`. */
   notice?: Record<string, string>;
   /**

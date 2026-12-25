@@ -1,0 +1,146 @@
+{
+  "goal": "Give the إعراب of الجملة الاسمية and tell apart the kinds of خبر.",
+  "cards": [
+    {
+      "title": "المبتدأ",
+      "body": "An اسم that is **مرفوع** with no عامل لفظي before it, such as a فعل or a حرف خفض. We begin with it in order to say something about it: «**العَدْلُ** أَسَاسُ المُلْكِ»."
+    },
+    {
+      "title": "الخبر",
+      "body": "What **completes the meaning** with the مبتدأ. It is مرفوع and follows the مبتدأ: «الطَّالِبُ نَاجِحٌ، الطَّالِبَانِ نَاجِحَانِ، الطُّلَّابُ نَاجِحُونَ»."
+    },
+    {
+      "title": "الخبر المفرد وغير المفرد",
+      "body": "**المفرد**: what is not a جملة or a شبه جملة, even if it is مثنى or جمع.\n**غير المفرد** is of four kinds: جار ومجرور «زَيْدٌ فِي الدَّارِ», ظرف «زَيْدٌ عِنْدَكَ», a فعل with its فاعل «زَيْدٌ قَامَ أَبُوهُ», and a مبتدأ with its خبر «زَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ»."
+    },
+    {
+      "title": "المبتدأ المضمر",
+      "body": "The مبتدأ may be a ضمير منفصل that is مبني في محل رفع: «أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ، هُوَ، هِيَ، هُمَا، هُمْ، هُنَّ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "truthfulness",
+      "(is) a way to safety"
+    ],
+    "e2": [
+      "we",
+      "(are) Muslims"
+    ],
+    "e3": [
+      "the keys",
+      "(are) in",
+      "the drawer"
+    ],
+    "e4": [
+      "the teacher",
+      "explains",
+      "the lesson"
+    ],
+    "e5": [
+      "the garden",
+      "its flowers",
+      "(are) beautiful"
+    ],
+    "e6": [
+      "in",
+      "the house",
+      "(there are) guests"
+    ]
+  },
+  "why": {
+    "q1": "It completes the meaning with the مبتدأ, which is «العلم».",
+    "q2": "It is a مبتدأ مؤخر, and the ظرف before it is a خبر مقدم.",
+    "q3": "«فوق» is a ظرف مكان.",
+    "q4": "In the chapter of the خبر, مفرد means what is not a جملة or a شبه جملة, even if it is مثنى.",
+    "q5": "«ثمرها» is a مبتدأ ثانٍ and «حلو» is its خبر.",
+    "q6": "The مبتدأ and the خبر are both مرفوع.",
+    "q7": "In an اسم منقوص the ضمة is understood (مقدَّر).",
+    "q8": "Its عامل is معنوي, namely الابتداء.",
+    "q9": "The خبر follows the مبتدأ, and here it is مرفوع with واو.",
+    "q10": "It follows the مبتدأ in تثنية and تأنيث.",
+    "q11": "The ضمير is مبني, so we say «في محل رفع»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the خبر"
+    },
+    "q2": {
+      "prompt": "Tap the مبتدأ"
+    },
+    "q3": {
+      "prompt": "Which kind of خبر is it?"
+    },
+    "q4": {
+      "prompt": "Which kind of خبر is it?"
+    },
+    "q5": {
+      "prompt": "Which kind of خبر is it?"
+    },
+    "q6": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q8": {
+      "text": "The مبتدأ is the اسم that is {المرفوع} and free of العوامل {اللفظية}"
+    },
+    "q9": {
+      "text": "Complete with a خبر from «مُخْلِص» that agrees with its مبتدأ: «العُمَّالُ {مخلصون}»"
+    },
+    "q10": {
+      "text": "Complete with a خبر from «نَظِيف» that agrees with its مبتدأ: «الغُرْفَتَانِ {نظيفتان}»"
+    },
+    "q11": {
+      "text": "«أَنْتُمْ كِرَامٌ»: «أنتم» is a ضمير منفصل في محل رفع {مبتدأ}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الخبر",
+        "children": [
+          {
+            "text": "مفرد",
+            "children": [
+              {
+                "text": "الطَّالِبُ **نَاجِحٌ**"
+              }
+            ]
+          },
+          {
+            "text": "جملة",
+            "children": [
+              {
+                "text": "فعلية",
+                "note": "زَيْدٌ **قَامَ أَبُوهُ**"
+              },
+              {
+                "text": "اسمية",
+                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ**"
+              }
+            ]
+          },
+          {
+            "text": "شبه جملة",
+            "children": [
+              {
+                "text": "جار ومجرور",
+                "note": "زَيْدٌ **فِي الدَّارِ**"
+              },
+              {
+                "text": "ظرف",
+                "note": "زَيْدٌ **عِنْدَكَ**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "The مبتدأ and the خبر are both مرفوع, and a خبر مفرد follows its مبتدأ.",
+        "«مفرد» here means not a جملة and not a شبه جملة, even if it is مثنى or جمع.",
+        "A مبتدأ that is a نكرة comes later when its خبر is a شبه جملة: «فِي البَيْتِ **ضُيُوفٌ**»."
+      ]
+    }
+  ]
+}

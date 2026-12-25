@@ -1,0 +1,159 @@
+{
+  "goal": "Know when خفض is shown with a كسرة, a ياء, or a فتحة.",
+  "cards": [
+    {
+      "title": "الكسرة",
+      "body": "This is the original sign, and it is found in:\na مفرد that is **منصرف**: «فِي بَيْتٍ»\na جمع التكسير that is **منصرف**: «فِي بُيُوتٍ»\nجمع المؤنث السالم: «فِي سَاحَاتٍ»"
+    },
+    {
+      "title": "الياء",
+      "body": "It stands in for the كسرة in:\nالأسماء الخمسة: «إِلَى أَبِيكَ»\nالمثنى: «مِنَ الرَّجُلَيْنِ»\nجمع المذكر السالم: «عَلَى المُؤْمِنِينَ»"
+    },
+    {
+      "title": "الفتحة",
+      "body": "It stands in for the كسرة in **الاسم الذي لا ينصرف**, the اسم that does not accept تنوين: «سَلَّمْتُ عَلَى إِبْرَاهِيمَ»."
+    },
+    {
+      "title": "The best known الاسم الذي لا ينصرف",
+      "body": "A علم that is مؤنث «فَاطِمَة», a non-Arabic name «يُوسُف», one that ends in an added ألف and نون «عُثْمَان», one on the وزن الفعل «أَحْمَد», and «عُمَر».\nOther than a علم: صيغة منتهى الجموع «مَسَاجِد», an adjective on the pattern «أَفْعَل» such as «أَحْسَن», and what ends in ألف التأنيث «صَحْرَاء»."
+    },
+    {
+      "title": "When does the كسرة come back?",
+      "body": "If it takes **ال** or is **مضاف**, it is مخفوض with a كسرة: «فِي المَسَاجِدِ», «فِي مَسَاجِدِ المَدِينَةِ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I travelled",
+      "from",
+      "Baghdad"
+    ],
+    "e2": [
+      "listen",
+      "to",
+      "your father"
+    ],
+    "e3": [
+      "I read",
+      "in",
+      "two books"
+    ],
+    "e4": [
+      "is pleased",
+      "Allah",
+      "with",
+      "the believers"
+    ],
+    "e5": [
+      "I prayed",
+      "in",
+      "mosques",
+      "many"
+    ],
+    "e6": [
+      "I prayed",
+      "in",
+      "the mosques"
+    ],
+    "e7": [
+      "sit",
+      "the people",
+      "in",
+      "the courtyards"
+    ]
+  },
+  "why": {
+    "q1": "It is a علم that is مؤنث, so it is لا ينصرف.",
+    "q2": "When الممنوع من الصرف is مضاف, it is مخفوض with a كسرة.",
+    "q3": "It ends in an added ألف and نون, so it is لا ينصرف.",
+    "q4": "«محمد» accepts تنوين and the كسرة.",
+    "q5": "It is one of الأسماء الخمسة, and here it is a مضاف إليه.",
+    "q6": "It is a علم that is مؤنث and does not take تنوين.",
+    "q7": "It is a علم on the وزن الفعل.",
+    "q8": "Three places for the ياء.",
+    "q9": "The مثنى is مخفوض with ياء.",
+    "q10": "الأسماء الخمسة are مخفوض with ياء.",
+    "q11": "The ألف is the sign of رفع in the مثنى and the sign of نصب in الأسماء الخمسة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the sign of خفض of the marked word?"
+    },
+    "q2": {
+      "prompt": "Why is «مَدَارِس» مخفوض with a كسرة here?",
+      "correct": "Because it is مضاف",
+      "wrong": [
+        "Because it is منصرف to begin with",
+        "Because it is a جمع مؤنث سالم",
+        "Because it has «ال»"
+      ]
+    },
+    "q3": {
+      "prompt": "Which one has the correct vowel marks?"
+    },
+    "q4": {
+      "prompt": "Which word is منصرف?"
+    },
+    "q5": {
+      "prompt": "Tap the اسم that is مخفوض with ياء"
+    },
+    "q6": {
+      "prompt": "Tap the اسم that is لا ينصرف"
+    },
+    "q8": {
+      "text": "What is مخفوض with ياء: «الأسماء {الخمسة}», {المثنى}, and «جمع {المذكر} السالم»"
+    },
+    "q9": {
+      "text": "Make «الرَّجُل» مثنى: «سَلَّمْتُ عَلَى {الرجلين/رجلين}»"
+    },
+    "q10": {
+      "text": "Put in the word «أَخ» as مضاف to الكاف: «أَخَذْتُ الكِتَابَ مِنْ {أخيك}»"
+    },
+    "q11": {
+      "prompt": "Which of these is not a sign of خفض?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sign",
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الكسرة",
+            "مفرد and جمع التكسير that are منصرف",
+            "فِي **بَيْتٍ**، فِي **بُيُوتٍ**"
+          ],
+          [
+            "الكسرة",
+            "جمع المؤنث السالم",
+            "فِي **سَاحَاتٍ**"
+          ],
+          [
+            "الياء",
+            "الأسماء الخمسة",
+            "إِلَى **أَبِيكَ**"
+          ],
+          [
+            "الياء",
+            "المثنى and جمع المذكر السالم",
+            "مِنَ **الرَّجُلَيْنِ**"
+          ],
+          [
+            "الفتحة",
+            "الاسم الذي لا ينصرف",
+            "عَلَى **إِبْرَاهِيمَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "الاسم الذي لا ينصرف goes back to the كسرة when it takes «ال» or is مضاف: «فِي **المَسَاجِدِ**»."
+      ]
+    }
+  ]
+}

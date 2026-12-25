@@ -58,7 +58,7 @@
           {const notice = $derived(content.notice?.[example.id])}
           <h2 class="small">{ui.exampleOf(digits(exampleAt), digits(examples))}</h2>
           {#if notice}<div class="notice" lang={locale}><Rich text={notice} /></div>{/if}
-          <Example {example} closed={!!notice} explain={exampleAt === 1} />
+          <Example {example} glosses={content.glosses?.[example.id]} glossLang={locale} closed={!!notice} explain={exampleAt === 1} />
         {:else if last}
           <h2>{ui.summary}</h2>
           <Summary blocks={content.summary} dir={locale === 'ar' ? 'rtl' : 'ltr'} />

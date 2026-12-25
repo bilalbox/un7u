@@ -1,0 +1,125 @@
+{
+  "goal": "Know the اسم that comes after واو المعية.",
+  "cards": [
+    {
+      "title": "المفعول معه",
+      "body": "An اسم that is منصوب after a **واو with the meaning of «مع»**: «سِرْتُ **وَالنَّهْرَ**» means along with the river, because the river does not walk."
+    },
+    {
+      "title": "Three requirements",
+      "body": "It must be an **اسم**.\n**فضلة**, meaning that the sentence is complete without it.\n**After a واو** that shows being together, with a فعل or a word that has its meaning before it."
+    },
+    {
+      "title": "معية or عطف?",
+      "body": "**It must be معية** when the two cannot share in doing the فعل: «ذَاكَرْتُ وَالمِصْبَاحَ».\n**It must be عطف** when the فعل only happens between two sides: «تَخَاصَمَ زَيْدٌ وَعَمْرٌو».\n**Both are allowed** when sharing is possible: «جَاءَ الأَمِيرُ وَالجَيْشُ» or «وَالجَيْشَ»."
+    },
+    {
+      "title": "The end of المنصوبات",
+      "body": "What remains is the خبر of «كان», the اسم of «إنّ», and التوابع. All of them were covered with المرفوعات."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I walked",
+      "along the shore"
+    ],
+    "e2": [
+      "came",
+      "the commander",
+      "together with the soldiers"
+    ],
+    "e3": [
+      "I woke up",
+      "with the call to prayer",
+      "(of) dawn"
+    ],
+    "e4": [
+      "stayed up",
+      "the student",
+      "with the lamp"
+    ],
+    "e5": [
+      "helped each other",
+      "Zayd",
+      "and Amr"
+    ]
+  },
+  "why": {
+    "q1": "The mountain does not walk, so the واو is for معية.",
+    "q2": "اشتراك only happens between two sides, so it must be عطف.",
+    "q3": "The road does not walk, so it is a مفعول معه that is منصوب.",
+    "q4": "It gives لفظ الجلالة its خفض.",
+    "q5": "The children can come just as the father comes.",
+    "q6": "Shaking hands happens between two sides, so it must be عطف to what is مرفوع.",
+    "q7": "It means: «ذاكرت مع القمر».",
+    "q8": "It shows with whom or with what the فعل was done.",
+    "q9": "The author of the matn gives this example, meaning «استوى الماء مع الخشبة».",
+    "q10": "It is a مفعول معه that is منصوب and is مضاف.",
+    "q11": "The اسم after it is منصوب."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap المفعول معه"
+    },
+    "q2": {
+      "prompt": "Which kind of واو is it?"
+    },
+    "q3": {
+      "prompt": "Which kind of واو is it?"
+    },
+    "q4": {
+      "prompt": "Which kind of واو is it?"
+    },
+    "q5": {
+      "prompt": "In which sentence are both نصب and رفع allowed after the واو?"
+    },
+    "q6": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q8": {
+      "text": "المفعول معه is an {^اسم} that is {^فضلة} and منصوب, and comes after a واو with the meaning of «{مع}»"
+    },
+    "q9": {
+      "text": "The well-known example: «اسْتَوَى المَاءُ وَ{الخشبة}»"
+    },
+    "q10": {
+      "text": "Complete from «شُرُوق»: «سَافَرْتُ وَ{شروق} الشَّمْسِ»"
+    },
+    "q11": {
+      "text": "A واو with the meaning of «مع» is called واو {المعية/معية}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Meaning",
+          "Ruling",
+          "Example"
+        ],
+        "rows": [
+          [
+            "the two do not share in the فعل",
+            "معية, نصب",
+            "سِرْتُ وَ**النَّهْرَ**"
+          ],
+          [
+            "it only happens between two sides",
+            "عطف",
+            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو**"
+          ],
+          [
+            "both are possible",
+            "both are allowed",
+            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "An اسم that is منصوب after a واو with the meaning of «**مع**», where the sentence is complete without it."
+      ]
+    }
+  ]
+}

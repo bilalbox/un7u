@@ -1,0 +1,147 @@
+{
+  "goal": "Know the first of the seven المرفوعات and give its إعراب in its different forms.",
+  "cards": [
+    {
+      "title": "There are seven المرفوعات",
+      "body": "الفاعل, نائب الفاعل, المبتدأ, الخبر, the اسم of «كان», the خبر of «إنّ», and التابع للمرفوع. We will study them one by one."
+    },
+    {
+      "title": "الفاعل",
+      "body": "An اسم that is **مرفوع**, with **its فعل before it**, showing who did that فعل or who is described by it: «كَتَبَ **زَيْدٌ**», «مَاتَ **الرَّجُلُ**»."
+    },
+    {
+      "title": "ظاهر ومضمر",
+      "body": "**الظاهر**: «قَامَ الرِّجَالُ».\n**المضمر** المتصل: «كَتَبْتُ، كَتَبْنَا، كَتَبُوا».\n**المضمر** المستتر: «زَيْدٌ كَتَبَ», meaning «هو»."
+    },
+    {
+      "title": "Two rules",
+      "body": "With a فاعل that is ظاهر, the فعل **always stays مفرد**: «حَضَرَ الرِّجَالُ», not «حَضَرُوا الرِّجَالُ».\nThe فعل becomes مؤنث with a فاعل that is مؤنث: «حَضَرَتْ هِنْدٌ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "understood",
+      "the pupil",
+      "the question"
+    ],
+    "e2": [
+      "helped",
+      "the Muslims",
+      "the wronged one"
+    ],
+    "e3": [
+      "read",
+      "the two girls",
+      "the poem"
+    ],
+    "e4": [
+      "we travelled",
+      "to",
+      "the city"
+    ],
+    "e5": [
+      "the worker",
+      "did well",
+      "his work"
+    ],
+    "e6": [
+      "arrived",
+      "this",
+      "guest"
+    ]
+  },
+  "why": {
+    "q1": "The فاعل comes after the مفعول. We know it by its رفع and by the meaning.",
+    "q2": "The فاعل is مرفوع with a ضمة even when something separates it from its فعل.",
+    "q3": "تاء المتكلم is a ضمير متصل في محل رفع فاعل.",
+    "q4": "The فعل always stays مفرد with a فاعل that is ظاهر.",
+    "q5": "It is one of الأسماء الخمسة, and its فعل comes before it.",
+    "q6": "A فاعل must have its فعل mentioned before it. So here it is a مبتدأ.",
+    "q7": "It is an اسم that is مرفوع, and its فعل comes before it.",
+    "q8": "A مضمر may be متصل or مستتر.",
+    "q9": "A فاعل that is مثنى is مرفوع with ألف.",
+    "q10": "It refers back to «هند».",
+    "q11": "الفاعل, نائب الفاعل, المبتدأ, الخبر, the اسم of «كان», the خبر of «إنّ», and التابع."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the فاعل"
+    },
+    "q2": {
+      "prompt": "Tap the فاعل"
+    },
+    "q3": {
+      "prompt": "What is the فاعل in «سَمِعْتُ الأَذَانَ»?",
+      "correct": "التاء",
+      "wrong": [
+        "الأَذَان",
+        "a ضمير مستتر",
+        "There is no فاعل"
+      ]
+    },
+    "q4": {
+      "prompt": "Which sentence is the better Arabic?"
+    },
+    "q5": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q6": {
+      "prompt": "Why is «زيد» in «زَيْدٌ جَاءَ» not a فاعل?",
+      "correct": "Because it comes before the فعل",
+      "wrong": [
+        "Because it is منصوب",
+        "Because its فعل is لازم",
+        "Because it is a نكرة"
+      ]
+    },
+    "q8": {
+      "text": "The فاعل is of two kinds: {^ظاهر} and {^مضمر}"
+    },
+    "q9": {
+      "text": "Make «اللَّاعِب» مثنى: «فَازَ {اللاعبان/لاعبان}»"
+    },
+    "q10": {
+      "text": "Complete with the understood ضمير: the فاعل of «كتبت» in «هِنْدٌ كَتَبَتْ» is a ضمير مستتر, namely {هي}"
+    },
+    "q11": {
+      "text": "How many اسم are counted among المرفوعات? {سبعة/سبع/7/٧/seven}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الفاعل",
+        "children": [
+          {
+            "text": "ظاهر",
+            "children": [
+              {
+                "text": "قَامَ الرِّجَالُ"
+              }
+            ]
+          },
+          {
+            "text": "مضمر",
+            "children": [
+              {
+                "text": "متصل",
+                "note": "كَتَبْتُ، كَتَبُوا"
+              },
+              {
+                "text": "مستتر",
+                "note": "زَيْدٌ كَتَبَ (هُوَ)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "It is مرفوع and its فعل is mentioned before it. If the اسم is put first, it becomes a مبتدأ.",
+        "The فعل always stays مفرد with a فاعل that is ظاهر: «حَضَرَ الرِّجَالُ».",
+        "The فعل takes a تاء when its فاعل is مؤنث: «حَضَرَتْ هِنْدٌ»."
+      ]
+    }
+  ]
+}

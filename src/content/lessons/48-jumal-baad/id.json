@@ -22,6 +22,38 @@
       "body": "Jika جملة didahului **واو الحال**, ia adalah حال: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
     }
   ],
+  "glosses": {
+    "e1": [
+      "aku mendengar",
+      "suara",
+      "(yang) menyenangkanku"
+    ],
+    "e2": [
+      "aku mendengar",
+      "khatib itu",
+      "menasihati",
+      "orang-orang"
+    ],
+    "e3": [
+      "pulang",
+      "ayahku",
+      "sedangkan orang-orang",
+      "tidur"
+    ],
+    "e4": [
+      "aku punya",
+      "teman",
+      "(yang) tinggal di",
+      "desa itu"
+    ],
+    "e5": [
+      "aku bertemu",
+      "seorang lelaki",
+      "(yang) dermawan",
+      "(yang) memberi makan",
+      "orang-orang fakir"
+    ]
+  },
   "why": {
     "q1": "«الضيف» itu معرفة, dan جملة setelah معرفة adalah حال.",
     "q2": "«ضيف» itu نكرة yang مرفوع, maka نعت-nya في محل رفع.",

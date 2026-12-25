@@ -1,6 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte';
-  import type { Example } from '../content/types';
+  import type { Example, Locale } from '../content/types';
   import { stateOf } from '../lib/irab';
   import { term } from '../lib/terms';
   import { ui } from '../ui';
@@ -9,8 +9,11 @@
   import Tree from './Tree.svelte';
 
   /** Mounted fresh for every example. */
-  let { example, closed = false, explain = false }: {
+  let { example, glosses, glossLang, closed = false, explain = false }: {
     example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
+    /** The meaning of each word, shown below it. */
+    glosses?: string[];
+    glossLang?: Locale;
     closed?: boolean;
     /** The first example of a lesson: says how to use it and how to read the tree. */
     explain?: boolean;
@@ -25,6 +28,7 @@
   {#each example.words as w, i}
     <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => (selected = i)}>
       <Dotted text={w.text} state={selected < 0 ? null : stateOf(w.irab)} />
+      {#if glosses?.[i]}<span class="gloss" lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
     </button>
   {/each}
 </div>
@@ -54,6 +58,17 @@
   button {
     padding: 0 0.34em;
     border-radius: 0.6rem;
+  }
+  .gloss {
+    display: block;
+    /* A long gloss takes a second line instead of pushing the words apart. */
+    max-width: 7.5rem;
+    margin: -0.5rem auto 0;
+    padding-bottom: 0.5rem;
+    font: 400 0.8125rem/1.35 var(--sans);
+    color: var(--muted);
+    text-align: center;
+    text-wrap: balance;
   }
   button[aria-pressed='true'] {
     background: var(--tint);

@@ -1,0 +1,180 @@
+{
+  "goal": "Bring together what came before: what takes its إعراب with vowel marks and what takes it with letters.",
+  "cards": [
+    {
+      "title": "المعرب بالحركات",
+      "body": "There are four: المفرد, جمع التكسير, جمع المؤنث السالم, and المضارع with nothing attached to its end.\nThey are مرفوع with a ضمة, منصوب with a فتحة, مخفوض with a كسرة, and مجزوم with a سكون."
+    },
+    {
+      "title": "Three that depart from this",
+      "body": "جمع المؤنث السالم is **منصوب with a كسرة**.\nالاسم الذي لا ينصرف is **مخفوض with a فتحة**.\nالمضارع المعتل الآخر is **مجزوم by dropping its last letter**."
+    },
+    {
+      "title": "المعرب بالحروف",
+      "body": "المثنى: رفع with ألف, نصب and خفض with ياء.\nجمع المذكر السالم: رفع with واو, نصب and خفض with ياء.\nالأسماء الخمسة: رفع with واو, نصب with ألف, خفض with ياء.\nالأفعال الخمسة: رفع with نون, نصب and جزم by dropping it."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "honoured",
+      "the principal",
+      "the outstanding girls"
+    ],
+    "e2": [
+      "bought",
+      "your father",
+      "two cars"
+    ],
+    "e3": [
+      "the workers",
+      "do well",
+      "their work"
+    ],
+    "e4": [
+      "prayed",
+      "Ibrahim",
+      "with",
+      "the Muslims"
+    ],
+    "e5": [
+      "the two friends",
+      "did not",
+      "part"
+    ]
+  },
+  "why": {
+    "q1": "It is a جمع مذكر سالم: رفع with واو, and نصب and خفض with ياء.",
+    "q2": "It is a جمع تكسير, and its إعراب is with the three vowel marks.",
+    "q3": "The مثنى is منصوب and مخفوض with ياء.",
+    "q4": "The اسم of «إنّ» is منصوب with ياء, and its خبر is مرفوع with a ضمة.",
+    "q5": "It is مثنى, مرفوع with ألف.",
+    "q6": "The ألف stands in for the فتحة because it is one of الأسماء الخمسة.",
+    "q7": "The مثنى and the جمع both use ياء for نصب and خفض.",
+    "q8": "Three letters for three states.",
+    "q9": "These are the three that the author of the matn excepted from what takes its إعراب with vowel marks.",
+    "q10": "A مفعول به from الأسماء الخمسة is منصوب with ألف.",
+    "q11": "It is مخفوض by الباء, and its sign of خفض is the ياء because it is مثنى.",
+    "q12": "It is a مفعول به, منصوب with a كسرة in place of the فتحة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which word takes its إعراب with letters?"
+    },
+    "q2": {
+      "prompt": "Which word takes its إعراب with vowel marks?"
+    },
+    "q3": {
+      "prompt": "Which word has the same sign for نصب and for خفض?"
+    },
+    "q4": {
+      "prompt": "Choose the one in which every vowel mark is correct:"
+    },
+    "q5": {
+      "prompt": "Tap the word that takes its إعراب with letters"
+    },
+    "q6": {
+      "prompt": "Tap the اسم in which a letter stands in for a vowel mark"
+    },
+    "q7": {
+      "text": "المثنى: رفع with {الألف}, and نصب and خفض with {الياء}. جمع المذكر السالم: رفع with {الواو}"
+    },
+    "q8": {
+      "text": "الأسماء الخمسة: رفع with {الواو}, نصب with {الألف}, and خفض with {الياء}"
+    },
+    "q9": {
+      "text": "What departs from this: جمع المؤنث السالم is منصوب with {الكسرة}, الممنوع من الصرف is مخفوض with {الفتحة}, and المعتل الآخر is مجزوم with {حذف آخره}"
+    },
+    "q10": {
+      "text": "Put in the word «أَب» as مضاف to الهاء: «بَرَّ الوَلَدُ {أباه/بأبيه}»"
+    },
+    "q11": {
+      "text": "Make «العَيْن» مثنى: «نَظَرْتُ بِـ{العينين/عينين}»"
+    },
+    "q12": {
+      "text": "Turn «المُجَاهِدَة» into a جمع مؤنث سالم: «أَكْرَمْتُ {المجاهدات/مجاهدات}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "What is معرب",
+          "الرفع",
+          "النصب",
+          "الخفض",
+          "الجزم"
+        ],
+        "rows": [
+          [
+            "المفرد, جمع التكسير",
+            "ضمة",
+            "فتحة",
+            "كسرة",
+            "—"
+          ],
+          [
+            "جمع المؤنث السالم",
+            "ضمة",
+            "**كسرة**",
+            "كسرة",
+            "—"
+          ],
+          [
+            "ما لا ينصرف",
+            "ضمة",
+            "فتحة",
+            "**فتحة**",
+            "—"
+          ],
+          [
+            "المثنى",
+            "ألف",
+            "ياء",
+            "ياء",
+            "—"
+          ],
+          [
+            "جمع المذكر السالم",
+            "واو",
+            "ياء",
+            "ياء",
+            "—"
+          ],
+          [
+            "الأسماء الخمسة",
+            "واو",
+            "ألف",
+            "ياء",
+            "—"
+          ],
+          [
+            "المضارع الصحيح",
+            "ضمة",
+            "فتحة",
+            "—",
+            "سكون"
+          ],
+          [
+            "المضارع المعتل",
+            "ضمة",
+            "فتحة",
+            "—",
+            "**حذف آخره**"
+          ],
+          [
+            "الأفعال الخمسة",
+            "النون",
+            "حذفها",
+            "—",
+            "حذفها"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "What is in bold departs from the usual sign."
+      ]
+    }
+  ]
+}

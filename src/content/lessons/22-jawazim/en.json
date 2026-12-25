@@ -1,0 +1,179 @@
+{
+  "goal": "Tell apart what gives جزم to one فعل and what gives it to two.",
+  "cards": [
+    {
+      "title": "What gives جزم to one فعل",
+      "body": "«**لَمْ، لَمَّا، أَلَمْ، أَلَمَّا**»: for نفي.\n**لام الأمر والدعاء**: «لِيَكْتُبْ», «لِيَغْفِرْ لَنَا رَبُّنَا».\n«**لا في النهي والدعاء**»: «لَا تَكْذِبْ», «رَبَّنَا لَا تُؤَاخِذْنَا»."
+    },
+    {
+      "title": "لم ولما",
+      "body": "Both negate the مضارع and turn its time to the past. But the نفي of **لَمَّا** goes on until now, and what it negates is still expected: «لَمَّا يَصِلِ القِطَارُ» means that the train has not arrived yet."
+    },
+    {
+      "title": "What gives جزم to two فعل",
+      "body": "These are the أدوات الشرط. The first is called **فعل الشرط** and the second **جواب الشرط**: «مَنْ **يَزْرَعْ يَحْصُدْ**»."
+    },
+    {
+      "title": "What the أدوات الشرط mean",
+      "body": "**إِنْ** and **إِذْمَا** for a plain condition.\n**مَنْ** for beings with reason, **مَا** and **مَهْمَا** for everything else.\n**مَتَى** and **أَيَّانَ** for time.\n**أَيْنَ**, **أَنَّى**, and **حَيْثُمَا** for place.\n**كَيْفَمَا** for manner, and **أَيّ** according to its مضاف إليه."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "not yet",
+      "have ripened",
+      "the grapes"
+    ],
+    "e2": [
+      "let spend",
+      "the rich man",
+      "from",
+      "his wealth"
+    ],
+    "e3": [
+      "do not",
+      "postpone",
+      "the work",
+      "(of) today"
+    ],
+    "e4": [
+      "if",
+      "you are patient",
+      "you will succeed"
+    ],
+    "e5": [
+      "whoever",
+      "sows",
+      "will reap"
+    ],
+    "e6": [
+      "wherever",
+      "you go",
+      "you will find",
+      "good"
+    ]
+  },
+  "why": {
+    "q1": "«متى» is an اسم شرط for time, while the others give جزم to only one فعل.",
+    "q2": "We say «لَمَّا يَحْضُرْ» about someone who is still expected to come.",
+    "q3": "The فعل الشرط and the جواب الشرط are both مجزوم.",
+    "q4": "It asks for the act to be left, so it gives the فعل its جزم.",
+    "q5": "Understanding depends on studying.",
+    "q6": "It is the first فعل, the condition for its answer.",
+    "q7": "«إن» gives جزم to two فعل.",
+    "q8": "Each word has its own meaning, and all of them give جزم to two فعل.",
+    "q9": "لام الأمر gives the مضارع its جزم.",
+    "q10": "Its جزم is with حذف حرف العلة.",
+    "q11": "Its جزم is with حذف النون because it is one of الأفعال الخمسة.",
+    "q12": "It is one of the أدوات الشرط.",
+    "q13": "In prose «إذا» is an أداة شرط that does not give جزم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which one gives جزم to two فعل?"
+    },
+    "q2": {
+      "prompt": "What is the difference between «لم» and «لما»?",
+      "correct": "The نفي of «لما» goes on until now, and what it negates is still expected",
+      "wrong": [
+        "«لما» gives جزم to two فعل, and «لم» to one فعل",
+        "«لم» negates the future, and «لما» negates the present",
+        "«لما» comes before an اسم, and «لم» before a فعل"
+      ]
+    },
+    "q3": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q4": {
+      "prompt": "Which kind of «لا» is this?"
+    },
+    "q5": {
+      "prompt": "Tap the جواب الشرط"
+    },
+    "q6": {
+      "prompt": "Tap the فعل الشرط"
+    },
+    "q7": {
+      "text": "«إِنْ تَزُرْنَا نُكْرِمْكَ»: «تزر» is مجزوم because it is the {فعل الشرط}, and «نكرم» is مجزوم because it is the {جواب الشرط}"
+    },
+    "q8": {
+      "text": "Among the أدوات الشرط: {متى} for time, {أين} for place, and {من} for beings with reason"
+    },
+    "q9": {
+      "text": "Put لام الأمر on «يُحْسِنُ»: «{ليحسن} كُلُّ وَاحِدٍ إِلَى جَارِهِ»"
+    },
+    "q10": {
+      "text": "Put «لا» الناهية before «تَنْسَى»: «لَا {تنس} ذِكْرَ اللهِ»"
+    },
+    "q11": {
+      "text": "Complete the جواب الشرط from «يَرْبَحُونَ»: «إِنْ يَصْدُقُوا {يربحوا}»"
+    },
+    "q12": {
+      "text": "To how many فعل does «حيثما» give جزم? {فعلين/فعلان/اثنين/اثنان/2/٢/two}"
+    },
+    "q13": {
+      "prompt": "Which one, for the author of the matn, gives جزم only in poetry?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "جوازم المضارع",
+        "children": [
+          {
+            "text": "one فعل",
+            "children": [
+              {
+                "text": "لَمْ، لَمَّا",
+                "note": "negate the past"
+              },
+              {
+                "text": "لام الأمر",
+                "note": "لِيَكْتُبْ"
+              },
+              {
+                "text": "لا الناهية",
+                "note": "لَا تَكْذِبْ"
+              }
+            ]
+          },
+          {
+            "text": "two فعل",
+            "children": [
+              {
+                "text": "إِنْ، إِذْمَا",
+                "note": "a plain condition"
+              },
+              {
+                "text": "مَنْ",
+                "note": "beings with reason"
+              },
+              {
+                "text": "مَا، مَهْمَا",
+                "note": "everything else"
+              },
+              {
+                "text": "مَتَى، أَيَّانَ",
+                "note": "time"
+              },
+              {
+                "text": "أَيْنَ، أَنَّى، حَيْثُمَا",
+                "note": "place"
+              },
+              {
+                "text": "كَيْفَمَا",
+                "note": "manner"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "In a شرط the first is the **فعل الشرط** and the second is the **جواب الشرط**.",
+        "The نفي of «لمّا» goes on until now, and what it negates is still expected."
+      ]
+    }
+  ]
+}

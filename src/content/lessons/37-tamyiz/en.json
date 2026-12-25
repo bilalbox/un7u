@@ -1,0 +1,152 @@
+{
+  "goal": "Know the اسم that clears up what is vague in the words before it.",
+  "cards": [
+    {
+      "title": "التمييز",
+      "body": "An اسم that is a نكرة and منصوب, and shows **what is meant** by something vague before it: «اشْتَرَيْتُ عِشْرِينَ **كِتَابًا**». Twenty what?"
+    },
+    {
+      "title": "تمييز الذات",
+      "body": "It comes after:\n**the numbers** 11 to 99: «أَحَدَ عَشَرَ كَوْكَبًا»\n**weights, measures, and areas**: «رِطْلٌ زَيْتًا», «فَدَّانٌ أَرْضًا»"
+    },
+    {
+      "title": "تمييز النسبة",
+      "body": "It clears up what is vague in a whole sentence, and usually it was **moved** (محوّل) from another position:\n«طَابَ مُحَمَّدٌ **نَفْسًا**» was «طابت نفسُ محمد».\n«أَنَا أَكْثَرُ مِنْكَ **مَالًا**» was «مالي أكثر من مالك»."
+    },
+    {
+      "title": "تمييز or حال?",
+      "body": "**الحال** shows the state and answers the question how.\n**التمييز** shows what a thing is or a relation (نسبة), and «**مِنْ**» or «من جهة» can be understood before it."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "in",
+      "the class",
+      "(are) thirty",
+      "students"
+    ],
+    "e2": [
+      "increased",
+      "the believer",
+      "(in) faith"
+    ],
+    "e3": [
+      "I drank",
+      "a litre",
+      "(of) milk"
+    ],
+    "e4": [
+      "Zayd",
+      "(is) better",
+      "than you",
+      "(in) character"
+    ],
+    "e5": [
+      "made gush",
+      "Allah",
+      "the earth",
+      "(with) springs"
+    ]
+  },
+  "why": {
+    "q1": "It clears up what is vague in the number «عشرين».",
+    "q2": "It shows what filled the vessel.",
+    "q3": "It shows what the number refers to.",
+    "q4": "It was «طاب هواءُ المكان», so it is محوّل from the فاعل.",
+    "q5": "Here «علمًا» is a تمييز محوّل. As for «مسرعًا», it is a حال, «علمًا» after «طلب» is a مفعول به, and after «علم» it is a مفعول مطلق.",
+    "q6": "The تمييز for 11 to 99 is مفرد, a نكرة, and منصوب.",
+    "q7": "This is the difference between them.",
+    "q8": "It was «اشتعل شيبُ الرأس».",
+    "q9": "It is a تمييز that is مفرد and منصوب.",
+    "q10": "It is a تمييز for a weight, and it is منصوب.",
+    "q11": "This is where a تمييز that is محوّل comes from."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the تمييز"
+    },
+    "q2": {
+      "prompt": "Tap the تمييز"
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q4": {
+      "prompt": "What does the marked word show?",
+      "correct": "In what respect the place is pleasant",
+      "wrong": [
+        "The state of the place",
+        "The time it was pleasant",
+        "The reason it was pleasant"
+      ]
+    },
+    "q5": {
+      "prompt": "Which sentence has a تمييز?"
+    },
+    "q6": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q7": {
+      "text": "A تمييز is an اسم that is {منصوب} and a {نكرة}, and it explains what is vague in {الذوات}, while the حال explains what is vague in {الهيئات}"
+    },
+    "q8": {
+      "text": "«اشْتَعَلَ الرَّأْسُ شَيْبًا»: «الرأس» is the {فاعل}, and «شيبًا» is a {تمييز} that is محوّل from {الفاعل}"
+    },
+    "q9": {
+      "text": "Complete from «يَوْم»: «صُمْتُ ثَلَاثِينَ {يوما}»"
+    },
+    "q10": {
+      "text": "Complete from «ذَهَب»: «اشْتَرَتْ مِثْقَالًا {ذهبا}»"
+    },
+    "q11": {
+      "text": "Turn the فاعل into a تمييز: «حَسُنَ خُلُقُ زَيْدٍ» → «حَسُنَ زَيْدٌ {خلقا}»"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "التمييز",
+        "children": [
+          {
+            "text": "تمييز الذات",
+            "note": "explains one word",
+            "children": [
+              {
+                "text": "after a number",
+                "note": "عِشْرُونَ **كِتَابًا**"
+              },
+              {
+                "text": "after a measure",
+                "note": "لِتْرٌ **لَبَنًا**"
+              }
+            ]
+          },
+          {
+            "text": "تمييز النسبة",
+            "note": "explains a sentence",
+            "children": [
+              {
+                "text": "from a فاعل",
+                "note": "طَابَ زَيْدٌ **نَفْسًا**"
+              },
+              {
+                "text": "from a مفعول",
+                "note": "فَجَّرَ الأَرْضَ **عُيُونًا**"
+              },
+              {
+                "text": "from a مبتدأ",
+                "note": "أَنَا أَكْثَرُ **مَالًا**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "It is a نكرة and منصوب, and it is مفرد after the numbers 11 to 99.",
+        "The حال shows a **state**, while the تمييز shows **what a thing is or a relation (نسبة)**."
+      ]
+    }
+  ]
+}

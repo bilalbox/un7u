@@ -1,0 +1,155 @@
+{
+  "goal": "Decide between نعت and حال with one rule.",
+  "cards": [
+    {
+      "title": "The rule",
+      "body": "A جملة after a **نكرة is a نعت**, and after a **معرفة it is a حال**:\n«رَأَيْتُ طَائِرًا **يُغَرِّدُ**»: a نعت.\n«رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**»: a حال."
+    },
+    {
+      "title": "The first condition",
+      "body": "The جملة must be **خبرية**, meaning that it can be true or false. So an أمر or an استفهام cannot be a نعت or a حال."
+    },
+    {
+      "title": "The second condition",
+      "body": "The word before it must not require it, as it does with a خبر and a صلة: in «زَيْدٌ يَقْرَأُ» it is a خبر, not a حال, and in «الَّذِي يَقْرَأُ» it is a صلة, not a حال."
+    },
+    {
+      "title": "غير المحضة",
+      "body": "If the نكرة is **described**, it comes close to a معرفة, so both are allowed: in «مَرَرْتُ بِرَجُلٍ صَالِحٍ **يُصَلِّي**» it may be a نعت or a حال.\nThe same goes for a word with «ال» **الجنسية**, because it comes close to a نكرة."
+    },
+    {
+      "title": "واو الحال",
+      "body": "If **واو الحال** comes before the جملة, it is a حال: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I heard",
+      "a voice",
+      "(that) pleases me"
+    ],
+    "e2": [
+      "I heard",
+      "the preacher",
+      "exhorting",
+      "the people"
+    ],
+    "e3": [
+      "came back",
+      "my father",
+      "while the people",
+      "(were) asleep"
+    ],
+    "e4": [
+      "I have",
+      "a friend",
+      "(who) lives in",
+      "the village"
+    ],
+    "e5": [
+      "I met",
+      "a man",
+      "(who is) generous",
+      "(and) feeds",
+      "the poor"
+    ]
+  },
+  "why": {
+    "q1": "«الضيف» is a معرفة, and a جملة after a معرفة is a حال.",
+    "q2": "«ضيف» is a نكرة that is مرفوع, so its نعت is في محل رفع.",
+    "q3": "It follows its منعوت, which is مخفوض.",
+    "q4": "The rule has a condition: the word before the جملة must not require it.",
+    "q5": "A نكرة that is described comes close to a معرفة.",
+    "q6": "A جملة after a نكرة is its نعت.",
+    "q7": "The well-known rule of Ibn Hisham.",
+    "q8": "It means: I arrived while the train was standing.",
+    "q9": "After a نكرة the جملة becomes a نعت.",
+    "q10": "It comes after a نكرة that is مرفوع."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is the إعراب of the marked جملة?"
+    },
+    "q2": {
+      "prompt": "What is the إعراب of the marked جملة?"
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the marked جملة?"
+    },
+    "q4": {
+      "prompt": "Why is the جملة «يَشْرَحُ» not a حال in «المُعَلِّمُ يَشْرَحُ»?",
+      "correct": "Because the مبتدأ requires it as its خبر",
+      "wrong": [
+        "Because «المعلم» is a نكرة",
+        "Because it is a جملة إنشائية",
+        "Because it is a جملة فعلية"
+      ]
+    },
+    "q5": {
+      "prompt": "Which two possibilities are allowed for the marked جملة?",
+      "correct": "نعت or حال",
+      "wrong": [
+        "خبر or حال",
+        "نعت or صلة",
+        "حال or مفعول به"
+      ]
+    },
+    "q6": {
+      "prompt": "Tap the اسم that is described by a جملة"
+    },
+    "q7": {
+      "text": "After a نكرة, جملة are {صفات}, and after a معرفة they are {أحوال}"
+    },
+    "q8": {
+      "text": "«وَصَلْتُ وَالقِطَارُ وَاقِفٌ»: the واو is واو {الحال}, and the جملة after it is in the محل of {نصب}"
+    },
+    "q9": {
+      "text": "Turn the معرفة into a نكرة so that the جملة becomes a نعت: «شَاهَدْتُ {ولدا} يَرْكُضُ» instead of «الوَلَدَ»"
+    },
+    "q10": {
+      "text": "«هَذَا طَرِيقٌ يُوصِلُ إِلَى الجَبَلِ»: the جملة «يوصل» is في محل رفع, as a {نعت/صفة}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "A جملة after an اسم",
+        "children": [
+          {
+            "text": "after a نكرة",
+            "note": "نعت",
+            "children": [
+              {
+                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ**"
+              }
+            ]
+          },
+          {
+            "text": "after a معرفة",
+            "note": "حال",
+            "children": [
+              {
+                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**"
+              }
+            ]
+          },
+          {
+            "text": "after a نكرة that is described",
+            "note": "both are allowed",
+            "children": [
+              {
+                "text": "بِرَجُلٍ صَالِحٍ **يُصَلِّي**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Its condition: a جملة **خبرية** that the word before it does not require. If it is required, it is a خبر or a صلة.",
+        "After واو الحال comes a جملة حالية: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+      ]
+    }
+  ]
+}

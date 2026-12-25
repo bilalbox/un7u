@@ -1,0 +1,156 @@
+{
+  "goal": "Know the seven places where a جملة has no محل.",
+  "cards": [
+    {
+      "title": "Why does it have no محل?",
+      "body": "Because it does not take the place of a single word. By default a جملة **has no محل**."
+    },
+    {
+      "title": "الابتدائية والصلة",
+      "body": "**الابتدائية**: at the beginning of speech, or starting again after a break: «جَاءَ زَيْدٌ».\n**صلة الموصول**: in «جَاءَ الَّذِي **أَكْرَمَنِي**» only الموصول has a محل."
+    },
+    {
+      "title": "المعترضة والمفسِّرة",
+      "body": "**المعترضة**: between two things that belong together: «كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا».\n**المفسِّرة**: it explains what comes before it: «أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**»."
+    },
+    {
+      "title": "جواب القسم والشرط",
+      "body": "**جواب القسم**: «وَاللهِ **لَأَجْتَهِدَنَّ**».\n**جواب شرط غير جازم**: «إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**», or a شرط جازم whose جواب comes without الفاء and without «إذا»."
+    },
+    {
+      "title": "التابعة",
+      "body": "**التابعة لجملة لا محل لها**: «قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "indeed We",
+      "have given you",
+      "al-Kawthar"
+    ],
+    "e2": [
+      "passed",
+      "the one who",
+      "worked hard"
+    ],
+    "e3": [
+      "was",
+      "my grandfather",
+      "have mercy on him",
+      "(may) Allah",
+      "a scholar"
+    ],
+    "e4": [
+      "by Allah",
+      "I will surely help",
+      "the one in need"
+    ],
+    "e5": [
+      "if",
+      "you had visited me",
+      "I would have honoured you"
+    ]
+  },
+  "why": {
+    "q1": "«من» is an اسم موصول, and it alone is the مفعول به.",
+    "q2": "It lies between the مبتدأ and its خبر.",
+    "q3": "«إذا» is a شرط غير جازم, while what is مضاف إليها is the جملة «طلع الفجر».",
+    "q4": "The جزم already shows on the فعل itself, so its جملة has no محل.",
+    "q5": "«قام زيد» is ابتدائية. As for «قام أبوه», it is a خبر, «يضحك» is a نعت, and «أنا صائم» is a مفعول به.",
+    "q6": "The صلة comes after the موصول «الذين».",
+    "q7": "If it takes the place of a مفرد, it takes its إعراب.",
+    "q8": "None of them has a محل.",
+    "q9": "It is a prayer that has no محل من الإعراب.",
+    "q10": "It is also called المستأنفة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which kind of جملة is marked?"
+    },
+    "q2": {
+      "prompt": "Which kind of جملة is marked?"
+    },
+    "q3": {
+      "prompt": "Which kind of جملة is marked?"
+    },
+    "q4": {
+      "prompt": "Why does the جملة «يَنْجَحْ» in «إِنْ يَجْتَهِدْ يَنْجَحْ» have no محل?",
+      "correct": "Because it is a جواب شرط جازم that comes without الفاء",
+      "wrong": [
+        "Because it is a صلة موصول",
+        "Because it is ابتدائية",
+        "Because it is معترضة"
+      ]
+    },
+    "q5": {
+      "prompt": "Which جملة has no محل من الإعراب?",
+      "correct": "«قَامَ زَيْدٌ» in «قَامَ زَيْدٌ وَقَعَدَ عَمْرٌو»",
+      "wrong": [
+        "«قَامَ أَبُوهُ» in «زَيْدٌ قَامَ أَبُوهُ»",
+        "«يَضْحَكُ» in «جَاءَ رَجُلٌ يَضْحَكُ»",
+        "«أَنَا صَائِمٌ» in «قَالَ: أَنَا صَائِمٌ»"
+      ]
+    },
+    "q6": {
+      "prompt": "Tap the فعل whose جملة is the صلة of الموصول"
+    },
+    "q7": {
+      "text": "By default a جملة has no {محل}, because it does not take the place of a {مفرد}"
+    },
+    "q8": {
+      "text": "The جملة of {الصلة} comes after الموصول, the جملة of {جواب القسم} after an oath, and {المعترضة} between two things that belong together"
+    },
+    "q9": {
+      "text": "«قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ»: the جملة «رضي الله عنه» is a جملة {معترضة/اعتراضية/دعائية}"
+    },
+    "q10": {
+      "text": "A جملة at the beginning of speech is called {ابتدائية/مستأنفة/استئنافية/الابتدائية}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "جملة",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الابتدائية",
+            "**جَاءَ زَيْدٌ**"
+          ],
+          [
+            "صلة الموصول",
+            "جَاءَ الَّذِي **أَكْرَمَنِي**"
+          ],
+          [
+            "المعترضة",
+            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا"
+          ],
+          [
+            "المفسِّرة",
+            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**"
+          ],
+          [
+            "جواب القسم",
+            "وَاللهِ **لَأَجْتَهِدَنَّ**"
+          ],
+          [
+            "جواب شرط غير جازم",
+            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**"
+          ],
+          [
+            "التابعة لما لا محل له",
+            "قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "By default a جملة has no محل, because it does not take the place of a مفرد.",
+        "With a صلة, only الموصول has a محل."
+      ]
+    }
+  ]
+}

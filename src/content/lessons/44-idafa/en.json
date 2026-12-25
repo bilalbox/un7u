@@ -1,0 +1,143 @@
+{
+  "goal": "Finish the book with الإضافة and its kinds, and التابع للمخفوض.",
+  "cards": [
+    {
+      "title": "الإضافة",
+      "body": "Joining one اسم to another. The first is called the **مضاف** and takes its إعراب from its position. The second is called the **مضاف إليه** and is always مخفوض: «كِتَابُ **الطَّالِبِ**»."
+    },
+    {
+      "title": "What is understood between them?",
+      "body": "**مِنْ**: when the مضاف is made of the مضاف إليه, «خَاتَمُ ذَهَبٍ».\n**فِي**: when the مضاف إليه is the time or place of the مضاف, «صَلَاةُ اللَّيْلِ».\n**اللام**: for everything else, «كِتَابُ زَيْدٍ».\nThe author of the matn mentions اللام and «من», while other scholars add «في»."
+    },
+    {
+      "title": "What is dropped because of إضافة",
+      "body": "**التنوين**: «كِتَابٌ» → «كِتَابُ زَيْدٍ».\n**نون المثنى والجمع**: «كِتَابَانِ» → «كِتَابَا زَيْدٍ», «مُعَلِّمُونَ» → «مُعَلِّمُو المَدْرَسَةِ».\nAnd usually **ال**."
+    },
+    {
+      "title": "التابع للمخفوض",
+      "body": "النعت: «بِالرَّجُلِ الكَرِيمِ».\nالعطف: «بِزَيْدٍ وَعَمْرٍو».\nالتوكيد: «بِالقَوْمِ كُلِّهِمْ».\nالبدل: «بِأَخِيكَ زَيْدٍ»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "the water",
+      "(of) the sea",
+      "(is) salty"
+    ],
+    "e2": [
+      "wore",
+      "the bride",
+      "a ring",
+      "(of) gold"
+    ],
+    "e3": [
+      "were present",
+      "the teachers",
+      "(of) the school"
+    ],
+    "e4": [
+      "I love",
+      "the prayer",
+      "(of) the night"
+    ],
+    "e5": [
+      "I passed",
+      "by the house",
+      "(of) your brother",
+      "(who is) ill"
+    ],
+    "e6": [
+      "I washed",
+      "my (two) hands"
+    ]
+  },
+  "why": {
+    "q1": "The door is made of wood.",
+    "q2": "The car belongs to Khalid, so the meaning is ملك (belonging).",
+    "q3": "The night is the time of staying up.",
+    "q4": "The نون is dropped because of إضافة, and the فاعل is مرفوع with واو.",
+    "q5": "It is a نعت of «الجبل», and its كسرة is مقدرة on the ياء because of ثقل.",
+    "q6": "It is always مخفوض.",
+    "q7": "It is a مفعول به by its position, and after it comes the مضاف إليه.",
+    "q8": "The مضاف إليه is مخفوض because of إضافة.",
+    "q9": "تنوين and إضافة cannot come together.",
+    "q10": "The نون is dropped because of إضافة, and the ألف stays as the sign of رفع.",
+    "q11": "The نون is dropped because of إضافة, and the ياء stays as the sign of نصب.",
+    "q12": "The first, however, depends on its position in the sentence."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "What is understood in this إضافة?"
+    },
+    "q2": {
+      "prompt": "What is understood in this إضافة?"
+    },
+    "q3": {
+      "prompt": "What is understood in this إضافة?"
+    },
+    "q4": {
+      "prompt": "Which phrase is correct?"
+    },
+    "q5": {
+      "prompt": "What is the cause of خفض in the marked word?",
+      "correct": "It is a تابع of what is مخفوض",
+      "wrong": [
+        "It is a مضاف إليه",
+        "A حرف خفض comes before it",
+        "It is ممنوع من الصرف"
+      ]
+    },
+    "q6": {
+      "prompt": "Tap the مضاف إليه"
+    },
+    "q7": {
+      "prompt": "Tap the مضاف"
+    },
+    "q9": {
+      "text": "What is dropped from the مضاف is {التنوين} and {نون} المثنى والجمع"
+    },
+    "q10": {
+      "text": "Make «كِتَابَانِ» مضاف to «زَيْد»: «هَذَانِ {كتابا} زَيْدٍ»"
+    },
+    "q11": {
+      "text": "Make «سَاكِنِينَ» مضاف to «القَرْيَة»: «زُرْتُ {ساكني} القَرْيَةِ»"
+    },
+    "q12": {
+      "text": "The second اسم in an إضافة is always {مخفوضا/مجرورا/مخفوض/مجرور}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Understood",
+          "When?",
+          "Example"
+        ],
+        "rows": [
+          [
+            "مِنْ",
+            "the first is made of the second",
+            "خَاتَمُ **ذَهَبٍ**"
+          ],
+          [
+            "فِي",
+            "the second is a time or a place",
+            "صَلَاةُ **اللَّيْلِ**"
+          ],
+          [
+            "اللام",
+            "everything else",
+            "كِتَابُ **زَيْدٍ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "The **مضاف** takes its إعراب from its position, and the **مضاف إليه** is always مخفوض.",
+        "The مضاف loses its تنوين and the نون المثنى والجمع: «**مُعَلِّمُو** المَدْرَسَةِ»."
+      ]
+    }
+  ]
+}

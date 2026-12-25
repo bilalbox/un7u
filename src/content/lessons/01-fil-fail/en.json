@@ -1,0 +1,148 @@
+{
+  "goal": "Build your first complete sentence from two words, and recognise who does the action.",
+  "cards": [
+    {
+      "title": "الجملة المفيدة",
+      "body": "Say «كَتَبَ». The listener asks: who?\nSay «الطَّالِبُ». The listener asks: what about him?\nSay «**كَتَبَ الطَّالِبُ**». The meaning is complete, so this is a جملة مفيدة."
+    },
+    {
+      "title": "الفعل",
+      "body": "A word that shows something happening at some time:\nit has happened: «**كَتَبَ**»\nit is happening or will happen: «**يَكْتُبُ**»\nit is asked for: «**اكْتُبْ**»"
+    },
+    {
+      "title": "الفاعل",
+      "body": "The اسم that shows **who did the فعل**. It comes after the فعل, and its ending is **مرفوع**, by default with a ضمة: «طَارَ **العُصْفُورُ**»."
+    },
+    {
+      "title": "How do you find it?",
+      "body": "After the فعل, ask: **who did it?** or **what did it?** The answer is the فاعل."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "wrote",
+      "the student"
+    ],
+    "e2": [
+      "flew",
+      "the small bird"
+    ],
+    "e3": [
+      "plays",
+      "the boy"
+    ],
+    "e4": [
+      "succeeded",
+      "Fatimah"
+    ],
+    "e5": [
+      "travelled",
+      "the father",
+      "to",
+      "the city"
+    ],
+    "e6": [
+      "has come",
+      "the truth"
+    ]
+  },
+  "why": {
+    "q1": "Its meaning is complete with a فعل and a فاعل. With the others, the listener is still waiting for the rest.",
+    "q2": "Ask: who laughed? The answer: الطفل.",
+    "q3": "He is the one who went out, and he ends in a ضمة.",
+    "q4": "It shows something happening at some time.",
+    "q5": "Ask: who slept?",
+    "q6": "It shows an act of reading that took place in the past.",
+    "q7": "The فعل needs an اسم that shows who did it, and its ending is مرفوع.",
+    "q8": "The فاعل is مرفوع, so it ends in a ضمة.",
+    "q9": "The first shows the event, and the second shows who did it.",
+    "q10": "With this question you can find the فاعل in any sentence.",
+    "q11": "It is مرفوع and comes after its فعل.",
+    "q12": "The فاعل is مرفوع, and the ضمة is the original sign of رفع."
+  },
+  "notice": {
+    "e1": "Who wrote? Tap the word that shows it.",
+    "e2": "What flew?",
+    "e3": "Who is playing? Is the playing over, or is it going on now?",
+    "e4": "Who succeeded? Which vowel mark is at the end of her name?",
+    "e5": "Which two words are already complete in meaning, even if the words after them are removed?",
+    "e6": "What has come?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which of these is a جملة مفيدة?"
+    },
+    "q2": {
+      "prompt": "Which word is the فاعل in «ضَحِكَ الطِّفْلُ»?",
+      "correct": "الطِّفْلُ",
+      "wrong": [
+        "ضَحِكَ",
+        "الضَّحِكُ",
+        "There is no فاعل in it"
+      ]
+    },
+    "q3": {
+      "prompt": "Tap the فاعل"
+    },
+    "q4": {
+      "prompt": "Tap the فعل"
+    },
+    "q5": {
+      "prompt": "Tap the فاعل"
+    },
+    "q6": {
+      "prompt": "Which word is a فعل?"
+    },
+    "q7": {
+      "prompt": "Complete the sentence"
+    },
+    "q8": {
+      "prompt": "Which sentence has the correct vowel marks?"
+    },
+    "q9": {
+      "text": "«وَقَفَ الحَارِسُ»: the first word is a {فعل}, and the second is a {فاعل}"
+    },
+    "q10": {
+      "text": "After the فعل we ask: {who did it?} The answer is {الفاعل}",
+      "extra": [
+        "when was it done?",
+        "الفعل"
+      ]
+    },
+    "q11": {
+      "text": "The اسم that shows who did the فعل is called {الفاعل/فاعل}"
+    },
+    "q12": {
+      "text": "The vowel mark at the end of the فاعل in «كَتَبَ الطَّالِبُ» is the {الضمة/ضمة}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Part",
+          "Question",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الفعل",
+            "What happened?",
+            "**كَتَبَ** الطَّالِبُ"
+          ],
+          [
+            "الفاعل",
+            "Who did it?",
+            "كَتَبَ **الطَّالِبُ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "A فعل and a فاعل are enough to make a جملة مفيدة.",
+        "The فاعل comes after its فعل, and it is **مرفوع**."
+      ]
+    }
+  ]
+}

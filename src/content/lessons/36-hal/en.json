@@ -1,0 +1,143 @@
+{
+  "goal": "Know the اسم that shows the state at the time the فعل happens.",
+  "cards": [
+    {
+      "title": "الحال",
+      "body": "A description that is منصوب and shows the **state** when the فعل happened. It answers the question **how?**: «جَاءَ زَيْدٌ **ضَاحِكًا**»."
+    },
+    {
+      "title": "صاحب الحال",
+      "body": "It may be the فاعل: «عَادَ الجَيْشُ **مُنْتَصِرًا**».\nIt may also be the مفعول به: «شَرِبْتُ المَاءَ **بَارِدًا**»."
+    },
+    {
+      "title": "Its conditions",
+      "body": "It must be a **نكرة**.\nIt comes **after the sentence is complete**.\nUsually صاحب الحال is a **معرفة**."
+    },
+    {
+      "title": "حال or نعت?",
+      "body": "صاحب الحال is a معرفة and the حال is a نكرة: «رَأَيْتُ الطِّفْلَ **بَاكِيًا**».\nA نعت, however, follows its منعوت: «رَأَيْتُ طِفْلًا **بَاكِيًا**» and «رَأَيْتُ الطِّفْلَ **البَاكِيَ**»."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "returned",
+      "the army",
+      "victorious"
+    ],
+    "e2": [
+      "I ate",
+      "the fruit",
+      "ripe"
+    ],
+    "e3": [
+      "came out",
+      "the two students",
+      "happy"
+    ],
+    "e4": [
+      "stood",
+      "those praying",
+      "humbly"
+    ],
+    "e5": [
+      "came back",
+      "the mothers",
+      "reassured"
+    ],
+    "e6": [
+      "I saw",
+      "the boy",
+      "crying"
+    ]
+  },
+  "why": {
+    "q1": "It shows the state during the welcoming, and it is a نكرة that is منصوب.",
+    "q2": "It is a نكرة after a معرفة, and it shows the state.",
+    "q3": "It matches «عصفورًا» in التنكير, so it is a نعت.",
+    "q4": "«كيف جاء؟ جاء راكبًا».",
+    "q5": "التأنيث and the meaning show that it is القهوة.",
+    "q6": "A حال is a نكرة that is منصوب, and here it is a جمع مذكر سالم.",
+    "q7": "These are the conditions of the author of the matn: a نكرة, after the sentence is complete, and its صاحب is a معرفة.",
+    "q8": "It shows the state of the child while sleeping.",
+    "q9": "The فتحة appears on the ياء of an اسم منقوص.",
+    "q10": "It is a مثنى that is مؤنث, منصوب with ياء.",
+    "q11": "It is a جمع مذكر سالم, منصوب with ياء."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tap the حال"
+    },
+    "q2": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q3": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q4": {
+      "prompt": "Which question does the حال answer?",
+      "correct": "How?",
+      "wrong": [
+        "When?",
+        "Why?",
+        "Where?"
+      ]
+    },
+    "q5": {
+      "prompt": "What is صاحب الحال here?"
+    },
+    "q6": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q7": {
+      "text": "The conditions of the حال: it must be a {نكرة}, come after {تمام} الكلام, and its صاحب must be a {معرفة}"
+    },
+    "q9": {
+      "text": "Complete with a حال from «مَاشٍ»: «ذَهَبَ زَيْدٌ إِلَى المَسْجِدِ {ماشيا}»"
+    },
+    "q10": {
+      "text": "Complete with a حال from «ضَاحِك»: «دَخَلَتِ البِنْتَانِ {ضاحكتين}»"
+    },
+    "q11": {
+      "text": "Complete with a حال from «مُسْرِع»: «رَكَضَ اللَّاعِبُونَ {مسرعين}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "الحال",
+          "النعت"
+        ],
+        "rows": [
+          [
+            "Question",
+            "How?",
+            "Which one?"
+          ],
+          [
+            "الإعراب",
+            "always منصوب",
+            "follows its منعوت"
+          ],
+          [
+            "التنكير",
+            "a نكرة, its صاحب is a معرفة",
+            "matches its منعوت"
+          ],
+          [
+            "Example",
+            "رَأَيْتُ الطِّفْلَ **بَاكِيًا**",
+            "رَأَيْتُ طِفْلًا **بَاكِيًا**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "It comes after the sentence is complete and shows the state of the فاعل or the مفعول به.",
+        "It follows its صاحب in number and gender: «خَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ**»."
+      ]
+    }
+  ]
+}

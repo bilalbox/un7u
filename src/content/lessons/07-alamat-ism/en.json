@@ -1,0 +1,146 @@
+{
+  "goal": "Recognise an اسم by four signs.",
+  "cards": [
+    {
+      "title": "Four signs",
+      "body": "One sign is enough to be sure that a word is an اسم:\n**خفض** at its end: «كِتَابِ اللهِ»\n**تنوين**: «رَجُلٌ»\n**ال** at its beginning: «الرَّجُل»\n**حرف خفض** before it: «إِلَى رَجُلٍ»"
+    },
+    {
+      "title": "التنوين",
+      "body": "A نون with a سكون that follows the end of the اسم **in speech**, not in writing. It is shown by doubling the vowel mark: «كِتَابٌ، كِتَابًا، كِتَابٍ»."
+    },
+    {
+      "title": "حروف القسم",
+      "body": "There are three, and all of them are among the حروف الخفض:\n**الواو**: «وَاللهِ»\n**الباء**: «بِاللهِ»\n**التاء**: «تَاللهِ», used only with the name of Allah (لفظ الجلالة)."
+    }
+  ],
+  "glosses": {
+    "e1": [
+      "I greeted",
+      "(upon)",
+      "the teacher"
+    ],
+    "e2": [
+      "came",
+      "a man",
+      "noble"
+    ],
+    "e3": [
+      "by Allah",
+      "I will surely be truthful"
+    ],
+    "e4": [
+      "many a",
+      "brother",
+      "of yours",
+      "did not",
+      "give birth to him",
+      "your mother"
+    ],
+    "e5": [
+      "went out",
+      "the people",
+      "from",
+      "the mosque"
+    ],
+    "e6": [
+      "the door",
+      "(of) the house",
+      "(is) open"
+    ]
+  },
+  "why": {
+    "q1": "تنوين does not come together with «ال», and this word is مرفوع, not مخفوض.",
+    "q2": "الباء is a حرف خفض, the word begins with «ال», and the كسرة is the sign of its خفض.",
+    "q3": "We say «تَاللهِ», but we do not say «تالبيتِ».",
+    "q4": "الواو in «والله» is for an oath, while in «وعمرو» it is for عطف.",
+    "q5": "«كتابًا» ends with the تنوين of نصب.",
+    "q6": "«في» is one of the حروف الخفض, and it makes «الحقيبةِ» مخفوض.",
+    "q7": "These are the signs of the اسم in the matn.",
+    "q8": "A حرف خفض comes only before an اسم.",
+    "q9": "In writing it is shown by doubling the vowel mark.",
+    "q10": "«عن» shows مجاوزة (moving away), and it is one of the حروف الخفض.",
+    "q11": "«يكتب» is a فعل, so it does not accept «ال», تنوين, or خفض."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "By which sign do we know that «قَمَر» is an اسم in «طَلَعَ القَمَرُ»?"
+    },
+    "q2": {
+      "prompt": "Which word has three signs of the اسم together?",
+      "correct": "«بِالحَدِيقَةِ»: حرف خفض, «ال», and خفض",
+      "wrong": [
+        "«بِالحَدِيقَةِ»: تنوين, «ال», and خفض",
+        "«مَرَرْتُ»: تنوين, خفض, and «ال»",
+        "There is no such word in the sentence"
+      ]
+    },
+    "q3": {
+      "prompt": "Which letter of oath is used only with لفظ الجلالة?"
+    },
+    "q4": {
+      "prompt": "Which sentence contains an oath?"
+    },
+    "q5": {
+      "prompt": "Tap the اسم that has تنوين"
+    },
+    "q6": {
+      "prompt": "Tap the حرف خفض"
+    },
+    "q7": {
+      "text": "The اسم is known by خفض, {التنوين}, the entry of {الألف واللام}, and حروف {الخفض}"
+    },
+    "q8": {
+      "text": "«سِرْتُ إِلَى البَيْتِ»: «إلى» is a حرف {خفض}, and «البيت» is an اسم that is {مخفوض}"
+    },
+    "q9": {
+      "text": "The نون with a سكون that follows the end of the اسم in speech but not in writing is {التنوين/تنوين}"
+    },
+    "q10": {
+      "text": "Complete with a suitable حرف خفض: «اِبْتَعِدْ {عن} الشَّرِّ»"
+    },
+    "q11": {
+      "prompt": "Which word accepts none of the signs of the اسم?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Sign",
+          "Place",
+          "Example"
+        ],
+        "rows": [
+          [
+            "الخفض",
+            "end",
+            "كِتَابِ **اللهِ**"
+          ],
+          [
+            "التنوين",
+            "end",
+            "**رَجُلٌ**"
+          ],
+          [
+            "ال",
+            "beginning",
+            "**الرَّجُل**"
+          ],
+          [
+            "حرف الخفض",
+            "before it",
+            "**إِلَى** رَجُلٍ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "One sign is enough to be sure that a word is an اسم.",
+        "تنوين and «ال» do not come together.",
+        "The letters of oath الواو, الباء, and التاء are among the حروف الخفض."
+      ]
+    }
+  ]
+}

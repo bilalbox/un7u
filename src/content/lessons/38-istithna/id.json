@@ -22,6 +22,40 @@
       "body": "Setelah **غير** dan **سوى**, مستثنى selalu مخفوض karena إضافة, sedangkan «غير» sendiri mengambil إعراب milik مستثنى setelah «إلا».\nSetelah **خلا**, **عدا**, dan **حاشا** boleh نصب dan boleh خفض. Jika «خلا» dan «عدا» didahului «**ما**», wajib نصب."
     }
   ],
+  "glosses": {
+    "e1": [
+      "lulus",
+      "para siswa",
+      "kecuali",
+      "seorang siswa"
+    ],
+    "e2": [
+      "tidak",
+      "absen",
+      "seorang pun",
+      "kecuali",
+      "Sa'id"
+    ],
+    "e3": [
+      "tidak",
+      "berhasil",
+      "kecuali",
+      "orang yang rajin"
+    ],
+    "e4": [
+      "aku membaca",
+      "buku-buku itu",
+      "selain",
+      "sebuah buku"
+    ],
+    "e5": [
+      "aku mengunjungi",
+      "masjid-masjid itu",
+      "(apa)",
+      "selain",
+      "sebuah masjid"
+    ]
+  },
   "why": {
     "q1": "المستثنى منه disebutkan dan tidak didahului نفي.",
     "q2": "Kalimatnya ناقص, jadi seperti ucapan «قرأت كتابًا».",
