@@ -7,7 +7,7 @@
   import type { State } from '../lib/irab';
   import { exportProgress, importProgress, resetProgress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
-  import { settings } from '../lib/settings.svelte';
+  import { chooseLocale, settings } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { LANGUAGE_NAMES, ui } from '../ui';
 
@@ -63,7 +63,7 @@
   </header>
 
   {#if locales.length > 1}
-    {@render choice(ui.language, locales.map((l) => [l, LANGUAGE_NAMES[l]]), settings.locale, (v) => (settings.locale = v as typeof settings.locale))}
+    {@render choice(ui.language, locales.map((l) => [l, LANGUAGE_NAMES[l]]), settings.locale, (v) => chooseLocale(v as typeof settings.locale))}
   {/if}
   {@render choice(ui.theme, Object.entries(ui.themes), settings.theme, (v) => (settings.theme = v as typeof settings.theme))}
   {@render choice(ui.textSize, ui.sizes.map((s, i) => [String(i), s]), String(settings.size), (v) => (settings.size = Number(v) as typeof settings.size))}

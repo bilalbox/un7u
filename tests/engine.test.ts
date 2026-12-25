@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getLesson, lessons } from '../src/content';
 import { fadeWord, type Fade } from '../src/lib/harakat';
 import { stateOf } from '../src/lib/irab';
+import { deviceLocale } from '../src/lib/locale';
 import { authored, checkCloze, checkTyped, clozeGroups, derived, findItem, lessonQuiz } from '../src/lib/questions';
 import { grade } from '../src/lib/schedule';
 import { mixed, toJarr } from '../src/lib/text';
@@ -20,6 +21,23 @@ describe('typed answers', () => {
     expect(checkTyped(typed('{مفيدا}'), 'مفيد')).toBe(false);
     expect(checkTyped(typed('{البارد}'), 'باردا')).toBe(false);
     expect(checkTyped(typed('{البارد}'), 'بارد')).toBe(false);
+  });
+});
+
+describe('starting language', () => {
+  const now = ['ar', 'id'] as const;
+  it('is Indonesian on an Indonesian device', () => {
+    expect(deviceLocale('id-ID', now)).toBe('id');
+    expect(deviceLocale('id', now)).toBe('id');
+  });
+  it('is Arabic on any device the app is not translated for', () => {
+    expect(deviceLocale('ar-SA', now)).toBe('ar');
+    expect(deviceLocale('en-US', now)).toBe('ar');
+    expect(deviceLocale('idu', now)).toBe('ar');
+    expect(deviceLocale(undefined, now)).toBe('ar');
+  });
+  it('is English on an English device once English is added', () => {
+    expect(deviceLocale('en-GB', ['ar', 'en', 'id'])).toBe('en');
   });
 });
 

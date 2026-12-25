@@ -104,7 +104,8 @@ in the settings.
 
 ## Languages
 
-Arabic is the default; Indonesian is chosen in the settings. In every language the terms, examples,
+The app opens in the device's first language if it is translated into it, and otherwise in Arabic
+(`src/lib/locale.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
 matn and i'rab stay in Arabic, and so do lesson and unit titles.
 
 To add English:
@@ -114,7 +115,8 @@ To add English:
    same `{blanks}`, or reworded choices. A question that is pure i'rab needs no entry.
 2. Copy `src/ui/id.ts` to `en.ts` and register it in `src/ui/index.ts`.
 
-The language choice appears as soon as one file exists. Lessons without a file fall back to Arabic.
+The language choice appears, and English devices start in English, as soon as one file exists: add the
+lessons and the interface text together. Lessons without a file fall back to Arabic.
 `npm test` checks that every lesson is complete and that blanks still accept the same answers.
 
 Inside a left-to-right sentence, `mixed` and `clozeGroups` set each Arabic run apart, so write `«…»`
@@ -124,7 +126,7 @@ never refer to them as "the first" or "the second" in `why`.
 ## Storage
 
 - IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
-- localStorage (`nahw-settings`): theme, text size, explanation language.
+- localStorage (`nahw-settings`): theme, text size, explanation language and whether it was chosen.
 - Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a
   new build is deployed, the app offers to update on the home screen.
 
