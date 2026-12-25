@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "الحال",
-      "body": "Sifat yang منصوب dan menjelaskan **keadaan** ketika فعل terjadi. Ia menjawab pertanyaan **bagaimana?**: «جَاءَ زَيْدٌ **ضَاحِكًا**»."
+      "body": "Sifat yang منصوب dan menjelaskan **keadaan** ketika فعل terjadi. Ia menjawab pertanyaan **bagaimana?**: «جَاءَ الوَلَدُ **ضَاحِكًا**»."
     },
     {
       "title": "صاحب الحال",
-      "body": "Bisa berupa فاعل: «عَادَ الجَيْشُ **مُنْتَصِرًا**».\nBisa juga مفعول به: «شَرِبْتُ المَاءَ **بَارِدًا**»."
+      "body": "Bisa berupa فاعل: «رَجَعَ الوَلَدُ **مَسْرُورًا**».\nBisa juga مفعول به: «رَأَى المُعَلِّمُ الطَّالِبَةَ **ضَاحِكَةً**».\nAkhirnya menunjukkan صاحب-nya: dalam «رَأَى الوَلَدُ الأُمَّ **جَالِسًا**» yang duduk anak itu, dan dalam «رَأَى الوَلَدُ الأُمَّ **جَالِسَةً**» yang duduk ibunya."
     },
     {
       "title": "Syaratnya",
@@ -15,19 +15,20 @@
     },
     {
       "title": "حال atau نعت?",
-      "body": "صاحب الحال itu معرفة dan حال itu نكرة: «رَأَيْتُ الطِّفْلَ **بَاكِيًا**».\nAdapun نعت mengikuti منعوت-nya: «رَأَيْتُ طِفْلًا **بَاكِيًا**» dan «رَأَيْتُ الطِّفْلَ **البَاكِيَ**»."
+      "body": "صاحب الحال itu معرفة dan حال itu نكرة: «رَأَيْتُ الوَلَدَ **ضَاحِكًا**».\nAdapun نعت mengikuti منعوت-nya: «رَأَيْتُ وَلَدًا **ضَاحِكًا**» dan «رَأَيْتُ الوَلَدَ **الضَّاحِكَ**»."
     }
   ],
   "glosses": {
     "e1": [
       "kembali",
-      "pasukan itu",
-      "dengan menang"
+      "anak laki-laki itu",
+      "dengan gembira"
     ],
     "e2": [
-      "aku memakan",
-      "buah itu",
-      "dalam keadaan matang"
+      "melihat",
+      "guru itu",
+      "siswi itu",
+      "(sedang) tertawa"
     ],
     "e3": [
       "keluar",
@@ -35,44 +36,38 @@
       "dengan gembira"
     ],
     "e4": [
-      "berdiri",
-      "orang-orang yang salat",
-      "dengan khusyuk"
+      "masuk",
+      "para guru",
+      "dengan terburu-buru"
     ],
     "e5": [
-      "pulang",
-      "para ibu",
-      "dengan tenang"
+      "kembali",
+      "para siswi",
+      "sambil tertawa"
     ],
     "e6": [
       "aku melihat",
-      "anak itu",
-      "(sedang) menangis"
+      "anak laki-laki itu",
+      "(sedang) tertawa"
     ]
   },
   "why": {
-    "q1": "Ia menjelaskan keadaan ketika menyambut, dan ia نكرة yang منصوب.",
-    "q2": "Ia نكرة setelah معرفة dan menjelaskan keadaan.",
-    "q3": "Ia sama dengan «عصفورًا» dalam التنكير, maka ia نعت.",
-    "q4": "«كيف جاء؟ جاء راكبًا».",
-    "q5": "التأنيث dan maknanya menunjukkan bahwa itu adalah القهوة.",
-    "q6": "حال itu نكرة yang منصوب, dan di sini ia جمع مذكر سالم.",
+    "q4": "«كيف جاء؟ جاء ضاحكًا».",
     "q7": "Inilah syarat-syarat dari penulis matan: نكرة, datang setelah kalimat sempurna, dan صاحب-nya معرفة.",
-    "q8": "Ia menjelaskan keadaan anak itu ketika tidur.",
-    "q9": "فتحة tampak pada ياء اسم منقوص.",
-    "q10": "Ia مثنى yang مؤنث, منصوب dengan ياء.",
-    "q11": "Ia جمع مذكر سالم yang منصوب dengan ياء."
+    "q12": "Ia menjelaskan keadaan ketika keluar, dan ia نكرة yang منصوب.",
+    "q13": "Ia نكرة setelah معرفة dan menjelaskan keadaan.",
+    "q14": "Ia sama dengan «ولدًا» dalam التنكير, maka ia نعت.",
+    "q15": "«جالسًا» itu مذكر, maka صاحب-nya المعلم. Kalau الطالبة yang duduk, bentuknya «جالسة».",
+    "q16": "«جالسة» itu مؤنث, maka صاحب-nya الطالبة, walaupun المعلم lebih dekat letaknya.",
+    "q17": "«ضاحكًا» itu نكرة yang منصوب setelah معرفة, maka ia حال. Adapun «الضاحك» itu نعت: ia menjelaskan guru yang mana yang masuk.",
+    "q18": "حال itu نكرة yang منصوب, dan di sini ia جمع مذكر سالم.",
+    "q19": "Ia menjelaskan keadaan lelaki itu ketika keluar.",
+    "q20": "فتحة tampak pada ياء اسم منقوص.",
+    "q21": "Ia مثنى yang مؤنث, منصوب dengan ياء.",
+    "q22": "Ia جمع مذكر سالم yang منصوب dengan ياء.",
+    "q23": "«ضاحكين» itu مثنى, maka صاحب-nya الطالبان. Kalau المعلم yang tertawa, bentuknya «ضاحكًا»."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk حال-nya"
-    },
-    "q2": {
-      "prompt": "Apa إعراب kata yang ditandai?"
-    },
-    "q3": {
-      "prompt": "Apa إعراب kata yang ditandai?"
-    },
     "q4": {
       "prompt": "Pertanyaan mana yang dijawab oleh حال?",
       "correct": "Bagaimana?",
@@ -82,23 +77,59 @@
         "Di mana?"
       ]
     },
-    "q5": {
-      "prompt": "Mana صاحب الحال di sini?"
-    },
-    "q6": {
-      "prompt": "Kalimat mana yang benar?"
-    },
     "q7": {
       "text": "Syarat حال: harus {نكرة}, datang setelah {تمام} الكلام, dan صاحب-nya {معرفة}"
     },
-    "q9": {
-      "text": "Lengkapi dengan حال dari «مَاشٍ»: «ذَهَبَ زَيْدٌ إِلَى المَسْجِدِ {ماشيا}»"
+    "q12": {
+      "prompt": "Ketuk حال-nya"
     },
-    "q10": {
-      "text": "Lengkapi dengan حال dari «ضَاحِك»: «دَخَلَتِ البِنْتَانِ {ضاحكتين}»"
+    "q13": {
+      "prompt": "Apa إعراب kata yang ditandai?"
     },
-    "q11": {
-      "text": "Lengkapi dengan حال dari «مُسْرِع»: «رَكَضَ اللَّاعِبُونَ {مسرعين}»"
+    "q14": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q15": {
+      "prompt": "Mana صاحب الحال di sini?",
+      "correct": "المعلم",
+      "wrong": [
+        "الطالبة",
+        "Keduanya",
+        "Tidak dapat diketahui dari kalimatnya"
+      ]
+    },
+    "q16": {
+      "prompt": "Mana صاحب الحال di sini?",
+      "correct": "الطالبة",
+      "wrong": [
+        "المعلم",
+        "Keduanya",
+        "Tidak dapat diketahui dari kalimatnya"
+      ]
+    },
+    "q17": {
+      "prompt": "Kalimat mana yang memberi tahu bagaimana guru itu masuk?"
+    },
+    "q18": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q20": {
+      "text": "Lengkapi dengan حال dari «مَاشٍ»: «رَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}»"
+    },
+    "q21": {
+      "text": "Lengkapi dengan حال dari «ضَاحِك»: «دَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}»"
+    },
+    "q22": {
+      "text": "Lengkapi dengan حال dari «مُسْرِع»: «خَرَجَ المُعَلِّمُونَ {مسرعين}»"
+    },
+    "q23": {
+      "prompt": "Mana صاحب الحال di sini?",
+      "correct": "الطالبان",
+      "wrong": [
+        "المعلم",
+        "Semuanya",
+        "Tidak dapat diketahui dari kalimatnya"
+      ]
     }
   },
   "summary": [
@@ -127,8 +158,8 @@
           ],
           [
             "Contoh",
-            "رَأَيْتُ الطِّفْلَ **بَاكِيًا**",
-            "رَأَيْتُ طِفْلًا **بَاكِيًا**"
+            "رَأَيْتُ الوَلَدَ **ضَاحِكًا**",
+            "رَأَيْتُ وَلَدًا **ضَاحِكًا**"
           ]
         ]
       }

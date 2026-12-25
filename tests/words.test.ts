@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { getLesson, lessons, loadExplanation } from '../src/content';
-import { exportProgress, importProgress, resetProgress, saveQuiz, recordOf } from '../src/lib/progress.svelte';
+import { dueCount, exportProgress, importProgress, resetProgress, saveQuiz, recordOf } from '../src/lib/progress.svelte';
 import { bare } from '../src/lib/text';
 import { clearWords, findWord, isKnown, recordWord, savedWords, vocabulary, wordQuestion, wordsToAsk } from '../src/lib/words.svelte';
 
@@ -18,8 +18,8 @@ const vowelled = (text: string) =>
   (text.match(/[\u0621-\u0652]+/g) ?? []).filter((w) => (w.match(/[\u064b-\u0650\u0652]/g) ?? []).length >= 2);
 
 describe('word list', () => {
-  it('covers unit 1', () => {
-    expect(withWarmUp.map((l) => l.id)).toEqual(lessons.filter((l) => l.unit === 1).map((l) => l.id));
+  it('covers unit 1 and one harder lesson', () => {
+    expect(withWarmUp.map((l) => l.id)).toEqual([...lessons.filter((l) => l.unit === 1).map((l) => l.id), 'hal']);
   });
   it('has each word once, with a meaning in both languages', () => {
     expect(new Set(vocabulary.map((w) => w.id)).size).toBe(vocabulary.length);
@@ -76,6 +76,7 @@ describe('warm-up', () => {
     recordWord(word('haqq'), false);
     expect(ids(second)).toContain('talib');
     expect(ids(second)).not.toContain('haqq');
+    expect(ids(getLesson('hal')!)).toContain('talib');
   });
   it('counts a word as known, in every form, once it is answered right', () => {
     const { words } = first.examples[0]!;
@@ -101,6 +102,13 @@ describe('copy of the progress', () => {
     expect(await importProgress(copy)).toBe(true);
     expect(savedWords()).toEqual({ talib: 'known', bab: 'missed' });
     expect(recordOf('fil-fail')?.best).toBe(0.9);
+  });
+  it('keeps answers to questions no longer asked, but does not call them due', async () => {
+    const record = (key: string) => ({ key, box: 1, due: 0, seen: 1, right: 1 });
+    const keys = ['fil-fail/q1', 'hal/q1', 'hal/q4', 'hal/q12', 'fail/q1', 'fail/e1-1-irab'];
+    await importProgress(JSON.stringify({ app: 'nahw', version: 1, questions: keys.map(record), lessons: [] }));
+    expect(dueCount()).toBe(4);
+    expect(JSON.parse(exportProgress()).questions.length).toBe(keys.length);
   });
   it('still loads when it was made before the warm-up, or has damaged words', async () => {
     const old = { app: 'nahw', version: 1, questions: [{ key: 'fil-fail/q3', box: 3, due: 0, seen: 3, right: 3 }], lessons: [{ key: 'fil-fail', best: 1, step: 0, updated: 1 }] };

@@ -4,7 +4,7 @@ import type { Lesson, Locale, VocabWord } from '../content/types';
 import { shuffle, type Item } from './questions';
 import { bare } from './text';
 
-/** The words of the lessons that start with a warm-up (for now, those of unit 1). */
+/** The words of the lessons that start with a warm-up (for now, unit 1 and الحال). */
 export const vocabulary = list as VocabWord[];
 
 // ---------------------------------------------------------- finding words

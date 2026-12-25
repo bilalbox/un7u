@@ -90,7 +90,9 @@ function isRetired(key: string): boolean {
   const [id, question] = key.split('/');
   if (id === 'drill') return false;
   const lesson = getLesson(id!);
-  return !lesson || (!!lesson.early && !lesson.questions.some((q) => q.id === question));
+  if (!lesson) return true;
+  // Ids of written questions start with "q"; the others are built from examples, which early lessons do not do.
+  return (!!lesson.early || question!.startsWith('q')) && !lesson.questions.some((q) => q.id === question);
 }
 
 const dueRecords = () => {

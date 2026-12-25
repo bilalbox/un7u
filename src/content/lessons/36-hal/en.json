@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "الحال",
-      "body": "A description that is منصوب and shows the **state** when the فعل happened. It answers the question **how?**: «جَاءَ زَيْدٌ **ضَاحِكًا**»."
+      "body": "A description that is منصوب and shows the **state** when the فعل happened. It answers the question **how?**: «جَاءَ الوَلَدُ **ضَاحِكًا**»."
     },
     {
       "title": "صاحب الحال",
-      "body": "It may be the فاعل: «عَادَ الجَيْشُ **مُنْتَصِرًا**».\nIt may also be the مفعول به: «شَرِبْتُ المَاءَ **بَارِدًا**»."
+      "body": "It may be the فاعل: «رَجَعَ الوَلَدُ **مَسْرُورًا**».\nIt may also be the مفعول به: «رَأَى المُعَلِّمُ الطَّالِبَةَ **ضَاحِكَةً**».\nIts ending shows its صاحب: in «رَأَى الوَلَدُ الأُمَّ **جَالِسًا**» the boy is sitting, and in «رَأَى الوَلَدُ الأُمَّ **جَالِسَةً**» the mother is."
     },
     {
       "title": "Its conditions",
@@ -15,64 +15,59 @@
     },
     {
       "title": "حال or نعت?",
-      "body": "صاحب الحال is a معرفة and the حال is a نكرة: «رَأَيْتُ الطِّفْلَ **بَاكِيًا**».\nA نعت, however, follows its منعوت: «رَأَيْتُ طِفْلًا **بَاكِيًا**» and «رَأَيْتُ الطِّفْلَ **البَاكِيَ**»."
+      "body": "صاحب الحال is a معرفة and the حال is a نكرة: «رَأَيْتُ الوَلَدَ **ضَاحِكًا**».\nA نعت, however, follows its منعوت: «رَأَيْتُ وَلَدًا **ضَاحِكًا**» and «رَأَيْتُ الوَلَدَ **الضَّاحِكَ**»."
     }
   ],
   "glosses": {
     "e1": [
-      "returned",
-      "the army",
-      "victorious"
+      "came back",
+      "the boy",
+      "happy"
     ],
     "e2": [
-      "I ate",
-      "the fruit",
-      "ripe"
+      "saw",
+      "the teacher",
+      "the (female) student",
+      "laughing"
     ],
     "e3": [
-      "came out",
+      "went out",
       "the two students",
       "happy"
     ],
     "e4": [
-      "stood",
-      "those praying",
-      "humbly"
+      "came in",
+      "the teachers",
+      "in a hurry"
     ],
     "e5": [
       "came back",
-      "the mothers",
-      "reassured"
+      "the (female) students",
+      "laughing"
     ],
     "e6": [
       "I saw",
       "the boy",
-      "crying"
+      "laughing"
     ]
   },
   "why": {
-    "q1": "It shows the state during the welcoming, and it is a نكرة that is منصوب.",
-    "q2": "It is a نكرة after a معرفة, and it shows the state.",
-    "q3": "It matches «عصفورًا» in التنكير, so it is a نعت.",
-    "q4": "«كيف جاء؟ جاء راكبًا».",
-    "q5": "التأنيث and the meaning show that it is القهوة.",
-    "q6": "A حال is a نكرة that is منصوب, and here it is a جمع مذكر سالم.",
+    "q4": "«كيف جاء؟ جاء ضاحكًا».",
     "q7": "These are the conditions of the author of the matn: a نكرة, after the sentence is complete, and its صاحب is a معرفة.",
-    "q8": "It shows the state of the child while sleeping.",
-    "q9": "The فتحة appears on the ياء of an اسم منقوص.",
-    "q10": "It is a مثنى that is مؤنث, منصوب with ياء.",
-    "q11": "It is a جمع مذكر سالم, منصوب with ياء."
+    "q12": "It shows the state while going out, and it is a نكرة that is منصوب.",
+    "q13": "It is a نكرة after a معرفة, and it shows the state.",
+    "q14": "It matches «ولدًا» in التنكير, so it is a نعت.",
+    "q15": "«جالسًا» is مذكر, so its صاحب is المعلم. If الطالبة had been sitting, it would be «جالسة».",
+    "q16": "«جالسة» is مؤنث, so its صاحب is الطالبة, even though المعلم stands closer to it.",
+    "q17": "«ضاحكًا» is a نكرة that is منصوب after a معرفة, so it is a حال. «الضاحك» is a نعت: it tells which teacher came in.",
+    "q18": "A حال is a نكرة that is منصوب, and here it is a جمع مذكر سالم.",
+    "q19": "It shows the state of the man while going out.",
+    "q20": "The فتحة appears on the ياء of an اسم منقوص.",
+    "q21": "It is a مثنى that is مؤنث, منصوب with ياء.",
+    "q22": "It is a جمع مذكر سالم, منصوب with ياء.",
+    "q23": "«ضاحكين» is a مثنى, so its صاحب is الطالبان. If المعلم had been laughing, it would be «ضاحكًا»."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the حال"
-    },
-    "q2": {
-      "prompt": "What is the إعراب of the marked word?"
-    },
-    "q3": {
-      "prompt": "What is the إعراب of the marked word?"
-    },
     "q4": {
       "prompt": "Which question does the حال answer?",
       "correct": "How?",
@@ -82,23 +77,59 @@
         "Where?"
       ]
     },
-    "q5": {
-      "prompt": "What is صاحب الحال here?"
-    },
-    "q6": {
-      "prompt": "Which sentence is correct?"
-    },
     "q7": {
       "text": "The conditions of the حال: it must be a {نكرة}, come after {تمام} الكلام, and its صاحب must be a {معرفة}"
     },
-    "q9": {
-      "text": "Complete with a حال from «مَاشٍ»: «ذَهَبَ زَيْدٌ إِلَى المَسْجِدِ {ماشيا}»"
+    "q12": {
+      "prompt": "Tap the حال"
     },
-    "q10": {
-      "text": "Complete with a حال from «ضَاحِك»: «دَخَلَتِ البِنْتَانِ {ضاحكتين}»"
+    "q13": {
+      "prompt": "What is the إعراب of the marked word?"
     },
-    "q11": {
-      "text": "Complete with a حال from «مُسْرِع»: «رَكَضَ اللَّاعِبُونَ {مسرعين}»"
+    "q14": {
+      "prompt": "What is the إعراب of the marked word?"
+    },
+    "q15": {
+      "prompt": "What is صاحب الحال here?",
+      "correct": "المعلم",
+      "wrong": [
+        "الطالبة",
+        "Both of them",
+        "The sentence does not tell us"
+      ]
+    },
+    "q16": {
+      "prompt": "What is صاحب الحال here?",
+      "correct": "الطالبة",
+      "wrong": [
+        "المعلم",
+        "Both of them",
+        "The sentence does not tell us"
+      ]
+    },
+    "q17": {
+      "prompt": "Which sentence tells us how the teacher came in?"
+    },
+    "q18": {
+      "prompt": "Which sentence is correct?"
+    },
+    "q20": {
+      "text": "Complete with a حال from «مَاشٍ»: «رَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}»"
+    },
+    "q21": {
+      "text": "Complete with a حال from «ضَاحِك»: «دَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}»"
+    },
+    "q22": {
+      "text": "Complete with a حال from «مُسْرِع»: «خَرَجَ المُعَلِّمُونَ {مسرعين}»"
+    },
+    "q23": {
+      "prompt": "What is صاحب الحال here?",
+      "correct": "الطالبان",
+      "wrong": [
+        "المعلم",
+        "All of them",
+        "The sentence does not tell us"
+      ]
     }
   },
   "summary": [
@@ -127,8 +158,8 @@
           ],
           [
             "Example",
-            "رَأَيْتُ الطِّفْلَ **بَاكِيًا**",
-            "رَأَيْتُ طِفْلًا **بَاكِيًا**"
+            "رَأَيْتُ الوَلَدَ **ضَاحِكًا**",
+            "رَأَيْتُ وَلَدًا **ضَاحِكًا**"
           ]
         ]
       }

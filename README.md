@@ -85,7 +85,8 @@ and that each word's final vowel agrees with its written i'rab. It also checks t
 
 ## Words before the lesson
 
-This is a pilot in unit 1. A lesson that brings new words asks for their meaning before its first step
+This is a pilot in unit 1 and in one harder lesson, الحال; the lesson after it, التمييز, stays as it was so that the
+two can be compared. A lesson that brings new words asks for their meaning before its first step
 (`src/screens/WarmUp.svelte`). The learner can skip it at any time, and it never locks the lesson or counts
 towards completing it. Arabic has no translations, so it has no warm-up.
 
