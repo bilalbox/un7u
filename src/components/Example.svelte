@@ -9,10 +9,12 @@
   import Tree from './Tree.svelte';
 
   /** Mounted fresh for every example. */
-  let { example, glosses, glossLang, closed = false, explain = false }: {
+  let { example, glosses, known, glossLang, closed = false, explain = false }: {
     example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
     /** The meaning of each word, shown below it. */
     glosses?: string[];
+    /** Words the learner knows: their meaning is hidden until they are tapped. */
+    known?: boolean[];
     glossLang?: Locale;
     closed?: boolean;
     /** The first example of a lesson: says how to use it and how to read the tree. */
@@ -20,15 +22,22 @@
   } = $props();
   // Start on the word the lesson is about, or on none if the learner is to look first.
   let selected = $state(untrack(() => (closed ? -1 : Math.max(0, example.words.findIndex((w) => w.focus)))));
+  let tapped = $state<number[]>([]);
+  const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
   const caseState = $derived(word && stateOf(word.irab));
+
+  function pick(i: number) {
+    selected = i;
+    tapped.push(i);
+  }
 </script>
 
 <div class="sentence" lang="ar" dir="rtl" role="group" aria-label={example.words.map((w) => w.text).join(' ')}>
   {#each example.words as w, i}
-    <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => (selected = i)}>
+    <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => pick(i)}>
       <Dotted text={w.text} state={selected < 0 ? null : stateOf(w.irab)} />
-      {#if glosses?.[i]}<span class="gloss" lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
+      {#if glosses?.[i]}<span class={['gloss', known?.[i] && !tapped.includes(i) && 'hidden']} lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
     </button>
   {/each}
 </div>
@@ -40,7 +49,7 @@
     <p>{term(word.irab)}</p>
   {/if}
 </div>
-{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={ui.tapWord} /></p>{/if}
+{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={hides ? ui.tapGloss : ui.tapWord} /></p>{/if}
 <!-- The tree gives the answer away, so it waits until the learner has tried a word. -->
 {#if example.tree && selected >= 0}
   <Tree tree={example.tree} />
@@ -69,6 +78,10 @@
     color: var(--muted);
     text-align: center;
     text-wrap: balance;
+  }
+  /* Keeps its place, so that the sentence does not move when it appears. */
+  .hidden {
+    visibility: hidden;
   }
   button[aria-pressed='true'] {
     background: var(--tint);

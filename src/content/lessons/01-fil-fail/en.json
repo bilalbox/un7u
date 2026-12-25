@@ -11,7 +11,7 @@
     },
     {
       "title": "الفاعل",
-      "body": "The اسم that shows **who did the فعل**. It comes after the فعل, and its ending is **مرفوع**, by default with a ضمة: «طَارَ **العُصْفُورُ**»."
+      "body": "The اسم that shows **who did the فعل**. It comes after the فعل, and its ending is **مرفوع**, by default with a ضمة: «خَرَجَ **المُعَلِّمُ**»."
     },
     {
       "title": "How do you find it?",
@@ -24,22 +24,22 @@
       "the student"
     ],
     "e2": [
-      "flew",
-      "the small bird"
+      "went out",
+      "the teacher"
     ],
     "e3": [
-      "plays",
+      "laughs",
       "the boy"
     ],
     "e4": [
-      "succeeded",
-      "Fatimah"
+      "slept",
+      "the mother"
     ],
     "e5": [
-      "travelled",
-      "the father",
-      "to",
-      "the city"
+      "went out",
+      "the man",
+      "from",
+      "the house"
     ],
     "e6": [
       "has come",
@@ -47,60 +47,60 @@
     ]
   },
   "why": {
-    "q1": "Its meaning is complete with a فعل and a فاعل. With the others, the listener is still waiting for the rest.",
-    "q2": "Ask: who laughed? The answer: الطفل.",
-    "q3": "He is the one who went out, and he ends in a ضمة.",
-    "q4": "It shows something happening at some time.",
-    "q5": "Ask: who slept?",
-    "q6": "It shows an act of reading that took place in the past.",
-    "q7": "The فعل needs an اسم that shows who did it, and its ending is مرفوع.",
-    "q8": "The فاعل is مرفوع, so it ends in a ضمة.",
-    "q9": "The first shows the event, and the second shows who did it.",
+    "q13": "Its meaning is complete with a فعل and a فاعل. With the others, the listener is still waiting for the rest.",
+    "q14": "Ask: who laughed? The answer: الرجل.",
+    "q15": "He is the one who went out, and he ends in a ضمة.",
+    "q16": "It shows something happening at some time.",
+    "q17": "Ask: who came?",
+    "q18": "It shows laughing that took place in the past.",
+    "q19": "The فعل needs an اسم that shows who did it, and its ending is مرفوع.",
+    "q20": "The فاعل is مرفوع, so it ends in a ضمة.",
+    "q21": "The first shows the event, and the second shows who did it.",
     "q10": "With this question you can find the فاعل in any sentence.",
     "q11": "It is مرفوع and comes after its فعل.",
     "q12": "The فاعل is مرفوع, and the ضمة is the original sign of رفع."
   },
   "notice": {
     "e1": "Who wrote? Tap the word that shows it.",
-    "e2": "What flew?",
-    "e3": "Who is playing? Is the playing over, or is it going on now?",
-    "e4": "Who succeeded? Which vowel mark is at the end of her name?",
+    "e2": "Who went out?",
+    "e3": "Who is laughing? Is the laughing over, or is it going on now?",
+    "e4": "Who slept? Which vowel mark is at the end of that word?",
     "e5": "Which two words are already complete in meaning, even if the words after them are removed?",
     "e6": "What has come?"
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Which of these is a جملة مفيدة?"
     },
-    "q2": {
-      "prompt": "Which word is the فاعل in «ضَحِكَ الطِّفْلُ»?",
-      "correct": "الطِّفْلُ",
+    "q14": {
+      "prompt": "Which word is the فاعل in «ضَحِكَ الرَّجُلُ»?",
+      "correct": "الرَّجُلُ",
       "wrong": [
         "ضَحِكَ",
         "الضَّحِكُ",
         "There is no فاعل in it"
       ]
     },
-    "q3": {
+    "q15": {
       "prompt": "Tap the فاعل"
     },
-    "q4": {
+    "q16": {
       "prompt": "Tap the فعل"
     },
-    "q5": {
+    "q17": {
       "prompt": "Tap the فاعل"
     },
-    "q6": {
+    "q18": {
       "prompt": "Which word is a فعل?"
     },
-    "q7": {
+    "q19": {
       "prompt": "Complete the sentence"
     },
-    "q8": {
+    "q20": {
       "prompt": "Which sentence has the correct vowel marks?"
     },
-    "q9": {
-      "text": "«وَقَفَ الحَارِسُ»: the first word is a {فعل}, and the second is a {فاعل}"
+    "q21": {
+      "text": "«ضَحِكَ المُعَلِّمُ»: the first word is a {فعل}, and the second is a {فاعل}"
     },
     "q10": {
       "text": "After the فعل we ask: {who did it?} The answer is {الفاعل}",

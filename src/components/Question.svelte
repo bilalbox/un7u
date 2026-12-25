@@ -10,7 +10,12 @@
   import Mixed from './Mixed.svelte';
 
   /** Mounted fresh for every question (keyed by the parent). */
-  let { item, onanswer }: { item: Item; onanswer: (correct: boolean, solution: string) => void } = $props();
+  let { item, onanswer, unsure = false }: {
+    item: Item;
+    onanswer: (correct: boolean, solution: string) => void;
+    /** Offers "I don't know" below the choices too. */
+    unsure?: boolean;
+  } = $props();
   const q = untrack(() => item.question);
 
   let answered = $state(false);
@@ -119,6 +124,9 @@
       </li>
     {/each}
   </ul>
+  {#if unsure && !answered}
+    <button class="skip" onclick={() => finish(false, q.correct)}>{ui.dontKnow}</button>
+  {/if}
 {:else if q.type === 'find'}
   <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
   <div class="find" lang="ar" dir="rtl">

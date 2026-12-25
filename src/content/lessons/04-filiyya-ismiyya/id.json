@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "الجملة الفعلية",
-      "body": "Diawali **فعل** dan membutuhkan **فاعل**. Kadang disertai مفعول به: «حَضَرَ الضَّيْفُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
+      "body": "Diawali **فعل** dan membutuhkan **فاعل**. Kadang disertai مفعول به: «نَجَحَ الطَّالِبُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
     },
     {
       "title": "الجملة الاسمية",
-      "body": "Diawali **اسم** dan tersusun dari **مبتدأ** dan **خبر**: «الضَّيْفُ حَاضِرٌ»."
+      "body": "Diawali **اسم** dan tersusun dari **مبتدأ** dan **خبر**: «الطَّالِبُ نَاجِحٌ»."
     },
     {
       "title": "Dari satu kalimat ke kalimat lain",
@@ -20,12 +20,12 @@
   ],
   "glosses": {
     "e1": [
-      "datang",
-      "tamu itu"
+      "berhasil",
+      "siswa itu"
     ],
     "e2": [
-      "tamu itu",
-      "hadir"
+      "siswa itu",
+      "berhasil"
     ],
     "e3": [
       "menulis",
@@ -47,18 +47,19 @@
     ]
   },
   "why": {
-    "q1": "Diawali فعل, yaitu «نجح».",
-    "q2": "Diawali اسم, dan di dalamnya ada مبتدأ dan خبر.",
-    "q3": "Kita mulai dengan اسم, lalu memberitakannya dengan خبر yang sesuai.",
-    "q4": "Tidak ada فعل di dalamnya, maka ini جملة اسمية.",
-    "q5": "النجار membuat, الباب dibuat.",
-    "q6": "Itulah مفعول به, dan di akhirnya ada فتحة.",
-    "q7": "Ini جملة اسمية: diawali kata itu, lalu memberitakan tentangnya.",
-    "q8": "Ini جملة فعلية, dan فاعل-nya adalah yang مرفوع.",
+    "q13": "Diawali فعل, yaitu «نجح».",
+    "q14": "Diawali اسم, dan di dalamnya ada مبتدأ dan خبر.",
+    "q15": "Kita mulai dengan اسم, lalu memberitakannya dengan خبر yang sesuai.",
+    "q16": "Tidak ada فعل di dalamnya, maka ini جملة اسمية.",
+    "q17": "المعلم membaca, الكتاب dibaca.",
+    "q18": "Itulah مفعول به, dan di akhirnya ada فتحة.",
+    "q19": "Ini جملة اسمية: diawali kata itu, lalu memberitakan tentangnya.",
+    "q20": "Ini جملة فعلية, dan فاعل-nya adalah yang مرفوع.",
     "q9": "Kita melihat awal kalimatnya.",
     "q10": "Dengan keduanya makna setiap kalimat menjadi sempurna.",
-    "q11": "Diawali فعل مضارع.",
-    "q12": "Diawali اسم."
+    "q21": "Diawali فعل مضارع.",
+    "q22": "Diawali اسم.",
+    "q23": "الرجل adalah فاعل yang مرفوع dalam kedua kalimat. Yang berubah hanya urutannya."
   },
   "notice": {
     "e1": "Apakah kata pertamanya فعل atau اسم?",
@@ -69,20 +70,20 @@
     "e6": "Apakah ini جملة فعلية atau جملة اسمية? Ada berapa خبر di dalamnya?"
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Mana yang merupakan جملة فعلية?"
     },
-    "q2": {
+    "q14": {
       "prompt": "Mana yang merupakan جملة اسمية?"
     },
-    "q3": {
-      "prompt": "Ubah «نَضِجَتِ الثَّمَرَةُ» menjadi جملة اسمية"
+    "q15": {
+      "prompt": "Ubah «نَجَحَتِ الطَّالِبَةُ» menjadi جملة اسمية"
     },
-    "q4": {
-      "prompt": "Tersusun dari apa kalimat «العِلْمُ نُورٌ»?"
+    "q16": {
+      "prompt": "Tersusun dari apa kalimat «الكِتَابُ مُفِيدٌ»?"
     },
-    "q5": {
-      "prompt": "Tersusun dari apa kalimat «صَنَعَ النَّجَّارُ البَابَ»?",
+    "q17": {
+      "prompt": "Tersusun dari apa kalimat «قَرَأَ المُعَلِّمُ الكِتَابَ»?",
       "correct": "فعل وفاعل ومفعول به",
       "wrong": [
         "مبتدأ وخبر",
@@ -90,13 +91,13 @@
         "فعل ومفعول به saja"
       ]
     },
-    "q6": {
+    "q18": {
       "prompt": "Ketuk kata yang منصوب"
     },
-    "q7": {
+    "q19": {
       "prompt": "Ketuk مبتدأ-nya"
     },
-    "q8": {
+    "q20": {
       "prompt": "Ketuk فاعل-nya"
     },
     "q9": {
@@ -105,11 +106,14 @@
     "q10": {
       "text": "الجملة الفعلية membutuhkan فعل dan {فاعل}, sedangkan الجملة الاسمية membutuhkan مبتدأ dan {خبر}"
     },
-    "q11": {
-      "text": "«يَلْعَبُ الأَوْلَادُ» adalah جملة {فعلية}"
+    "q21": {
+      "text": "«يَضْحَكُ الوَلَدُ» adalah جملة {فعلية}"
     },
-    "q12": {
-      "text": "«الحَقُّ وَاضِحٌ» adalah جملة {اسمية}"
+    "q22": {
+      "text": "«البَيْتُ كَبِيرٌ» adalah جملة {اسمية}"
+    },
+    "q23": {
+      "prompt": "Kalimat mana yang maknanya sama dengan «سَاعَدَ الرَّجُلُ المُعَلِّمَ»?"
     }
   },
   "summary": [
@@ -123,7 +127,7 @@
             "children": [
               {
                 "text": "فعل + فاعل",
-                "note": "حَضَرَ الضَّيْفُ"
+                "note": "نَجَحَ الطَّالِبُ"
               },
               {
                 "text": "فعل + فاعل + مفعول به",
@@ -137,7 +141,7 @@
             "children": [
               {
                 "text": "مبتدأ + خبر",
-                "note": "الضَّيْفُ حَاضِرٌ"
+                "note": "الطَّالِبُ نَاجِحٌ"
               }
             ]
           }

@@ -137,6 +137,21 @@ export interface Lesson {
   questions: Question[];
 }
 
+/** A word taught in the warm-up of the lesson that uses it first. */
+export interface VocabWord {
+  /** Stable: saved progress refers to it. */
+  id: string;
+  /** The lesson whose warm-up asks it. */
+  lesson: string;
+  /** Wrong meanings offered with it come from words of the same kind. */
+  kind: 'noun' | 'verb' | 'adjective';
+  /** As it is shown: no "ال" and no case ending. */
+  text: string;
+  /** Other forms the lessons use, without vowel marks. */
+  forms?: string[];
+  meaning: Record<Exclude<Locale, 'ar'>, string>;
+}
+
 export interface Branch {
   text: string;
   note?: string;

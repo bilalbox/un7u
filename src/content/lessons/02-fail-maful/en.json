@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "المفعول به",
-      "body": "The اسم **the فعل is done to**. Its ending is **منصوب**, by default with a فتحة: «فَتَحَ الحَارِسُ **البَابَ**»."
+      "body": "The اسم **the فعل is done to**. Its ending is **منصوب**, by default with a فتحة: «فَتَحَ الوَلَدُ **البَابَ**»."
     },
     {
       "title": "How do you tell them apart?",
@@ -11,38 +11,38 @@
     },
     {
       "title": "Vowel marks show the meaning",
-      "body": "«أَكَلَ **الوَلَدُ** التُّفَّاحَةَ» and «أَكَلَ التُّفَّاحَةَ **الوَلَدُ**»: the meaning is the same although the order has changed, because the ضمة shows the فاعل wherever it stands."
+      "body": "«فَتَحَ **الوَلَدُ** البَابَ» and «فَتَحَ البَابَ **الوَلَدُ**»: the meaning is the same although the order has changed, because the ضمة shows the فاعل wherever it stands.\n«سَأَلَ **المُعَلِّمُ** الطَّالِبَ» and «سَأَلَ المُعَلِّمَ **الطَّالِبُ**»: the order is the same although the meaning has changed, because the vowel marks have changed."
     },
     {
       "title": "A فعل without a مفعول به",
-      "body": "Some فعل are complete with only a فاعل: «نَامَ الطِّفْلُ», «جَلَسَ الرَّجُلُ»."
+      "body": "Some فعل are complete with only a فاعل: «نَامَ الوَلَدُ», «خَرَجَ الرَّجُلُ»."
     }
   ],
   "glosses": {
     "e1": [
-      "ate",
-      "the boy",
-      "the apple"
-    ],
-    "e2": [
       "opened",
-      "the guard",
+      "the boy",
       "the door"
     ],
-    "e3": [
-      "reads",
+    "e2": [
+      "read",
       "the student",
       "the book"
     ],
+    "e3": [
+      "drinks",
+      "the man",
+      "the water"
+    ],
     "e4": [
-      "planted",
-      "the farmer",
-      "the wheat"
+      "asked",
+      "the teacher",
+      "the student"
     ],
     "e5": [
-      "ate",
-      "the apple",
-      "the boy"
+      "asked",
+      "the teacher",
+      "the student"
     ],
     "e6": [
       "and killed",
@@ -51,66 +51,68 @@
     ]
   },
   "why": {
-    "q1": "الزجاج is what was broken, and it ends in a فتحة.",
-    "q2": "The فاعل has been placed later. We know it by its ضمة and by the meaning.",
-    "q3": "The مفعول به has been placed first. We know it by its فتحة.",
-    "q4": "The answer is الدرس, and that is what the writing was done to.",
+    "q13": "الماء is what was drunk, and it ends in a فتحة.",
+    "q14": "Either of them could have helped. Only the ضمة shows that الرجل is the فاعل.",
+    "q15": "The مفعول به has been placed first. We know it by its فتحة.",
+    "q16": "The answer is الباب, and that is what the opening was done to.",
     "q5": "المعلم is مرفوع, so it is the فاعل. الطالب is منصوب, so it is the مفعول به.",
-    "q6": "The ضمة on «القط» shows that it is the فاعل even though it comes last.",
-    "q7": "We say «نام الطفل» and the meaning is already complete.",
-    "q8": "What is needed is the thing that was picked, and it is منصوب.",
-    "q9": "الرجل did the carrying, and الحقيبة was carried.",
+    "q17": "The ضمة on «الرجل» shows that he is the فاعل even though he comes last.",
+    "q18": "We say «نام الولد» and the meaning is already complete.",
+    "q19": "What is needed is the thing that was read, and it is منصوب.",
+    "q20": "الرجل did the opening, and الباب was opened.",
     "q10": "You will learn the other signs in the unit «علامات الإعراب».",
     "q11": "It is منصوب.",
-    "q12": "Ask: what did he read?"
+    "q21": "Ask: what did he drink?",
+    "q22": "The فتحة on «الرجل» shows that he is the مفعول به, so it was الولد who honoured him.",
+    "q23": "الولد is مرفوع, so it is the فاعل. المعلم is منصوب, so it is the مفعول به. The order does not matter."
   },
   "notice": {
-    "e1": "Who ate? What was eaten?",
-    "e2": "What was opened? Which vowel mark is at its end?",
-    "e3": "Compare the end of «الطالب» with the end of «الكتاب».",
-    "e4": "Ask: what did he plant?",
-    "e5": "The order has changed. Who ate? How do you know?",
+    "e1": "Who opened? What was opened?",
+    "e2": "What was read? Which vowel mark is at its end?",
+    "e3": "Compare the end of «الرجل» with the end of «الماء».",
+    "e4": "Either of them could ask. Who asked here? Look at the end of each اسم.",
+    "e5": "The same words in the same order. What has changed? Who asked this time?",
     "e6": "Who killed, and who was killed? Look at the end of each اسم."
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Tap the مفعول به"
     },
-    "q2": {
+    "q14": {
       "prompt": "Tap the فاعل"
     },
-    "q3": {
+    "q15": {
       "prompt": "Tap the مفعول به"
     },
-    "q4": {
-      "prompt": "What do you ask to find the مفعول به in «كَتَبَ الطَّالِبُ الدَّرْسَ»?",
-      "correct": "What did he write?",
+    "q16": {
+      "prompt": "What do you ask to find the مفعول به in «فَتَحَ الطَّالِبُ البَابَ»?",
+      "correct": "What did he open?",
       "wrong": [
-        "Who wrote?",
-        "When did he write?",
-        "Where did he write?"
+        "Who opened it?",
+        "When did he open it?",
+        "Where did he open it?"
       ]
     },
     "q5": {
       "prompt": "In which sentence is المعلم the one who honoured someone else?"
     },
-    "q6": {
-      "prompt": "Who ate in «أَكَلَ السَّمَكَةَ القِطُّ»?",
-      "correct": "القِطُّ",
+    "q17": {
+      "prompt": "Who asked in «سَأَلَ الوَلَدَ الرَّجُلُ»?",
+      "correct": "الرجل",
       "wrong": [
-        "السَّمَكَةُ",
+        "الولد",
         "Both of them",
         "The sentence does not tell us"
       ]
     },
-    "q7": {
+    "q18": {
       "prompt": "Which فعل is complete in meaning without a مفعول به?"
     },
-    "q8": {
+    "q19": {
       "prompt": "Complete the sentence"
     },
-    "q9": {
-      "text": "«حَمَلَ الرَّجُلُ الحَقِيبَةَ»: «الرجل» is a {فاعل} and is مرفوع, and «الحقيبة» is a {مفعول به} and is منصوب"
+    "q20": {
+      "text": "«فَتَحَ الرَّجُلُ البَابَ»: «الرجل» is a {فاعل} and is مرفوع, and «الباب» is a {مفعول به} and is منصوب"
     },
     "q10": {
       "text": "By default the فاعل ends in a {ضمة}, and the مفعول به ends in a {فتحة}"
@@ -118,8 +120,20 @@
     "q11": {
       "text": "The اسم that the فعل is done to is called {المفعول به/مفعول به/المفعول/مفعول}"
     },
-    "q12": {
-      "text": "The مفعول به in «قَرَأَ الطَّالِبُ القُرْآنَ» is {القرآن}"
+    "q21": {
+      "text": "The مفعول به in «شَرِبَ الطَّالِبُ المَاءَ» is {الماء}"
+    },
+    "q22": {
+      "prompt": "Who was honoured in «أَكْرَمَ الرَّجُلَ الوَلَدُ»?",
+      "correct": "الرجل",
+      "wrong": [
+        "الولد",
+        "Both of them",
+        "The sentence does not tell us"
+      ]
+    },
+    "q23": {
+      "prompt": "In which sentence is الولد the one who helped المعلم?"
     }
   },
   "summary": [
@@ -148,16 +162,16 @@
           ],
           [
             "Example",
-            "أَكَلَ **الوَلَدُ**",
-            "أَكَلَ الوَلَدُ **التُّفَّاحَةَ**"
+            "فَتَحَ **الوَلَدُ**",
+            "فَتَحَ الوَلَدُ **البَابَ**"
           ]
         ]
       }
     },
     {
       "points": [
-        "Vowel marks show the فاعل even when it comes last: «أَكَلَ التُّفَّاحَةَ **الوَلَدُ**».",
-        "Some فعل do not need a مفعول به: «نَامَ الطِّفْلُ»."
+        "Vowel marks show the فاعل even when it comes last: «فَتَحَ البَابَ **الوَلَدُ**».",
+        "Some فعل do not need a مفعول به: «نَامَ الوَلَدُ»."
       ]
     }
   ]

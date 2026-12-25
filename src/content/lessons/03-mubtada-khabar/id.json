@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "المبتدأ",
-      "body": "اسم yang menjadi **awal kalimat** untuk kita beritakan, dan ia **مرفوع**: «**السَّمَاءُ** صَافِيَةٌ»."
+      "body": "اسم yang menjadi **awal kalimat** untuk kita beritakan, dan ia **مرفوع**: «**البَيْتُ** كَبِيرٌ»."
     },
     {
       "title": "الخبر",
-      "body": "Apa yang kita beritakan tentang مبتدأ. **Dengannya makna menjadi sempurna**, dan ia juga **مرفوع**: «السَّمَاءُ **صَافِيَةٌ**»."
+      "body": "Apa yang kita beritakan tentang مبتدأ. **Dengannya makna menjadi sempurna**, dan ia juga **مرفوع**: «البَيْتُ **كَبِيرٌ**»."
     },
     {
       "title": "Bagaimana menemukan keduanya?",
@@ -20,12 +20,12 @@
   ],
   "glosses": {
     "e1": [
-      "langit",
-      "cerah"
-    ],
-    "e2": [
       "rumah itu",
       "besar"
+    ],
+    "e2": [
+      "pelajaran itu",
+      "mudah"
     ],
     "e3": [
       "buku itu",
@@ -45,18 +45,18 @@
     ]
   },
   "why": {
-    "q1": "Kalimat dimulai dengannya, lalu kita memberitakan tentangnya.",
-    "q2": "Dengannya makna menjadi sempurna, dan ia مرفوع seperti مبتدأ.",
-    "q3": "Tanyakan: apa yang kita katakan tentang الحديقة?",
-    "q4": "خبر itu مرفوع, dan di sini مؤنث karena مبتدأ-nya مؤنث.",
-    "q5": "الماء adalah مبتدأ, dan kita memberitakan bahwa ia عذب.",
-    "q6": "Kalimat itu diawali اسم, sedangkan yang lain diawali فعل.",
+    "q13": "Kalimat dimulai dengannya, lalu kita memberitakan tentangnya.",
+    "q14": "Dengannya makna menjadi sempurna, dan ia مرفوع seperti مبتدأ.",
+    "q15": "Tanyakan: apa yang kita katakan tentang الباب?",
+    "q16": "خبر itu مرفوع, dan di sini مؤنث karena مبتدأ-nya مؤنث.",
+    "q17": "الدرس adalah مبتدأ, dan kita memberitakan bahwa ia مفيد.",
+    "q18": "Kalimat itu diawali اسم, sedangkan yang lain diawali فعل.",
     "q7": "مبتدأ dan خبر sama-sama مرفوع.",
-    "q8": "مبتدأ membutuhkan خبر agar maknanya sempurna.",
-    "q9": "Tidak ada فعل dalam kalimat ini, maka tidak ada فاعل.",
+    "q19": "مبتدأ membutuhkan خبر agar maknanya sempurna.",
+    "q20": "Tidak ada فعل dalam kalimat ini, maka tidak ada فاعل.",
     "q10": "Keduanya adalah rukun kalimat ini.",
     "q11": "Ia مرفوع.",
-    "q12": "Dengannya kita memberitakan tentang الصبر."
+    "q21": "Dengannya kita memberitakan tentang البيت."
   },
   "notice": {
     "e1": "Tentang apa kita berbicara? Apa yang kita katakan tentangnya?",
@@ -67,29 +67,29 @@
     "e6": "Apa yang Allah beritakan tentang الصلح?"
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Ketuk مبتدأ-nya"
     },
-    "q2": {
+    "q14": {
       "prompt": "Ketuk خبر-nya"
     },
-    "q3": {
+    "q15": {
       "prompt": "Ketuk خبر-nya"
     },
-    "q4": {
+    "q16": {
       "prompt": "Lengkapi kalimatnya"
     },
-    "q5": {
-      "prompt": "Tentang apa kita berbicara dalam «المَاءُ عَذْبٌ»?"
+    "q17": {
+      "prompt": "Tentang apa kita berbicara dalam «الدَّرْسُ مُفِيدٌ»?"
     },
-    "q6": {
+    "q18": {
       "prompt": "Kalimat mana yang diawali dengan مبتدأ?"
     },
     "q7": {
       "prompt": "Kalimat mana yang harakatnya benar?"
     },
-    "q8": {
-      "prompt": "Mengapa kata «المَدْرَسَةُ» sendirian belum cukup menjadi kalimat?",
+    "q19": {
+      "prompt": "Mengapa kata «الطَّالِبَةُ» sendirian belum cukup menjadi kalimat?",
       "correct": "Karena kita belum memberitakan apa pun tentangnya",
       "wrong": [
         "Karena ia مؤنث",
@@ -97,8 +97,8 @@
         "Karena akhirnya مرفوع"
       ]
     },
-    "q9": {
-      "text": "«الصِّدْقُ نَجَاةٌ»: «الصدق» adalah {مبتدأ}, dan «نجاة» adalah {خبر}"
+    "q20": {
+      "text": "«الوَلَدُ صَغِيرٌ»: «الولد» adalah {مبتدأ}, dan «صغير» adalah {خبر}"
     },
     "q10": {
       "text": "Kita berbicara tentang {المبتدأ}, makna menjadi sempurna dengan {الخبر}, dan keduanya {مرفوع}"
@@ -106,8 +106,8 @@
     "q11": {
       "text": "اسم di awal kalimat yang kita beritakan disebut {المبتدأ/مبتدأ}"
     },
-    "q12": {
-      "text": "خبر dalam «الصَّبْرُ جَمِيلٌ» adalah {جميل}"
+    "q21": {
+      "text": "خبر dalam «البَيْتُ صَغِيرٌ» adalah {صغير}"
     }
   },
   "summary": [
@@ -131,8 +131,8 @@
           ],
           [
             "Contoh",
-            "**السَّمَاءُ** صَافِيَةٌ",
-            "السَّمَاءُ **صَافِيَةٌ**"
+            "**البَيْتُ** كَبِيرٌ",
+            "البَيْتُ **كَبِيرٌ**"
           ]
         ]
       }

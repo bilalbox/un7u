@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "الجملة الفعلية",
-      "body": "It begins with a **فعل** and needs a **فاعل**. Sometimes a مفعول به comes with them: «حَضَرَ الضَّيْفُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
+      "body": "It begins with a **فعل** and needs a **فاعل**. Sometimes a مفعول به comes with them: «نَجَحَ الطَّالِبُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
     },
     {
       "title": "الجملة الاسمية",
-      "body": "It begins with an **اسم** and is made of a **مبتدأ** and a **خبر**: «الضَّيْفُ حَاضِرٌ»."
+      "body": "It begins with an **اسم** and is made of a **مبتدأ** and a **خبر**: «الطَّالِبُ نَاجِحٌ»."
     },
     {
       "title": "From one kind to the other",
@@ -20,12 +20,12 @@
   ],
   "glosses": {
     "e1": [
-      "arrived",
-      "the guest"
+      "succeeded",
+      "the student"
     ],
     "e2": [
-      "the guest",
-      "(is) present"
+      "the student",
+      "(is) successful"
     ],
     "e3": [
       "writes",
@@ -47,18 +47,19 @@
     ]
   },
   "why": {
-    "q1": "It begins with a فعل, which is «نجح».",
-    "q2": "It begins with an اسم, and it has a مبتدأ and a خبر.",
-    "q3": "We begin with the اسم, then say something about it with a خبر that agrees with it.",
-    "q4": "There is no فعل in it, so it is a جملة اسمية.",
-    "q5": "النجار did the making, and الباب was made.",
-    "q6": "It is the مفعول به, and it ends in a فتحة.",
-    "q7": "This is a جملة اسمية: it begins with that word, then says something about it.",
-    "q8": "This is a جملة فعلية, and its فاعل is the one that is مرفوع.",
+    "q13": "It begins with a فعل, which is «نجح».",
+    "q14": "It begins with an اسم, and it has a مبتدأ and a خبر.",
+    "q15": "We begin with the اسم, then say something about it with a خبر that agrees with it.",
+    "q16": "There is no فعل in it, so it is a جملة اسمية.",
+    "q17": "المعلم did the reading, and الكتاب was read.",
+    "q18": "It is the مفعول به, and it ends in a فتحة.",
+    "q19": "This is a جملة اسمية: it begins with that word, then says something about it.",
+    "q20": "This is a جملة فعلية, and its فاعل is the one that is مرفوع.",
     "q9": "We look at how the sentence begins.",
     "q10": "These two complete the meaning of each sentence.",
-    "q11": "It begins with a فعل مضارع.",
-    "q12": "It begins with an اسم."
+    "q21": "It begins with a فعل مضارع.",
+    "q22": "It begins with an اسم.",
+    "q23": "الرجل is a فاعل and مرفوع in both sentences. Only the order has changed."
   },
   "notice": {
     "e1": "Is the first word a فعل or an اسم?",
@@ -69,20 +70,20 @@
     "e6": "Is this a جملة فعلية or a جملة اسمية? How many خبر does it have?"
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Which of these is a جملة فعلية?"
     },
-    "q2": {
+    "q14": {
       "prompt": "Which of these is a جملة اسمية?"
     },
-    "q3": {
-      "prompt": "Turn «نَضِجَتِ الثَّمَرَةُ» into a جملة اسمية"
+    "q15": {
+      "prompt": "Turn «نَجَحَتِ الطَّالِبَةُ» into a جملة اسمية"
     },
-    "q4": {
-      "prompt": "What is the sentence «العِلْمُ نُورٌ» made of?"
+    "q16": {
+      "prompt": "What is the sentence «الكِتَابُ مُفِيدٌ» made of?"
     },
-    "q5": {
-      "prompt": "What is the sentence «صَنَعَ النَّجَّارُ البَابَ» made of?",
+    "q17": {
+      "prompt": "What is the sentence «قَرَأَ المُعَلِّمُ الكِتَابَ» made of?",
       "correct": "فعل وفاعل ومفعول به",
       "wrong": [
         "مبتدأ وخبر",
@@ -90,13 +91,13 @@
         "only فعل ومفعول به"
       ]
     },
-    "q6": {
+    "q18": {
       "prompt": "Tap the word that is منصوب"
     },
-    "q7": {
+    "q19": {
       "prompt": "Tap the مبتدأ"
     },
-    "q8": {
+    "q20": {
       "prompt": "Tap the فاعل"
     },
     "q9": {
@@ -105,11 +106,14 @@
     "q10": {
       "text": "الجملة الفعلية needs a فعل and a {فاعل}, while الجملة الاسمية needs a مبتدأ and a {خبر}"
     },
-    "q11": {
-      "text": "«يَلْعَبُ الأَوْلَادُ» is a جملة {فعلية}"
+    "q21": {
+      "text": "«يَضْحَكُ الوَلَدُ» is a جملة {فعلية}"
     },
-    "q12": {
-      "text": "«الحَقُّ وَاضِحٌ» is a جملة {اسمية}"
+    "q22": {
+      "text": "«البَيْتُ كَبِيرٌ» is a جملة {اسمية}"
+    },
+    "q23": {
+      "prompt": "Which sentence means the same as «سَاعَدَ الرَّجُلُ المُعَلِّمَ»?"
     }
   },
   "summary": [
@@ -123,7 +127,7 @@
             "children": [
               {
                 "text": "فعل + فاعل",
-                "note": "حَضَرَ الضَّيْفُ"
+                "note": "نَجَحَ الطَّالِبُ"
               },
               {
                 "text": "فعل + فاعل + مفعول به",
@@ -137,7 +141,7 @@
             "children": [
               {
                 "text": "مبتدأ + خبر",
-                "note": "الضَّيْفُ حَاضِرٌ"
+                "note": "الطَّالِبُ نَاجِحٌ"
               }
             ]
           }

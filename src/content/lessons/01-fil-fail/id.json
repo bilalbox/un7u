@@ -11,7 +11,7 @@
     },
     {
       "title": "الفاعل",
-      "body": "اسم yang menunjukkan **siapa yang melakukan فعل**. Letaknya setelah فعل, dan akhirnya **مرفوع**, asalnya dengan ضمة: «طَارَ **العُصْفُورُ**»."
+      "body": "اسم yang menunjukkan **siapa yang melakukan فعل**. Letaknya setelah فعل, dan akhirnya **مرفوع**, asalnya dengan ضمة: «خَرَجَ **المُعَلِّمُ**»."
     },
     {
       "title": "Bagaimana menemukannya?",
@@ -24,22 +24,22 @@
       "siswa itu"
     ],
     "e2": [
-      "terbang",
-      "burung kecil itu"
+      "keluar",
+      "guru itu"
     ],
     "e3": [
-      "bermain",
+      "tertawa",
       "anak laki-laki itu"
     ],
     "e4": [
-      "berhasil",
-      "Fatimah"
+      "tidur",
+      "ibu itu"
     ],
     "e5": [
-      "bepergian",
-      "ayah",
-      "ke",
-      "kota itu"
+      "keluar",
+      "lelaki itu",
+      "dari",
+      "rumah itu"
     ],
     "e6": [
       "telah datang",
@@ -47,60 +47,60 @@
     ]
   },
   "why": {
-    "q1": "Maknanya sempurna dengan فعل dan فاعل. Pada pilihan lain, pendengar masih menunggu kelanjutannya.",
-    "q2": "Tanyakan: siapa yang tertawa? Jawabannya: الطفل.",
-    "q3": "Dialah yang keluar, dan di akhirnya ada ضمة.",
-    "q4": "Menunjukkan terjadinya sesuatu pada suatu waktu.",
-    "q5": "Tanyakan: siapa yang tidur?",
-    "q6": "Menunjukkan perbuatan membaca yang terjadi pada masa lampau.",
-    "q7": "فعل membutuhkan اسم yang menunjukkan pelakunya, dan akhirnya مرفوع.",
-    "q8": "فاعل itu مرفوع, maka di akhirnya ada ضمة.",
-    "q9": "Yang pertama menunjukkan kejadian, yang kedua menunjukkan pelakunya.",
+    "q13": "Maknanya sempurna dengan فعل dan فاعل. Pada pilihan lain, pendengar masih menunggu kelanjutannya.",
+    "q14": "Tanyakan: siapa yang tertawa? Jawabannya: الرجل.",
+    "q15": "Dialah yang keluar, dan di akhirnya ada ضمة.",
+    "q16": "Menunjukkan terjadinya sesuatu pada suatu waktu.",
+    "q17": "Tanyakan: siapa yang datang?",
+    "q18": "Menunjukkan perbuatan tertawa yang terjadi pada masa lampau.",
+    "q19": "فعل membutuhkan اسم yang menunjukkan pelakunya, dan akhirnya مرفوع.",
+    "q20": "فاعل itu مرفوع, maka di akhirnya ada ضمة.",
+    "q21": "Yang pertama menunjukkan kejadian, yang kedua menunjukkan pelakunya.",
     "q10": "Dengan pertanyaan ini Anda dapat menemukan فاعل di setiap kalimat.",
     "q11": "Ia مرفوع dan terletak setelah فعل-nya.",
     "q12": "فاعل itu مرفوع, dan ضمة adalah tanda asal bagi رفع."
   },
   "notice": {
     "e1": "Siapa yang menulis? Ketuk kata yang menunjukkannya.",
-    "e2": "Apa yang terbang?",
-    "e3": "Siapa yang bermain? Apakah permainannya sudah berlalu atau sedang berlangsung?",
-    "e4": "Siapa yang berhasil? Harakat apa yang ada di akhir namanya?",
+    "e2": "Siapa yang keluar?",
+    "e3": "Siapa yang tertawa? Apakah tertawanya sudah berlalu atau sedang berlangsung?",
+    "e4": "Siapa yang tidur? Harakat apa yang ada di akhir kata itu?",
     "e5": "Dua kata mana yang maknanya sudah sempurna walaupun kata-kata setelahnya dibuang?",
     "e6": "Apa yang telah datang?"
   },
   "questions": {
-    "q1": {
+    "q13": {
       "prompt": "Mana yang merupakan جملة مفيدة?"
     },
-    "q2": {
-      "prompt": "Mana فاعل dalam «ضَحِكَ الطِّفْلُ»?",
-      "correct": "الطِّفْلُ",
+    "q14": {
+      "prompt": "Mana فاعل dalam «ضَحِكَ الرَّجُلُ»?",
+      "correct": "الرَّجُلُ",
       "wrong": [
         "ضَحِكَ",
         "الضَّحِكُ",
         "Tidak ada فاعل di dalamnya"
       ]
     },
-    "q3": {
+    "q15": {
       "prompt": "Ketuk فاعل-nya"
     },
-    "q4": {
+    "q16": {
       "prompt": "Ketuk فعل-nya"
     },
-    "q5": {
+    "q17": {
       "prompt": "Ketuk فاعل-nya"
     },
-    "q6": {
+    "q18": {
       "prompt": "Kata mana yang merupakan فعل?"
     },
-    "q7": {
+    "q19": {
       "prompt": "Lengkapi kalimatnya"
     },
-    "q8": {
+    "q20": {
       "prompt": "Kalimat mana yang harakatnya benar?"
     },
-    "q9": {
-      "text": "«وَقَفَ الحَارِسُ»: kata pertama adalah {فعل}, dan kata kedua adalah {فاعل}"
+    "q21": {
+      "text": "«ضَحِكَ المُعَلِّمُ»: kata pertama adalah {فعل}, dan kata kedua adalah {فاعل}"
     },
     "q10": {
       "text": "Setelah فعل kita bertanya: {siapa yang melakukannya?} Jawabannya adalah {الفاعل}",

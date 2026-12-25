@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { untrack } from 'svelte';
+  import { tick, untrack } from 'svelte';
   import { loadExplanation } from '../content';
   import type { Lesson } from '../content/types';
   import Example from '../components/Example.svelte';
@@ -12,13 +12,33 @@
   import { settings } from '../lib/settings.svelte';
   import { bare } from '../lib/text';
   import { term } from '../lib/terms';
+  import { isKnown, wordsToAsk } from '../lib/words.svelte';
   import { digits, ui } from '../ui';
+  import WarmUp from './WarmUp.svelte';
 
   let { lesson }: { lesson: Lesson } = $props();
   const explanation = $derived(loadExplanation(lesson.id, settings.locale));
 
   let step = $state(untrack(() => recordOf(lesson.id)?.step ?? 0));
   let area = $state<HTMLElement>();
+
+  /** New words are asked once, between the opening and the first step. */
+  const words = $derived(wordsToAsk(lesson, settings.locale));
+  let warmUp = $state<'before' | 'on' | 'over'>('before');
+
+  function start() {
+    if (warmUp === 'before' && words.length) {
+      warmUp = 'on';
+      window.scrollTo(0, 0);
+    } else move(1);
+  }
+
+  async function begin() {
+    warmUp = 'over';
+    // The lesson is drawn again first, so that its step can take the focus.
+    await tick();
+    move(1);
+  }
 
   function move(to: number) {
     step = to;
@@ -28,6 +48,9 @@
   }
 </script>
 
+{#if warmUp === 'on'}
+  <WarmUp words={untrack(() => words)} ondone={begin} />
+{:else}
 {#await explanation then { content, locale }}
   {const cards = $derived(content.cards.length)}
   {const examples = $derived(lesson.examples.length)}
@@ -47,6 +70,7 @@
         {#if at === 0}
           <h1 lang="ar" dir="rtl">{term(lesson.title)}</h1>
           <div class="goal" lang={locale}><Rich text={content.goal} /></div>
+          {#if warmUp === 'before' && words.length}<p class="words">{ui.wordsFirst(digits(words.length))}</p>{/if}
         {:else if cardAt >= 1 && cardAt <= cards}
           {const card = $derived(content.cards[cardAt - 1]!)}
           <div lang={locale}>
@@ -58,7 +82,7 @@
           {const notice = $derived(content.notice?.[example.id])}
           <h2 class="small">{ui.exampleOf(digits(exampleAt), digits(examples))}</h2>
           {#if notice}<div class="notice" lang={locale}><Rich text={notice} /></div>{/if}
-          <Example {example} glosses={content.glosses?.[example.id]} glossLang={locale} closed={!!notice} explain={exampleAt === 1} />
+          <Example {example} glosses={content.glosses?.[example.id]} known={example.words.map((w) => isKnown(lesson, w.text))} glossLang={locale} closed={!!notice} explain={exampleAt === 1} />
         {:else if last}
           <h2>{ui.summary}</h2>
           <Summary blocks={content.summary} dir={locale === 'ar' ? 'rtl' : 'ltr'} />
@@ -76,7 +100,7 @@
       {#if last}
         <button class="button" onclick={() => go(`quiz-${lesson.id}`)}>{ui.startQuiz}</button>
       {:else}
-        <button class="button" onclick={() => move(at + 1)}>{at === 0 ? ui.start : ui.next}</button>
+        <button class="button" onclick={() => (at === 0 ? start() : move(at + 1))}>{at === 0 ? ui.start : ui.next}</button>
       {/if}
       {#if at === 0}
         <button class="button quiet" onclick={() => go(`quiz-${lesson.id}`)}>{ui.testOut}</button>
@@ -90,6 +114,7 @@
     </nav>
   </main>
 {/await}
+{/if}
 
 <style>
   .page {
@@ -112,6 +137,10 @@
     margin-top: 0.75rem;
     color: var(--muted);
     font-size: 1.25rem;
+  }
+  .words {
+    margin-top: 0.75rem;
+    font-size: 1rem;
   }
   h2 {
     font-size: 1.5rem;

@@ -7,6 +7,7 @@ import { fadeFor, type Fade } from './harakat';
 import { authored, findItem, lessonQuiz, shuffle, spread, type Item } from './questions';
 import { MASTERED, grade, type QuestionRecord } from './schedule';
 import { settings } from './settings.svelte';
+import { clearWords, restoreWords, savedWords, type WordState } from './words.svelte';
 
 export interface LessonRecord {
   key: string;
@@ -226,6 +227,8 @@ interface Backup {
   version: 1;
   questions: QuestionRecord[];
   lessons: LessonRecord[];
+  /** Left out of copies made before the word warm-up. */
+  words?: Record<string, WordState>;
 }
 
 export const exportProgress = (): string =>
@@ -234,6 +237,7 @@ export const exportProgress = (): string =>
     version: 1,
     questions: [...questions.values()],
     lessons: [...visited.values()],
+    words: savedWords(),
   } satisfies Backup);
 
 export async function importProgress(json: string): Promise<boolean> {
@@ -252,6 +256,7 @@ export async function importProgress(json: string): Promise<boolean> {
   await resetProgress();
   for (const r of qs) questions.set(r.key, r);
   for (const r of ls) visited.set(r.key, r);
+  restoreWords(data.words);
   await Promise.all([write('questions', ...qs), write('lessons', ...ls)]);
   return true;
 }
@@ -259,5 +264,6 @@ export async function importProgress(json: string): Promise<boolean> {
 export async function resetProgress(): Promise<void> {
   questions.clear();
   visited.clear();
+  clearWords();
   await clearAll();
 }

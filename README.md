@@ -83,6 +83,26 @@ Keep question ids stable, because saved progress refers to them. `npm test` chec
 at least 5 examples and 10 questions, one right answer per question, an explanation for each answer,
 and that each word's final vowel agrees with its written i'rab. It also checks that every example word has a gloss.
 
+## Words before the lesson
+
+This is a pilot in unit 1. A lesson that brings new words asks for their meaning before its first step
+(`src/screens/WarmUp.svelte`). The learner can skip it at any time, and it never locks the lesson or counts
+towards completing it. Arabic has no translations, so it has no warm-up.
+
+`src/content/words.json` lists the words, each under the lesson that uses it first: `text` as it is shown
+(no `ال`, no case ending), `forms` for the other forms the lessons use, and a `meaning` per language.
+Particles and names are left out. `src/lib/words.svelte.ts` holds the rules:
+
+- a word answered right at the first try is **known**, and its translation below the examples stays hidden
+  until the word is tapped;
+- a word that is missed is shown, asked again until it is right, and asked once more in the next lesson
+  that uses it;
+- lessons with no words in the list show every translation and ask nothing.
+
+`npm test` checks that the lessons with a warm-up use only words from the list, that none is used before the
+lesson that teaches it, and that a lesson has at most 12 new words. When the endings decide a question («من
+الذي سأل؟»), use two nouns that could both do the action, so that the meaning does not give the answer away.
+
 ## I'rab drills
 
 `src/content/drills/{quran,hadith,hikam}.json` hold the passages. Every word has its full `irab`; a
@@ -112,7 +132,8 @@ matn and i'rab stay in Arabic, and so do lesson and unit titles.
 
 To add another language, such as French (`fr`):
 
-1. Copy `en.json` to `fr.json` in each lesson folder and translate the values. Keep the keys, the
+1. Copy `en.json` to `fr.json` in each lesson folder and translate the values. Add the `meaning` of each word in
+   `src/content/words.json`. Keep the keys, the
    number of cards, one gloss for each example word, and the shape of the summary. `questions` holds only what differs from `core.json`: a `prompt`, a `text` with the
    same `{blanks}`, or reworded choices. A question that is pure i'rab needs no entry.
 2. Copy `src/ui/en.ts` to `fr.ts` and register it in `src/ui/index.ts`, with the language's name.
@@ -130,6 +151,8 @@ never refer to them as "the first" or "the second" in `why`.
 
 - IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
 - localStorage (`nahw-settings`): theme, text size, explanation language and whether it was chosen.
+- localStorage (`nahw-words`): which words of the warm-ups are known or missed. It is apart from IndexedDB so that
+  an earlier version of the app can still open the progress.
 - Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a
   new build is deployed, the app offers to update on the home screen.
 
