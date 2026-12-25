@@ -13,6 +13,10 @@ export const id: Strings = {
   reviewEmpty:
     'Belum ada yang perlu diulang. Soal dari pelajaran yang sudah Anda uji akan muncul lagi di sini setelah beberapa hari agar melekat.',
   status: { new: 'Belum dimulai', started: 'Sudah dimulai', done: 'Selesai', mastered: 'Dikuasai' },
+  mastery: 'Penguasaan Anda',
+  masteryNote:
+    'Penguasaan sebuah pelajaran bertambah saat Anda menjawab soalnya dengan benar, di kuis dan dalam latihan إعراب dari القرآن, الحديث, الأمثال, dan الحكم, lalu benar lagi beberapa hari kemudian.',
+  masteryGrew: 'Penguasaan Anda bertambah',
   close: 'Tutup',
   back: 'Kembali',
   next: 'Lanjut',
@@ -20,6 +24,11 @@ export const id: Strings = {
   tree: 'شجرة الإعراب',
   treeNote: 'Panah berjalan dari sebuah kata ke kata yang berkaitan dengannya, dan di atasnya tertulis nama hubungannya. Yang di dalam kurung itu مستتر atau محذوف.',
   summary: 'Ringkasan',
+  lessonTerms: 'Istilah tata bahasa',
+  wordRole: 'Fungsi',
+  wordCase: 'Status',
+  wordMarker: 'Tanda',
+  tapSentence: 'Ketuk satu kata untuk melihat fungsinya dan arti kalimat.',
   tapWord: 'Ketuk sebuah kata untuk melihat إعراب-nya',
   tapGloss: 'Ketuk sebuah kata untuk melihat إعراب dan artinya',
   wordsFirst: (n) => `Kata baru yang dicek dulu: ${n}`,
@@ -96,6 +105,9 @@ export const id: Strings = {
   offlineYes: 'Seluruh aplikasi sudah tersimpan di perangkat Anda dan dapat dipakai tanpa internet.',
   offlineNo:
     'Aplikasi belum tersimpan di perangkat ini. Buka situsnya sekali saat tersambung internet agar tersimpan.',
+  sources: 'Sumber',
+  sourcesNote:
+    'Matannya dari الآجرومية dan, di unit terakhir, dari قواعد الإعراب karya Ibnu Hisyam. Terjemahan bahasa Indonesianya adalah terjemahan mesin (AI) yang belum diperiksa oleh guru, jadi mungkin ada kesalahan.',
   progress: 'Kemajuan Anda',
   progressNote:
     'Kemajuan Anda hanya tersimpan di perangkat ini. Unduh salinannya untuk memindahkannya ke perangkat lain.',

@@ -1,21 +1,21 @@
 {
-  "goal": "Build your first complete sentence from two words, and recognise who does the action.",
+  "goal": "Find the action and the person or thing doing it in a short Arabic sentence.",
   "cards": [
     {
-      "title": "الجملة المفيدة",
-      "body": "Say «كَتَبَ». The listener asks: who?\nSay «الطَّالِبُ». The listener asks: what about him?\nSay «**كَتَبَ الطَّالِبُ**». The meaning is complete, so this is a جملة مفيدة."
+      "title": "A complete sentence (جملة مفيدة)",
+      "body": "كَتَبَ **الطَّالِبُ** — **The student** wrote.\nWhat happened? Someone wrote. Who wrote? The student. Together the words express a complete thought.\nكَتَبَ can also mean “He wrote.” If we know who “he” is, Arabic can leave his name out."
     },
     {
-      "title": "الفعل",
-      "body": "A word that shows something happening at some time:\nit has happened: «**كَتَبَ**»\nit is happening or will happen: «**يَكْتُبُ**»\nit is asked for: «**اكْتُبْ**»"
+      "title": "The verb (فعل)",
+      "body": "**كَتَبَ** — He **wrote**. The action is past.\n**يَكْتُبُ** — He **is writing** or **will write**. The action is happening now or will happen later.\n**اكْتُبْ** — **Write!** This is a command.\nEach form is a verb: it tells us about an action and when it happens."
     },
     {
-      "title": "الفاعل",
-      "body": "The اسم that shows **who did the فعل**. It comes after the فعل, and its ending is **مرفوع**, by default with a ضمة: «خَرَجَ **المُعَلِّمُ**»."
+      "title": "The doer (فاعل)",
+      "body": "خَرَجَ **المُعَلِّمُ** — **The teacher** went out.\nWho went out? The teacher. The noun (اسم) that tells us who did it is the doer (فاعل).\nIts grammatical case is مرفوع. Here the sign is a ضمة, the small mark above the last letter: **مُ** (mu)."
     },
     {
-      "title": "How do you find it?",
-      "body": "After the فعل, ask: **who did it?** or **what did it?** The answer is the فاعل."
+      "title": "How to find the doer",
+      "body": "يَضْحَكُ **الوَلَدُ** — **The boy** is laughing.\nIn these active sentences, find the verb and ask “Who or what did it?” Here the answer is الوَلَدُ. Its job is فاعل, its case is مرفوع and its sign is ضمة (**دُ**)."
     }
   ],
   "glosses": {
@@ -28,7 +28,7 @@
       "the teacher"
     ],
     "e3": [
-      "laughs",
+      "is laughing",
       "the boy"
     ],
     "e4": [
@@ -47,33 +47,33 @@
     ]
   },
   "why": {
-    "q13": "Its meaning is complete with a فعل and a فاعل. With the others, the listener is still waiting for the rest.",
-    "q14": "Ask: who laughed? The answer: الرجل.",
-    "q15": "He is the one who went out, and he ends in a ضمة.",
-    "q16": "It shows something happening at some time.",
-    "q17": "Ask: who came?",
-    "q18": "It shows laughing that took place in the past.",
-    "q19": "The فعل needs an اسم that shows who did it, and its ending is مرفوع.",
-    "q20": "The فاعل is مرفوع, so it ends in a ضمة.",
-    "q21": "The first shows the event, and the second shows who did it.",
-    "q10": "With this question you can find the فاعل in any sentence.",
-    "q11": "It is مرفوع and comes after its فعل.",
-    "q12": "The فاعل is مرفوع, and the ضمة is the original sign of رفع."
+    "q22": "The boy went out. خَرَجَ tells what happened and الوَلَدُ tells who did it. The other choices have no verb.",
+    "q14": "The man laughed. الرَّجُلُ names the person laughing and ends in لُ. It is the فاعل.",
+    "q15": "The student went out of the house. الطَّالِبُ ends in بُ and names the doer (فاعل). مِنَ البَيْتِ tells us where he came from.",
+    "q16": "The boy is sleeping in the house. يَنَامُ means “is sleeping”, so it is the verb.",
+    "q17": "The mother came to the house. الأُمُّ names the person who came. The ضمة on م is the sign that this فاعل is مرفوع.",
+    "q18": "ضَحِكَ means “he laughed”, a past action. رَجُلٌ (a man) and بَيْتٌ (a house) are nouns. فِي means “in”.",
+    "q19": "The teacher came. The teacher is the doer, so choose المُعَلِّمُ with a ضمة on م to mark the case مرفوع.",
+    "q20": "The student slept. نَامَ means “slept”. The doer الطَّالِبُ is مرفوع, shown here by the ضمة on ب.",
+    "q21": "The teacher laughed. ضَحِكَ tells what happened (فعل). المُعَلِّمُ tells who laughed (فاعل).",
+    "q10": "“Who wrote?” asks for the writer, the فاعل. “When?” asks about time, not the doer.",
+    "q11": "In “The student wrote”, the student did the writing. The noun الطَّالِبُ names the doer, so its role is فاعل.",
+    "q12": "The student wrote. The last syllable بُ sounds like “bu”. The mark is ضمة, the sign here of the case مرفوع."
   },
   "notice": {
-    "e1": "Who wrote? Tap the word that shows it.",
-    "e2": "Who went out?",
-    "e3": "Who is laughing? Is the laughing over, or is it going on now?",
-    "e4": "Who slept? Which vowel mark is at the end of that word?",
-    "e5": "Which two words are already complete in meaning, even if the words after them are removed?",
-    "e6": "What has come?"
+    "e1": "Who wrote? Tap the word that names the writer.",
+    "e2": "Who went out? Look at the last letter of that word.",
+    "e3": "Who is laughing? Which word tells you what he is doing?",
+    "e4": "Who slept? What mark do you see above the last letter of that word?",
+    "e5": "Who went out? Which words tell you where he came from?",
+    "e6": "What has come? The doer need not be a person."
   },
   "questions": {
-    "q13": {
-      "prompt": "Which of these is a جملة مفيدة?"
+    "q22": {
+      "prompt": "Which complete sentence names both the action and the doer?"
     },
     "q14": {
-      "prompt": "Which word is the فاعل in «ضَحِكَ الرَّجُلُ»?",
+      "prompt": "Who laughed in «ضَحِكَ الرَّجُلُ»? Choose the doer (فاعل).",
       "correct": "الرَّجُلُ",
       "wrong": [
         "ضَحِكَ",
@@ -82,38 +82,38 @@
       ]
     },
     "q15": {
-      "prompt": "Tap the فاعل"
+      "prompt": "Who went out? Tap the doer (فاعل)."
     },
     "q16": {
-      "prompt": "Tap the فعل"
+      "prompt": "Tap the verb (فعل). What is the boy doing?"
     },
     "q17": {
-      "prompt": "Tap the فاعل"
+      "prompt": "Who came? Tap the فاعل."
     },
     "q18": {
-      "prompt": "Which word is a فعل?"
+      "prompt": "Which word is a verb (فعل)?"
     },
     "q19": {
-      "prompt": "Complete the sentence"
+      "prompt": "Complete the sentence to say “The teacher came.”"
     },
     "q20": {
-      "prompt": "Which sentence has the correct vowel marks?"
+      "prompt": "Which spelling has the right vowel marks for “The student slept”?"
     },
     "q21": {
-      "text": "«ضَحِكَ المُعَلِّمُ»: the first word is a {فعل}, and the second is a {فاعل}"
+      "text": "«ضَحِكَ المُعَلِّمُ» — The teacher laughed. The first word is the {فعل} and the second is the {فاعل}."
     },
     "q10": {
-      "text": "After the فعل we ask: {who did it?} The answer is {الفاعل}",
+      "text": "In these active sentences we ask: {who did it?} The answer is {الفاعل}.",
       "extra": [
         "when was it done?",
         "الفعل"
       ]
     },
     "q11": {
-      "text": "The اسم that shows who did the فعل is called {الفاعل/فاعل}"
+      "text": "What is the Arabic term for the doer? It starts with ف: {الفاعل/فاعل}."
     },
     "q12": {
-      "text": "The vowel mark at the end of the فاعل in «كَتَبَ الطَّالِبُ» is the {الضمة/ضمة}"
+      "text": "«كَتَبَ الطَّالِبُ» — The student wrote. Name the mark on the final ب in Arabic. Hint: the sound is u. {الضمة/ضمة}"
     }
   },
   "summary": [
@@ -126,23 +126,47 @@
         ],
         "rows": [
           [
-            "الفعل",
+            "Verb (فعل)",
             "What happened?",
-            "**كَتَبَ** الطَّالِبُ"
+            "**كَتَبَ** الطَّالِبُ — The student **wrote**."
           ],
           [
-            "الفاعل",
-            "Who did it?",
-            "كَتَبَ **الطَّالِبُ**"
+            "Doer (فاعل)",
+            "Who wrote?",
+            "كَتَبَ **الطَّالِبُ** — **The student** wrote."
           ]
         ]
       }
     },
     {
       "points": [
-        "A فعل and a فاعل are enough to make a جملة مفيدة.",
-        "The فاعل comes after its فعل, and it is **مرفوع**."
+        "The doer can be understood: خَرَجَ can mean “He went out.”",
+        "Here الطَّالِبُ has the role **فاعل**, the case **مرفوع** and the sign **ضمة** (بُ)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The student** wrote.",
+    "e2": "**The teacher** went out.",
+    "e3": "**The boy** is laughing.",
+    "e4": "**The mother** slept.",
+    "e5": "**The man** went out of the house.",
+    "e6": "**The truth** has come."
+  },
+  "glossary": {
+    "جملة مفيدة": "a sentence that expresses a complete thought",
+    "فعل": "verb: tells what happens",
+    "فعل ماضٍ": "past verb: an action that already happened",
+    "فعل مضارع": "verb for a present or future action",
+    "فعل أمر": "command: tells someone to do something",
+    "اسم": "noun: names a person, thing or idea",
+    "فاعل": "doer: who or what performs the action",
+    "مرفوع": "the case of the doer, marked here by ضمة",
+    "ضمة": "بُ (bu): short u above the letter",
+    "فتحة": "بَ (ba): short a above the letter",
+    "كسرة": "بِ (bi): short i below the letter",
+    "سكون": "بْ (b): no vowel after the consonant",
+    "حرف خفض": "preposition, like مِنَ (from)",
+    "مخفوض": "the case after a preposition, marked here by كسرة"
+  }
 }

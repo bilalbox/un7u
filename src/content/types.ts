@@ -14,6 +14,8 @@ export interface Word {
   text: string;
   /** Full i'rab of the word as it is taught. */
   irab: string;
+  /** Optional teaching breakdown. The ending is the exact suffix to highlight. */
+  guide?: [role: string, status: string, marker: string, ending: string] | [role: string];
   /** The word is the point of the example (a word the lesson is about). */
   focus?: boolean;
   /** Index of the word that governs it (العامل), where one word does. */
@@ -168,12 +170,20 @@ export type SummaryBlock =
 export interface Explanation {
   goal: string;
   cards: { title: string; body: string }[];
+  /** The matn in this language, terms left in Arabic. Left out of `ar.json`. */
+  matn?: string;
+  /** One line for a matn that seems to disagree with the lesson. */
+  matnNote?: string;
   summary: SummaryBlock[];
   /**
    * The meaning of each word of each example, by example id: one gloss per word,
    * in the order of the words. Left out of `ar.json`.
    */
   glosses?: Record<string, string[]>;
+  /** Natural sentence translations by example id, distinct from word glosses. */
+  translations?: Record<string, string>;
+  /** Arabic terms and their short explanations in the lesson language. */
+  glossary?: Record<string, string>;
   /** What to look for in an example, by example id; for `examplesFirst`. */
   notice?: Record<string, string>;
   /**

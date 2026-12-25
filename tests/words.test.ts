@@ -43,10 +43,18 @@ describe.each(withWarmUp.map((l) => [l.id, l] as const))('words of %s', (id, les
   });
   it('uses only words of the list, none before the lesson that teaches it', async () => {
     const texts = [JSON.stringify([lesson.examples.map((e) => e.words.map((w) => w.text)), lesson.questions])];
-    for (const locale of ['ar', 'en', 'id'] as const) texts.push(JSON.stringify((await loadExplanation(id, locale)).content));
+    for (const locale of ['ar', 'en', 'id'] as const) {
+      const { content } = await loadExplanation(id, locale);
+      // Isolated endings (ـَيْنِ) are not words. The حال explanations gloss
+      // “how?” and the implied “he” inline, not as new exercise vocabulary.
+      // Nor does the matn teach words: it is quoted with its meaning beside it.
+      const { cards, why, matn, matnNote, ...rest } = content;
+      const notes = JSON.stringify([cards, why]);
+      texts.push(JSON.stringify(rest), id === 'hal' ? notes.replace(/كَيْفَ|هُوَ/g, '') : notes);
+    }
     const off = new Set<string>();
     for (const text of vowelled(texts.join(' '))) {
-      if (NOT_ASKED.includes(bare(text))) continue;
+      if (text.startsWith('ـ') || NOT_ASKED.includes(bare(text))) continue;
       const w = findWord(text);
       if (!w || place(w.lesson) > place(id)) off.add(text);
     }

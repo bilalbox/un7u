@@ -1,23 +1,29 @@
 {
-  "goal": "Know the اسم that shows the state at the time the فعل happens.",
+  "goal": "Identify whose state a حال describes and which ending tells you.",
   "cards": [
     {
-      "title": "الحال",
-      "body": "A description that is منصوب and shows the **state** when the فعل happened. It answers the question **how?**: «جَاءَ الوَلَدُ **ضَاحِكًا**»."
+      "title": "In what state? • الحال",
+      "body": "جَاءَ الوَلَدُ **ضَاحِكًا** — The boy came **laughing**.\nWhat was the boy doing as he came? **ضَاحِكًا** tells us his state at that moment. That is the job of a **حال**. Ask **كَيْفَ؟** (How? In what state?)."
     },
     {
-      "title": "صاحب الحال",
-      "body": "It may be the فاعل: «رَجَعَ الوَلَدُ **مَسْرُورًا**».\nIt may also be the مفعول به: «رَأَى المُعَلِّمُ الطَّالِبَةَ **ضَاحِكَةً**».\nIts ending shows its صاحب: in «رَأَى الوَلَدُ الأُمَّ **جَالِسًا**» the boy is sitting, and in «رَأَى الوَلَدُ الأُمَّ **جَالِسَةً**» the mother is."
+      "title": "Whose state? • صاحب الحال",
+      "body": "The person or thing described is the **صاحب الحال**. Look for a match in gender and number.\nرَأَى الوَلَدُ الأُمَّ **جَالِسًا** — The boy was **sitting** when he saw his mother. The masculine form matches the boy, the فاعل.\nرَأَى الوَلَدُ الأُمَّ **جَالِسَةً** — The boy saw his mother **sitting**. The feminine ending **ـَةً** points to his mother, the مفعول به.\nخَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ** — The two students went out **happy**. The dual ending **ـَيْنِ** describes both students."
     },
     {
-      "title": "Its conditions",
-      "body": "It must be a **نكرة**.\nIt comes **after the sentence is complete**.\nUsually صاحب الحال is a **معرفة**."
+      "title": "The single-word pattern",
+      "body": "رَجَعَ الوَلَدُ — The boy came back. The thought is already complete.\nرَجَعَ الوَلَدُ **مَسْرُورًا** — The boy came back **happy**. The added حال is indefinite (نكرة) and its case is منصوب. Here the sign is the فتحة in **ـًا**. The صاحب الحال is usually definite (معرفة), like الوَلَدُ, “the boy”."
     },
     {
-      "title": "حال or نعت?",
-      "body": "صاحب الحال is a معرفة and the حال is a نكرة: «رَأَيْتُ الوَلَدَ **ضَاحِكًا**».\nA نعت, however, follows its منعوت: «رَأَيْتُ وَلَدًا **ضَاحِكًا**» and «رَأَيْتُ الوَلَدَ **الضَّاحِكَ**»."
+      "title": "In what state, or which one?",
+      "body": "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — I saw the boy **laughing**. In what state? The indefinite حال tells us what the boy was doing then.\nرَأَيْتُ وَلَدًا **ضَاحِكًا** — I saw **a laughing boy**. Which boy? The adjective (نعت) matches وَلَدًا in case and definiteness. Both are indefinite.\nرَأَيْتُ الوَلَدَ **الضَّاحِكَ** — I saw **the laughing boy**. Now both words have ال."
+    },
+    {
+      "title": "A whole clause as حال",
+      "body": "رَأَيْتُ الوَلَدَ **يَضْحَكُ** — I saw the boy **laughing**.\nWho was laughing? The implied subject هُوَ (he) refers to the boy. The verb يَضْحَكُ stays مرفوع, with **ـُ**. The whole clause “he was laughing” fills the حال position (في محل نصب حال)."
     }
   ],
+  "matn": "The حال is the اسم that is منصوب and makes clear what was unclear about someone’s or something’s state, such as «جَاءَ زَيْدٌ رَاكِبًا» (Zayd came riding), «رَكِبْتُ الفَرَسَ مُسْرَجًا» (I rode the horse saddled), «لَقِيتُ عَبْدَ اللهِ رَاكِبًا» (I met Abdullah riding), and the like. The حال is only ever نكرة. It comes only after the sentence is complete, and its صاحب is only ever معرفة.",
+  "matnNote": "The author states the general rule. The lesson says that the صاحب الحال is usually معرفة, because there are exceptions.",
   "glosses": {
     "e1": [
       "came back",
@@ -48,24 +54,26 @@
     "e6": [
       "I saw",
       "the boy",
-      "laughing"
+      "he laughs"
     ]
   },
   "why": {
-    "q4": "«كيف جاء؟ جاء ضاحكًا».",
-    "q7": "These are the conditions of the author of the matn: a نكرة, after the sentence is complete, and its صاحب is a معرفة.",
-    "q12": "It shows the state while going out, and it is a نكرة that is منصوب.",
-    "q13": "It is a نكرة after a معرفة, and it shows the state.",
-    "q14": "It matches «ولدًا» in التنكير, so it is a نعت.",
-    "q15": "«جالسًا» is مذكر, so its صاحب is المعلم. If الطالبة had been sitting, it would be «جالسة».",
-    "q16": "«جالسة» is مؤنث, so its صاحب is الطالبة, even though المعلم stands closer to it.",
-    "q17": "«ضاحكًا» is a نكرة that is منصوب after a معرفة, so it is a حال. «الضاحك» is a نعت: it tells which teacher came in.",
-    "q18": "A حال is a نكرة that is منصوب, and here it is a جمع مذكر سالم.",
-    "q19": "It shows the state of the man while going out.",
-    "q20": "The فتحة appears on the ياء of an اسم منقوص.",
-    "q21": "It is a مثنى that is مؤنث, منصوب with ياء.",
-    "q22": "It is a جمع مذكر سالم, منصوب with ياء.",
-    "q23": "«ضاحكين» is a مثنى, so its صاحب is الطالبان. If المعلم had been laughing, it would be «ضاحكًا»."
+    "q4": "The boy came laughing. “Laughing” tells us how he came, so the question for a حال is كَيْفَ؟ (In what state?).",
+    "q24": "The boy came back happy. مَسْرُورًا has no ال and ends in ـًا: it is نكرة and منصوب with a فتحة. الوَلَدُ has ال. The صاحب الحال is usually معرفة.",
+    "q12": "The student left the house feeling sad. حَزِينًا (sad) tells us his state as he left. Its ـًا ending marks an indefinite, منصوب حال.",
+    "q13": "I saw the boy laughing. الوَلَدَ is definite, but ضَاحِكًا is indefinite. It tells us the boy’s state then, so it is a حال. The فتحة marks it as منصوب.",
+    "q14": "I saw a laughing boy. Which boy? وَلَدًا and ضَاحِكًا are both indefinite and both end in ـًا. Here the adjective is a نعت, منصوب like the noun it describes.",
+    "q15": "The student asked the teacher a question while he was sitting. جَالِسًا is masculine singular, so it describes the teacher, the مفعول به.",
+    "q16": "The student was sitting when she asked the teacher a question. The feminine ـَةً in جَالِسَةً matches الطَّالِبَةُ. The فاعل is the صاحب الحال even though the teacher is mentioned closer to the حال.",
+    "q17": "The teacher came in laughing. ضَاحِكًا is indefinite and منصوب: it tells us how he came in. المُعَلِّمُ الضَّاحِكُ means “the laughing teacher”. Both words have ال and end in ـُ, so the نعت tells us which teacher.",
+    "q18": "The teachers came back happy. The doer المُعَلِّمُونَ ends in ـُونَ. The حال مَسْرُورِينَ matches the masculine plural but takes ـِينَ because it is منصوب, marked by ي.",
+    "q19": "The man went out in a hurry. الرَّجُلُ names the doer (فاعل) and ends in ـُ. He is also the صاحب الحال because مُسْرِعًا tells us his state. That word is a حال, منصوب with a فتحة.",
+    "q20": "The teacher went home on foot. “Walking” describes how he went home. In the منصوب form مَاشِيًا, the ي of مَاشٍ reappears and takes the فتحة.",
+    "q21": "The two girls came in laughing. الطَّالِبَتَانِ refers to two female students. Change ة to ت and add ـَيْنِ for the منصوب dual: ضَاحِكَتَيْنِ.",
+    "q22": "The teachers went out in a hurry. The حال describes several male teachers. Use the منصوب masculine plural ending ـِينَ, giving مُسْرِعِينَ.",
+    "q23": "The two students were laughing when they saw the teacher. The dual ending ـَيْنِ in ضَاحِكَيْنِ points to الطَّالِبَانِ. For one teacher it would be ضَاحِكًا.",
+    "q25": "The two students were laughing when they saw the teachers. The ending ـَيْنِ in ضَاحِكَيْنِ is dual: the فتحة before ي points to the two students.",
+    "q26": "The two students saw the teachers laughing. The ending ـِينَ in ضَاحِكِينَ is masculine plural: the كسرة before ي points to the teachers, not the pair of students."
   },
   "questions": {
     "q4": {
@@ -77,32 +85,32 @@
         "Where?"
       ]
     },
-    "q7": {
-      "text": "The conditions of the حال: it must be a {نكرة}, come after {تمام} الكلام, and its صاحب must be a {معرفة}"
+    "q24": {
+      "text": "رَجَعَ الوَلَدُ مَسْرُورًا — The boy came back happy. The حال is indefinite ({نكرة}). Its case is {منصوب}. The صاحب الحال is usually definite ({معرفة})."
     },
     "q12": {
-      "prompt": "Tap the حال"
+      "prompt": "Tap the حال: which word describes the student’s state on leaving the house?"
     },
     "q13": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     },
     "q14": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     },
     "q15": {
-      "prompt": "What is صاحب الحال here?",
-      "correct": "المعلم",
+      "prompt": "Who was sitting (صاحب الحال)?",
+      "correct": "The male teacher",
       "wrong": [
-        "الطالبة",
+        "The female student",
         "Both of them",
         "The sentence does not tell us"
       ]
     },
     "q16": {
-      "prompt": "What is صاحب الحال here?",
-      "correct": "الطالبة",
+      "prompt": "Who was sitting (صاحب الحال)?",
+      "correct": "The female student",
       "wrong": [
-        "المعلم",
+        "The male teacher",
         "Both of them",
         "The sentence does not tell us"
       ]
@@ -113,22 +121,43 @@
     "q18": {
       "prompt": "Which sentence is correct?"
     },
+    "q19": {
+      "text": "خَرَجَ الرَّجُلُ مُسْرِعًا — The man went out in a hurry. الرَّجُلُ is the doer ({فاعل}) and the person described ({صاحب} الحال). مُسْرِعًا is a {حال} in the منصوب case."
+    },
     "q20": {
-      "text": "Complete with a حال from «مَاشٍ»: «رَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}»"
+      "text": "The teacher went home on foot. Use مَاشٍ (walking) as a حال. Hint: put the ي back before adding the ending.\nرَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}"
     },
     "q21": {
-      "text": "Complete with a حال from «ضَاحِك»: «دَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}»"
+      "text": "The two girls came in laughing. Use ضَاحِك (laughing) as a حال. Hint: start with the feminine ضَاحِكَة and use the dual ending.\nدَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}"
     },
     "q22": {
-      "text": "Complete with a حال from «مُسْرِع»: «خَرَجَ المُعَلِّمُونَ {مسرعين}»"
+      "text": "The teachers went out in a hurry. Use مُسْرِع (in a hurry) as a حال. Hint: choose between ـُونَ and ـِينَ.\nخَرَجَ المُعَلِّمُونَ {مسرعين}"
     },
     "q23": {
-      "prompt": "What is صاحب الحال here?",
-      "correct": "الطالبان",
+      "prompt": "Who was laughing (صاحب الحال)?",
+      "correct": "The two students",
       "wrong": [
-        "المعلم",
+        "The male teacher",
         "All of them",
         "The sentence does not tell us"
+      ]
+    },
+    "q25": {
+      "prompt": "Who was laughing?",
+      "correct": "The two students",
+      "wrong": [
+        "The teachers",
+        "Everyone",
+        "We can’t tell"
+      ]
+    },
+    "q26": {
+      "prompt": "Who was laughing?",
+      "correct": "The teachers",
+      "wrong": [
+        "The two students",
+        "Everyone",
+        "We can’t tell"
       ]
     }
   },
@@ -137,38 +166,70 @@
       "table": {
         "head": [
           "",
-          "الحال",
-          "النعت"
+          "State (حال)",
+          "Adjective (نعت)"
         ],
         "rows": [
           [
-            "Question",
-            "How?",
+            "Ask",
+            "In what state at that moment?",
             "Which one?"
           ],
           [
-            "الإعراب",
-            "always منصوب",
-            "follows its منعوت"
+            "Case",
+            "A single word is منصوب.",
+            "Matches the noun’s case."
           ],
           [
-            "التنكير",
-            "a نكرة, its صاحب is a معرفة",
-            "matches its منعوت"
+            "Definiteness",
+            "Indefinite (نكرة). The صاحب الحال is usually definite (معرفة).",
+            "Matches the noun: both definite or both indefinite."
           ],
           [
             "Example",
-            "رَأَيْتُ الوَلَدَ **ضَاحِكًا**",
-            "رَأَيْتُ وَلَدًا **ضَاحِكًا**"
+            "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — I saw the boy **laughing**.",
+            "رَأَيْتُ وَلَدًا **ضَاحِكًا** — I saw **a laughing boy**."
           ]
         ]
       }
     },
     {
       "points": [
-        "It comes after the sentence is complete and shows the state of the فاعل or the مفعول به.",
-        "It follows its صاحب in number and gender: «خَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ**»."
+        "The basic sentence already makes sense. The حال adds the state of the doer (فاعل) or object (مفعول به).",
+        "Match gender and number: خَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ** — The two students went out **happy**. The dual حال is منصوب, marked by ي in ـَيْنِ.",
+        "رَأَيْتُ الوَلَدَ **يَضْحَكُ** — I saw the boy **laughing**. The verb stays مرفوع. The verb and its implied subject “he” together form the حال."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The boy came back **happy**.",
+    "e2": "The teacher saw the student **laughing**.",
+    "e3": "The two students went out **happy**.",
+    "e4": "The teachers entered **in a hurry**.",
+    "e5": "The students came back **laughing**.",
+    "e6": "I saw the boy **laughing**."
+  },
+  "glossary": {
+    "حال": "state at the time of an action",
+    "صاحب الحال": "whose state is described",
+    "نعت": "adjective describing a noun",
+    "نكرة": "indefinite, like “a boy”",
+    "معرفة": "definite, like “the boy”",
+    "فاعل": "doer",
+    "مفعول به": "direct object",
+    "منصوب": "in the accusative case",
+    "مرفوع": "in the nominative or indicative form",
+    "فتحة": "short a (بَ)",
+    "ضمة": "short u (بُ)",
+    "كسرة": "short i (بِ)",
+    "مثنى": "dual: exactly two",
+    "جمع مذكر سالم": "regular masculine plural",
+    "جمع مؤنث سالم": "regular feminine plural",
+    "في محل نصب حال": "a clause in the accusative position of a حال",
+    "فعل ماضٍ": "past-tense verb",
+    "فعل مضارع": "verb for the present or future",
+    "ألف": "alif in the dual ending ـَانِ",
+    "واو": "wāw in the plural ending ـُونَ",
+    "ياء": "yāʾ in the dual ـَيْنِ or plural ـِينَ"
+  }
 }

@@ -22,6 +22,8 @@
       "body": "After **غير** and **سوى** the مستثنى is always مخفوض because of إضافة, while «غير» itself takes the إعراب that the مستثنى would take after «إلا».\nAfter **خلا**, **عدا**, and **حاشا** both نصب and خفض are allowed. If «**ما**» comes before «خلا» and «عدا», نصب is required."
     }
   ],
+  "matn": "The حروف of استثناء are eight: «إِلَّا، غَيْرُ، سِوَى، سُوَى، سَوَاءٌ، خَلَا، عَدَا، حَاشَا». The مستثنى after «إِلَّا» is منصوب when the sentence is تام and موجب, such as «قَامَ القَوْمُ إِلَّا زَيْدًا» (The people stood up, except Zayd) …",
+  "matnNote": "The author calls all eight حروف as a group, but «غير» and «سوى» are each an اسم. That is why «غير» takes إعراب in the lesson.",
   "glosses": {
     "e1": [
       "passed",

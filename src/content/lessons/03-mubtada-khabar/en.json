@@ -1,113 +1,113 @@
 {
-  "goal": "Build a sentence without a فعل: name something, then say something about it.",
+  "goal": "Say what something is like without a verb (فعل). Find the topic (مبتدأ) and what we say about it (خبر).",
   "cards": [
     {
-      "title": "المبتدأ",
-      "body": "The اسم we **begin the sentence with** in order to say something about it, and it is **مرفوع**: «**البَيْتُ** كَبِيرٌ»."
+      "title": "What are we talking about? · المبتدأ",
+      "body": "«**البَيْتُ** كَبِيرٌ» — **The house** is big.\nWhat is big? The house. The noun (اسم) we start with and say something about is the **topic (مبتدأ)**."
     },
     {
-      "title": "الخبر",
-      "body": "What we say about the مبتدأ. **It completes the meaning**, and it is also **مرفوع**: «البَيْتُ **كَبِيرٌ**»."
+      "title": "What do we say about it? · الخبر",
+      "body": "«البَيْتُ **كَبِيرٌ**» — The house is **big**.\n“Big” tells us what the house is like. What we say about the topic is the **predicate (خبر)**. English needs “is” here. Arabic needs no separate word for it."
     },
     {
-      "title": "How do you find them?",
-      "body": "**What are we talking about?** That is the مبتدأ.\n**What do we say about it?** That is the خبر."
+      "title": "Different jobs, same case",
+      "body": "«الدَّرْسُ سَهْلٌ» — The lesson is easy.\nالدَّرْسُ is the topic (مبتدأ). سَهْلٌ is the description (خبر). Both have the same case: **مرفوع**. Look for the u mark (ضمة) in **سُ** and its doubled form in **لٌ** (un). The ending alone can’t tell you which job each word does."
     },
     {
-      "title": "The خبر follows the مبتدأ",
-      "body": "If the مبتدأ is مذكر, so is its خبر: «الطَّالِبُ **مُجْتَهِدٌ**».\nIf the مبتدأ is مؤنث, so is its خبر: «الطَّالِبَةُ **مُجْتَهِدَةٌ**»."
+      "title": "Why does the adjective change?",
+      "body": "Arabic nouns have grammatical gender: masculine (مذكر) or feminine (مؤنث). In these examples the adjective used as خبر matches the gender of the one student we describe.\n«الطَّالِبُ **مُجْتَهِدٌ**» — The male student is **hardworking**.\n«الطَّالِبَةُ **مُجْتَهِدَةٌ**» — The female student is **hardworking**.\nNotice **ة** on both feminine words. It marks gender here; **ـٌ** on the adjective marks its case."
     }
   ],
   "glosses": {
     "e1": [
       "the house",
-      "(is) big"
+      "big"
     ],
     "e2": [
       "the lesson",
-      "(is) easy"
+      "easy"
     ],
     "e3": [
       "the book",
-      "(is) useful"
+      "useful"
     ],
     "e4": [
       "the (female) student",
-      "(is) hardworking"
+      "hardworking"
     ],
     "e5": [
       "the door",
-      "(is) open"
+      "open"
     ],
     "e6": [
       "and reconciliation",
-      "(is) better"
+      "better"
     ]
   },
   "why": {
-    "q13": "The sentence begins with it, and then we say something about it.",
-    "q14": "It completes the meaning, and it is مرفوع like the مبتدأ.",
-    "q15": "Ask: what do we say about الباب?",
-    "q16": "The خبر is مرفوع, and here it is مؤنث because its مبتدأ is مؤنث.",
-    "q17": "الدرس is the مبتدأ, and we say about it that it is مفيد.",
-    "q18": "It begins with an اسم, while the others begin with a فعل.",
-    "q7": "The مبتدأ and the خبر are both مرفوع.",
-    "q19": "A مبتدأ needs a خبر to complete its meaning.",
-    "q20": "There is no فعل in this sentence, so there is no فاعل.",
-    "q10": "They are the two parts this sentence stands on.",
-    "q11": "It is مرفوع.",
-    "q21": "It is what we say about البيت."
+    "q22": "The book is useful to the student. We describe the book, not the student, so الكِتَابُ is the topic (مبتدأ).",
+    "q23": "The lesson is easy for the student. سَهْلٌ means “easy”. It describes the lesson, so it is the predicate (خبر).",
+    "q15": "The door is open to the student. مَفْتُوحٌ (“open”) tells us about the door, so it is the خبر.",
+    "q16": "The female student is young. The adjective needs the feminine ة to match الطَّالِبَةُ and the ending ـٌ because the خبر is مرفوع. Only صَغِيرَةٌ has both.",
+    "q17": "The lesson is useful. “Useful” describes the lesson, so الدَّرْسُ is the مبتدأ.",
+    "q18": "The teacher is hardworking. المُعَلِّمُ names the person we describe, so it is the مبتدأ. The other sentences start with verbs: came, writes, went out.",
+    "q7": "The lesson is easy. Both the مبتدأ and the خبر are مرفوع here. Look for ـُ on الدَّرْسُ and ـٌ on سَهْلٌ.",
+    "q19": "“The female student” names the topic. Add مُجْتَهِدَةٌ (“hardworking”) and we have a خبر: the female student is hardworking.",
+    "q20": "The boy (الوَلَدُ) is the topic, so الوَلَدُ is the مبتدأ. “Small” (صَغِيرٌ) describes him, so it is the خبر.",
+    "q10": "“The door is open”: البَابُ names the topic and مَفْتُوحٌ describes it. The jobs differ, but ـُ and ـٌ both show مرفوع here.",
+    "q24": "In “The house is big”, we start by naming the house (البَيْتُ). That job is called مبتدأ.",
+    "q25": "The house is small. صَغِيرٌ means “small”. It tells us what the house is like, so it is the خبر."
   },
   "notice": {
-    "e1": "What are we talking about? What do we say about it?",
-    "e2": "Which vowel mark is at the end of both words?",
-    "e3": "If the second word is removed, is the meaning still complete?",
-    "e4": "«الطالبة» is مؤنث. What form does the word after it take?",
-    "e5": "Is there a فعل in this sentence?",
-    "e6": "What does Allah tell us about الصلح?"
+    "e1": "What is big? Which Arabic word means “big”? There’s no separate word for “is”.",
+    "e2": "Compare the endings: سُ sounds like su, and لٌ like lun. Can you see the single and doubled marks?",
+    "e3": "If we said only “the book”, what would you still need to know?",
+    "e4": "Arabic has feminine and masculine forms. Can you spot ة on both “female student” and “hardworking” here?",
+    "e5": "Does this say someone opened the door, or describe the door as open?",
+    "e6": "The opening وَ means “and”. What does Allah say about reconciliation (الصُّلْحُ)?"
   },
   "questions": {
-    "q13": {
-      "prompt": "Tap the مبتدأ"
+    "q22": {
+      "prompt": "Tap the thing we’re talking about."
     },
-    "q14": {
-      "prompt": "Tap the خبر"
+    "q23": {
+      "prompt": "Tap the word that tells us what the lesson is like."
     },
     "q15": {
-      "prompt": "Tap the خبر"
+      "prompt": "Tap the predicate (خبر)."
     },
     "q16": {
-      "prompt": "Complete the sentence"
+      "prompt": "Complete the sentence about the female student."
     },
     "q17": {
       "prompt": "What are we talking about in «الدَّرْسُ مُفِيدٌ»?"
     },
     "q18": {
-      "prompt": "Which sentence begins with a مبتدأ?"
+      "prompt": "Which sentence starts with a topic (مبتدأ)?"
     },
     "q7": {
-      "prompt": "Which sentence has the correct vowel marks?"
+      "prompt": "Which sentence has the right endings?"
     },
     "q19": {
-      "prompt": "Why is the word «الطَّالِبَةُ» not enough for a sentence on its own?",
-      "correct": "Because we have not said anything about it",
+      "prompt": "Why isn’t “the female student” (الطَّالِبَةُ) a complete statement on its own?",
+      "correct": "We haven’t said anything about her yet.",
       "wrong": [
-        "Because it is مؤنث",
-        "Because it begins with «ال»",
-        "Because its ending is مرفوع"
+        "The noun is feminine (مؤنث).",
+        "The word starts with ال.",
+        "The word is مرفوع."
       ]
     },
     "q20": {
-      "text": "«الوَلَدُ صَغِيرٌ»: «الولد» is the {مبتدأ}, and «صغير» is the {خبر}"
+      "text": "«الوَلَدُ صَغِيرٌ» (The boy is small.) الوَلَدُ is the {مبتدأ} and صَغِيرٌ is the {خبر}."
     },
     "q10": {
-      "text": "We talk about the {المبتدأ}, the meaning is completed by the {الخبر}, and both are {مرفوع}"
+      "text": "The topic is {المبتدأ}. What we say about it is {الخبر}. Both have the case {مرفوع}."
     },
-    "q11": {
-      "text": "The اسم we begin the sentence with in order to say something about it is called {المبتدأ/مبتدأ}"
+    "q24": {
+      "text": "Type the Arabic term for the topic we start with. Hint: it begins with م and ends in أ. {المبتدأ/مبتدأ}"
     },
-    "q21": {
-      "text": "The خبر in «البَيْتُ صَغِيرٌ» is {صغير}"
+    "q25": {
+      "text": "Type the خبر from «البَيْتُ صَغِيرٌ». Hint: copy the word that describes the house. {صغير}"
     }
   },
   "summary": [
@@ -121,11 +121,11 @@
         "rows": [
           [
             "Question",
-            "About what?",
-            "What about it?"
+            "What are we talking about?",
+            "What do we say about it?"
           ],
           [
-            "Ruling",
+            "Case",
             "**مرفوع**",
             "**مرفوع**"
           ],
@@ -133,15 +133,42 @@
             "Example",
             "**البَيْتُ** كَبِيرٌ",
             "البَيْتُ **كَبِيرٌ**"
+          ],
+          [
+            "Meaning",
+            "**The house** is big.",
+            "The house is **big**."
           ]
         ]
       }
     },
     {
       "points": [
-        "The خبر follows the مبتدأ in being مذكر or مؤنث.",
-        "The meaning is complete only with both of them."
+        "Arabic needs no word for “is” here. Both words are مرفوع: look for ـُ and ـٌ.",
+        "In these examples the adjective describing one student matches the topic: مُجْتَهِدٌ (masculine) or مُجْتَهِدَةٌ (feminine). Both mean “hardworking”."
       ]
     }
-  ]
+  ],
+  "glossary": {
+    "اسم": "noun or adjective here",
+    "فعل": "verb",
+    "فاعل": "doer of the action",
+    "مفعول به": "who or what the action affects",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "مرفوع": "case marked here by ـُ or ـٌ",
+    "منصوب": "case marked here by ـَ or ـً",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "مذكر": "masculine",
+    "مؤنث": "feminine"
+  },
+  "translations": {
+    "e1": "**The house** is **big**.",
+    "e2": "**The lesson** is **easy**.",
+    "e3": "**The book** is **useful**.",
+    "e4": "**The female student** is **hardworking**.",
+    "e5": "**The door** is **open**.",
+    "e6": "And **reconciliation** is **better**."
+  }
 }

@@ -91,6 +91,11 @@
   </section>
 
   <section>
+    <h2>{ui.sources}</h2>
+    <p><Mixed text={ui.sourcesNote} /></p>
+  </section>
+
+  <section>
     <h2>{ui.progress}</h2>
     {#if !storageWorks}<p>{ui.progressMemory}</p>{:else if canExport}<p>{ui.progressNote}</p>{/if}
     <div class="stack">

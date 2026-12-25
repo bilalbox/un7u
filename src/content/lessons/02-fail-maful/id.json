@@ -1,21 +1,21 @@
 {
-  "goal": "Membedakan antara yang melakukan فعل dan yang dikenai فعل.",
+  "goal": "Baca harakat akhir untuk membedakan pelaku dan orang atau benda yang dikenai tindakan.",
   "cards": [
     {
-      "title": "المفعول به",
-      "body": "اسم yang **dikenai فعل**. Akhirnya **منصوب**, asalnya dengan فتحة: «فَتَحَ الوَلَدُ **البَابَ**»."
+      "title": "Objek (مفعول به)",
+      "body": "فَتَحَ الوَلَدُ **البَابَ** — Anak laki-laki itu membuka **pintu itu**.\nApa yang ia buka? Pintu itu. Kata benda yang menyebut apa yang ia buka disebut objek (مفعول به). Statusnya منصوب. Di sini tandanya فتحة, harakat yang berbunyi a pendek pada huruf terakhir: **بَ** (ba)."
     },
     {
-      "title": "Bagaimana membedakan keduanya?",
-      "body": "**Siapa yang melakukannya?** Itulah فاعل, dan ia مرفوع.\n**Apa yang dikenai perbuatan?** Itulah مفعول به, dan ia منصوب."
+      "title": "Siapa membuka apa?",
+      "body": "فَتَحَ البَابَ **الوَلَدُ** — **Anak laki-laki itu** membuka pintu itu.\nSiapa yang membuka? Meski di akhir kalimat, الوَلَدُ tetap pelaku (فاعل). Statusnya مرفوع dengan tanda ضمة (دُ).\nApa yang ia buka? البَابَ tetap objek (مفعول به) dengan tanda فتحة (بَ)."
     },
     {
-      "title": "Harakat menunjukkan makna",
-      "body": "«فَتَحَ **الوَلَدُ** البَابَ» dan «فَتَحَ البَابَ **الوَلَدُ**»: maknanya sama walaupun urutannya berubah, karena ضمة menunjukkan فاعل di mana pun letaknya.\n«سَأَلَ **المُعَلِّمُ** الطَّالِبَ» dan «سَأَلَ المُعَلِّمَ **الطَّالِبُ**»: urutannya sama walaupun maknanya berubah, karena harakatnya berubah."
+      "title": "Urutan sama, harakat akhir berbeda",
+      "body": "سَأَلَ **المُعَلِّمُ** الطَّالِبَ — **Guru itu** bertanya kepada siswa itu.\nسَأَلَ المُعَلِّمَ **الطَّالِبُ** — **Siswa itu** bertanya kepada guru itu.\nSiapa yang bertanya? Bandingkan مُ dan مَ, lalu بَ dan بُ. Di sini pelaku berakhir dengan bunyi u dan objek dengan bunyi a. Harakat ضمة tidak selalu menandakan pelaku."
     },
     {
-      "title": "فعل tanpa مفعول به",
-      "body": "Sebagian فعل maknanya sempurna cukup dengan فاعل: «نَامَ الوَلَدُ», «خَرَجَ الرَّجُلُ»."
+      "title": "Bisakah kata kerja ini diikuti objek?",
+      "body": "نَامَ الوَلَدُ — Anak laki-laki itu tidur.\nخَرَجَ الرَّجُلُ — Lelaki itu keluar.\nKedua kata kerja ini biasanya tidak memakai objek. Bandingkan dengan قَرَأَ الطَّالِبُ — Siswa itu membaca. Kita bisa menyebut apa yang ia baca: قَرَأَ الطَّالِبُ **الكِتَابَ** — Siswa itu membaca **buku itu**. Objeknya juga boleh tidak disebut."
     }
   ],
   "glosses": {
@@ -51,41 +51,41 @@
     ]
   },
   "why": {
-    "q13": "الماء adalah yang diminum, dan di akhirnya ada فتحة.",
-    "q14": "Keduanya bisa saja membantu. Hanya ضمة yang menunjukkan bahwa الرجل adalah فاعل.",
-    "q15": "مفعول به-nya didahulukan. Kita mengenalinya dari فتحة.",
-    "q16": "Jawabannya: الباب, dan itulah yang dikenai perbuatan membuka.",
-    "q5": "المعلم itu مرفوع, maka ia فاعل. الطالب itu منصوب, maka ia مفعول به.",
-    "q17": "ضمة pada «الرجل» menunjukkan bahwa ia فاعل walaupun diakhirkan.",
-    "q18": "Kita mengatakan «نام الولد» dan maknanya sudah sempurna.",
-    "q19": "Yang diminta adalah sesuatu yang dibaca, dan ia منصوب.",
-    "q20": "الرجل membuka, الباب dibuka.",
-    "q10": "Tanda-tanda lainnya akan Anda pelajari di unit «علامات الإعراب».",
-    "q11": "Ia منصوب.",
-    "q21": "Tanyakan: apa yang ia minum?",
-    "q22": "فتحة pada «الرجل» menunjukkan bahwa ia مفعول به, maka الولد-lah yang memuliakannya.",
-    "q23": "الولد itu مرفوع, maka ia فاعل. المعلم itu منصوب, maka ia مفعول به. Urutannya tidak berpengaruh."
+    "q13": "Anak laki-laki itu minum air itu. المَاءَ menyebut apa yang ia minum. Harakat فتحة pada ء menandakan bahwa objek ini berstatus منصوب.",
+    "q14": "Lelaki itu membantu guru itu. الرَّجُلُ berakhir dengan لُ dan المُعَلِّمَ dengan مَ. Meski disebut terakhir, lelaki itulah yang menjadi فاعل.",
+    "q15": "Guru itu memuliakan siswa itu. Harakat فتحة pada الطَّالِبَ menandai objek. Letaknya setelah kata kerja, tetapi sebelum pelaku, yaitu المُعَلِّمُ.",
+    "q16": "Jawaban “Apa yang ia buka?” adalah البَابَ, pintu itu. Kata ini menyebut benda yang ia buka, jadi perannya مفعول به.",
+    "q24": "Guru itu memuliakan siswa itu. Cari مُ pada المُعَلِّمُ (pelaku) dan بَ pada الطَّالِبَ (objek). Jika harakat akhirnya ditukar, orang yang dimuliakan pun berubah.",
+    "q17": "Lelaki itu bertanya kepada anak laki-laki itu. الرَّجُلُ berakhir dengan لُ, sedangkan الوَلَدَ dengan دَ. Lelaki itulah yang menjadi فاعل.",
+    "q25": "نَامَ berarti “ia tidur”. Berbeda dengan شَرِبَ (ia minum), قَرَأَ (ia membaca), dan فَتَحَ (ia membuka), kata kerja ini biasanya tidak memakai objek. Kita bisa mengatakan “ia membaca” tanpa menyebut objek, tetapi bisa juga menambahkan “buku itu”.",
+    "q19": "Anak laki-laki itu membaca buku itu. Buku adalah benda yang dibaca, jadi perannya objek. Pilih الكِتَابَ dengan فتحة pada ب sebagai tanda منصوب.",
+    "q20": "Lelaki itu membuka pintu itu. Akhiran لُ menandai الرَّجُلُ sebagai kata berstatus مرفوع yang menjadi pelaku. Akhiran بَ menandai البَابَ sebagai kata berstatus منصوب yang menjadi objek.",
+    "q10": "Anak laki-laki itu membuka pintu itu. Perhatikan bunyi akhir: الوَلَدُ berbunyi u (ضمة) dan البَابَ berbunyi a (فتحة). Kata benda lain bisa memakai tanda yang berbeda.",
+    "q11": "Siswa itu membaca buku itu. Apa yang ia baca? الكِتَابَ, buku itu. Nama peran ini adalah مفعول به.",
+    "q21": "Siswa itu minum air itu. المَاءَ berakhir dengan ءَ dan menyebut apa yang ia minum. Itulah مفعول به.",
+    "q22": "Anak laki-laki itu memuliakan lelaki itu. الرَّجُلَ berakhir dengan لَ, sedangkan الوَلَدُ dengan دُ. Lelaki itu menjadi objek, yaitu orang yang dimuliakan.",
+    "q23": "Anak laki-laki itu membantu guru itu. Cari الوَلَدُ dengan دُ untuk pelaku dan المُعَلِّمَ dengan مَ untuk objek. Di sini objek mendahului pelaku."
   },
   "notice": {
-    "e1": "Siapa yang membuka? Apa yang dibuka?",
-    "e2": "Apa yang dibaca? Harakat apa yang ada di akhirnya?",
-    "e3": "Bandingkan akhir kata «الرجل» dengan akhir kata «الماء».",
-    "e4": "Keduanya bisa bertanya. Siapa yang bertanya di sini? Lihat akhir kedua اسم itu.",
-    "e5": "Kata-katanya sama dan urutannya sama. Apa yang berubah? Sekarang siapa yang bertanya?",
-    "e6": "Siapa yang membunuh dan siapa yang dibunuh? Lihat akhir kedua اسم itu."
+    "e1": "Siapa yang membuka pintu? Apa yang ia buka?",
+    "e2": "Apa yang dibaca siswa itu? Harakat apa yang ada pada huruf terakhir kata itu?",
+    "e3": "Apa yang diminum lelaki itu? Bandingkan harakat akhir pada الرَّجُلُ dan المَاءَ.",
+    "e4": "Siapa yang bertanya dan kepada siapa? Bandingkan harakat pada م dan ب.",
+    "e5": "Urutan katanya sama. Harakat akhir mana yang berubah? Siapa yang bertanya kali ini?",
+    "e6": "Siapa yang membunuh siapa? Nama mana yang berakhir dengan bunyi a pendek?"
   },
   "questions": {
     "q13": {
-      "prompt": "Ketuk مفعول به-nya"
+      "prompt": "Apa yang diminum anak itu? Ketuk kata yang menjadi مفعول به."
     },
     "q14": {
-      "prompt": "Ketuk فاعل-nya"
+      "prompt": "Siapa yang membantu? Ketuk kata yang menjadi فاعل."
     },
     "q15": {
-      "prompt": "Ketuk مفعول به-nya"
+      "prompt": "Siapa yang dimuliakan? Ketuk kata yang menjadi مفعول به."
     },
     "q16": {
-      "prompt": "Apa pertanyaan untuk menemukan مفعول به dalam «فَتَحَ الطَّالِبُ البَابَ»?",
+      "prompt": "«فَتَحَ الطَّالِبُ البَابَ» — Siswa itu membuka pintu itu. Pertanyaan mana yang membantu kita menemukan objek?",
       "correct": "Apa yang ia buka?",
       "wrong": [
         "Siapa yang membuka?",
@@ -93,8 +93,8 @@
         "Di mana ia membuka?"
       ]
     },
-    "q5": {
-      "prompt": "Dalam kalimat mana المعلم menjadi orang yang memuliakan orang lain?"
+    "q24": {
+      "prompt": "Kalimat mana yang berarti “Guru itu memuliakan siswa itu”?"
     },
     "q17": {
       "prompt": "Siapa yang bertanya dalam «سَأَلَ الوَلَدَ الرَّجُلُ»?",
@@ -105,23 +105,23 @@
         "Tidak dapat diketahui dari kalimatnya"
       ]
     },
-    "q18": {
-      "prompt": "فعل mana yang maknanya sempurna tanpa مفعول به?"
+    "q25": {
+      "prompt": "Kata kerja mana yang biasanya tidak memakai objek (مفعول به)?"
     },
     "q19": {
-      "prompt": "Lengkapi kalimatnya"
+      "prompt": "Lengkapi kalimat: “Anak laki-laki itu membaca buku itu.”"
     },
     "q20": {
-      "text": "«فَتَحَ الرَّجُلُ البَابَ»: «الرجل» adalah {فاعل} yang مرفوع, dan «الباب» adalah {مفعول به} yang منصوب"
+      "text": "«فَتَحَ الرَّجُلُ البَابَ» — Lelaki itu membuka pintu itu. الرَّجُلُ (مرفوع) berperan sebagai {فاعل} dan البَابَ (منصوب) sebagai {مفعول به}."
     },
     "q10": {
-      "text": "Asalnya, di akhir فاعل ada {ضمة}, dan di akhir مفعول به ada {فتحة}"
+      "text": "Dalam contoh kita, harakat akhir pelaku (فاعل) adalah {ضمة} dan harakat akhir objek (مفعول به) adalah {فتحة}."
     },
     "q11": {
-      "text": "اسم yang dikenai فعل disebut {المفعول به/مفعول به/المفعول/مفعول}"
+      "text": "Apa istilah Arab untuk objek? Petunjuk: dua kata yang diawali م dan ب. {المفعول به/مفعول به/المفعول/مفعول}"
     },
     "q21": {
-      "text": "مفعول به dalam «شَرِبَ الطَّالِبُ المَاءَ» adalah {الماء}"
+      "text": "«شَرِبَ الطَّالِبُ المَاءَ» — Apa yang diminum siswa itu? Salin kata yang menjadi مفعول به. Boleh tanpa harakat: {الماء}."
     },
     "q22": {
       "prompt": "Siapa yang dimuliakan dalam «أَكْرَمَ الرَّجُلَ الوَلَدُ»?",
@@ -133,7 +133,7 @@
       ]
     },
     "q23": {
-      "prompt": "Dalam kalimat mana الولد menjadi orang yang membantu المعلم?"
+      "prompt": "Kalimat mana yang berarti “Anak laki-laki itu membantu guru itu”?"
     }
   },
   "summary": [
@@ -141,38 +141,61 @@
       "table": {
         "head": [
           "",
-          "الفاعل",
-          "المفعول به"
+          "Pelaku (فاعل)",
+          "Objek (مفعول به)"
         ],
         "rows": [
           [
             "Pertanyaan",
-            "Siapa yang melakukan?",
-            "Apa yang dikenai?"
+            "Siapa yang membuka?",
+            "Apa yang ia buka?"
           ],
           [
-            "Hukum",
+            "Status",
             "**مرفوع**",
             "**منصوب**"
           ],
           [
-            "Tanda asal",
-            "ضمة",
-            "فتحة"
+            "Tanda di sini",
+            "ضمة (دُ)",
+            "فتحة (بَ)"
           ],
           [
             "Contoh",
-            "فَتَحَ **الوَلَدُ**",
-            "فَتَحَ الوَلَدُ **البَابَ**"
+            "**الوَلَدُ** — **anak laki-laki itu**",
+            "**البَابَ** — **pintu itu**"
           ]
         ]
       }
     },
     {
       "points": [
-        "Harakat menunjukkan فاعل walaupun ia diakhirkan: «فَتَحَ البَابَ **الوَلَدُ**».",
-        "Sebagian فعل tidak membutuhkan مفعول به: «نَامَ الوَلَدُ»."
+        "فَتَحَ البَابَ **الوَلَدُ** — **Anak laki-laki itu** membuka pintu itu. Di sini pelaku berada di akhir kalimat.",
+        "نَامَ الوَلَدُ — Anak laki-laki itu tidur. Kata kerja ini biasanya tidak memakai objek."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Anak laki-laki itu membuka **pintu itu**.",
+    "e2": "Siswa itu membaca **buku itu**.",
+    "e3": "Lelaki itu minum **air itu**.",
+    "e4": "Guru itu bertanya kepada **siswa itu**.",
+    "e5": "Siswa itu bertanya kepada **guru itu**.",
+    "e6": "Dan Dawud membunuh **Jalut**."
+  },
+  "glossary": {
+    "فعل": "kata kerja: menunjukkan apa yang terjadi",
+    "فعل ماضٍ": "kata kerja untuk tindakan yang sudah terjadi",
+    "فعل مضارع": "kata kerja untuk tindakan sekarang atau nanti",
+    "اسم": "kata benda: menyebut orang, benda, atau gagasan",
+    "فاعل": "pelaku: siapa atau apa yang melakukan tindakan",
+    "مرفوع": "status pelaku, di sini ditandai dengan ضمة",
+    "ضمة": "بُ (bu): bunyi u pendek di atas huruf",
+    "فتحة": "بَ (ba): bunyi a pendek di atas huruf",
+    "كسرة": "بِ (bi): bunyi i pendek di bawah huruf",
+    "سكون": "بْ (b): tanpa vokal setelah konsonan",
+    "مفعول به": "objek: orang atau benda yang dikenai tindakan",
+    "منصوب": "status objek, di sini ditandai dengan فتحة",
+    "حرف عطف": "kata penghubung, seperti وَ (dan)"
+  }
 }

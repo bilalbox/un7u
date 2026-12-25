@@ -1,12 +1,13 @@
 <script lang="ts">
   import { UNITS, lessonNumber, lessons } from '../content';
+  import Bar from '../components/Bar.svelte';
   import Dotted from '../components/Dotted.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
   import { stateOf } from '../lib/irab';
-  import { currentLesson, dueCount, recordOf, statusOf } from '../lib/progress.svelte';
+  import { currentLesson, dueCount, masteryOf, meanMastery, recordOf, statusOf } from '../lib/progress.svelte';
   import { term } from '../lib/terms';
-  import { digits, ui } from '../ui';
+  import { digits, percent, ui } from '../ui';
 
   const current = currentLesson();
   const example = current.examples[0]!;
@@ -49,19 +50,37 @@
     <span class="sample-small" aria-hidden="true">أَعْرِبْ</span>
   </a>
 
+  {const overall = $derived(meanMastery(lessons))}
+  <section class="mastery" aria-labelledby="mastery-title">
+    <div class="line">
+      <h2 id="mastery-title">{ui.mastery}</h2>
+      <span>{percent(overall)}</span>
+    </div>
+    <Bar value={overall} />
+    <p><Mixed text={ui.masteryNote} /></p>
+  </section>
+
   {#each units as unit}
+    {const share = $derived(meanMastery(unit.lessons))}
     <details open={unit.n === current.unit}>
       <summary>
-        <h2 lang="ar" dir="rtl">{term(unit.name)}</h2>
-        <span>{ui.score(digits(doneIn(unit.lessons)), digits(unit.lessons.length))}</span>
+        <div class="line">
+          <h2 lang="ar" dir="rtl">{term(unit.name)}</h2>
+          <span>{ui.score(digits(doneIn(unit.lessons)), digits(unit.lessons.length))}</span>
+        </div>
+        <div class="meter"><Bar value={share} /><span class="percent">{percent(share)}</span></div>
       </summary>
       <ol>
         {#each unit.lessons as lesson}
           {const status = $derived(statusOf(lesson))}
+          {const mastery = $derived(masteryOf(lesson))}
           <li>
             <a href="#lesson-{lesson.id}">
               <span class="n">{digits(lessonNumber(lesson.id))}</span>
-              <span class="title" lang="ar" dir="rtl">{term(lesson.title)}</span>
+              <span class="about">
+                <span class="title" lang="ar" dir="rtl">{term(lesson.title)}</span>
+                {#if mastery > 0}<span class="meter"><Bar value={mastery} /><span class="percent">{percent(mastery)}</span></span>{/if}
+              </span>
               <span class={['status', status]}>
                 {#if status === 'done' || status === 'mastered'}<Icon name="check" />{/if}
                 <span class="visually-hidden">{ui.status[status]}</span>
@@ -137,6 +156,42 @@
     font: 700 1.9rem/1.5 var(--naskh);
   }
 
+  .mastery {
+    margin-bottom: 1.5rem;
+  }
+  .mastery h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+  .mastery .line span {
+    font-size: 1.375rem;
+    font-weight: 600;
+  }
+  .mastery p {
+    margin-top: 0.625rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+  .line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .meter {
+    display: grid;
+    grid-template-columns: 1fr 2.75rem;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .percent {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.4;
+    text-align: end;
+  }
+
   details {
     border-top: 1px solid var(--line);
   }
@@ -144,10 +199,7 @@
     border-bottom: 1px solid var(--line);
   }
   summary {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
+    display: block;
     padding: 0.85rem 0;
     cursor: pointer;
     list-style: none;
@@ -159,7 +211,7 @@
     font-size: 1.125rem;
     font-weight: 600;
   }
-  summary span {
+  summary .line span {
     color: var(--muted);
     font-size: 0.9375rem;
   }
@@ -177,8 +229,12 @@
     color: var(--muted);
     font-size: 1rem;
   }
-  .title {
+  .about {
     flex: 1;
+    padding-block: 0.25rem;
+  }
+  .title {
+    display: block;
     font: 400 1.5rem/1.7 var(--naskh);
   }
   .status {

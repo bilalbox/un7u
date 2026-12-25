@@ -82,16 +82,43 @@
           {const notice = $derived(content.notice?.[example.id])}
           <h2 class="small">{ui.exampleOf(digits(exampleAt), digits(examples))}</h2>
           {#if notice}<div class="notice" lang={locale}><Rich text={notice} /></div>{/if}
-          <Example {example} glosses={content.glosses?.[example.id]} known={example.words.map((w) => isKnown(lesson, w.text))} glossLang={locale} closed={!!notice} explain={exampleAt === 1} />
+          <Example
+            {example}
+            glosses={content.glosses?.[example.id]}
+            translation={content.translations?.[example.id]}
+            glossary={content.glossary}
+            known={example.words.map((w) => isKnown(lesson, w.text))}
+            glossLang={locale}
+            closed={!!notice}
+            explain={exampleAt === 1}
+          />
         {:else if last}
           <h2>{ui.summary}</h2>
           <Summary blocks={content.summary} dir={locale === 'ar' ? 'rtl' : 'ltr'} />
         {:else}
           <h2><Mixed text={lesson.matnSource ? ui.matnOf(lesson.matnSource) : ui.matn} /></h2>
           <blockquote lang="ar" dir="rtl">{lesson.matn}</blockquote>
-          {#if settings.terms === 'jarr' && lesson.matn && /خفض|مخفوض/.test(bare(lesson.matn))}
-            <p class="test-out"><Mixed text={ui.matnTerm} /></p>
+          {#if content.matn}
+            <div class="matn-meaning" lang={locale}>
+              <Rich text={content.matn} />
+              {#if content.matnNote}<div class="matn-note"><Rich text={content.matnNote} /></div>{/if}
+            </div>
           {/if}
+          {#if settings.terms === 'jarr' && lesson.matn && /خفض|مخفوض/.test(bare(lesson.matn))}
+            <!-- Not through Mixed, which would turn the term being explained into the other one. -->
+            <p class="test-out">{ui.matnTerm}</p>
+          {/if}
+        {/if}
+        {#if at > 0 && content.glossary}
+          <details lang={locale} dir="ltr">
+            <summary>{ui.lessonTerms}</summary>
+            <dl>
+              {#each Object.entries(content.glossary) as [name, meaning] (name)}
+                <dt lang="ar" dir="rtl">{term(name)}</dt>
+                <dd><Mixed text={meaning} /></dd>
+              {/each}
+            </dl>
+          </details>
         {/if}
       {/key}
     </div>
@@ -152,6 +179,28 @@
     font-size: 1.25rem;
     font-weight: 600;
   }
+  details {
+    margin-top: 1rem;
+    border-top: 1px solid var(--control);
+    font-size: 1rem;
+  }
+  summary {
+    padding-block: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: fit-content(38%) 1fr;
+    gap: 0.75rem 1rem;
+    line-height: 1.55;
+  }
+  dt {
+    font: 700 1.25rem/1.5 var(--naskh);
+  }
+  dd {
+    margin: 0;
+  }
   h2.small {
     font-size: 1rem;
     font-weight: 400;
@@ -161,6 +210,21 @@
   blockquote {
     margin: 0;
     font: 400 1.75rem/2.15 var(--naskh);
+  }
+  .matn-meaning {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    font-size: 1.0625rem;
+    line-height: 1.85;
+  }
+  .matn-note {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background: var(--tint);
+    font-size: 1rem;
+    line-height: 1.7;
   }
   nav {
     position: sticky;

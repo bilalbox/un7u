@@ -144,6 +144,41 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
   });
 });
 
+describe.each(['en', 'id'] as const)('guided lessons in %s', (locale) => {
+  it.each(lessons.filter((l) => l.unit === 1 || l.id === 'hal'))('$id explains each example and question', async (lesson) => {
+    const { content } = await loadExplanation(lesson.id, locale);
+    for (const { id } of lesson.questions) expect(content.questions?.[id], id).toBeDefined();
+    for (const { id, words } of lesson.examples) {
+      expect(content.translations?.[id], id).toMatch(/\*\*.+\*\*/);
+      for (const word of words) {
+        const guide = word.guide!;
+        expect(content.glossary?.[guide[0]], word.text).toBeTruthy();
+        expect(word.irab).toContain(guide[0]);
+        if (guide.length === 4) {
+          const [, status, marker, suffix] = guide;
+          expect(word.irab).toContain(status);
+          expect(content.glossary?.[status]).toBeTruthy();
+          expect(content.glossary?.[marker]).toBeTruthy();
+          expect(word.text.endsWith(suffix), word.text).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('reverses the meaning when only the endings change', async () => {
+    const { content } = await loadExplanation('fail-maful', locale);
+    expect(content.glosses!.e4).toEqual(content.glosses!.e5);
+    expect(content.translations!.e4).not.toEqual(content.translations!.e5);
+    const pair = getLesson('hal')!.questions.filter((q) => q.id === 'q25' || q.id === 'q26');
+    expect(pair).toHaveLength(2);
+    const [a, b] = pair;
+    expect(bare(a!.sentence!)).toBe(bare(b!.sentence!));
+    expect(a!.sentence).not.toBe(b!.sentence);
+    const hal = (await loadExplanation('hal', locale)).content;
+    expect(hal.questions!.q25!.correct).not.toBe(hal.questions!.q26!.correct);
+  });
+});
+
 const branches = (b: Branch): unknown[] => (b.children ?? []).map(branches);
 
 describe('syntax trees', () => {
@@ -179,6 +214,24 @@ describe('syntax trees', () => {
       for (const [[x2, y2], w2] of boxes.slice(i + 1))
         expect(Math.abs(y - y2) > 14 || Math.abs(x - x2) >= (w + w2) / 2 - 1).toBe(true);
     }
+  });
+});
+
+describe('matn', () => {
+  const withMatn = lessons.filter((l) => l.matn);
+  it.each(['en', 'id'] as const)('is translated in %s, and quotes only what the author wrote', async (locale) => {
+    for (const lesson of lessons) {
+      const { content } = await loadExplanation(lesson.id, locale);
+      expect(Boolean(content.matn), lesson.id).toBe(Boolean(lesson.matn));
+      if (content.matnNote) expect(content.matn, lesson.id).toBeTruthy();
+      for (const [, quote] of (content.matn ?? '').matchAll(/«([^»]+)»/g))
+        for (const part of quote!.split('، ')) expect(lesson.matn, `${lesson.id}: ${part}`).toContain(part);
+    }
+  });
+  it('has its notes in the same lessons in both languages', async () => {
+    const noted = async (locale: 'en' | 'id') =>
+      (await Promise.all(withMatn.map((l) => loadExplanation(l.id, locale)))).map((e) => Boolean(e.content.matnNote));
+    expect(await noted('en')).toEqual(await noted('id'));
   });
 });
 

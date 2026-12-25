@@ -57,6 +57,11 @@ from each word to the one it depends on, brackets for phrases, hidden words in d
 no data from it. Arcs are coloured by i'rab state. `src/lib/tree.ts` places it and
 `src/components/Tree.svelte` draws it; quizzes and drills never show it.
 
+`matn` in `en.json` and `id.json` is a full translation of the lesson's matn, shown below the Arabic. Terms stay in
+Arabic, and `«…»` quotes the author's own words exactly. `matnNote` is one line for the few passages that seem to
+disagree with the lesson. These are machine translations (AI), as the
+settings say (`sourcesNote`), and need a teacher's review.
+
 Every lesson ends with a `summary` in each language file, made of tables, branching diagrams and
 points. Its shape must be the same in every language.
 
@@ -158,8 +163,16 @@ never refer to them as "the first" or "the second" in `why`.
   new build is deployed, the app offers to update on the home screen.
 
 Missed questions are due at once. After each success the wait grows: 1, 3, 7, 16, then 35 days.
-A lesson is complete at 80% right on the first try, whether it was read or tested out of, and mastered when all its questions have reached
-the 7-day step.
+A lesson is complete at 80% right on the first try, whether it was read or tested out of, and mastered when its
+mastery is full.
+
+Mastery (`masteryOf` in `src/lib/progress.svelte.ts`) is worked out from the same records, so nothing more is saved.
+Each question or passage word counts a third for each step up to the 7-day one, and nothing again after a miss. Half
+of a lesson's mastery is the average of its written questions; the other half is its words in the i'rab drills (the
+words whose `needs` name it). It is full at 20 known words, or more words known less well, or all of them where
+there are fewer. Lessons that no drill word needs count their questions alone.
+The home screen shows it for each lesson, each unit and the whole app, and every session ends with the lessons it
+raised most.
 
 ## Fonts
 

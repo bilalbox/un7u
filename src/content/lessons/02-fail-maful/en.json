@@ -1,21 +1,21 @@
 {
-  "goal": "Tell apart the one who does the فعل and the one it is done to.",
+  "goal": "Read the endings to tell who did something and who or what they acted on.",
   "cards": [
     {
-      "title": "المفعول به",
-      "body": "The اسم **the فعل is done to**. Its ending is **منصوب**, by default with a فتحة: «فَتَحَ الوَلَدُ **البَابَ**»."
+      "title": "The direct object (مفعول به)",
+      "body": "فَتَحَ الوَلَدُ **البَابَ** — The boy opened **the door**.\nWhat did he open? The door. The noun that names what he opened is the direct object (مفعول به). Its case is منصوب. Here the sign is a فتحة, a short a on the last letter: **بَ** (ba)."
     },
     {
-      "title": "How do you tell them apart?",
-      "body": "**Who did it?** That is the فاعل, and it is مرفوع.\n**What was it done to?** That is the مفعول به, and it is منصوب."
+      "title": "Who opened what?",
+      "body": "فَتَحَ البَابَ **الوَلَدُ** — **The boy** opened the door.\nWho opened it? الوَلَدُ is still the doer (فاعل), even though it comes last. Its case is مرفوع, marked by ضمة (دُ).\nWhat did he open? البَابَ is still the object (مفعول به), marked by فتحة (بَ)."
     },
     {
-      "title": "Vowel marks show the meaning",
-      "body": "«فَتَحَ **الوَلَدُ** البَابَ» and «فَتَحَ البَابَ **الوَلَدُ**»: the meaning is the same although the order has changed, because the ضمة shows the فاعل wherever it stands.\n«سَأَلَ **المُعَلِّمُ** الطَّالِبَ» and «سَأَلَ المُعَلِّمَ **الطَّالِبُ**»: the order is the same although the meaning has changed, because the vowel marks have changed."
+      "title": "Same order, different endings",
+      "body": "سَأَلَ **المُعَلِّمُ** الطَّالِبَ — **The teacher** asked the student.\nسَأَلَ المُعَلِّمَ **الطَّالِبُ** — **The student** asked the teacher.\nWho asked? Look at مُ and مَ, then بَ and بُ. Here the doer ends in u and the object in a. A ضمة alone does not always mean “doer”."
     },
     {
-      "title": "A فعل without a مفعول به",
-      "body": "Some فعل are complete with only a فاعل: «نَامَ الوَلَدُ», «خَرَجَ الرَّجُلُ»."
+      "title": "Can the verb take an object?",
+      "body": "نَامَ الوَلَدُ — The boy slept.\nخَرَجَ الرَّجُلُ — The man went out.\nThese verbs normally take no direct object. Compare قَرَأَ الطَّالِبُ — The student read. You can say what he read: قَرَأَ الطَّالِبُ **الكِتَابَ** — The student read **the book**. You can also leave the object out."
     }
   ],
   "glosses": {
@@ -51,41 +51,41 @@
     ]
   },
   "why": {
-    "q13": "الماء is what was drunk, and it ends in a فتحة.",
-    "q14": "Either of them could have helped. Only the ضمة shows that الرجل is the فاعل.",
-    "q15": "The مفعول به has been placed first. We know it by its فتحة.",
-    "q16": "The answer is الباب, and that is what the opening was done to.",
-    "q5": "المعلم is مرفوع, so it is the فاعل. الطالب is منصوب, so it is the مفعول به.",
-    "q17": "The ضمة on «الرجل» shows that he is the فاعل even though he comes last.",
-    "q18": "We say «نام الولد» and the meaning is already complete.",
-    "q19": "What is needed is the thing that was read, and it is منصوب.",
-    "q20": "الرجل did the opening, and الباب was opened.",
-    "q10": "You will learn the other signs in the unit «علامات الإعراب».",
-    "q11": "It is منصوب.",
-    "q21": "Ask: what did he drink?",
-    "q22": "The فتحة on «الرجل» shows that he is the مفعول به, so it was الولد who honoured him.",
-    "q23": "الولد is مرفوع, so it is the فاعل. المعلم is منصوب, so it is the مفعول به. The order does not matter."
+    "q13": "The boy drank the water. المَاءَ names what he drank. The فتحة on ء marks the object as منصوب.",
+    "q14": "The man helped the teacher. الرَّجُلُ ends in لُ and المُعَلِّمَ ends in مَ. The man is the فاعل, even though he comes last.",
+    "q15": "The teacher honoured the student. The فتحة on الطَّالِبَ marks the object. It comes after the verb but before the doer المُعَلِّمُ.",
+    "q16": "“What did he open?” gives us البَابَ, the door. It names the thing he opened, so it is the مفعول به.",
+    "q24": "The teacher honoured the student. Look for مُ in المُعَلِّمُ (the doer) and بَ in الطَّالِبَ (the object). Reversing the endings changes who received the honour.",
+    "q17": "The man asked the boy. الرَّجُلُ ends in لُ, while الوَلَدَ ends in دَ. The man is the فاعل.",
+    "q25": "نَامَ means “he slept”. Unlike شَرِبَ (he drank), قَرَأَ (he read) and فَتَحَ (he opened), it normally takes no direct object. You can say “he read” without saying what he read, but you can also add “the book”.",
+    "q19": "The boy read the book. The book is what he read, so it is the object. Choose الكِتَابَ with a فتحة on ب to mark منصوب.",
+    "q20": "The man opened the door. The ending لُ marks الرَّجُلُ as مرفوع, the doer here. The ending بَ marks البَابَ as منصوب, the object.",
+    "q10": "The boy opened the door. Listen to the endings: الوَلَدُ ends in u (ضمة) and البَابَ in a (فتحة). Other nouns can use different signs.",
+    "q11": "The student read the book. What did the student read? الكِتَابَ, the book. The name for this role is مفعول به.",
+    "q21": "The student drank the water. المَاءَ ends in ءَ and names what he drank. It is the مفعول به.",
+    "q22": "The boy honoured the man. الرَّجُلَ ends in لَ, while الوَلَدُ ends in دُ. The man is the object, the one who received the honour.",
+    "q23": "The boy helped the teacher. Look for الوَلَدُ with دُ for the doer and المُعَلِّمَ with مَ for the object. Here the object comes before the doer."
   },
   "notice": {
-    "e1": "Who opened? What was opened?",
-    "e2": "What was read? Which vowel mark is at its end?",
-    "e3": "Compare the end of «الرجل» with the end of «الماء».",
-    "e4": "Either of them could ask. Who asked here? Look at the end of each اسم.",
-    "e5": "The same words in the same order. What has changed? Who asked this time?",
-    "e6": "Who killed, and who was killed? Look at the end of each اسم."
+    "e1": "Who opened the door? What did he open?",
+    "e2": "What did the student read? Which mark is on the last letter of that word?",
+    "e3": "What does the man drink? Compare the last marks on الرَّجُلُ and المَاءَ.",
+    "e4": "Who asked, and who did they ask? Compare the marks on م and ب.",
+    "e5": "The words are in the same order. Which endings changed? Who asked this time?",
+    "e6": "Who killed whom? Which name ends in a short a?"
   },
   "questions": {
     "q13": {
-      "prompt": "Tap the مفعول به"
+      "prompt": "What did the boy drink? Tap the direct object (مفعول به)."
     },
     "q14": {
-      "prompt": "Tap the فاعل"
+      "prompt": "Who helped? Tap the doer (فاعل)."
     },
     "q15": {
-      "prompt": "Tap the مفعول به"
+      "prompt": "Who received the honour? Tap the مفعول به."
     },
     "q16": {
-      "prompt": "What do you ask to find the مفعول به in «فَتَحَ الطَّالِبُ البَابَ»?",
+      "prompt": "«فَتَحَ الطَّالِبُ البَابَ» — The student opened the door. Which question finds the direct object?",
       "correct": "What did he open?",
       "wrong": [
         "Who opened it?",
@@ -93,11 +93,11 @@
         "Where did he open it?"
       ]
     },
-    "q5": {
-      "prompt": "In which sentence is المعلم the one who honoured someone else?"
+    "q24": {
+      "prompt": "Which sentence means “The teacher honoured the student”?"
     },
     "q17": {
-      "prompt": "Who asked in «سَأَلَ الوَلَدَ الرَّجُلُ»?",
+      "prompt": "Who asked the question in «سَأَلَ الوَلَدَ الرَّجُلُ»?",
       "correct": "الرجل",
       "wrong": [
         "الولد",
@@ -105,26 +105,26 @@
         "The sentence does not tell us"
       ]
     },
-    "q18": {
-      "prompt": "Which فعل is complete in meaning without a مفعول به?"
+    "q25": {
+      "prompt": "Which verb normally does not take a direct object (مفعول به)?"
     },
     "q19": {
-      "prompt": "Complete the sentence"
+      "prompt": "Complete the sentence: “The boy read the book.”"
     },
     "q20": {
-      "text": "«فَتَحَ الرَّجُلُ البَابَ»: «الرجل» is a {فاعل} and is مرفوع, and «الباب» is a {مفعول به} and is منصوب"
+      "text": "«فَتَحَ الرَّجُلُ البَابَ» — The man opened the door. الرَّجُلُ (مرفوع) is the {فاعل} and البَابَ (منصوب) is the {مفعول به}."
     },
     "q10": {
-      "text": "By default the فاعل ends in a {ضمة}, and the مفعول به ends in a {فتحة}"
+      "text": "In our examples, the doer (فاعل) ends with a {ضمة} and the object (مفعول به) with a {فتحة}."
     },
     "q11": {
-      "text": "The اسم that the فعل is done to is called {المفعول به/مفعول به/المفعول/مفعول}"
+      "text": "What is the Arabic term for the direct object? Hint: two words starting with م and ب. {المفعول به/مفعول به/المفعول/مفعول}"
     },
     "q21": {
-      "text": "The مفعول به in «شَرِبَ الطَّالِبُ المَاءَ» is {الماء}"
+      "text": "«شَرِبَ الطَّالِبُ المَاءَ» — What did the student drink? Copy the direct object (مفعول به). You can leave out the vowel marks: {الماء}."
     },
     "q22": {
-      "prompt": "Who was honoured in «أَكْرَمَ الرَّجُلَ الوَلَدُ»?",
+      "prompt": "Who received the honour in «أَكْرَمَ الرَّجُلَ الوَلَدُ»?",
       "correct": "الرجل",
       "wrong": [
         "الولد",
@@ -133,7 +133,7 @@
       ]
     },
     "q23": {
-      "prompt": "In which sentence is الولد the one who helped المعلم?"
+      "prompt": "Which sentence means “The boy helped the teacher”?"
     }
   },
   "summary": [
@@ -141,38 +141,61 @@
       "table": {
         "head": [
           "",
-          "الفاعل",
-          "المفعول به"
+          "Doer (فاعل)",
+          "Direct object (مفعول به)"
         ],
         "rows": [
           [
             "Question",
-            "Who did it?",
-            "What was it done to?"
+            "Who opened it?",
+            "What did he open?"
           ],
           [
-            "Ruling",
+            "Case",
             "**مرفوع**",
             "**منصوب**"
           ],
           [
-            "Original sign",
-            "ضمة",
-            "فتحة"
+            "Sign here",
+            "ضمة (دُ)",
+            "فتحة (بَ)"
           ],
           [
             "Example",
-            "فَتَحَ **الوَلَدُ**",
-            "فَتَحَ الوَلَدُ **البَابَ**"
+            "**الوَلَدُ** — **the boy**",
+            "**البَابَ** — **the door**"
           ]
         ]
       }
     },
     {
       "points": [
-        "Vowel marks show the فاعل even when it comes last: «فَتَحَ البَابَ **الوَلَدُ**».",
-        "Some فعل do not need a مفعول به: «نَامَ الوَلَدُ»."
+        "فَتَحَ البَابَ **الوَلَدُ** — **The boy** opened the door. The doer comes last here.",
+        "نَامَ الوَلَدُ — The boy slept. This verb normally takes no direct object."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The boy opened **the door**.",
+    "e2": "The student read **the book**.",
+    "e3": "The man drinks **the water**.",
+    "e4": "The teacher asked **the student**.",
+    "e5": "The student asked **the teacher**.",
+    "e6": "And David killed **Goliath**."
+  },
+  "glossary": {
+    "فعل": "verb: tells what happens",
+    "فعل ماضٍ": "past verb: an action that already happened",
+    "فعل مضارع": "verb for a present or future action",
+    "اسم": "noun: names a person, thing or idea",
+    "فاعل": "doer: who or what performs the action",
+    "مرفوع": "the case of the doer, marked here by ضمة",
+    "ضمة": "بُ (bu): short u above the letter",
+    "فتحة": "بَ (ba): short a above the letter",
+    "كسرة": "بِ (bi): short i below the letter",
+    "سكون": "بْ (b): no vowel after the consonant",
+    "مفعول به": "direct object: the person or thing the action affects",
+    "منصوب": "the case of the direct object, marked here by فتحة",
+    "حرف عطف": "a linking word, like وَ (and)"
+  }
 }

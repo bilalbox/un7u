@@ -1,21 +1,21 @@
 {
-  "goal": "Know the kind of sentence from its beginning, and what it needs to be complete.",
+  "goal": "Look at how an Arabic sentence starts. Does it name an action first, or introduce a topic?",
   "cards": [
     {
-      "title": "الجملة الفعلية",
-      "body": "It begins with a **فعل** and needs a **فاعل**. Sometimes a مفعول به comes with them: «نَجَحَ الطَّالِبُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
+      "title": "Verb first · الجملة الفعلية",
+      "body": "«**نَجَحَ** الطَّالِبُ» — The student **succeeded**.\nWhat happened? نَجَحَ is a past-tense verb (فعل ماضٍ). Who succeeded? The student is the doer (فاعل). Starting with a verb makes this a **verbal sentence (جملة فعلية)**."
     },
     {
-      "title": "الجملة الاسمية",
-      "body": "It begins with an **اسم** and is made of a **مبتدأ** and a **خبر**: «الطَّالِبُ نَاجِحٌ»."
+      "title": "Topic first · الجملة الاسمية",
+      "body": "«**الطَّالِبُ** نَاجِحٌ» — **The student** is successful.\nThis time the Arabic starts with a noun (اسم). The student is the topic (مبتدأ), and “successful” is the predicate (خبر). This is a **nominal sentence (جملة اسمية)**. The ideas are related, but “succeeded” reports a past event. “Is successful” describes the student now."
     },
     {
-      "title": "From one kind to the other",
-      "body": "One meaning can be put in both kinds of sentence:\n«نَجَحَ الطَّالِبُ» is a جملة فعلية, made of a فعل and a فاعل.\n«الطَّالِبُ نَاجِحٌ» is a جملة اسمية, made of a مبتدأ and a خبر."
+      "title": "Who writes what?",
+      "body": "«**يَكْتُبُ** الطَّالِبُ الدَّرْسَ» — The student **is writing** the lesson.\nيَكْتُبُ is a فعل مضارع, a verb form for the present or future. Here the student does the writing (فاعل). The lesson is what the student writes, the object (مفعول به). A verbal sentence can have an object, but doesn’t always need one."
     },
     {
-      "title": "What do you know so far?",
-      "body": "What is **مرفوع**: the فاعل, the مبتدأ, and the خبر.\nWhat is **منصوب**: the مفعول به.\nThe coming chapters of نحو are built on this foundation."
+      "title": "What if the sentence starts with وَ?",
+      "body": "«وَاللهُ غَفُورٌ رَحِيمٌ» — And Allah is **All-Forgiving**, **Most Merciful**.\nHere وَ (“and”) links this statement to what came before. Look past it: اللهُ is a noun, so this is a nominal sentence. What do we learn about Allah? غَفُورٌ is the first predicate (خبر), and رَحِيمٌ is a second predicate (خبر ثانٍ) about the same topic."
     }
   ],
   "glosses": {
@@ -25,16 +25,16 @@
     ],
     "e2": [
       "the student",
-      "(is) successful"
+      "successful"
     ],
     "e3": [
-      "writes",
+      "is writing",
       "the student",
       "the lesson"
     ],
     "e4": [
       "the lesson",
-      "(is) written"
+      "written"
     ],
     "e5": [
       "has drawn near",
@@ -42,75 +42,81 @@
     ],
     "e6": [
       "and Allah",
-      "(is) All-Forgiving",
+      "All-Forgiving",
       "Most Merciful"
     ]
   },
   "why": {
-    "q13": "It begins with a فعل, which is «نجح».",
-    "q14": "It begins with an اسم, and it has a مبتدأ and a خبر.",
-    "q15": "We begin with the اسم, then say something about it with a خبر that agrees with it.",
-    "q16": "There is no فعل in it, so it is a جملة اسمية.",
-    "q17": "المعلم did the reading, and الكتاب was read.",
-    "q18": "It is the مفعول به, and it ends in a فتحة.",
-    "q19": "This is a جملة اسمية: it begins with that word, then says something about it.",
-    "q20": "This is a جملة فعلية, and its فاعل is the one that is مرفوع.",
-    "q9": "We look at how the sentence begins.",
-    "q10": "These two complete the meaning of each sentence.",
-    "q21": "It begins with a فعل مضارع.",
-    "q22": "It begins with an اسم.",
-    "q23": "الرجل is a فاعل and مرفوع in both sentences. Only the order has changed."
+    "q13": "The boy succeeded. The Arabic starts with نَجَحَ (“succeeded”), a verb, so this is a جملة فعلية. Compare الوَلَدُ نَاجِحٌ: “The boy is successful.”",
+    "q14": "The door is open. البَابُ (“the door”) comes first and مَفْتُوحٌ (“open”) describes it. That makes this a جملة اسمية. The other sentences start with verbs: opened, opens, went out.",
+    "q24": "“The female student is successful” describes her now. Start with الطَّالِبَةُ, then use the feminine adjective نَاجِحَةٌ. The ة matches the feminine topic and ـٌ marks the خبر as مرفوع.",
+    "q16": "The book is what we’re talking about (مبتدأ). “Useful” is what we say about it (خبر). There is no Arabic verb for “is” here.",
+    "q17": "The teacher read the book. قَرَأَ is the verb (فعل). The teacher (المُعَلِّمُ) did the reading, so he is the فاعل. The book (الكِتَابَ) is what he read, the مفعول به.",
+    "q18": "The boy asked the man. The final ـَ (فتحة) on الرَّجُلَ marks it as منصوب. The man is the object (مفعول به), even though he comes before the doer الوَلَدُ.",
+    "q19": "The boy is doing well in the lesson. نَاجِحٌ describes the boy, so الوَلَدُ is the topic (مبتدأ), not the doer of a verb.",
+    "q20": "The teacher helped the boy. The final ـُ on المُعَلِّمُ marks the doer (فاعل) here. The ـَ on الوَلَدَ marks the object, even though it comes first after the verb.",
+    "q9": "“Succeeded” (نَجَحَ) is a verb, so starting with it gives us a جملة فعلية. “The student” (الطَّالِبُ) is a noun, so starting with it gives us a جملة اسمية.",
+    "q10": "“The student succeeded”: who succeeded? The student, the فاعل. “The student is successful”: what do we say about the student? “Successful”, the خبر.",
+    "q25": "The boy is laughing. يَضْحَكُ (“is laughing”) comes first. It is a present or future verb form (فعل مضارع), used here for the present. A verb comes first, so this is a جملة فعلية.",
+    "q26": "The house is big. The noun البَيْتُ (“the house”) comes first and كَبِيرٌ (“big”) describes it. This is a جملة اسمية.",
+    "q23": "The man helped the teacher. Keep ـُ on الرَّجُلُ (the doer) and ـَ on المُعَلِّمَ (the object) when you switch their order. With المُعَلِّمُ and الرَّجُلَ, the teacher helped the man instead."
   },
   "notice": {
-    "e1": "Is the first word a فعل or an اسم?",
-    "e2": "The meaning is close to the previous example. What has changed at the beginning?",
-    "e3": "Which word begins it? Which is the فاعل? What is the مفعول به?",
-    "e4": "«الدرس» was the مفعول به before. What is it now?",
-    "e5": "Is this a جملة فعلية or a جملة اسمية?",
-    "e6": "Is this a جملة فعلية or a جملة اسمية? How many خبر does it have?"
+    "e1": "Which comes first in Arabic: what happened or who did it? نَجَحَ tells us about a past event.",
+    "e2": "Which word comes first now? نَاجِحٌ (“successful”) describes the student instead of reporting a past event.",
+    "e3": "Find the action (فعل). Who is writing (فاعل)? What is being written (مفعول به)?",
+    "e4": "Compare الدَّرْسَ above with الدَّرْسُ here. Is the lesson still the object, or is it now the topic (مبتدأ)?",
+    "e5": "اقْتَرَبَتِ means “has drawn near”. Does the Arabic start with a verb or a noun?",
+    "e6": "Skip the connecting وَ (“and”). Which noun is the topic? Both غَفُورٌ and رَحِيمٌ tell us about Allah, so each is a predicate (خبر)."
   },
   "questions": {
     "q13": {
-      "prompt": "Which of these is a جملة فعلية?"
+      "prompt": "Which is a verbal sentence (جملة فعلية)?"
     },
     "q14": {
-      "prompt": "Which of these is a جملة اسمية?"
+      "prompt": "Which is a nominal sentence (جملة اسمية)?"
     },
-    "q15": {
-      "prompt": "Turn «نَجَحَتِ الطَّالِبَةُ» into a جملة اسمية"
+    "q24": {
+      "prompt": "«نَجَحَتِ الطَّالِبَةُ» reports that the female student succeeded. Which جملة اسمية describes her as successful?"
     },
     "q16": {
-      "prompt": "What is the sentence «الكِتَابُ مُفِيدٌ» made of?"
+      "prompt": "Which roles do the words in «الكِتَابُ مُفِيدٌ» (The book is useful) have?",
+      "correct": "Topic + predicate (مبتدأ + خبر)",
+      "wrong": [
+        "Verb + doer (فعل + فاعل)",
+        "Verb + doer + object (فعل + فاعل + مفعول به)",
+        "Doer + object (فاعل + مفعول به)"
+      ]
     },
     "q17": {
-      "prompt": "What is the sentence «قَرَأَ المُعَلِّمُ الكِتَابَ» made of?",
-      "correct": "فعل وفاعل ومفعول به",
+      "prompt": "Which roles do the words in «قَرَأَ المُعَلِّمُ الكِتَابَ» have?",
+      "correct": "Verb + doer + object (فعل + فاعل + مفعول به)",
       "wrong": [
-        "مبتدأ وخبر",
-        "only فعل وفاعل",
-        "only فعل ومفعول به"
+        "Topic + predicate (مبتدأ + خبر)",
+        "Verb + doer (فعل + فاعل)",
+        "Verb + object (فعل + مفعول به)"
       ]
     },
     "q18": {
-      "prompt": "Tap the word that is منصوب"
+      "prompt": "Tap the noun whose case is منصوب."
     },
     "q19": {
-      "prompt": "Tap the مبتدأ"
+      "prompt": "Tap the topic (مبتدأ)."
     },
     "q20": {
-      "prompt": "Tap the فاعل"
+      "prompt": "Tap the doer (فاعل)."
     },
     "q9": {
-      "text": "A sentence that begins with a فعل is called جملة {فعلية}, and a sentence that begins with an اسم is called جملة {اسمية}"
+      "text": "A verb (فعل) comes first in a جملة {فعلية}. A noun (اسم) comes first in a جملة {اسمية}."
     },
     "q10": {
-      "text": "الجملة الفعلية needs a فعل and a {فاعل}, while الجملة الاسمية needs a مبتدأ and a {خبر}"
+      "text": "In our verbal sentences, the verb (فعل) has a doer, the {فاعل}. In our nominal sentences, the topic (مبتدأ) has a predicate, the {خبر}."
     },
-    "q21": {
-      "text": "«يَضْحَكُ الوَلَدُ» is a جملة {فعلية}"
+    "q25": {
+      "text": "«يَضْحَكُ الوَلَدُ» (The boy is laughing.) Type the missing part of the sentence type. Hint: فعلية or اسمية? جملة {فعلية}"
     },
-    "q22": {
-      "text": "«البَيْتُ كَبِيرٌ» is a جملة {اسمية}"
+    "q26": {
+      "text": "«البَيْتُ كَبِيرٌ» (The house is big.) Complete the sentence type. Hint: look at the first Arabic word. جملة {اسمية}"
     },
     "q23": {
       "prompt": "Which sentence means the same as «سَاعَدَ الرَّجُلُ المُعَلِّمَ»?"
@@ -119,29 +125,29 @@
   "summary": [
     {
       "diagram": {
-        "text": "الجملة",
+        "text": "Sentence · الجملة",
         "children": [
           {
             "text": "الجملة الفعلية",
-            "note": "begins with a فعل",
+            "note": "Verbal: verb first",
             "children": [
               {
                 "text": "فعل + فاعل",
-                "note": "نَجَحَ الطَّالِبُ"
+                "note": "نَجَحَ الطَّالِبُ — The student succeeded."
               },
               {
                 "text": "فعل + فاعل + مفعول به",
-                "note": "يَكْتُبُ الطَّالِبُ الدَّرْسَ"
+                "note": "يَكْتُبُ الطَّالِبُ الدَّرْسَ — The student is writing the lesson."
               }
             ]
           },
           {
             "text": "الجملة الاسمية",
-            "note": "begins with an اسم",
+            "note": "Nominal: topic first here",
             "children": [
               {
                 "text": "مبتدأ + خبر",
-                "note": "الطَّالِبُ نَاجِحٌ"
+                "note": "الطَّالِبُ نَاجِحٌ — The student is successful."
               }
             ]
           }
@@ -150,9 +156,39 @@
     },
     {
       "points": [
-        "What is **مرفوع**: the فاعل, the مبتدأ, and the خبر.",
-        "What is **منصوب**: the مفعول به."
+        "Here the doer (فاعل), topic (مبتدأ) and predicate (خبر) are **مرفوع**: look for ـُ or ـٌ. The object (مفعول به) is **منصوب**, marked here by ـَ.",
+        "Look past a connecting وَ (“and”) to find the start. One topic can have two predicates, as in “And Allah is All-Forgiving, Most Merciful.”"
       ]
     }
-  ]
+  ],
+  "glossary": {
+    "اسم": "noun or adjective here",
+    "فعل": "verb",
+    "فاعل": "doer of the action",
+    "مفعول به": "who or what the action affects",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "مرفوع": "case marked here by ـُ or ـٌ",
+    "منصوب": "case marked here by ـَ or ـً",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "مذكر": "masculine",
+    "مؤنث": "feminine",
+    "جملة": "sentence",
+    "جملة فعلية": "verbal sentence: verb first",
+    "جملة اسمية": "nominal sentence: topic first here",
+    "فعل ماضٍ": "past-tense verb",
+    "فعل مضارع": "verb for present or future",
+    "مضارع": "present or future verb form",
+    "خبر ثانٍ": "another predicate for the same topic",
+    "وَ": "and"
+  },
+  "translations": {
+    "e1": "The student **succeeded**.",
+    "e2": "**The student** is successful.",
+    "e3": "The student **is writing** the lesson.",
+    "e4": "**The lesson** is written down.",
+    "e5": "The Hour **has drawn near**.",
+    "e6": "And **Allah** is **All-Forgiving**, **Most Merciful**."
+  }
 }

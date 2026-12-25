@@ -1,23 +1,29 @@
 {
-  "goal": "Mengenal اسم yang menjelaskan keadaan pada saat فعل terjadi.",
+  "goal": "Tentukan keadaan siapa yang dijelaskan oleh حال dan tunjukkan akhir kata yang menjadi petunjuknya.",
   "cards": [
     {
-      "title": "الحال",
-      "body": "Sifat yang منصوب dan menjelaskan **keadaan** ketika فعل terjadi. Ia menjawab pertanyaan **bagaimana?**: «جَاءَ الوَلَدُ **ضَاحِكًا**»."
+      "title": "Bagaimana keadaannya? • الحال",
+      "body": "جَاءَ الوَلَدُ **ضَاحِكًا** — Anak laki-laki itu datang **sambil tertawa**.\nBagaimana keadaan anak itu saat datang? **ضَاحِكًا** menjelaskan keadaannya saat itu. Keterangan seperti ini disebut **حال** dan menjawab pertanyaan **كَيْفَ؟** (Bagaimana?)."
     },
     {
-      "title": "صاحب الحال",
-      "body": "Bisa berupa فاعل: «رَجَعَ الوَلَدُ **مَسْرُورًا**».\nBisa juga مفعول به: «رَأَى المُعَلِّمُ الطَّالِبَةَ **ضَاحِكَةً**».\nAkhirnya menunjukkan صاحب-nya: dalam «رَأَى الوَلَدُ الأُمَّ **جَالِسًا**» yang duduk anak itu, dan dalam «رَأَى الوَلَدُ الأُمَّ **جَالِسَةً**» yang duduk ibunya."
+      "title": "Keadaan siapa? • صاحب الحال",
+      "body": "Orang atau benda yang keadaannya dijelaskan disebut **صاحب الحال**. Perhatikan kesesuaian jenis dan jumlah.\nرَأَى الوَلَدُ الأُمَّ **جَالِسًا** — Anak laki-laki itu sedang **duduk** ketika melihat ibunya. Bentuk maskulin menunjuk pada anak itu, yaitu فاعل.\nرَأَى الوَلَدُ الأُمَّ **جَالِسَةً** — Anak laki-laki itu melihat ibunya sedang **duduk**. Akhiran feminin **ـَةً** menunjuk pada ibunya, yaitu مفعول به.\nخَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ** — Kedua siswa itu keluar **dengan gembira**. Akhiran **ـَيْنِ** menunjukkan bahwa keduanya gembira."
     },
     {
-      "title": "Syaratnya",
-      "body": "Harus **نكرة**.\nDatang **setelah kalimatnya sempurna**.\nUmumnya صاحب الحال itu **معرفة**."
+      "title": "Jika حال berupa satu kata",
+      "body": "رَجَعَ الوَلَدُ — Anak laki-laki itu pulang. Kalimat ini sudah lengkap.\nرَجَعَ الوَلَدُ **مَسْرُورًا** — Anak laki-laki itu pulang **dengan gembira**. Kata tambahan ini menjadi حال. Bentuknya tak tentu (نكرة) dan berstatus منصوب. Tandanya di sini adalah فتحة pada **ـًا**. Biasanya صاحب الحال bersifat tentu (معرفة), seperti الوَلَدُ, “anak laki-laki itu”."
     },
     {
-      "title": "حال atau نعت?",
-      "body": "صاحب الحال itu معرفة dan حال itu نكرة: «رَأَيْتُ الوَلَدَ **ضَاحِكًا**».\nAdapun نعت mengikuti منعوت-nya: «رَأَيْتُ وَلَدًا **ضَاحِكًا**» dan «رَأَيْتُ الوَلَدَ **الضَّاحِكَ**»."
+      "title": "Bagaimana keadaannya atau yang mana?",
+      "body": "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — Aku melihat anak laki-laki itu **sedang tertawa**. Bagaimana keadaannya saat itu? Kata ضَاحِكًا menjadi حال.\nرَأَيْتُ وَلَدًا **ضَاحِكًا** — Aku melihat seorang anak laki-laki **yang tertawa**. Anak yang mana? Kata sifat (نعت) mengikuti status i‘rab dan bentuk tentu atau tak tentu dari kata yang diterangkan. Di sini keduanya نكرة dan berstatus منصوب.\nرَأَيْتُ الوَلَدَ **الضَّاحِكَ** — Aku melihat anak laki-laki **yang tertawa** itu. Sekarang keduanya memakai ال."
+    },
+    {
+      "title": "Satu klausa sebagai حال",
+      "body": "رَأَيْتُ الوَلَدَ **يَضْحَكُ** — Aku melihat anak laki-laki itu **sedang tertawa**.\nSiapa yang tertawa? Subjek yang tersirat, هُوَ (dia), merujuk pada anak itu. Kata kerja يَضْحَكُ tetap berstatus مرفوع dengan tanda **ـُ**. Seluruh klausa “dia sedang tertawa” menempati posisi حال (في محل نصب حال)."
     }
   ],
+  "matn": "حال adalah اسم yang منصوب dan menjelaskan keadaan yang masih samar, seperti «جَاءَ زَيْدٌ رَاكِبًا» (Zaid datang berkendara), «رَكِبْتُ الفَرَسَ مُسْرَجًا» (saya menunggangi kuda itu dalam keadaan berpelana), «لَقِيتُ عَبْدَ اللهِ رَاكِبًا» (saya bertemu Abdullah yang sedang berkendara), dan yang serupa. حال pasti نكرة. Ia hanya datang setelah kalimat sempurna, dan صاحب-nya pasti معرفة.",
+  "matnNote": "Penulis menyebutkan kaidah umumnya. Pelajaran ini mengatakan bahwa صاحب الحال biasanya معرفة, karena ada pengecualian.",
   "glosses": {
     "e1": [
       "kembali",
@@ -48,24 +54,26 @@
     "e6": [
       "aku melihat",
       "anak laki-laki itu",
-      "(sedang) tertawa"
+      "dia tertawa"
     ]
   },
   "why": {
-    "q4": "«كيف جاء؟ جاء ضاحكًا».",
-    "q7": "Inilah syarat-syarat dari penulis matan: نكرة, datang setelah kalimat sempurna, dan صاحب-nya معرفة.",
-    "q12": "Ia menjelaskan keadaan ketika keluar, dan ia نكرة yang منصوب.",
-    "q13": "Ia نكرة setelah معرفة dan menjelaskan keadaan.",
-    "q14": "Ia sama dengan «ولدًا» dalam التنكير, maka ia نعت.",
-    "q15": "«جالسًا» itu مذكر, maka صاحب-nya المعلم. Kalau الطالبة yang duduk, bentuknya «جالسة».",
-    "q16": "«جالسة» itu مؤنث, maka صاحب-nya الطالبة, walaupun المعلم lebih dekat letaknya.",
-    "q17": "«ضاحكًا» itu نكرة yang منصوب setelah معرفة, maka ia حال. Adapun «الضاحك» itu نعت: ia menjelaskan guru yang mana yang masuk.",
-    "q18": "حال itu نكرة yang منصوب, dan di sini ia جمع مذكر سالم.",
-    "q19": "Ia menjelaskan keadaan lelaki itu ketika keluar.",
-    "q20": "فتحة tampak pada ياء اسم منقوص.",
-    "q21": "Ia مثنى yang مؤنث, منصوب dengan ياء.",
-    "q22": "Ia جمع مذكر سالم yang منصوب dengan ياء.",
-    "q23": "«ضاحكين» itu مثنى, maka صاحب-nya الطالبان. Kalau المعلم yang tertawa, bentuknya «ضاحكًا»."
+    "q4": "Anak itu datang sambil tertawa. “Sambil tertawa” menjelaskan keadaannya saat datang. Jadi, حال menjawab pertanyaan كَيْفَ؟ (Bagaimana keadaannya?).",
+    "q24": "Anak itu pulang dengan gembira. مَسْرُورًا tidak memakai ال dan berakhiran ـًا. Bentuknya نكرة dan berstatus منصوب dengan tanda فتحة. الوَلَدُ memakai ال. Biasanya صاحب الحال berupa معرفة.",
+    "q12": "Siswa itu keluar dari rumah dengan sedih. Kata حَزِينًا (sedih) menjelaskan keadaannya saat keluar. Akhiran ـًا menunjukkan bahwa حال ini berbentuk نكرة dan berstatus منصوب.",
+    "q13": "Aku melihat anak laki-laki itu sedang tertawa. الوَلَدَ bersifat tentu, sedangkan ضَاحِكًا tak tentu. Kata ضَاحِكًا menjelaskan keadaan anak itu saat dilihat, jadi fungsinya حال dan statusnya منصوب dengan tanda فتحة.",
+    "q14": "Aku melihat seorang anak laki-laki yang tertawa. Anak yang mana? وَلَدًا dan ضَاحِكًا sama-sama tak tentu dan berakhiran ـًا. Kata ضَاحِكًا menjadi نعت dan berstatus منصوب seperti kata yang diterangkannya.",
+    "q15": "Siswi itu bertanya kepada guru yang sedang duduk. Bentuk جَالِسًا adalah maskulin tunggal. Jadi, yang duduk adalah guru laki-laki itu, yaitu مفعول به.",
+    "q16": "Sambil duduk, siswi itu bertanya kepada gurunya. Akhiran feminin ـَةً pada جَالِسَةً sesuai dengan الطَّالِبَةُ. Jadi, فاعل menjadi صاحب الحال meskipun letak kata المُعَلِّمَ lebih dekat.",
+    "q17": "Guru itu masuk sambil tertawa. ضَاحِكًا berbentuk نكرة dan berstatus منصوب, jadi menjelaskan keadaan guru saat masuk. المُعَلِّمُ الضَّاحِكُ berarti “guru yang tertawa itu”. Keduanya memakai ال dan berakhiran ـُ. Di sini نعت menjelaskan guru yang mana.",
+    "q18": "Para guru itu pulang dengan gembira. Sebagai pelaku, المُعَلِّمُونَ berakhiran ـُونَ. Kata مَسْرُورِينَ juga berbentuk jamak maskulin, tetapi sebagai حال berstatus منصوب dengan tanda ي pada akhiran ـِينَ.",
+    "q19": "Pria itu keluar dengan tergesa-gesa. الرَّجُلُ adalah pelaku (فاعل) dan berakhiran ـُ. Ia juga menjadi صاحب الحال karena مُسْرِعًا menjelaskan keadaannya. Kata مُسْرِعًا menjadi حال dan berstatus منصوب dengan tanda فتحة.",
+    "q20": "Guru itu pulang dengan berjalan kaki. “Berjalan kaki” menjelaskan cara ia pulang. Ketika مَاشٍ berstatus منصوب, huruf ي muncul kembali dan mendapat فتحة: مَاشِيًا.",
+    "q21": "Kedua siswi itu masuk sambil tertawa. الطَّالِبَتَانِ menunjukkan dua siswi. Ubah ة menjadi ت dan tambahkan ـَيْنِ untuk bentuk dua yang berstatus منصوب: ضَاحِكَتَيْنِ.",
+    "q22": "Para guru itu keluar dengan tergesa-gesa. Kata yang menjadi حال menerangkan beberapa guru laki-laki. Gunakan akhiran jamak maskulin untuk status منصوب, yaitu ـِينَ, sehingga menjadi مُسْرِعِينَ.",
+    "q23": "Kedua siswa itu tertawa saat melihat guru itu. Akhiran ـَيْنِ pada ضَاحِكَيْنِ menunjukkan dua orang, yaitu الطَّالِبَانِ. Jika hanya guru itu yang tertawa, bentuknya ضَاحِكًا.",
+    "q25": "Kedua siswa itu tertawa saat melihat para guru. Pada akhiran ـَيْنِ dalam ضَاحِكَيْنِ, tanda فتحة sebelum ي menunjukkan dua orang, yaitu kedua siswa itu.",
+    "q26": "Kedua siswa itu melihat para guru sedang tertawa. Pada akhiran ـِينَ dalam ضَاحِكِينَ, tanda كسرة sebelum ي menunjukkan bentuk jamak maskulin. Jadi, yang tertawa adalah para guru."
   },
   "questions": {
     "q4": {
@@ -77,32 +85,32 @@
         "Di mana?"
       ]
     },
-    "q7": {
-      "text": "Syarat حال: harus {نكرة}, datang setelah {تمام} الكلام, dan صاحب-nya {معرفة}"
+    "q24": {
+      "text": "رَجَعَ الوَلَدُ مَسْرُورًا — Anak laki-laki itu pulang dengan gembira. Bentuk حال tak tentu ({نكرة}) dan berstatus {منصوب}. Biasanya صاحب الحال bersifat tentu ({معرفة})."
     },
     "q12": {
-      "prompt": "Ketuk حال-nya"
+      "prompt": "Ketuk kata yang menjadi حال. Kata mana yang menjelaskan keadaan siswa itu saat keluar dari rumah?"
     },
     "q13": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q14": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q15": {
-      "prompt": "Mana صاحب الحال di sini?",
-      "correct": "المعلم",
+      "prompt": "Siapa yang duduk (صاحب الحال)?",
+      "correct": "Guru laki-laki itu",
       "wrong": [
-        "الطالبة",
+        "Siswi itu",
         "Keduanya",
         "Tidak dapat diketahui dari kalimatnya"
       ]
     },
     "q16": {
-      "prompt": "Mana صاحب الحال di sini?",
-      "correct": "الطالبة",
+      "prompt": "Siapa yang duduk (صاحب الحال)?",
+      "correct": "Siswi itu",
       "wrong": [
-        "المعلم",
+        "Guru laki-laki itu",
         "Keduanya",
         "Tidak dapat diketahui dari kalimatnya"
       ]
@@ -113,22 +121,43 @@
     "q18": {
       "prompt": "Kalimat mana yang benar?"
     },
+    "q19": {
+      "text": "خَرَجَ الرَّجُلُ مُسْرِعًا — Pria itu keluar dengan tergesa-gesa. الرَّجُلُ adalah pelaku ({فاعل}) sekaligus orang yang dijelaskan keadaannya ({صاحب} الحال). مُسْرِعًا menjadi {حال} yang berstatus منصوب."
+    },
     "q20": {
-      "text": "Lengkapi dengan حال dari «مَاشٍ»: «رَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}»"
+      "text": "Guru itu pulang dengan berjalan kaki. Gunakan مَاشٍ (berjalan kaki) sebagai حال. Petunjuk: kembalikan huruf ي sebelum menambahkan akhiran.\nرَجَعَ المُعَلِّمُ إِلَى البَيْتِ {ماشيا}"
     },
     "q21": {
-      "text": "Lengkapi dengan حال dari «ضَاحِك»: «دَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}»"
+      "text": "Kedua siswi itu masuk sambil tertawa. Gunakan ضَاحِك (tertawa) sebagai حال. Petunjuk: mulai dari bentuk feminin ضَاحِكَة lalu gunakan akhiran untuk dua orang.\nدَخَلَتِ الطَّالِبَتَانِ {ضاحكتين}"
     },
     "q22": {
-      "text": "Lengkapi dengan حال dari «مُسْرِع»: «خَرَجَ المُعَلِّمُونَ {مسرعين}»"
+      "text": "Para guru itu keluar dengan tergesa-gesa. Gunakan مُسْرِع (tergesa-gesa) sebagai حال. Petunjuk: pilih antara ـُونَ dan ـِينَ.\nخَرَجَ المُعَلِّمُونَ {مسرعين}"
     },
     "q23": {
-      "prompt": "Mana صاحب الحال di sini?",
-      "correct": "الطالبان",
+      "prompt": "Siapa yang tertawa (صاحب الحال)?",
+      "correct": "Kedua siswa itu",
       "wrong": [
-        "المعلم",
+        "Guru laki-laki itu",
         "Semuanya",
         "Tidak dapat diketahui dari kalimatnya"
+      ]
+    },
+    "q25": {
+      "prompt": "Siapa yang tertawa?",
+      "correct": "Kedua siswa itu",
+      "wrong": [
+        "Para guru itu",
+        "Semuanya",
+        "Tidak dapat ditentukan"
+      ]
+    },
+    "q26": {
+      "prompt": "Siapa yang tertawa?",
+      "correct": "Para guru itu",
+      "wrong": [
+        "Kedua siswa itu",
+        "Semuanya",
+        "Tidak dapat ditentukan"
       ]
     }
   },
@@ -137,38 +166,70 @@
       "table": {
         "head": [
           "",
-          "الحال",
-          "النعت"
+          "Keterangan keadaan (حال)",
+          "Kata sifat (نعت)"
         ],
         "rows": [
           [
             "Pertanyaan",
-            "Bagaimana?",
+            "Bagaimana keadaannya saat itu?",
             "Yang mana?"
           ],
           [
-            "الإعراب",
-            "selalu منصوب",
-            "ikut منعوت"
+            "Status i‘rab",
+            "Jika berupa satu kata, berstatus منصوب.",
+            "Mengikuti status kata yang diterangkan."
           ],
           [
-            "التنكير",
-            "نكرة, صاحب-nya معرفة",
-            "sama dengan منعوت"
+            "Tentu atau tak tentu?",
+            "Tak tentu (نكرة). Biasanya صاحب الحال bersifat tentu (معرفة).",
+            "Keduanya tentu atau keduanya tak tentu."
           ],
           [
             "Contoh",
-            "رَأَيْتُ الوَلَدَ **ضَاحِكًا**",
-            "رَأَيْتُ وَلَدًا **ضَاحِكًا**"
+            "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — Aku melihat anak laki-laki itu **sedang tertawa**.",
+            "رَأَيْتُ وَلَدًا **ضَاحِكًا** — Aku melihat seorang anak laki-laki **yang tertawa**."
           ]
         ]
       }
     },
     {
       "points": [
-        "Ia datang setelah kalimat sempurna dan menjelaskan keadaan فاعل atau مفعول به.",
-        "Ia mengikuti صاحب-nya dalam bilangan dan jenis: «خَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ**»."
+        "Kalimat dasarnya sudah lengkap. Keterangan tambahan حال menjelaskan keadaan pelaku (فاعل) atau objek (مفعول به).",
+        "Cocokkan jenis dan jumlah: خَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ** — Kedua siswa itu keluar **dengan gembira**. Bentuk untuk dua orang ini berstatus منصوب dengan tanda ي pada ـَيْنِ.",
+        "رَأَيْتُ الوَلَدَ **يَضْحَكُ** — Aku melihat anak laki-laki itu **sedang tertawa**. Kata kerjanya tetap berstatus مرفوع. Kata kerja beserta subjek tersirat “dia” membentuk klausa yang menjadi حال."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Anak laki-laki itu pulang **dengan gembira**.",
+    "e2": "Guru itu melihat siswi itu **sedang tertawa**.",
+    "e3": "Kedua siswa itu keluar **dengan gembira**.",
+    "e4": "Para guru itu masuk **dengan tergesa-gesa**.",
+    "e5": "Para siswi itu pulang **sambil tertawa**.",
+    "e6": "Aku melihat anak laki-laki itu **sedang tertawa**."
+  },
+  "glossary": {
+    "حال": "keterangan keadaan saat tindakan terjadi",
+    "صاحب الحال": "orang atau benda yang dijelaskan keadaannya",
+    "نعت": "kata sifat yang menerangkan nomina",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "معرفة": "tentu, seperti “anak itu”",
+    "فاعل": "pelaku",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus nasab",
+    "مرفوع": "berstatus rafak",
+    "فتحة": "bunyi a pendek (بَ)",
+    "ضمة": "bunyi u pendek (بُ)",
+    "كسرة": "bunyi i pendek (بِ)",
+    "مثنى": "bentuk untuk dua",
+    "جمع مذكر سالم": "jamak maskulin beraturan",
+    "جمع مؤنث سالم": "jamak feminin beraturan",
+    "في محل نصب حال": "klausa yang menempati posisi nasab sebagai حال",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ألف": "alif pada akhiran bentuk dua ـَانِ",
+    "واو": "wau pada akhiran jamak ـُونَ",
+    "ياء": "ya pada akhiran bentuk dua ـَيْنِ atau jamak ـِينَ"
+  }
 }

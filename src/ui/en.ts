@@ -13,6 +13,10 @@ export const en: Strings = {
   reviewEmpty:
     'Nothing to review yet. Questions from lessons you have been quizzed on come back here after a few days, so that they stick.',
   status: { new: 'Not started', started: 'Started', done: 'Complete', mastered: 'Mastered' },
+  mastery: 'Your mastery',
+  masteryNote:
+    'A lesson fills up as you get its questions right, in the quiz and in إعراب practice from القرآن, الحديث, الأمثال, and الحكم, and then get them right again days later.',
+  masteryGrew: 'Your mastery grew',
   close: 'Close',
   back: 'Back',
   next: 'Next',
@@ -20,6 +24,11 @@ export const en: Strings = {
   tree: 'شجرة الإعراب',
   treeNote: 'An arrow goes from a word to the word it is tied to, with the name of the relation above it. What is in brackets is مستتر or محذوف.',
   summary: 'Summary',
+  lessonTerms: 'Grammar terms',
+  wordRole: 'Role',
+  wordCase: 'Case',
+  wordMarker: 'Marker',
+  tapSentence: 'Tap a word to see how it works and what the sentence means.',
   tapWord: 'Tap a word to see its إعراب',
   tapGloss: 'Tap a word to see its إعراب and its translation',
   wordsFirst: (n) => `New words to check first: ${n}`,
@@ -96,6 +105,9 @@ export const en: Strings = {
   offlineYes: 'The whole app is saved on your device and works without internet.',
   offlineNo:
     'The app is not saved on this device yet. Open the site once while connected to the internet to save it.',
+  sources: 'Sources',
+  sourcesNote:
+    'The matn is from الآجرومية and, in the last unit, from قواعد الإعراب by Ibn Hisham. Its English translation is a machine translation (AI) that no teacher has reviewed yet, so it may contain mistakes.',
   progress: 'Your progress',
   progressNote:
     'Your progress is kept only on this device. Download a copy to move it to another device.',

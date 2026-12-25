@@ -45,9 +45,42 @@ export function statusOf(lesson: Lesson): Status {
   const record = visited.get(lesson.id);
   if (!record) return 'new';
   if (record.best < PASS) return 'started';
-  const all = authored(lesson).every((i) => (questions.get(i.key)?.box ?? 0) >= MASTERED);
-  return all ? 'mastered' : 'done';
+  return masteryOf(lesson) >= 1 ? 'mastered' : 'done';
 }
+
+/** Passage words to know for full marks, or more of them known less well. */
+const ENOUGH_WORDS = 20;
+
+/** Keys of the passage words that need each lesson, by lesson id. */
+const passageWords = new Map<string, string[]>();
+for (const passage of Object.values(drills).flat())
+  passage.words.forEach((w, n) => {
+    if (!w.role) return;
+    for (const id of w.needs!) passageWords.set(id, [...(passageWords.get(id) ?? []), drillKey(passage, n)]);
+  });
+
+/** 0 to 1: a third for each step up to the one that counts as mastered. */
+const strength = (key: string): number => Math.min(questions.get(key)?.box ?? 0, MASTERED) / MASTERED;
+const sum = (list: number[]): number => list.reduce((a, b) => a + b, 0);
+
+/**
+ * How well a lesson is known, 0 to 1. Half comes from its written questions and
+ * half from the words of the drill passages that need it, where there are any.
+ */
+export function masteryOf(lesson: Lesson): number {
+  const written = authored(lesson).map((i) => strength(i.key));
+  const own = sum(written) / written.length;
+  const words = passageWords.get(lesson.id);
+  if (!words) return own;
+  // Every word adds to it, so practising new words always shows until it is full.
+  const practice = Math.min(1, sum(words.map(strength)) / Math.min(ENOUGH_WORDS, words.length));
+  return (own + practice) / 2;
+}
+
+export const meanMastery = (list: Lesson[]): number => sum(list.map(masteryOf)) / list.length;
+
+/** Mastery of every lesson by id, to compare before and after a session. */
+export const masteries = (): Map<string, number> => new Map(lessons.map((l) => [l.id, masteryOf(l)]));
 
 export const recordOf = (id: string): LessonRecord | undefined => visited.get(id);
 

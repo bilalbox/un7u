@@ -9,10 +9,12 @@
   import Tree from './Tree.svelte';
 
   /** Mounted fresh for every example. */
-  let { example, glosses, known, glossLang, closed = false, explain = false }: {
+  let { example, glosses, translation, glossary, known, glossLang, closed = false, explain = false }: {
     example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
     /** The meaning of each word, shown below it. */
     glosses?: string[];
+    translation?: string;
+    glossary?: Record<string, string>;
     /** Words the learner knows: their meaning is hidden until they are tapped. */
     known?: boolean[];
     glossLang?: Locale;
@@ -26,15 +28,16 @@
   const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
   const caseState = $derived(word && stateOf(word.irab));
+  const guide = $derived(glossary && word?.guide);
 
   function pick(i: number) {
     selected = i;
-    tapped.push(i);
+    if (!tapped.includes(i)) tapped.push(i);
   }
 </script>
 
 <div class="sentence" lang="ar" dir="rtl" role="group" aria-label={example.words.map((w) => w.text).join(' ')}>
-  {#each example.words as w, i}
+  {#each example.words as w, i (i)}
     <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => pick(i)}>
       <Dotted text={w.text} state={selected < 0 ? null : stateOf(w.irab)} />
       {#if glosses?.[i]}<span class={['gloss', known?.[i] && !tapped.includes(i) && 'hidden']} lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
@@ -43,13 +46,28 @@
 </div>
 
 {#if example.source}<p class="hint source" lang="ar" dir="rtl">{example.source}</p>{/if}
+{#if translation && selected >= 0}
+  <p class="translation" lang={glossLang} dir="ltr"><Mixed text={translation} /></p>
+{/if}
 <div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
   {#if word}
-    <p class="word">{word.text}</p>
+    <p class="word">{#if guide?.[3]}{word.text.slice(0, -guide[3].length)}<span>{guide[3]}</span>{:else}{word.text}{/if}</p>
+    {#if guide && glossary}
+      <dl lang={glossLang} dir="ltr">
+        <dt>{ui.wordRole}</dt>
+        <dd><bdi lang="ar" dir="rtl">{term(guide[0])}</bdi> — <Mixed text={glossary[guide[0]]!} /></dd>
+        {#if guide.length === 4}
+          <dt>{ui.wordCase}</dt>
+          <dd><bdi lang="ar" dir="rtl">{term(guide[1])}</bdi></dd>
+          <dt>{ui.wordMarker}</dt>
+          <dd><bdi lang="ar" dir="rtl">{guide[2]} · {guide[3]}</bdi></dd>
+        {/if}
+      </dl>
+    {/if}
     <p>{term(word.irab)}</p>
   {/if}
 </div>
-{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={hides ? ui.tapGloss : ui.tapWord} /></p>{/if}
+{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={translation ? ui.tapSentence : hides ? ui.tapGloss : ui.tapWord} /></p>{/if}
 <!-- The tree gives the answer away, so it waits until the learner has tried a word. -->
 {#if example.tree && selected >= 0}
   <Tree tree={example.tree} />
@@ -106,6 +124,31 @@
   .word {
     font: 700 1.75rem/1.8 var(--naskh);
     color: var(--c, var(--ink));
+  }
+  .word span {
+    background: var(--tint);
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+  .translation {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 1rem;
+    margin: 0.5rem 0;
+    font: 400 1rem/1.6 var(--sans);
+  }
+  dt {
+    color: var(--muted);
+  }
+  dd {
+    margin: 0;
+  }
+  bdi {
+    font: 700 1.25rem/1.5 var(--naskh);
   }
   .source {
     margin-bottom: 0.75rem;

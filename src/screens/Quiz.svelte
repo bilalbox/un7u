@@ -1,19 +1,20 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import { loadExplanation, nextLesson } from '../content';
+  import { lessons, loadExplanation, nextLesson } from '../content';
   import type { Collection, Lesson, Passage } from '../content/types';
+  import Bar from '../components/Bar.svelte';
   import Example from '../components/Example.svelte';
   import Icon from '../components/Icon.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { PASS, answer, drillQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
+  import { PASS, answer, drillQuiz, masteries, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
   import { localize, type Item } from '../lib/questions';
   import { dirOf } from '../lib/text';
   import { settings } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
-  import { digits, ui } from '../ui';
+  import { digits, gain, percent, ui, wholePercent } from '../ui';
 
   /** Quiz of one lesson, an i'rab drill, or (with neither) a review of due questions. */
   let { lesson, drill }: { lesson?: Lesson; drill?: Collection } = $props();
@@ -28,6 +29,18 @@
   let firstTry = $state(0);
   let result = $state<{ correct: boolean; solution: string } | null>(null);
   let nextButton = $state<HTMLButtonElement>();
+
+  /** Mastery when the session began, to show what it added. */
+  let before = $state.raw(untrack(masteries));
+  const GROWN = 4;
+  const grown = $derived.by(() => {
+    const now = masteries();
+    return lessons
+      .map((l) => ({ lesson: l, from: before.get(l.id)!, to: now.get(l.id)! }))
+      .filter(({ from, to }) => wholePercent(to) > wholePercent(from))
+      .sort((a, b) => b.to - b.from - (a.to - a.from))
+      .slice(0, GROWN);
+  });
 
   const item = $derived(queue[at]);
   /** Missed questions come back at the end until they are answered right. */
@@ -56,6 +69,7 @@
   }
 
   function restart() {
+    before = masteries();
     queue = make();
     total = queue.length;
     at = 0;
@@ -120,6 +134,19 @@
       <p class="score">{ui.score(digits(firstTry), digits(total))}</p>
       <p>{ui.scoreLabel}</p>
       <p class="note"><Mixed text={drill ? ui.drillDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
+      {#if grown.length}
+        <section class="grown" aria-labelledby="grown-title">
+          <h2 id="grown-title">{ui.masteryGrew}</h2>
+          <ul>
+            {#each grown as { lesson: l, from, to } (l.id)}
+              <li>
+                <span class="line"><span class="title" lang="ar" dir="rtl">{term(l.title)}</span> <span><b>{gain(from, to)}</b> {percent(to)}</span></span>
+                <Bar value={to} {from} />
+              </li>
+            {/each}
+          </ul>
+        </section>
+      {/if}
       {#if lesson && share >= PASS && following}
         <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
       {/if}
@@ -213,6 +240,30 @@
     font-size: 1.125rem;
     font-weight: 600;
   }
+  .grown {
+    margin-bottom: 1.75rem;
+  }
+  .end .grown h2 {
+    margin-top: 0;
+  }
+  .grown li + li {
+    margin-top: 0.5rem;
+  }
+  .line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .line b {
+    margin-inline-end: 0.5rem;
+    color: var(--right);
+  }
+  .title {
+    padding-bottom: 0.25rem;
+    font: 400 1.375rem/1.7 var(--naskh);
+  }
+
   details {
     border-top: 1px solid var(--line);
   }
