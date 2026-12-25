@@ -10,6 +10,8 @@ interface Settings {
   harakat: 'fade' | 'full';
   /** Name of the genitive: the matn's خفض or the more common جر. */
   terms: 'khafd' | 'jarr';
+  /** How the i'rab of a word is shown: a dot at its end, or its sign in colour. */
+  marks: 'dots' | 'signs';
   /** Language of the interface, explanations and questions. */
   locale: Locale;
   /** The learner picked `locale`; otherwise it follows the device on every visit. */
@@ -17,7 +19,7 @@ interface Settings {
 }
 
 const KEY = 'nahw-settings';
-const defaults: Omit<Settings, 'locale' | 'localeChosen'> = { theme: 'auto', size: 0, harakat: 'fade', terms: 'khafd' };
+const defaults: Omit<Settings, 'locale' | 'localeChosen'> = { theme: 'auto', size: 0, harakat: 'fade', terms: 'khafd', marks: 'dots' };
 
 function read(): Settings {
   let saved: Partial<Settings> = {};

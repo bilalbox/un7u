@@ -97,7 +97,15 @@ export const id: Strings = {
   termChoices: { khafd: 'الخفض', jarr: 'الجر' },
   termsNote:
     'Maknanya sama. الخفض adalah istilah ulama Kufah dan penulis الآجرومية, sedangkan الجر adalah istilah ulama Basrah dan kebanyakan buku modern.',
-  dots: 'Titik إعراب',
+  marks: 'Tampilan إعراب',
+  marksChoices: { dots: 'Titik', signs: 'Tanda berwarna' },
+  signsNote:
+    'Tanda إعراب itu sendiri, baik harakat maupun huruf, diberi warna sesuai keadaan katanya. Jadi فتحة yang menggantikan كسرة pada kata yang مخفوض memakai warna الخفض.',
+  signsKey: {
+    place: 'Huruf berongga: kata atau ضمير yang مبني dan hanya menempati kedudukan (في محل), jadi tidak punya tanda.',
+    dropped: 'Lingkaran: tandanya adalah huruf yang dibuang (حذف).',
+    implied: 'Lingkaran putus-putus: tandanya dikira-kirakan (مقدّر) dan tidak diucapkan.',
+  },
   dotsNote:
     'Titik muncul di akhir kata, mirip dengan cara Abul Aswad ad-Du\'ali. Kata tanpa titik itu مبني yang tidak punya محل, atau فعل ماضٍ, atau فعل أمر.',
   states: { raf: 'الرفع', nasb: 'النصب', khafd: 'الخفض', jazm: 'الجزم' },

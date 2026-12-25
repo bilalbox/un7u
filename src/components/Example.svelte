@@ -2,9 +2,11 @@
   import { untrack } from 'svelte';
   import type { Example, Locale } from '../content/types';
   import { stateOf } from '../lib/irab';
+  import { settings } from '../lib/settings.svelte';
+  import { partsOf } from '../lib/signs';
   import { term } from '../lib/terms';
   import { ui } from '../ui';
-  import Dotted from './Dotted.svelte';
+  import Signed from './Signed.svelte';
   import Mixed from './Mixed.svelte';
   import Tree from './Tree.svelte';
 
@@ -27,7 +29,9 @@
   let tapped = $state<number[]>([]);
   const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
-  const caseState = $derived(word && stateOf(word.irab));
+  const signs = $derived(settings.marks === 'signs');
+  /** In colour, a word whose phrase holds the place, not the word itself, stays plain. */
+  const caseState = $derived(word && (!signs || partsOf(word).length > 0) ? stateOf(word.irab) : null);
   const guide = $derived(glossary && word?.guide);
 
   function pick(i: number) {
@@ -39,7 +43,7 @@
 <div class="sentence" lang="ar" dir="rtl" role="group" aria-label={example.words.map((w) => w.text).join(' ')}>
   {#each example.words as w, i (i)}
     <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => pick(i)}>
-      <Dotted text={w.text} state={selected < 0 ? null : stateOf(w.irab)} />
+      <Signed word={w} shown={selected >= 0} />
       {#if glosses?.[i]}<span class={['gloss', known?.[i] && !tapped.includes(i) && 'hidden']} lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
     </button>
   {/each}
@@ -51,7 +55,7 @@
 {/if}
 <div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
   {#if word}
-    <p class="word">{#if guide?.[3]}{word.text.slice(0, -guide[3].length)}<span>{guide[3]}</span>{:else}{word.text}{/if}</p>
+    <p class={['word', { signs }]}>{#if signs}<Signed {word} />{:else if guide?.[3]}{word.text.slice(0, -guide[3].length)}<span>{guide[3]}</span>{:else}{word.text}{/if}</p>
     {#if guide && glossary}
       <dl lang={glossLang} dir="ltr">
         <dt>{ui.wordRole}</dt>
@@ -102,6 +106,7 @@
     visibility: hidden;
   }
   button[aria-pressed='true'] {
+    --behind: var(--tint);
     background: var(--tint);
   }
   .raf {
@@ -125,7 +130,10 @@
     font: 700 1.75rem/1.8 var(--naskh);
     color: var(--c, var(--ink));
   }
-  .word span {
+  .word.signs {
+    color: var(--ink);
+  }
+  .word > span {
     background: var(--tint);
     text-decoration: underline;
     text-underline-offset: 0.3em;

@@ -1,6 +1,6 @@
 {
   "extends": "./tsconfig.json",
-  "compilerOptions": { "types": ["node"], "lib": ["ES2023"] },
-  "include": ["vite.config.ts", "cloudflare.config.ts"],
+  "compilerOptions": { "allowImportingTsExtensions": true, "types": ["node"], "lib": ["ES2023"] },
+  "include": ["vite.config.ts", "build/**/*.ts", "cloudflare.config.ts"],
   "exclude": []
 }

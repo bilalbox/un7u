@@ -23,6 +23,7 @@
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
     "cf": "^1.4.0",
+    "harfbuzzjs": "^1.6.4",
     "svelte": "^5.63.0",
     "svelte-check": "^4.8.2",
     "typescript": "^7.1.2",

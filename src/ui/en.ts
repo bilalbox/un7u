@@ -97,7 +97,15 @@ export const en: Strings = {
   termChoices: { khafd: 'الخفض', jarr: 'الجر' },
   termsNote:
     'They mean the same. الخفض is the term of the scholars of Kufa and the author of الآجرومية, while الجر is the term of the scholars of Basra and most modern books.',
-  dots: 'إعراب dots',
+  marks: 'Showing إعراب',
+  marksChoices: { dots: 'Dots', signs: 'Coloured signs' },
+  signsNote:
+    'The sign of إعراب itself, a vowel mark or a letter, takes the colour of the word\'s case. So a فتحة that stands in for a كسرة in a مخفوض word has the colour of الخفض.',
+  signsKey: {
+    place: 'Hollow letters: a word or ضمير that is مبني and only holds the place (في محل), so it has no sign.',
+    dropped: 'A ring: the sign is a letter that was dropped (حذف).',
+    implied: 'A dotted ring: the sign is implied (مقدّر) and not pronounced.',
+  },
   dotsNote:
     'A dot appears at the end of a word, much like the method of Abu al-Aswad ad-Du\'ali. A word without a dot is مبني and has no محل, or is a فعل ماضٍ or a فعل أمر.',
   states: { raf: 'الرفع', nasb: 'النصب', khafd: 'الخفض', jazm: 'الجزم' },

@@ -109,6 +109,21 @@ Particles and names are left out. `src/lib/words.svelte.ts` holds the rules:
 lesson that teaches it, and that a lesson has at most 12 new words. When the endings decide a question («من
 الذي سأل؟»), use two nouns that could both do the action, so that the meaning does not give the answer away.
 
+## Showing the i'rab
+
+A word shows its i'rab as a dot at its end, or, by a setting, as its own sign in the colour of its state.
+`partsOf` in `src/lib/signs.ts` reads the written i'rab and finds what to colour:
+
+- solid: the vowel mark or letter that is the sign
+- hollow: a built word or attached pronoun that is only في محل
+- a ring after the word: the sign is a dropped letter
+- a dotted ring: the sign is implied (مقدر)
+
+A phrase or clause that is في محل is left to the syntax trees. Browsers do not agree on how to colour one
+mark of a word, so `build/shapes.ts` shapes every word with HarfBuzz when the app is built and
+`src/components/Signed.svelte` draws the outlines over the real text. A word added to the content needs
+nothing more; `npm test` checks that each sign named in an i'rab is found and drawn apart from the rest.
+
 ## I'rab drills
 
 `src/content/drills/{quran,hadith,hikam}.json` hold the passages. Every word has its full `irab`; a

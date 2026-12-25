@@ -1,10 +1,9 @@
 <script lang="ts">
   import { UNITS, lessonNumber, lessons } from '../content';
   import Bar from '../components/Bar.svelte';
-  import Dotted from '../components/Dotted.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
-  import { stateOf } from '../lib/irab';
+  import Signed from '../components/Signed.svelte';
   import { currentLesson, dueCount, masteryOf, meanMastery, recordOf, statusOf } from '../lib/progress.svelte';
   import { term } from '../lib/terms';
   import { digits, percent, ui } from '../ui';
@@ -32,7 +31,7 @@
 
   <section class="now" aria-labelledby="now-title">
     <p class="sample" lang="ar" dir="rtl" aria-hidden="true">
-      {#each example.words as w}<Dotted text={w.text} state={stateOf(w.irab)} />{' '}{/each}
+      {#each example.words as w}<Signed word={w} />{' '}{/each}
     </p>
     <p class="count">{ui.lessonOf(digits(lessonNumber(current.id)), digits(lessons.length))}</p>
     <h2 id="now-title" lang="ar" dir="rtl">{term(current.title)}</h2>

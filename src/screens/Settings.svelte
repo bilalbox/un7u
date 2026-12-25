@@ -1,8 +1,9 @@
 <script lang="ts">
   import { locales } from '../content';
-  import Dotted from '../components/Dotted.svelte';
+  import samples from '../content/samples.json';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
+  import Signed from '../components/Signed.svelte';
   import { storageWorks } from '../lib/db';
   import type { State } from '../lib/irab';
   import { exportProgress, importProgress, resetProgress } from '../lib/progress.svelte';
@@ -11,12 +12,9 @@
   import { term } from '../lib/terms';
   import { LANGUAGE_NAMES, ui } from '../ui';
 
-  const samples: [State, string][] = [
-    ['raf', 'العِلْمُ'],
-    ['nasb', 'العِلْمَ'],
-    ['khafd', 'العِلْمِ'],
-    ['jazm', 'يَعْلَمْ'],
-  ];
+  const states: State[] = ['raf', 'nasb', 'khafd', 'jazm'];
+  /** What a colour is on when the word has no sign to colour. */
+  const unsigned = ['place', 'dropped', 'implied'] as const;
 
   /** The single-file build may run in a frame that blocks downloads. */
   const canExport = import.meta.env.MODE !== 'single';
@@ -47,7 +45,7 @@
 
 {#snippet choice(legend: string, options: [string, string][], value: string, set: (v: string) => void)}
   <fieldset>
-    <legend>{legend}</legend>
+    <legend><Mixed text={legend} /></legend>
     <div class="row">
       {#each options as [key, label]}
         <button aria-pressed={key === value} onclick={() => set(key)}>{label}</button>
@@ -73,16 +71,26 @@
   <p class="under"><Mixed text={ui.termsNote} /></p>
 
   <section>
-    <h2><Mixed text={ui.dots} /></h2>
+    {@render choice(ui.marks, Object.entries(ui.marksChoices), settings.marks, (v) => (settings.marks = v as typeof settings.marks))}
     <dl>
-      {#each samples as [state, word]}
+      {#each samples.cases as word, i}
         <div>
-          <dt><Dotted text={word} {state} /></dt>
-          <dd>{term(ui.states[state])}</dd>
+          <dt><Signed {word} /></dt>
+          <dd>{term(ui.states[states[i]!])}</dd>
         </div>
       {/each}
     </dl>
-    <p><Mixed text={ui.dotsNote} /></p>
+    {#if settings.marks === 'signs'}
+      <p><Mixed text={ui.signsNote} /></p>
+      <dl class="unsigned">
+        {#each unsigned as kind}
+          <dt><Signed word={samples[kind]} /></dt>
+          <dd><Mixed text={ui.signsKey[kind]} /></dd>
+        {/each}
+      </dl>
+    {:else}
+      <p><Mixed text={ui.dotsNote} /></p>
+    {/if}
   </section>
 
   <section>
@@ -188,6 +196,16 @@
   }
   dd {
     margin: 0;
+  }
+  .unsigned {
+    grid-template-columns: auto 1fr;
+    gap: 0 1.25rem;
+    align-items: center;
+    margin: 0.5rem 0 0;
+  }
+  .unsigned dd {
+    color: var(--muted);
+    line-height: 1.6;
   }
   .stack {
     display: grid;

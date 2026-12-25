@@ -4,6 +4,7 @@ import { cloudflare } from '@cloudflare/vite-plugin';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig, type Plugin } from 'vite';
 import { viteSingleFile } from 'vite-plugin-singlefile';
+import { shapes } from './build/shapes.ts';
 
 /**
  * Fills the service worker's precache list with every file of the build, so
@@ -62,14 +63,14 @@ export default defineConfig(({ mode }) => {
   // `npm run build:single` makes one self-contained HTML file for quick sharing.
   if (mode === 'single') {
     return {
-      plugins: [standalone(), svelte(), viteSingleFile()],
+      plugins: [standalone(), shapes(), svelte(), viteSingleFile()],
       publicDir: false as const,
       build: { outDir: 'dist-single', assetsInlineLimit: 1e8 },
     };
   }
   return {
     base: './',
-    plugins: [svelte(), precache(), cloudflare()],
+    plugins: [shapes(), svelte(), precache(), cloudflare()],
     build: {
       rollupOptions: {
         input: { index: 'index.html', sw: 'src/sw.ts' },
