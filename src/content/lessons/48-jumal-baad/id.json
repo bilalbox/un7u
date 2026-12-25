@@ -1,0 +1,123 @@
+{
+  "goal": "Menentukan antara نعت dan حال dengan satu kaidah.",
+  "cards": [
+    {
+      "title": "Kaidahnya",
+      "body": "جملة setelah **نكرة adalah نعت**, dan setelah **معرفة adalah حال**:\n«رَأَيْتُ طَائِرًا **يُغَرِّدُ**»: نعت.\n«رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**»: حال."
+    },
+    {
+      "title": "Syarat pertama",
+      "body": "جملة itu harus **خبرية**, yaitu bisa benar dan bisa salah. Karena itu أمر dan استفهام tidak bisa menjadi نعت maupun حال."
+    },
+    {
+      "title": "Syarat kedua",
+      "body": "Tidak dibutuhkan secara wajib oleh kata sebelumnya, seperti خبر dan صلة: «زَيْدٌ يَقْرَأُ» adalah خبر, bukan حال, dan «الَّذِي يَقْرَأُ» adalah صلة, bukan حال."
+    },
+    {
+      "title": "غير المحضة",
+      "body": "Jika نكرة itu **disifati**, ia mendekati معرفة, maka boleh dua-duanya: «مَرَرْتُ بِرَجُلٍ صَالِحٍ **يُصَلِّي**» bisa نعت dan bisa حال.\nBegitu juga yang diberi «ال» **الجنسية**, karena ia mendekati نكرة."
+    },
+    {
+      "title": "واو الحال",
+      "body": "Jika جملة didahului **واو الحال**, ia adalah حال: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+    }
+  ],
+  "why": {
+    "q1": "«الضيف» itu معرفة, dan جملة setelah معرفة adalah حال.",
+    "q2": "«ضيف» itu نكرة yang مرفوع, maka نعت-nya في محل رفع.",
+    "q3": "Ia mengikuti منعوت-nya yang مخفوض.",
+    "q4": "Syarat kaidah ini: جملة itu tidak dibutuhkan oleh kata sebelumnya.",
+    "q5": "نكرة yang disifati mendekati معرفة.",
+    "q6": "جملة setelah نكرة adalah نعت baginya.",
+    "q7": "Kaidah Ibnu Hisyam yang terkenal.",
+    "q8": "Artinya: aku tiba ketika kereta sedang berhenti.",
+    "q9": "Setelah نكرة, جملة itu menjadi نعت.",
+    "q10": "Ia datang setelah نكرة yang مرفوع."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa إعراب جملة yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa إعراب جملة yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Apa إعراب جملة yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Mengapa جملة «يَشْرَحُ» bukan حال dalam «المُعَلِّمُ يَشْرَحُ»?",
+      "correct": "Karena مبتدأ membutuhkannya sebagai خبر",
+      "wrong": [
+        "Karena «المعلم» itu نكرة",
+        "Karena ia جملة إنشائية",
+        "Karena ia جملة فعلية"
+      ]
+    },
+    "q5": {
+      "prompt": "Dua kemungkinan apa yang boleh pada جملة yang ditandai?",
+      "correct": "نعت atau حال",
+      "wrong": [
+        "خبر atau حال",
+        "نعت atau صلة",
+        "حال atau مفعول به"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang disifati dengan جملة"
+    },
+    "q7": {
+      "text": "جملة setelah نكرة adalah {صفات}, dan setelah معرفة adalah {أحوال}"
+    },
+    "q8": {
+      "text": "«وَصَلْتُ وَالقِطَارُ وَاقِفٌ»: واو itu adalah واو {الحال}, dan جملة setelahnya dalam محل {نصب}"
+    },
+    "q9": {
+      "text": "Ubah معرفة menjadi نكرة agar جملة-nya menjadi نعت: «شَاهَدْتُ {ولدا} يَرْكُضُ» sebagai ganti «الوَلَدَ»"
+    },
+    "q10": {
+      "text": "«هَذَا طَرِيقٌ يُوصِلُ إِلَى الجَبَلِ»: جملة «يوصل» في محل رفع, menjadi {نعت/صفة}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "جملة setelah اسم",
+        "children": [
+          {
+            "text": "setelah نكرة",
+            "note": "نعت",
+            "children": [
+              {
+                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ**"
+              }
+            ]
+          },
+          {
+            "text": "setelah معرفة",
+            "note": "حال",
+            "children": [
+              {
+                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**"
+              }
+            ]
+          },
+          {
+            "text": "setelah نكرة yang disifati",
+            "note": "boleh keduanya",
+            "children": [
+              {
+                "text": "بِرَجُلٍ صَالِحٍ **يُصَلِّي**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Syaratnya: جملة **خبرية** yang tidak dibutuhkan kata sebelumnya. Jika dibutuhkan, ia خبر atau صلة.",
+        "Setelah واو الحال adalah جملة حالية: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "goal": "Menutup kitab dengan الإضافة beserta jenis-jenisnya, dan التابع للمخفوض.",
+  "cards": [
+    {
+      "title": "الإضافة",
+      "body": "Menyandarkan suatu اسم kepada اسم lain. Yang pertama disebut **مضاف** dan di-إعراب sesuai kedudukannya. Yang kedua disebut **مضاف إليه** dan selalu مخفوض: «كِتَابُ **الطَّالِبِ**»."
+    },
+    {
+      "title": "Dengan perkiraan apa?",
+      "body": "**مِنْ**: jika مضاف terbuat dari مضاف إليه, «خَاتَمُ ذَهَبٍ».\n**فِي**: jika مضاف إليه menjadi waktu atau tempat bagi مضاف, «صَلَاةُ اللَّيْلِ».\n**اللام**: untuk selain itu, «كِتَابُ زَيْدٍ».\nPenulis matan menyebutkan اللام dan «من», sedangkan ulama lain menambahkan «في»."
+    },
+    {
+      "title": "Yang dibuang karena إضافة",
+      "body": "**التنوين**: «كِتَابٌ» → «كِتَابُ زَيْدٍ».\n**نون المثنى والجمع**: «كِتَابَانِ» → «كِتَابَا زَيْدٍ», «مُعَلِّمُونَ» → «مُعَلِّمُو المَدْرَسَةِ».\nDan umumnya **ال**."
+    },
+    {
+      "title": "التابع للمخفوض",
+      "body": "النعت: «بِالرَّجُلِ الكَرِيمِ».\nالعطف: «بِزَيْدٍ وَعَمْرٍو».\nالتوكيد: «بِالقَوْمِ كُلِّهِمْ».\nالبدل: «بِأَخِيكَ زَيْدٍ»."
+    }
+  ],
+  "why": {
+    "q1": "Pintu itu terbuat dari kayu.",
+    "q2": "Mobil itu milik Khalid, maka maknanya ملك (milik).",
+    "q3": "Malam adalah waktu untuk begadang.",
+    "q4": "نون dibuang karena إضافة, dan فاعل-nya مرفوع dengan واو.",
+    "q5": "Ia نعت bagi «الجبل», dan كسرة-nya مقدرة pada ياء karena ثقل.",
+    "q6": "Ia selalu مخفوض.",
+    "q7": "Ia di-إعراب sebagai مفعول به sesuai kedudukannya, dan setelahnya adalah مضاف إليه.",
+    "q8": "مضاف إليه itu مخفوض karena إضافة.",
+    "q9": "تنوين dan إضافة tidak bisa berkumpul.",
+    "q10": "نون dibuang karena إضافة, dan ألف sebagai tanda رفع tetap ada.",
+    "q11": "نون dibuang karena إضافة, dan ياء sebagai tanda نصب tetap ada.",
+    "q12": "Adapun yang pertama sesuai kedudukannya dalam kalimat."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "إضافة ini dengan perkiraan apa?"
+    },
+    "q2": {
+      "prompt": "إضافة ini dengan perkiraan apa?"
+    },
+    "q3": {
+      "prompt": "إضافة ini dengan perkiraan apa?"
+    },
+    "q4": {
+      "prompt": "Ungkapan mana yang benar?"
+    },
+    "q5": {
+      "prompt": "Apa sebab خفض pada kata yang ditandai?",
+      "correct": "Karena ia تابع bagi yang مخفوض",
+      "wrong": [
+        "Karena ia مضاف إليه",
+        "Karena didahului حرف خفض",
+        "Karena ia ممنوع من الصرف"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk مضاف إليه-nya"
+    },
+    "q7": {
+      "prompt": "Ketuk مضاف-nya"
+    },
+    "q9": {
+      "text": "Yang dibuang dari مضاف adalah {التنوين} dan {نون} المثنى والجمع"
+    },
+    "q10": {
+      "text": "Jadikan «كِتَابَانِ» sebagai مضاف kepada «زَيْد»: «هَذَانِ {كتابا} زَيْدٍ»"
+    },
+    "q11": {
+      "text": "Jadikan «سَاكِنِينَ» sebagai مضاف kepada «القَرْيَة»: «زُرْتُ {ساكني} القَرْيَةِ»"
+    },
+    "q12": {
+      "text": "اسم kedua dalam إضافة selalu {مخفوضا/مجرورا/مخفوض/مجرور}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Perkiraan",
+          "Kapan?",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "مِنْ",
+            "yang pertama terbuat dari yang kedua",
+            "خَاتَمُ **ذَهَبٍ**"
+          ],
+          [
+            "فِي",
+            "yang kedua waktu atau tempat",
+            "صَلَاةُ **اللَّيْلِ**"
+          ],
+          [
+            "اللام",
+            "selain itu",
+            "كِتَابُ **زَيْدٍ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**مضاف** di-إعراب sesuai kedudukannya, dan **مضاف إليه** selalu مخفوض.",
+        "Dari مضاف dibuang تنوين serta نون المثنى والجمع: «**مُعَلِّمُو** المَدْرَسَةِ»."
+      ]
+    }
+  ]
+}

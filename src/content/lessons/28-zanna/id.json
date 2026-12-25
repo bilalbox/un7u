@@ -1,0 +1,113 @@
+{
+  "goal": "Mengenal فعل-فعل yang me-نصب-kan مبتدأ dan خبر sekaligus.",
+  "cards": [
+    {
+      "title": "Pengaruhnya",
+      "body": "Masuk pada مبتدأ dan خبر setelah mengambil فاعل-nya, lalu **me-نصب-kan keduanya** sebagai dua مفعول:\n«الأَمْرُ سَهْلٌ»\n«ظَنَنْتُ **الأَمْرَ سَهْلًا**»"
+    },
+    {
+      "title": "Maknanya",
+      "body": "**الرجحان** (dugaan kuat): «ظَنَنْتُ، حَسِبْتُ، خِلْتُ، زَعَمْتُ».\n**اليقين** (keyakinan): «رَأَيْتُ، عَلِمْتُ، وَجَدْتُ».\n**التصيير** (menjadikan): «اتَّخَذْتُ، جَعَلْتُ».\nPenulis matan juga memasukkan «**سَمِعْتُ**» ke dalamnya."
+    },
+    {
+      "title": "«رأى» dengan hati dan «رأى» dengan mata",
+      "body": "«رَأَيْتُ العِلْمَ نَافِعًا»: رؤية **قلبية**, artinya aku mengetahui, punya dua مفعول.\n«رَأَيْتُ زَيْدًا»: رؤية **بصرية**, artinya melihat dengan mata, punya satu مفعول."
+    },
+    {
+      "title": "Tiga النواسخ",
+      "body": "«**كان**»: رفع lalu نصب.\n«**إنّ**»: نصب lalu رفع.\n«**ظنّ**»: نصب pada keduanya."
+    }
+  ],
+  "why": {
+    "q1": "Ia me-نصب-kan مبتدأ dan خبر sekaligus.",
+    "q2": "Kejujuran tidak dilihat dengan mata, maka ini قلبية yang me-نصب-kan dua مفعول.",
+    "q3": "«جَعَلْتُ الطِّينَ إِبْرِيقًا», artinya aku menjadikan tanah liat itu kendi.",
+    "q4": "الهلال dilihat dengan mata.",
+    "q5": "Asalnya خبر: «الكذبُ مذمومٌ».",
+    "q6": "Asalnya مبتدأ: «الثمنُ مرتفعٌ».",
+    "q7": "Asalnya keduanya adalah مبتدأ dan خبر.",
+    "q8": "Inilah tiga النواسخ: «كان» me-رفع-kan lalu me-نصب-kan, «إنّ» sebaliknya, dan «ظنّ» me-نصب-kan keduanya.",
+    "q9": "Ia مفعول kedua yang منصوب dengan ياء.",
+    "q10": "Ia مفعول pertama dari الأسماء الخمسة, maka منصوب dengan ألف.",
+    "q11": "Ia مفعول kedua yang جمع مذكر سالم, maka منصوب dengan ياء.",
+    "q12": "«المالُ دائمٌ» adalah kalimat yang benar, sedangkan «الفقيرُ ثوبٌ» tidak masuk akal."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Pilih yang benar setelah «ظننت» masuk pada «البَابُ مَفْتُوحٌ»:"
+    },
+    "q2": {
+      "prompt": "Apa makna «رأى» di sini?",
+      "correct": "Aku mengetahui dengan hatiku",
+      "wrong": [
+        "Aku melihat dengan mataku",
+        "Aku bermimpi dalam tidurku",
+        "Aku mengubah"
+      ]
+    },
+    "q3": {
+      "prompt": "فعل mana yang bermakna تصيير (menjadikan)?"
+    },
+    "q4": {
+      "prompt": "Dalam kalimat mana «رأى» me-نصب-kan satu مفعول saja?"
+    },
+    "q5": {
+      "prompt": "Ketuk مفعول kedua"
+    },
+    "q6": {
+      "prompt": "Ketuk مفعول pertama"
+    },
+    "q9": {
+      "text": "Masukkan «ظننت» pada «الحَارِسَانِ نَائِمَانِ»: «ظَنَنْتُ الحَارِسَيْنِ {نائمين}»"
+    },
+    "q10": {
+      "text": "Masukkan «علمت» pada «أَخُوكَ صَادِقٌ»: «عَلِمْتُ {أخاك} صَادِقًا»"
+    },
+    "q11": {
+      "text": "Lengkapi dari «مُخْلِص»: «وَجَدْتُ العَامِلِينَ {مخلصين}»"
+    },
+    "q12": {
+      "prompt": "Pada kalimat mana kedua مفعول-nya berasal dari مبتدأ dan خبر?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "ناسخ",
+          "المبتدأ",
+          "الخبر",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "كان",
+            "مرفوع",
+            "منصوب",
+            "كَانَ الجَوُّ بَارِدًا"
+          ],
+          [
+            "إنّ",
+            "منصوب",
+            "مرفوع",
+            "إِنَّ الجَوَّ بَارِدٌ"
+          ],
+          [
+            "ظنّ",
+            "منصوب",
+            "منصوب",
+            "ظَنَنْتُ الجَوَّ بَارِدًا"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**الرجحان** (dugaan): «ظَنَّ، حَسِبَ، خَالَ، زَعَمَ».",
+        "**اليقين** (keyakinan): «رَأَى، عَلِمَ، وَجَدَ».",
+        "**التصيير** (menjadikan): «اِتَّخَذَ، جَعَلَ».",
+        "«رأى» dengan hati punya dua مفعول, dengan mata punya satu مفعول."
+      ]
+    }
+  ]
+}

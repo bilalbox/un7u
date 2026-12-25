@@ -1,0 +1,115 @@
+{
+  "goal": "Mengenal yang pertama dari tujuh المرفوعات dan meng-إعراب-nya dalam berbagai bentuk.",
+  "cards": [
+    {
+      "title": "المرفوعات ada tujuh",
+      "body": "الفاعل, نائب الفاعل, المبتدأ, الخبر, اسم «كان», خبر «إنّ», dan التابع للمرفوع. Kita akan mempelajarinya satu per satu."
+    },
+    {
+      "title": "الفاعل",
+      "body": "اسم yang **مرفوع**, didahului **فعل-nya**, dan menunjukkan siapa yang melakukan فعل itu atau yang disifati dengannya: «كَتَبَ **زَيْدٌ**», «مَاتَ **الرَّجُلُ**»."
+    },
+    {
+      "title": "ظاهر ومضمر",
+      "body": "**الظاهر**: «قَامَ الرِّجَالُ».\n**المضمر** المتصل: «كَتَبْتُ، كَتَبْنَا، كَتَبُوا».\n**المضمر** المستتر: «زَيْدٌ كَتَبَ», yaitu «هو»."
+    },
+    {
+      "title": "Dua kaidah",
+      "body": "فعل bersama فاعل yang ظاهر **selalu berbentuk مفرد**: «حَضَرَ الرِّجَالُ», bukan «حَضَرُوا الرِّجَالُ».\nفعل menjadi مؤنث bersama فاعل yang مؤنث: «حَضَرَتْ هِنْدٌ»."
+    }
+  ],
+  "why": {
+    "q1": "فاعل-nya terletak setelah مفعول. Kita mengenalinya dari رفع dan dari maknanya.",
+    "q2": "فاعل itu مرفوع dengan ضمة walaupun ada pemisah antara ia dan فعل-nya.",
+    "q3": "تاء المتكلم adalah ضمير متصل في محل رفع فاعل.",
+    "q4": "فعل selalu berbentuk مفرد bersama فاعل yang ظاهر.",
+    "q5": "Ia termasuk الأسماء الخمسة dan didahului فعل-nya.",
+    "q6": "Syarat فاعل adalah فعل-nya disebut sebelumnya. Maka di sini ia مبتدأ.",
+    "q7": "Ia اسم yang مرفوع dan didahului فعل-nya.",
+    "q8": "مضمر bisa متصل dan bisa مستتر.",
+    "q9": "فاعل yang مثنى itu مرفوع dengan ألف.",
+    "q10": "Kembali kepada «هند».",
+    "q11": "الفاعل, نائب الفاعل, المبتدأ, الخبر, اسم «كان», خبر «إنّ», dan التابع."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q3": {
+      "prompt": "Mana فاعل dalam «سَمِعْتُ الأَذَانَ»?",
+      "correct": "التاء",
+      "wrong": [
+        "الأَذَان",
+        "ضمير مستتر",
+        "Tidak ada فاعل"
+      ]
+    },
+    "q4": {
+      "prompt": "Kalimat mana yang lebih fasih?"
+    },
+    "q5": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q6": {
+      "prompt": "Mengapa «زيد» dalam «زَيْدٌ جَاءَ» tidak di-إعراب sebagai فاعل?",
+      "correct": "Karena ia mendahului فعل",
+      "wrong": [
+        "Karena ia منصوب",
+        "Karena فعل-nya لازم",
+        "Karena ia نكرة"
+      ]
+    },
+    "q8": {
+      "text": "فاعل ada dua macam: {^ظاهر} dan {^مضمر}"
+    },
+    "q9": {
+      "text": "Jadikan «اللَّاعِب» bentuk مثنى: «فَازَ {اللاعبان/لاعبان}»"
+    },
+    "q10": {
+      "text": "Lengkapi dengan ضمير yang dikira-kirakan: فاعل bagi «كتبت» dalam «هِنْدٌ كَتَبَتْ» adalah ضمير مستتر, yaitu {هي}"
+    },
+    "q11": {
+      "text": "Ada berapa اسم yang termasuk المرفوعات? {سبعة/سبع/7/٧/tujuh}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الفاعل",
+        "children": [
+          {
+            "text": "ظاهر",
+            "children": [
+              {
+                "text": "قَامَ الرِّجَالُ"
+              }
+            ]
+          },
+          {
+            "text": "مضمر",
+            "children": [
+              {
+                "text": "متصل",
+                "note": "كَتَبْتُ، كَتَبُوا"
+              },
+              {
+                "text": "مستتر",
+                "note": "زَيْدٌ كَتَبَ (هُوَ)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Ia مرفوع dan فعل-nya disebut sebelumnya. Jika اسم-nya didahulukan, ia menjadi مبتدأ.",
+        "فعل selalu مفرد bersama فاعل yang ظاهر: «حَضَرَ الرِّجَالُ».",
+        "فعل diberi تاء jika فاعل-nya مؤنث: «حَضَرَتْ هِنْدٌ»."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "goal": "Menyusun kalimat sempurna pertama dari dua kata, dan mengenali siapa pelakunya.",
+  "cards": [
+    {
+      "title": "الجملة المفيدة",
+      "body": "Ucapkan: «كَتَبَ». Pendengar bertanya: siapa?\nUcapkan: «الطَّالِبُ». Ia bertanya: ada apa dengannya?\nUcapkan: «**كَتَبَ الطَّالِبُ**». Maknanya sempurna, maka ini جملة مفيدة."
+    },
+    {
+      "title": "الفعل",
+      "body": "Kata yang menunjukkan terjadinya sesuatu pada suatu waktu:\nsudah terjadi: «**كَتَبَ**»\nsedang atau akan terjadi: «**يَكْتُبُ**»\ndiminta agar terjadi: «**اكْتُبْ**»"
+    },
+    {
+      "title": "الفاعل",
+      "body": "اسم yang menunjukkan **siapa yang melakukan فعل**. Letaknya setelah فعل, dan akhirnya **مرفوع**, asalnya dengan ضمة: «طَارَ **العُصْفُورُ**»."
+    },
+    {
+      "title": "Bagaimana menemukannya?",
+      "body": "Tanyakan setelah فعل: **siapa yang melakukannya?** atau **apa yang melakukannya?** Jawabannya adalah فاعل."
+    }
+  ],
+  "why": {
+    "q1": "Maknanya sempurna dengan فعل dan فاعل. Pada pilihan lain, pendengar masih menunggu kelanjutannya.",
+    "q2": "Tanyakan: siapa yang tertawa? Jawabannya: الطفل.",
+    "q3": "Dialah yang keluar, dan di akhirnya ada ضمة.",
+    "q4": "Menunjukkan terjadinya sesuatu pada suatu waktu.",
+    "q5": "Tanyakan: siapa yang tidur?",
+    "q6": "Menunjukkan perbuatan membaca yang terjadi pada masa lampau.",
+    "q7": "فعل membutuhkan اسم yang menunjukkan pelakunya, dan akhirnya مرفوع.",
+    "q8": "فاعل itu مرفوع, maka di akhirnya ada ضمة.",
+    "q9": "Yang pertama menunjukkan kejadian, yang kedua menunjukkan pelakunya.",
+    "q10": "Dengan pertanyaan ini Anda dapat menemukan فاعل di setiap kalimat.",
+    "q11": "Ia مرفوع dan terletak setelah فعل-nya.",
+    "q12": "فاعل itu مرفوع, dan ضمة adalah tanda asal bagi رفع."
+  },
+  "notice": {
+    "e1": "Siapa yang menulis? Ketuk kata yang menunjukkannya.",
+    "e2": "Apa yang terbang?",
+    "e3": "Siapa yang bermain? Apakah permainannya sudah berlalu atau sedang berlangsung?",
+    "e4": "Siapa yang berhasil? Harakat apa yang ada di akhir namanya?",
+    "e5": "Dua kata mana yang maknanya sudah sempurna walaupun kata-kata setelahnya dibuang?",
+    "e6": "Apa yang telah datang?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Mana yang merupakan جملة مفيدة?"
+    },
+    "q2": {
+      "prompt": "Mana فاعل dalam «ضَحِكَ الطِّفْلُ»?",
+      "correct": "الطِّفْلُ",
+      "wrong": [
+        "ضَحِكَ",
+        "الضَّحِكُ",
+        "Tidak ada فاعل di dalamnya"
+      ]
+    },
+    "q3": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q4": {
+      "prompt": "Ketuk فعل-nya"
+    },
+    "q5": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q6": {
+      "prompt": "Kata mana yang merupakan فعل?"
+    },
+    "q7": {
+      "prompt": "Lengkapi kalimatnya"
+    },
+    "q8": {
+      "prompt": "Kalimat mana yang harakatnya benar?"
+    },
+    "q9": {
+      "text": "«وَقَفَ الحَارِسُ»: kata pertama adalah {فعل}, dan kata kedua adalah {فاعل}"
+    },
+    "q10": {
+      "text": "Setelah فعل kita bertanya: {siapa yang melakukannya?} Jawabannya adalah {الفاعل}",
+      "extra": [
+        "kapan dilakukan?",
+        "الفعل"
+      ]
+    },
+    "q11": {
+      "text": "اسم yang menunjukkan siapa yang melakukan فعل disebut {الفاعل/فاعل}"
+    },
+    "q12": {
+      "text": "Harakat di akhir فاعل pada «كَتَبَ الطَّالِبُ» adalah {الضمة/ضمة}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Rukun",
+          "Pertanyaan",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الفعل",
+            "Apa yang terjadi?",
+            "**كَتَبَ** الطَّالِبُ"
+          ],
+          [
+            "الفاعل",
+            "Siapa yang melakukan?",
+            "كَتَبَ **الطَّالِبُ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "فعل dan فاعل sudah cukup untuk membentuk جملة مفيدة.",
+        "فاعل terletak setelah فعل-nya, dan ia **مرفوع**."
+      ]
+    }
+  ]
+}

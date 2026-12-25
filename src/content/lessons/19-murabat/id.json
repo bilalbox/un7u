@@ -1,0 +1,152 @@
+{
+  "goal": "Merangkum yang telah lalu: yang ber-إعراب dengan harakat dan yang ber-إعراب dengan huruf.",
+  "cards": [
+    {
+      "title": "المعرب بالحركات",
+      "body": "Ada empat: المفرد, جمع التكسير, جمع المؤنث السالم, dan المضارع yang akhirnya tidak bersambung dengan apa pun.\nمرفوع dengan ضمة, منصوب dengan فتحة, مخفوض dengan كسرة, dan مجزوم dengan سكون."
+    },
+    {
+      "title": "Tiga yang keluar dari asal",
+      "body": "جمع المؤنث السالم itu **منصوب dengan كسرة**.\nالاسم الذي لا ينصرف itu **مخفوض dengan فتحة**.\nالمضارع المعتل الآخر itu **مجزوم dengan membuang akhirnya**."
+    },
+    {
+      "title": "المعرب بالحروف",
+      "body": "المثنى: رفع dengan ألف, نصب dan خفض dengan ياء.\nجمع المذكر السالم: رفع dengan واو, نصب dan خفض dengan ياء.\nالأسماء الخمسة: رفع dengan واو, نصب dengan ألف, خفض dengan ياء.\nالأفعال الخمسة: رفع dengan نون, نصب dan جزم dengan membuangnya."
+    }
+  ],
+  "why": {
+    "q1": "Ia جمع مذكر سالم: رفع dengan واو, serta نصب dan خفض dengan ياء.",
+    "q2": "Ia جمع تكسير, ber-إعراب dengan tiga harakat.",
+    "q3": "مثنى itu منصوب dan مخفوض dengan ياء.",
+    "q4": "اسم «إنّ» itu منصوب dengan ياء, dan خبر-nya مرفوع dengan ضمة.",
+    "q5": "Ia مثنى yang مرفوع dengan ألف.",
+    "q6": "ألف menggantikan فتحة karena ia termasuk الأسماء الخمسة.",
+    "q7": "مثنى dan جمع sama-sama memakai ياء untuk نصب dan خفض.",
+    "q8": "Tiga huruf untuk tiga keadaan.",
+    "q9": "Tiga inilah yang dikecualikan penulis matan dari yang ber-إعراب dengan harakat.",
+    "q10": "مفعول به dari الأسماء الخمسة itu منصوب dengan ألف.",
+    "q11": "Ia مخفوض oleh الباء, dan tanda خفض-nya ياء karena ia مثنى.",
+    "q12": "Ia مفعول به yang منصوب dengan كسرة sebagai pengganti فتحة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Kata mana yang ber-إعراب dengan huruf?"
+    },
+    "q2": {
+      "prompt": "Kata mana yang ber-إعراب dengan harakat?"
+    },
+    "q3": {
+      "prompt": "Kata mana yang tanda نصب-nya sama dengan tanda خفض-nya?"
+    },
+    "q4": {
+      "prompt": "Pilih yang seluruh harakatnya benar:"
+    },
+    "q5": {
+      "prompt": "Ketuk kata yang ber-إعراب dengan huruf"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang hurufnya menggantikan harakat"
+    },
+    "q7": {
+      "text": "المثنى: رفع dengan {الألف}, serta نصب dan خفض dengan {الياء}. جمع المذكر السالم: رفع dengan {الواو}"
+    },
+    "q8": {
+      "text": "الأسماء الخمسة: رفع dengan {الواو}, نصب dengan {الألف}, dan خفض dengan {الياء}"
+    },
+    "q9": {
+      "text": "Yang keluar dari asal: جمع المؤنث السالم itu منصوب dengan {الكسرة}, الممنوع من الصرف itu مخفوض dengan {الفتحة}, dan المعتل الآخر itu مجزوم dengan {حذف آخره}"
+    },
+    "q10": {
+      "text": "Masukkan kata «أَب» sebagai مضاف kepada الهاء: «بَرَّ الوَلَدُ {أباه/بأبيه}»"
+    },
+    "q11": {
+      "text": "Jadikan «العَيْن» bentuk مثنى: «نَظَرْتُ بِـ{العينين/عينين}»"
+    },
+    "q12": {
+      "text": "Jadikan «المُجَاهِدَة» sebagai جمع مؤنث سالم: «أَكْرَمْتُ {المجاهدات/مجاهدات}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Yang معرب",
+          "الرفع",
+          "النصب",
+          "الخفض",
+          "الجزم"
+        ],
+        "rows": [
+          [
+            "المفرد, جمع التكسير",
+            "ضمة",
+            "فتحة",
+            "كسرة",
+            "—"
+          ],
+          [
+            "جمع المؤنث السالم",
+            "ضمة",
+            "**كسرة**",
+            "كسرة",
+            "—"
+          ],
+          [
+            "ما لا ينصرف",
+            "ضمة",
+            "فتحة",
+            "**فتحة**",
+            "—"
+          ],
+          [
+            "المثنى",
+            "ألف",
+            "ياء",
+            "ياء",
+            "—"
+          ],
+          [
+            "جمع المذكر السالم",
+            "واو",
+            "ياء",
+            "ياء",
+            "—"
+          ],
+          [
+            "الأسماء الخمسة",
+            "واو",
+            "ألف",
+            "ياء",
+            "—"
+          ],
+          [
+            "المضارع الصحيح",
+            "ضمة",
+            "فتحة",
+            "—",
+            "سكون"
+          ],
+          [
+            "المضارع المعتل",
+            "ضمة",
+            "فتحة",
+            "—",
+            "**حذف آخره**"
+          ],
+          [
+            "الأفعال الخمسة",
+            "النون",
+            "حذفها",
+            "—",
+            "حذفها"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Yang dicetak tebal adalah yang keluar dari asal."
+      ]
+    }
+  ]
+}

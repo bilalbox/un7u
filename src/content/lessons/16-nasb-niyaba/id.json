@@ -1,0 +1,117 @@
+{
+  "goal": "Mengetahui kapan اسم menjadi منصوب dengan ألف, كسرة, atau ياء, dan kapan فعل menjadi منصوب dengan حذف النون.",
+  "cards": [
+    {
+      "title": "الألف والكسرة",
+      "body": "**الألف** pada الأسماء الخمسة: «أَكْرَمْتُ أَبَاكَ».\n**الكسرة** pada جمع المؤنث السالم: «كَرَّمْتُ المُعَلِّمَاتِ»."
+    },
+    {
+      "title": "الياء",
+      "body": "Di dua tempat, dan perbedaannya ada pada harakat:\n**المثنى**: sebelum ياء ada فتحة, dan نون setelahnya berharakat كسرة: «الطَّالِبَيْنِ»\n**جمع المذكر السالم**: sebelum ياء ada كسرة, dan نون setelahnya berharakat فتحة: «المُسْلِمِينَ»"
+    },
+    {
+      "title": "حذف النون",
+      "body": "Pada **الأفعال الخمسة** jika didahului ناصب: «يَكْتُبُونَ» → «لَنْ يَكْتُبُوا», «تَكْتُبِينَ» → «لَنْ تَكْتُبِي»."
+    }
+  ],
+  "why": {
+    "q1": "Ia مفعول به yang جمع مؤنث سالم, maka منصوب dengan كسرة.",
+    "q2": "مفعول به dari الأسماء الخمسة itu منصوب dengan ألف.",
+    "q3": "Bandingkan «المُعَلِّمَيْنِ» dan «المُعَلِّمِينَ».",
+    "q4": "Asalnya «تسمعان», dan ألف adalah ضمير yang menjadi فاعل, bukan tanda إعراب.",
+    "q5": "Ia جمع مؤنث سالم, sedangkan «الجوائز» adalah جمع تكسير yang منصوب dengan فتحة.",
+    "q6": "الأسماء الخمسة: رفع-nya dengan واو, نصب-nya dengan ألف, dan خفض-nya dengan ياء.",
+    "q7": "Tiga tanda pengganti فتحة.",
+    "q8": "مفعول به yang مثنى itu منصوب dengan ياء.",
+    "q9": "نون dibuang karena نصب, dan dalam tulisan ditambahkan ألف setelah واو الجماعة.",
+    "q10": "Ia مفعول به yang منصوب dengan ياء.",
+    "q11": "نون dibuang karena نصب, dan ياء المخاطبة tetap ada sebagai فاعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tanda نصب kata yang ditandai?",
+      "correct": "كسرة sebagai pengganti فتحة",
+      "wrong": [
+        "الفتحة الظاهرة",
+        "ياء sebagai pengganti فتحة",
+        "Ia مخفوض, bukan منصوب"
+      ]
+    },
+    "q2": {
+      "prompt": "Mana yang harakatnya benar?"
+    },
+    "q3": {
+      "prompt": "Bagaimana membedakan مثنى dan جمع المذكر السالم ketika منصوب?",
+      "correct": "Sebelum ياء pada مثنى berharakat فتحة, dan sebelum ياء pada جمع berharakat كسرة",
+      "wrong": [
+        "Sebelum ياء pada مثنى berharakat كسرة, dan sebelum ياء pada جمع berharakat فتحة",
+        "مثنى itu منصوب dengan ألف, dan جمع itu منصوب dengan ياء",
+        "Keduanya tidak berbeda, baik dalam ucapan maupun tulisan"
+      ]
+    },
+    "q4": {
+      "prompt": "Apa إعراب bagi فعل yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Ketuk kata yang منصوب dengan كسرة"
+    },
+    "q7": {
+      "text": "جمع المؤنث السالم itu منصوب dengan {الكسرة}, المثنى dengan {الياء}, dan الأفعال الخمسة dengan {حذف النون}"
+    },
+    "q8": {
+      "text": "Jadikan «كِتَاب» bentuk مثنى: «اشْتَرَيْتُ {كتابين}»"
+    },
+    "q9": {
+      "text": "Masukkan «لن» pada «يَكْذِبُونَ»: «الصَّادِقُونَ لَنْ {يكذبوا}»"
+    },
+    "q10": {
+      "text": "Jadikan «المُعَلِّم» sebagai جمع مذكر سالم: «أَحْتَرِمُ {المعلمين/معلمين}»"
+    },
+    "q11": {
+      "text": "Masukkan «أن» pada «تَجْلِسِينَ»: «أُحِبُّ أَنْ {تجلسي} هُنَا»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tanda",
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الألف",
+            "الأسماء الخمسة",
+            "أَكْرَمْتُ **أَبَاكَ**"
+          ],
+          [
+            "الكسرة",
+            "جمع المؤنث السالم",
+            "كَرَّمْتُ **المُعَلِّمَاتِ**"
+          ],
+          [
+            "الياء",
+            "المثنى",
+            "رَأَيْتُ **الطَّالِبَيْنِ**"
+          ],
+          [
+            "الياء",
+            "جمع المذكر السالم",
+            "رَأَيْتُ **المُسْلِمِينَ**"
+          ],
+          [
+            "حذف النون",
+            "الأفعال الخمسة",
+            "لَنْ **يَكْتُبُوا**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "مثنى: huruf sebelum ياء berharakat فتحة «ـَيْنِ». جمع: huruf sebelumnya berharakat كسرة «ـِينَ»."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "goal": "Mengetahui kapan «لا» berpengaruh seperti «إنّ» dan kapan pengaruhnya batal.",
+  "cards": [
+    {
+      "title": "Makna dan pengaruhnya",
+      "body": "Menafikan hukum dari **seluruh jenis**: «لَا رَجُلَ فِي الدَّارِ», artinya tidak ada seorang laki-laki pun. Ia berpengaruh seperti **إنّ**: me-نصب-kan اسم dan me-رفع-kan خبر."
+    },
+    {
+      "title": "Syarat pengaruhnya",
+      "body": "اسم-nya harus **نكرة**.\nاسم-nya harus **bersambung** dengannya.\nIa tidak diulang. Jika diulang, ia boleh berpengaruh dan boleh juga tidak."
+    },
+    {
+      "title": "اسم-nya yang مفرد",
+      "body": "Yang bukan مضاف dan bukan شبيه بالمضاف. Ia **مبني dengan tanda نصب-nya**:\n«لَا رَجُلَ»: dengan فتحة\n«لَا رَجُلَيْنِ»: dengan ياء\n«لَا مُسْلِمَاتِ»: dengan كسرة"
+    },
+    {
+      "title": "اسم-nya yang مضاف",
+      "body": "**المضاف** dan الشبيه بالمضاف itu منصوب: «لَا **طَالِبَ عِلْمٍ** مَذْمُومٌ», «لَا **طَالِعًا جَبَلًا** حَاضِرٌ»."
+    },
+    {
+      "title": "Jika satu syarat tidak terpenuhi",
+      "body": "Jika keduanya terpisah atau اسم-nya معرفة, wajib رفع dan diulang: «لَا زَيْدٌ حَاضِرٌ وَلَا عَمْرٌو»."
+    }
+  ],
+  "why": {
+    "q1": "Ia مفرد, yaitu bukan مضاف dan bukan شبيه بالمضاف, maka ia مبني.",
+    "q2": "مضاف itu منصوب, bukan مبني.",
+    "q3": "خبر «عندنا» didahulukan sehingga memisahkan keduanya.",
+    "q4": "اسم bagi «لا» yang berpengaruh itu نكرة. Adapun معرفة itu مرفوع dengan mengulang «لا».",
+    "q5": "Pada «لا تكذبْ» ia ناهية, pada «لا يكذبُ» ia menafikan فعل, dan pada «لا عمرٌو» ia عاطفة.",
+    "q6": "Ia نكرة yang bersambung dengannya dan مبني على الفتح.",
+    "q7": "خبر-nya مرفوع seperti خبر «إنّ».",
+    "q8": "Syaratnya: اسم-nya نكرة, bersambung dengannya, dan «لا» tidak diulang. Jika diulang, ia boleh berpengaruh dan boleh juga tidak.",
+    "q9": "Ia مبني dengan tanda نصب-nya.",
+    "q10": "Ia جمع مذكر سالم yang مبني على الياء.",
+    "q11": "اسم «لا» itu مبني على الفتح في محل نصب, dan خبر-nya dibuang, perkiraannya «حقّ»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Mengapa pengaruh «لا» batal?",
+      "correct": "Karena terpisah dari اسم-nya",
+      "wrong": [
+        "Karena اسم-nya معرفة",
+        "Karena خبر-nya dibuang",
+        "Karena ia «لا» الناهية"
+      ]
+    },
+    "q4": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q5": {
+      "prompt": "«لا» mana yang نافية للجنس?"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم «لا»"
+    },
+    "q7": {
+      "prompt": "Ketuk خبر «لا»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «مُجْتَهِد»: «لَا {مجتهدين} خَائِبُونَ»"
+    },
+    "q11": {
+      "text": "Kalimat tauhid: «لَا {إله} إِلَّا اللهُ»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "اسم «لا»",
+          "Hukum",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "مفرد",
+            "مبني dengan tanda نصب-nya",
+            "لَا **رَجُلَ** فِي الدَّارِ"
+          ],
+          [
+            "مضاف",
+            "منصوب",
+            "لَا **طَالِبَ** عِلْمٍ مَذْمُومٌ"
+          ],
+          [
+            "شبيه بالمضاف",
+            "منصوب",
+            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Ia berpengaruh seperti «إنّ» jika اسم-nya **نكرة dan bersambung dengannya**.",
+        "Jika terpisah atau اسم-nya معرفة: رفع dan diulang.",
+        "Jika diulang, ia boleh berpengaruh dan boleh tidak: «لَا حَوْلَ وَلَا قُوَّةَ»."
+      ]
+    }
+  ]
+}

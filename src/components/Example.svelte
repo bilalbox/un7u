@@ -1,0 +1,89 @@
+<script lang="ts">
+  import { untrack } from 'svelte';
+  import type { Example } from '../content/types';
+  import { stateOf } from '../lib/irab';
+  import { term } from '../lib/terms';
+  import { ui } from '../ui';
+  import Dotted from './Dotted.svelte';
+  import Mixed from './Mixed.svelte';
+  import Tree from './Tree.svelte';
+
+  /** Mounted fresh for every example. */
+  let { example, closed = false, explain = false }: {
+    example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
+    closed?: boolean;
+    /** The first example of a lesson: says how to use it and how to read the tree. */
+    explain?: boolean;
+  } = $props();
+  // Start on the word the lesson is about, or on none if the learner is to look first.
+  let selected = $state(untrack(() => (closed ? -1 : Math.max(0, example.words.findIndex((w) => w.focus)))));
+  const word = $derived(example.words[selected]);
+  const caseState = $derived(word && stateOf(word.irab));
+</script>
+
+<div class="sentence" lang="ar" dir="rtl" role="group" aria-label={example.words.map((w) => w.text).join(' ')}>
+  {#each example.words as w, i}
+    <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => (selected = i)}>
+      <Dotted text={w.text} state={selected < 0 ? null : stateOf(w.irab)} />
+    </button>
+  {/each}
+</div>
+
+{#if example.source}<p class="hint source" lang="ar" dir="rtl">{example.source}</p>{/if}
+<div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
+  {#if word}
+    <p class="word">{word.text}</p>
+    <p>{term(word.irab)}</p>
+  {/if}
+</div>
+{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={ui.tapWord} /></p>{/if}
+<!-- The tree gives the answer away, so it waits until the learner has tried a word. -->
+{#if example.tree && selected >= 0}
+  <Tree tree={example.tree} />
+  {#if explain}<p class="hint"><Mixed text={ui.treeNote} /></p>{/if}
+{/if}
+
+<style>
+  .sentence {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.1rem;
+    margin: 0.5rem -0.6rem 1.25rem;
+    font: 400 2.4rem/1.95 var(--naskh);
+  }
+  button {
+    padding: 0 0.34em;
+    border-radius: 0.6rem;
+  }
+  button[aria-pressed='true'] {
+    background: var(--tint);
+  }
+  .raf {
+    --c: var(--raf);
+  }
+  .nasb {
+    --c: var(--nasb);
+  }
+  .khafd {
+    --c: var(--khafd);
+  }
+  .jazm {
+    --c: var(--jazm);
+  }
+  .irab {
+    min-height: 7.5rem;
+    padding-top: 1rem;
+    border-top: 3px solid var(--c, var(--control));
+  }
+  .word {
+    font: 700 1.75rem/1.8 var(--naskh);
+    color: var(--c, var(--ink));
+  }
+  .source {
+    margin-bottom: 0.75rem;
+  }
+  .hint {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+</style>

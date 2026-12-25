@@ -1,0 +1,111 @@
+{
+  "goal": "Mengubah kalimat menjadi مبني للمجهول dan meng-إعراب مفعول yang فاعل-nya tidak disebutkan.",
+  "cards": [
+    {
+      "title": "Apa yang terjadi?",
+      "body": "فاعل dibuang, lalu مفعول به menempati tempatnya dan menjadi **مرفوع**:\n«كَتَبَ الطَّالِبُ **الدَّرْسَ**»\n«كُتِبَ **الدَّرْسُ**»"
+    },
+    {
+      "title": "Perubahan فعل",
+      "body": "**الماضي**: huruf pertamanya ضمة dan huruf sebelum akhir كسرة: «كَتَبَ» → «كُتِبَ».\n**المضارع**: huruf pertamanya ضمة dan huruf sebelum akhir فتحة: «يَكْتُبُ» → «يُكْتَبُ»."
+    },
+    {
+      "title": "Jika tengahnya ألف",
+      "body": "ألف pada ماضٍ berubah menjadi ياء: «قَالَ» → «قِيلَ», «بَاعَ» → «بِيعَ». Pada مضارع ia tetap ألف: «يُقَالُ، يُبَاعُ»."
+    },
+    {
+      "title": "ظاهر ومضمر",
+      "body": "**الظاهر**: «أُكْرِمَ الضَّيْفُ».\n**المضمر**: «أُكْرِمْتُ، أُكْرِمْنَا»."
+    }
+  ],
+  "why": {
+    "q1": "Asalnya: «زرع الفلاحُ الأرضَ قمحًا», lalu مفعول menggantikan فاعل.",
+    "q2": "Huruf pertamanya ضمة dan huruf sebelum akhir كسرة.",
+    "q3": "Huruf pertamanya ضمة dan huruf sebelum akhir فتحة.",
+    "q4": "فاعل dibuang dan مفعول به menjadi مرفوع.",
+    "q5": "فعل-nya مبني للمجهول, dan مثنى itu مرفوع dengan ألف.",
+    "q6": "Huruf pertama فعل berharakat ضمة dan huruf sebelum akhirnya فتحة.",
+    "q7": "Inilah kaidah dalam matan: pada ماضٍ huruf sebelum akhir كسرة, dan pada مضارع فتحة.",
+    "q8": "ألف berubah menjadi ياء dan huruf sebelumnya berharakat كسرة.",
+    "q9": "Ia menjadi مرفوع, dan tanda رفع-nya واو.",
+    "q10": "الأسماء الخمسة itu مرفوع dengan واو.",
+    "q11": "Huruf pertamanya ضمة dan huruf sebelum akhirnya كسرة.",
+    "q12": "التاء adalah ضمير متصل في محل رفع نائب فاعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk نائب الفاعل-nya"
+    },
+    "q2": {
+      "prompt": "Apa bentuk مبني للمجهول dari «شَرِبَ»?"
+    },
+    "q3": {
+      "prompt": "Apa bentuk مبني للمجهول dari «يَفْهَمُ»?"
+    },
+    "q4": {
+      "prompt": "Mana bentuk yang benar dari «قَطَعَ الوَلَدُ الغُصْنَ» setelah فاعل-nya dibuang?"
+    },
+    "q5": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q8": {
+      "text": "Ubah «بَاعَ» menjadi مبني للمجهول: «{بيع/بيعت} البَيْتُ»"
+    },
+    "q9": {
+      "text": "Jadikan مفعول sebagai نائب فاعل: «كَرَّمَ المُدِيرُ المُعَلِّمِينَ» → «كُرِّمَ {المعلمون}»"
+    },
+    "q10": {
+      "text": "Jadikan مفعول sebagai نائب فاعل: «دَعَا زَيْدٌ أَخَاكَ» → «دُعِيَ {أخوك}»"
+    },
+    "q11": {
+      "prompt": "Ketuk فعل yang مبني للمجهول"
+    },
+    "q12": {
+      "prompt": "Mana نائب الفاعل dalam «ضُرِبْتُ ظُلْمًا»?",
+      "correct": "التاء",
+      "wrong": [
+        "ظُلْمًا",
+        "ضمير مستتر",
+        "Dibuang (محذوف)"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "الفعل",
+          "المعلوم",
+          "المجهول",
+          "Perubahan"
+        ],
+        "rows": [
+          [
+            "الماضي",
+            "كَتَبَ",
+            "كُتِبَ",
+            "awal ضمة, sebelum akhir كسرة"
+          ],
+          [
+            "المضارع",
+            "يَكْتُبُ",
+            "يُكْتَبُ",
+            "awal ضمة, sebelum akhir فتحة"
+          ],
+          [
+            "Tengahnya ألف",
+            "قَالَ",
+            "قِيلَ",
+            "ألف menjadi ياء"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "فاعل dibuang, lalu مفعول به menempati tempatnya dan menjadi **مرفوع**.",
+        "«كَتَبَ الطَّالِبُ الدَّرْسَ» → «كُتِبَ **الدَّرْسُ**»."
+      ]
+    }
+  ]
+}

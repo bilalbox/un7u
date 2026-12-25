@@ -1,0 +1,133 @@
+{
+  "goal": "Meng-إعراب berbagai أداة yang paling dikenal dengan teliti.",
+  "cards": [
+    {
+      "title": "إذْ وإذا",
+      "body": "**إِذْ**: ظرف untuk masa lampau: «جِئْتُكَ إِذْ طَلَعَتِ الشَّمْسُ».\n**إِذَا** الظرفية الشرطية: ظرف untuk masa mendatang, غير جازم.\n**إِذَا الفجائية**: حرف yang masuk pada الجملة الاسمية dan menunjukkan kejutan: «خَرَجْتُ فَإِذَا المَطَرُ نَازِلٌ»."
+    },
+    {
+      "title": "لمّا",
+      "body": "Bersama مضارع ia **نافية جازمة**: «لَمَّا يَحْضُرْ».\nBersama ماضٍ ia **حينية**: «لَمَّا جَاءَ زَيْدٌ أَكْرَمْتُهُ», yaitu حرف وجود لوجود, atau ظرف yang bermakna «حين»."
+    },
+    {
+      "title": "حتى",
+      "body": "**خافضة**: «سِرْتُ حَتَّى الفَجْرِ».\n**عاطفة**: «مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ».\n**ابتدائية**, setelahnya ada جملة مستأنفة.\nAdapun مضارع setelahnya منصوب oleh «أن» yang مضمرة."
+    },
+    {
+      "title": "لو ولولا",
+      "body": "**لَوْ**: حرف امتناع لامتناع (tidak terjadi karena yang lain tidak terjadi): «لَوْ زُرْتَنِي لَأَكْرَمْتُكَ».\n**لَوْلَا**: حرف امتناع لوجود (tidak terjadi karena yang lain ada). Setelahnya مبتدأ yang خبر-nya dibuang: «لَوْلَا العِلْمُ لَهَلَكَ النَّاسُ»."
+    },
+    {
+      "title": "نعم وبلى",
+      "body": "**نَعَمْ** membenarkan yang sebelumnya.\n**بَلَى** membatalkan نفي: «أَلَمْ تَحْضُرْ؟ بَلَى», artinya aku hadir. Seandainya Anda menjawab «نعم», maknanya: aku tidak hadir."
+    }
+  ],
+  "why": {
+    "q1": "Setelahnya ada جملة اسمية, dan maknanya kejutan.",
+    "q2": "Setelahnya ada مضارع yang مجزوم, dan maknanya: belum matang.",
+    "q3": "Setelahnya ada فعل ماضٍ.",
+    "q4": "«بلى» membatalkan نفي, sedangkan «نعم» menetapkannya.",
+    "q5": "Perkiraannya: «لولا الأمل موجود».",
+    "q6": "Ia tidak belajar, maka ia tidak lulus.",
+    "q7": "Ketidaktahuan tidak terjadi karena ada guru.",
+    "q8": "«إذ» untuk masa lampau, «إذا» untuk masa mendatang. Keduanya menjadi مضاف kepada جملة setelahnya.",
+    "q9": "Maknanya: «إلى المساء».",
+    "q10": "Adapun «لولا» adalah امتناع لوجود.",
+    "q11": "Ia membatalkan نفي dan menetapkan فعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis «إذا»?"
+    },
+    "q2": {
+      "prompt": "Apa jenis «لمّا»?"
+    },
+    "q3": {
+      "prompt": "Apa jenis «لمّا»?"
+    },
+    "q4": {
+      "prompt": "Anda ditanya: «أَلَيْسَ العِلْمُ نَافِعًا؟» dan ingin menyatakan bahwa ia bermanfaat. Apa jawaban Anda?"
+    },
+    "q5": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q6": {
+      "prompt": "Apa makna «لو»?",
+      "correct": "Ia tidak lulus karena tidak belajar",
+      "wrong": [
+        "Ia tidak lulus karena belajar",
+        "Ia lulus karena belajar",
+        "Kepastian pada masa mendatang"
+      ]
+    },
+    "q7": {
+      "prompt": "Ketuk أداة yang menunjukkan امتناع لوجود"
+    },
+    "q8": {
+      "text": "«إذ» adalah ظرف untuk yang {مضى}, dan «إذا» adalah ظرف untuk yang {يُستقبل}"
+    },
+    "q9": {
+      "text": "«سِرْتُ حَتَّى المَسَاءِ»: «حتى» adalah حرف {خفض}, dan «المساء» adalah اسم yang {مخفوض}"
+    },
+    "q10": {
+      "text": "حرف امتناع لامتناع adalah {لو}"
+    },
+    "q11": {
+      "text": "Jawablah dengan membenarkan bahwa Anda telah melakukannya: «أَلَمْ تُصَلِّ؟» Jawabannya: «{بلى}، صَلَّيْتُ»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "أداة",
+          "Setelahnya",
+          "Makna"
+        ],
+        "rows": [
+          [
+            "إِذْ",
+            "biasanya جملة ماضية",
+            "ظرف masa lampau"
+          ],
+          [
+            "إِذَا الشرطية",
+            "جملة فعلية",
+            "ظرف masa depan"
+          ],
+          [
+            "إِذَا الفجائية",
+            "جملة اسمية",
+            "kejutan"
+          ],
+          [
+            "لَمَّا الجازمة",
+            "مضارع",
+            "نفي sampai sekarang"
+          ],
+          [
+            "لَمَّا الحينية",
+            "ماضٍ",
+            "ketika"
+          ],
+          [
+            "لَوْ",
+            "جملة فعلية",
+            "امتناع لامتناع"
+          ],
+          [
+            "لَوْلَا",
+            "مبتدأ, خبر-nya dibuang",
+            "امتناع لوجود"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "«**نعم**» membenarkan yang sebelumnya, dan «**بلى**» membatalkan نفي: «أَلَمْ تَحْضُرْ؟ بَلَى».",
+        "«حتى» bisa خافضة, عاطفة, atau ابتدائية, dan مضارع setelahnya منصوب oleh «أن» yang مضمرة."
+      ]
+    }
+  ]
+}

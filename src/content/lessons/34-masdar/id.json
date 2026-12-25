@@ -1,0 +1,100 @@
+{
+  "goal": "Mengenal المفعول المطلق dan tiga tujuannya.",
+  "cards": [
+    {
+      "title": "المصدر",
+      "body": "Yang disebut ketiga dalam تصريف: «كَتَبَ يَكْتُبُ **كِتَابَةً**». Jika منصوب oleh فعل-nya, ia disebut **المفعول المطلق**."
+    },
+    {
+      "title": "Tiga tujuan",
+      "body": "**توكيد الفعل** (menegaskan): «حَفِظْتُ الدَّرْسَ حِفْظًا».\n**بيان النوع** (menjelaskan jenis): «سِرْتُ سَيْرَ الصَّالِحِينَ».\n**بيان العدد** (menjelaskan jumlah): «سَجَدْتُ سَجْدَتَيْنِ»."
+    },
+    {
+      "title": "لفظي ومعنوي",
+      "body": "**اللفظي**: seakar dengan huruf فعل-nya: «فَرِحَ فَرَحًا».\n**المعنوي**: semakna dengan فعل-nya tetapi hurufnya berbeda: «جَلَسْتُ قُعُودًا»."
+    },
+    {
+      "title": "Tidak semua مصدر menjadi مفعول مطلق",
+      "body": "Pada «**العِلْمُ** نَافِعٌ» ia مبتدأ, dan pada «أُحِبُّ **الصِّدْقَ**» ia مفعول به. مفعول مطلق harus di-نصب-kan oleh فعل yang selafal atau semakna."
+    }
+  ],
+  "why": {
+    "q1": "Ia menunjukkan jumlah pukulan.",
+    "q2": "مصدر itu disifati, maka ia menjelaskan jenis kesungguhannya.",
+    "q3": "Ia datang sendiri tanpa sifat, إضافة, maupun bilangan.",
+    "q4": "«قعودًا» semakna dengan فعل-nya tetapi lafalnya berbeda.",
+    "q5": "Ia مصدر yang seakar dengan فعل-nya. Adapun «الغني» adalah مفعول به.",
+    "q6": "Ia مصدر, tetapi tidak selafal dan tidak semakna dengan «يحب». Ia justru yang dikenai rasa suka itu.",
+    "q7": "مصدر itu menjadi مضاف, maka ia menjelaskan jenisnya.",
+    "q8": "Sebagaimana dalam matan.",
+    "q9": "«أكرم يُكرم إكرامًا».",
+    "q10": "«انطلق ينطلق انطلاقًا».",
+    "q11": "Ia مفعول مطلق yang menjelaskan jumlah, منصوب dengan ياء."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tujuan المفعول المطلق di sini?"
+    },
+    "q2": {
+      "prompt": "Apa tujuan المفعول المطلق di sini?"
+    },
+    "q3": {
+      "prompt": "Apa tujuan المفعول المطلق di sini?"
+    },
+    "q4": {
+      "prompt": "Kalimat mana yang mengandung مفعول مطلق معنوي?"
+    },
+    "q5": {
+      "prompt": "Ketuk المفعول المطلق-nya"
+    },
+    "q6": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q8": {
+      "text": "Jika مصدر sama dengan {لفظ} فعل-nya, ia لفظي. Jika sama dengan {معناه} saja, ia {معنوي}"
+    },
+    "q9": {
+      "text": "Tuliskan مصدر dari فعل ini: «أَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}»"
+    },
+    "q10": {
+      "text": "Tuliskan مصدر dari فعل ini: «انْطَلَقَ العَدَّاءُ {انطلاقا}»"
+    },
+    "q11": {
+      "text": "Jadikan «سَجْدَة» bentuk مثنى: «سَجَدَ المُصَلِّي {سجدتين}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tujuan",
+          "Cirinya",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "توكيد الفعل",
+            "مصدر sendirian",
+            "حَفِظْتُ **حِفْظًا**"
+          ],
+          [
+            "بيان النوع",
+            "disifati atau مضاف",
+            "سِرْتُ **سَيْرَ** الصَّالِحِينَ"
+          ],
+          [
+            "بيان العدد",
+            "menunjukkan jumlah",
+            "سَجَدْتُ **سَجْدَتَيْنِ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**لفظي**: seakar dengan فعل-nya. **معنوي**: hanya semakna: «جَلَسْتُ **قُعُودًا**».",
+        "Tidak semua مصدر menjadi مفعول مطلق: «أُحِبُّ **الصِّدْقَ**» adalah مفعول به."
+      ]
+    }
+  ]
+}

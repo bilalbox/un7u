@@ -1,0 +1,129 @@
+{
+  "goal": "Memahami apa yang mengubah akhir kata, kapan harakatnya tampak, dan kapan dikira-kirakan (مقدَّر).",
+  "cards": [
+    {
+      "title": "الإعراب",
+      "body": "Lihat akhir katanya:\n«حَضَرَ **زَيْدٌ**»\n«رَأَيْتُ **زَيْدًا**»\n«مَرَرْتُ بِـ**زَيْدٍ**»\nAkhirnya berubah karena **عامل**-nya berubah. Inilah إعراب."
+    },
+    {
+      "title": "العامل",
+      "body": "Yang menyebabkan إعراب di akhir kata:\nDalam «حَضَرَ زَيْدٌ», فعل «حضر» yang me-**رفع**-kan «زيد».\nDalam «مَرَرْتُ بِزَيْدٍ», الباء yang men-**خفض**-kannya.\nJadi, ketika meng-إعراب suatu kata, tanyakan: apa عامل-nya?"
+    },
+    {
+      "title": "لفظًا أو تقديرًا",
+      "body": "Harakat kadang tampak, kadang dikira-kirakan (مقدَّر):\npada ألف karena **تعذر** (mustahil diucapkan): «جَاءَ الفَتَى»\npada ياء dan واو karena **ثقل** (berat diucapkan): «جَاءَ القَاضِي، يَدْعُو»\nsebelum ياء المتكلم karena **مناسبة** (menyesuaikan): «هَذَا كِتَابِي»"
+    },
+    {
+      "title": "البناء",
+      "body": "Lawan dari إعراب, yaitu akhir kata yang **selalu tetap** walaupun عامل-nya berubah.\nKetika meng-إعراب kata yang مبني, sebutkan مبني على apa dan **في محل** رفع, نصب, atau خفض, karena harakatnya tidak berubah."
+    }
+  ],
+  "why": {
+    "q1": "إعراب ada di akhir kata, dan sebabnya adalah perbedaan عامل.",
+    "q2": "Akhirnya ألف, dan ألف sama sekali tidak dapat menerima harakat.",
+    "q3": "Sebenarnya bisa diucapkan pada ياء, tetapi berat.",
+    "q4": "فتحة itu ringan, maka kita mengatakan «رأيتُ القاضيَ».",
+    "q5": "Akhirnya selalu كسرة, sedangkan «القاضي» dan «الفتى» itu معرب dengan harakat yang مقدَّر.",
+    "q6": "الأسماء الموصولة itu مبني, dan «الذي» menempati محل رفع sebagai فاعل.",
+    "q7": "ياء menuntut كسرة sebelumnya, maka akhir kata sudah ditempati olehnya.",
+    "q8": "بناء adalah lawan dari إعراب.",
+    "q9": "Karena ألف tidak dapat menerima harakat.",
+    "q10": "Sulit diucapkan, maka dikira-kirakan (مقدَّر).",
+    "q11": "«جاء» membutuhkan فاعل, sedangkan «رأيت» membutuhkan مفعول به."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa itu إعراب?",
+      "correct": "Perubahan akhir kata karena perbedaan عامل",
+      "wrong": [
+        "Akhir kata yang selalu tetap",
+        "Perubahan awal kata karena perbedaan makna",
+        "Pengetahuan tentang arti kata"
+      ]
+    },
+    "q2": {
+      "prompt": "Mengapa ضمة tidak tampak di sini?"
+    },
+    "q3": {
+      "prompt": "Mengapa ضمة tidak tampak di sini?"
+    },
+    "q4": {
+      "prompt": "Harakat mana yang tampak pada ياء kata «القاضي»?",
+      "correct": "الفتحة",
+      "wrong": [
+        "الضمة",
+        "الكسرة",
+        "Tidak ada harakat yang tampak"
+      ]
+    },
+    "q5": {
+      "prompt": "Kata mana yang مبني?"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang مبني"
+    },
+    "q8": {
+      "text": "Akhir kata yang selalu tetap disebut {البناء}, dan perubahannya karena perbedaan عامل disebut {الإعراب}"
+    },
+    "q9": {
+      "text": "Penghalang tampaknya harakat pada ألف kata «الهُدَى» adalah {التعذر/تعذر}"
+    },
+    "q10": {
+      "text": "Penghalang tampaknya ضمة pada ياء kata «الدَّاعِي» adalah {الثقل/ثقل}"
+    },
+    "q11": {
+      "prompt": "Apa yang membuat akhir «محمد» berbeda dalam «جَاءَ مُحَمَّدٌ» dan «رَأَيْتُ مُحَمَّدًا»?",
+      "correct": "Perbedaan عامل",
+      "wrong": [
+        "Perbedaan arti kamusnya",
+        "Perbedaan jumlah huruf",
+        "Karena ia مبني"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Akhirnya",
+          "Yang مقدَّر",
+          "Sebab",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "ألف",
+            "semua",
+            "التعذر",
+            "الفَتَى"
+          ],
+          [
+            "ياء",
+            "ضمة, كسرة",
+            "الثقل",
+            "القَاضِي"
+          ],
+          [
+            "واو",
+            "الضمة",
+            "الثقل",
+            "يَدْعُو"
+          ],
+          [
+            "sebelum ياء المتكلم",
+            "semua",
+            "المناسبة",
+            "كِتَابِي"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "إعراب: perubahan akhir kata karena **عامل**.",
+        "بناء: akhir kata selalu tetap, maka kita mengatakan «في محل كذا».",
+        "فتحة tampak pada ياء dan واو karena ringan."
+      ]
+    }
+  ]
+}

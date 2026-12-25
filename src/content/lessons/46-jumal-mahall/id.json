@@ -1,0 +1,128 @@
+{
+  "goal": "Mengetahui tujuh tempat di mana جملة memiliki محل من الإعراب.",
+  "cards": [
+    {
+      "title": "Kaidah umumnya",
+      "body": "Jika **satu kata** bisa menggantikan جملة itu, maka ia punya محل, dan إعراب-nya seperti إعراب kata tersebut: «جَاءَ زَيْدٌ **يَضْحَكُ**», artinya «ضاحكًا»."
+    },
+    {
+      "title": "Tiga yang pertama",
+      "body": "**الخبر**: «زَيْدٌ يَقْرَأُ» رفع, dan «كَانَ زَيْدٌ يَقْرَأُ» نصب.\n**الحال**: «جَاءَ زَيْدٌ يَبْكِي» نصب.\n**المفعول به**: «قَالَ: إِنِّي صَائِمٌ» نصب, paling sering setelah «قال»."
+    },
+    {
+      "title": "المضاف إليها وجواب الشرط",
+      "body": "**المضاف إليها** في محل خفض, setelah «إِذْ», «إِذَا», «حَيْثُ», dan اسم waktu: «جَلَسْتُ حَيْثُ جَلَسَ زَيْدٌ».\n**جواب الشرط الجازم** yang disertai الفاء atau «إذا» الفجائية في محل جزم: «مَنْ يَصْدُقْ فَهُوَ مَحْبُوبٌ»."
+    },
+    {
+      "title": "التابعتان",
+      "body": "**التابعة لمفرد**: seperti نعت «هَذَا رَجُلٌ يُحِبُّ الخَيْرَ», رفع.\n**التابعة لجملة لها محل**: «زَيْدٌ يَقْرَأُ وَيَكْتُبُ», yang kedua في محل رفع seperti yang pertama."
+    }
+  ],
+  "why": {
+    "q1": "Artinya «لاعبًا بالكرة», dan صاحب الحال-nya «الطفل» itu معرفة.",
+    "q2": "خبر «إنّ» itu مرفوع, maka جملة itu في محل رفع.",
+    "q3": "خبر «كان» itu منصوب.",
+    "q4": "اسم waktu «يوم» menjadi مضاف kepada جملة itu.",
+    "q5": "Ia adalah مقول القول (isi ucapan).",
+    "q6": "Ia datang setelah نكرة, artinya «رجل بائع».",
+    "q7": "Seandainya tidak disertai الفاء, ia tidak punya محل.",
+    "q8": "جملة mengambil إعراب kata yang digantikannya.",
+    "q9": "Ibnu Hisyam menghitungnya tujuh.",
+    "q10": "Artinya «مسرعًا».",
+    "q11": "«أبوه كريم» adalah خبر. Adapun «جاء زيد» adalah ابتدائية, «أكرمك» adalah صلة, dan «لأصدقنّ» adalah جواب قسم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    },
+    "q6": {
+      "prompt": "Ketuk فعل yang جملة-nya menjadi نعت"
+    },
+    "q7": {
+      "text": "«مَنْ يَجْتَهِدْ فَالنَّجَاحُ حَلِيفُهُ»: جملة الجواب dalam محل {جزم} karena شرط-nya {جازم} dan جواب-nya disertai {الفاء}"
+    },
+    "q8": {
+      "text": "الخبر dalam محل {رفع} atau نصب, الحال dalam محل {نصب}, dan المضاف إليها dalam محل {خفض}"
+    },
+    "q9": {
+      "text": "Ada berapa جملة yang punya محل من الإعراب? {سبع/سبعة/7/٧/tujuh}"
+    },
+    "q10": {
+      "text": "«أَقْبَلَ خَالِدٌ يُسْرِعُ»: جملة «يسرع» في محل نصب, menjadi {حال/حالا/الحال}"
+    },
+    "q11": {
+      "prompt": "جملة mana yang punya محل من الإعراب?",
+      "correct": "«أَبُوهُ كَرِيمٌ» dalam «زَيْدٌ أَبُوهُ كَرِيمٌ»",
+      "wrong": [
+        "«جَاءَ زَيْدٌ» dalam «جَاءَ زَيْدٌ»",
+        "«أَكْرَمَكَ» dalam «جَاءَ الَّذِي أَكْرَمَكَ»",
+        "«لَأَصْدُقَنَّ» dalam «وَاللهِ لَأَصْدُقَنَّ»"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "جملة",
+          "محل",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الخبر",
+            "رفع atau نصب",
+            "زَيْدٌ **يَقْرَأُ**"
+          ],
+          [
+            "الحال",
+            "نصب",
+            "جَاءَ زَيْدٌ **يَبْكِي**"
+          ],
+          [
+            "المفعول به",
+            "نصب",
+            "قَالَ: **إِنِّي صَائِمٌ**"
+          ],
+          [
+            "المضاف إليها",
+            "خفض",
+            "حَيْثُ **جَلَسَ زَيْدٌ**"
+          ],
+          [
+            "جواب شرط جازم بالفاء",
+            "جزم",
+            "مَنْ يَصْدُقْ **فَهُوَ مَحْبُوبٌ**"
+          ],
+          [
+            "التابعة لمفرد",
+            "ikut متبوع",
+            "رَجُلٌ **يُحِبُّ الخَيْرَ**"
+          ],
+          [
+            "التابعة لجملة لها محل",
+            "ikut متبوع",
+            "يَقْرَأُ **وَيَكْتُبُ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Kaidahnya: jika satu kata bisa menggantikan جملة itu, maka ia punya محل."
+      ]
+    }
+  ]
+}

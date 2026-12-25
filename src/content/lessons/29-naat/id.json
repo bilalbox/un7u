@@ -1,0 +1,119 @@
+{
+  "goal": "Mengenal تابع yang menyifati kata sebelumnya, dan dalam hal apa ia mengikutinya.",
+  "cards": [
+    {
+      "title": "التوابع",
+      "body": "Empat hal yang mengikuti إعراب kata sebelumnya: **النعت**, **العطف**, **التوكيد**, dan **البدل**. Semuanya menutup bab المرفوعات, المنصوبات, dan المخفوضات."
+    },
+    {
+      "title": "النعت",
+      "body": "Yaitu sifat. Ia menjelaskan معرفة dan mengkhususkan نكرة. Kata sebelumnya disebut **المنعوت**: «هَذَا كِتَابٌ **مُفِيدٌ**»."
+    },
+    {
+      "title": "Dalam hal apa ia mengikuti?",
+      "body": "Ia selalu mengikuti dalam **الإعراب** serta dalam **التعريف والتنكير**.\nAdapun نعت **حقيقي** juga mengikuti dalam jenis dan bilangan: «طَالِبَتَانِ مُجْتَهِدَتَانِ»."
+    },
+    {
+      "title": "النعت السببي",
+      "body": "Menyifati اسم **setelahnya** yang berhubungan dengan منعوت: «جَاءَ رَجُلٌ **كَرِيمَةٌ** أُمُّهُ». Ia mengikuti kata sebelumnya dalam الإعراب dan التعريف, mengikuti kata setelahnya dalam التذكير dan التأنيث, dan selalu berbentuk مفرد."
+    },
+    {
+      "title": "نعت atau خبر?",
+      "body": "«الطَّالِبُ **المُجْتَهِدُ**»: keduanya sama dalam التعريف, maka ini نعت, dan pendengar masih menunggu خبر.\n«الطَّالِبُ **مُجْتَهِدٌ**»: keduanya berbeda, maka ini خبر."
+    }
+  ],
+  "why": {
+    "q1": "Ia menyifati «ثوبًا» dan sama dengannya dalam النصب dan التنكير.",
+    "q2": "Yang disifati disebut منعوت.",
+    "q3": "Ia sama dengan «الولد» dalam التعريف, dan خبر-nya adalah «نائم».",
+    "q4": "Ia نكرة setelah معرفة, dan dengannya makna menjadi sempurna.",
+    "q5": "نعت mengikuti منعوت-nya dalam الخفض dan التنكير.",
+    "q6": "Ia menyifati kamar-kamarnya, bukan rumahnya, maka ia mengikutinya dalam التأنيث.",
+    "q7": "Adapun نعت سببي selalu berbentuk مفرد.",
+    "q8": "نعت mengikuti منعوت dalam نصب.",
+    "q9": "Ia معرفة dan مرفوع dengan واو seperti منعوت-nya.",
+    "q10": "Ia نكرة, مؤنث, dan مثنى yang منصوب dengan ياء.",
+    "q11": "منعوت-nya معرفة, maka نعت-nya juga معرفة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk نعت-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk منعوت-nya"
+    },
+    "q3": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q6": {
+      "prompt": "Kalimat mana yang mengandung نعت سببي?"
+    },
+    "q7": {
+      "text": "نعت mengikuti منعوت dalam {الإعراب}, dalam {التعريف} dan التنكير, sedangkan نعت حقيقي juga mengikuti dalam jenis dan {العدد}"
+    },
+    "q9": {
+      "text": "Lengkapi dengan نعت dari «مُخْلِص»: «جَاءَ العَامِلُونَ {المخلصون}»"
+    },
+    "q10": {
+      "text": "Lengkapi dengan نعت dari «نَاضِج»: «أَكَلْتُ تُفَّاحَتَيْنِ {ناضجتين}»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan نعت dari «بَارِد»: «شَرِبْتُ المَاءَ {البارد}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "النعت الحقيقي",
+          "النعت السببي"
+        ],
+        "rows": [
+          [
+            "Menyifati",
+            "kata sebelumnya",
+            "kata setelahnya"
+          ],
+          [
+            "الإعراب",
+            "ikut sebelumnya",
+            "ikut sebelumnya"
+          ],
+          [
+            "التعريف, التنكير",
+            "ikut sebelumnya",
+            "ikut sebelumnya"
+          ],
+          [
+            "التذكير, التأنيث",
+            "ikut sebelumnya",
+            "ikut setelahnya"
+          ],
+          [
+            "العدد",
+            "ikut sebelumnya",
+            "selalu مفرد"
+          ],
+          [
+            "Contoh",
+            "رَجُلٌ **كَرِيمٌ**",
+            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "التوابع ada empat: النعت, العطف, التوكيد, dan البدل.",
+        "«الطَّالِبُ **المُجْتَهِدُ**» adalah نعت, sedangkan «الطَّالِبُ **مُجْتَهِدٌ**» adalah خبر."
+      ]
+    }
+  ]
+}

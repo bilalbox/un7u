@@ -1,0 +1,220 @@
+@font-face {
+  font-family: 'Plex Arabic';
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plex Arabic';
+  font-weight: 600;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plex Latin';
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plex Latin';
+  font-weight: 600;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Scheherazade New';
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Scheherazade New';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-700-normal.woff2') format('woff2');
+}
+
+/*
+ * The four i'rab states carry the only strong colours in the app, after the
+ * coloured dots early scribes used to mark word endings.
+ */
+:root {
+  color-scheme: light;
+  --ground: #f3f6f7;
+  --raised: #ffffff;
+  --ink: #14303f;
+  --muted: #546b77;
+  --line: #d3dde1;
+  --control: #8ba0aa;
+  --tint: #e4ecef;
+  --on-ink: #ffffff;
+
+  --raf: #b3205f;
+  --nasb: #1662c4;
+  --khafd: #a05800;
+  --jazm: #0b7a75;
+
+  --right: #20733a;
+  --right-tint: #e0f1e4;
+  --wrong: #b8321a;
+  --wrong-tint: #fbe7e2;
+
+  --sans: 'Plex Arabic', 'Plex Latin', system-ui, sans-serif;
+  --naskh: 'Scheherazade New', 'Traditional Arabic', serif;
+  --gutter: 1.25rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --ground: #13222c;
+    --raised: #1c303c;
+    --ink: #eaf1f4;
+    --muted: #a3b7c1;
+    --line: #2f4552;
+    --control: #6d8693;
+    --tint: #263d4a;
+    --on-ink: #13222c;
+    --raf: #ff8fbb;
+    --nasb: #86b9ff;
+    --khafd: #f2b259;
+    --jazm: #5fd0c8;
+    --right: #7fd796;
+    --right-tint: #1b4030;
+    --wrong: #ff9f8a;
+    --wrong-tint: #4a2a28;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ground: #13222c;
+  --raised: #1c303c;
+  --ink: #eaf1f4;
+  --muted: #a3b7c1;
+  --line: #2f4552;
+  --control: #6d8693;
+  --tint: #263d4a;
+  --on-ink: #13222c;
+  --raf: #ff8fbb;
+  --nasb: #86b9ff;
+  --khafd: #f2b259;
+  --jazm: #5fd0c8;
+  --right: #7fd796;
+  --right-tint: #1b4030;
+  --wrong: #ff9f8a;
+  --wrong-tint: #4a2a28;
+}
+
+:root[data-size='1'] {
+  font-size: 112.5%;
+}
+:root[data-size='2'] {
+  font-size: 125%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1.0625rem/1.85 var(--sans);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+b {
+  font-weight: 600;
+}
+
+/* In a left-to-right interface Arabic titles start where the other text does. */
+:root[dir='ltr'] :is(h1, h2, .title, .sample)[dir='rtl'] {
+  text-align: left;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: start;
+}
+button:disabled {
+  cursor: default;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid var(--nasb);
+  outline-offset: 2px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--ink);
+  color: var(--on-ink);
+  font-weight: 600;
+  text-align: center;
+}
+.button:disabled {
+  background: var(--tint);
+  color: var(--muted);
+}
+.button.quiet {
+  background: none;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1.5px var(--control);
+}
+
+.page {
+  max-width: 38rem;
+  margin-inline: auto;
+  padding: max(1rem, env(safe-area-inset-top)) var(--gutter) calc(2rem + env(safe-area-inset-bottom));
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

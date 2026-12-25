@@ -1,0 +1,122 @@
+{
+  "goal": "Mengenal اسم yang menghilangkan kesamaran kata sebelumnya.",
+  "cards": [
+    {
+      "title": "التمييز",
+      "body": "اسم نكرة yang منصوب dan menjelaskan **maksud** dari kata samar sebelumnya: «اشْتَرَيْتُ عِشْرِينَ **كِتَابًا**». Dua puluh apa?"
+    },
+    {
+      "title": "تمييز الذات",
+      "body": "Datang setelah:\n**bilangan** 11 sampai 99: «أَحَدَ عَشَرَ كَوْكَبًا»\n**timbangan, takaran, dan luas**: «رِطْلٌ زَيْتًا», «فَدَّانٌ أَرْضًا»"
+    },
+    {
+      "title": "تمييز النسبة",
+      "body": "Menghilangkan kesamaran satu kalimat penuh, dan biasanya merupakan **perubahan** (محوّل) dari kedudukan lain:\n«طَابَ مُحَمَّدٌ **نَفْسًا**» asalnya «طابت نفسُ محمد».\n«أَنَا أَكْثَرُ مِنْكَ **مَالًا**» asalnya «مالي أكثر من مالك»."
+    },
+    {
+      "title": "تمييز atau حال?",
+      "body": "**الحال** menjelaskan keadaan dan menjawab pertanyaan bagaimana.\n**التمييز** menjelaskan zat atau hubungan (نسبة), dan sebelumnya cocok dikira-kirakan «**مِنْ**» atau «من جهة»."
+    }
+  ],
+  "why": {
+    "q1": "Ia menghilangkan kesamaran bilangan «عشرين».",
+    "q2": "Ia menjelaskan apa yang memenuhi wadah itu.",
+    "q3": "Ia menjelaskan maksud dari bilangannya.",
+    "q4": "Asalnya: «طاب هواءُ المكان», jadi ia محوّل dari فاعل.",
+    "q5": "Di sini «علمًا» adalah تمييز محوّل. Adapun «مسرعًا» adalah حال, «علمًا» setelah «طلب» adalah مفعول به, dan setelah «علم» adalah مفعول مطلق.",
+    "q6": "تمييز untuk 11 sampai 99 itu مفرد, نكرة, dan منصوب.",
+    "q7": "Inilah perbedaan keduanya.",
+    "q8": "Asalnya: «اشتعل شيبُ الرأس».",
+    "q9": "Ia تمييز yang مفرد dan منصوب.",
+    "q10": "Ia تمييز untuk timbangan dan منصوب.",
+    "q11": "Inilah asal تمييز yang محوّل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk تمييز-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk تمييز-nya"
+    },
+    "q3": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Apa yang dijelaskan oleh kata yang ditandai?",
+      "correct": "Dari segi apa tempat itu nyaman",
+      "wrong": [
+        "Keadaan tempat itu",
+        "Waktu nyamannya",
+        "Sebab nyamannya"
+      ]
+    },
+    "q5": {
+      "prompt": "Kalimat mana yang mengandung تمييز?"
+    },
+    "q6": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q7": {
+      "text": "تمييز adalah اسم yang {منصوب} dan {نكرة} yang menjelaskan kesamaran {الذوات}, sedangkan حال menjelaskan kesamaran {الهيئات}"
+    },
+    "q8": {
+      "text": "«اشْتَعَلَ الرَّأْسُ شَيْبًا»: «الرأس» adalah {فاعل}, dan «شيبًا» adalah {تمييز} yang محوّل dari {الفاعل}"
+    },
+    "q9": {
+      "text": "Lengkapi dari «يَوْم»: «صُمْتُ ثَلَاثِينَ {يوما}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «ذَهَب»: «اشْتَرَتْ مِثْقَالًا {ذهبا}»"
+    },
+    "q11": {
+      "text": "Ubah فاعل menjadi تمييز: «حَسُنَ خُلُقُ زَيْدٍ» → «حَسُنَ زَيْدٌ {خلقا}»"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "التمييز",
+        "children": [
+          {
+            "text": "تمييز الذات",
+            "note": "menjelaskan satu kata",
+            "children": [
+              {
+                "text": "setelah bilangan",
+                "note": "عِشْرُونَ **كِتَابًا**"
+              },
+              {
+                "text": "setelah ukuran",
+                "note": "لِتْرٌ **لَبَنًا**"
+              }
+            ]
+          },
+          {
+            "text": "تمييز النسبة",
+            "note": "menjelaskan satu kalimat",
+            "children": [
+              {
+                "text": "dari فاعل",
+                "note": "طَابَ زَيْدٌ **نَفْسًا**"
+              },
+              {
+                "text": "dari مفعول",
+                "note": "فَجَّرَ الأَرْضَ **عُيُونًا**"
+              },
+              {
+                "text": "dari مبتدأ",
+                "note": "أَنَا أَكْثَرُ **مَالًا**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Ia نكرة dan منصوب, serta مفرد setelah bilangan 11 sampai 99.",
+        "حال menjelaskan **keadaan**, sedangkan تمييز menjelaskan **zat atau hubungan (نسبة)**."
+      ]
+    }
+  ]
+}

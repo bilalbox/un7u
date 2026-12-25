@@ -1,0 +1,103 @@
+{
+  "goal": "Mengenali فعل dari tanda-tandanya, dan حرف dari tidak adanya tanda.",
+  "cards": [
+    {
+      "title": "قد",
+      "body": "Masuk pada dua فعل:\nماضٍ, dengan makna **تحقيق** (kepastian) atau تقريب (dekatnya waktu): «قَدْ نَجَحَ»\nمضارع, biasanya dengan makna **تقليل** (jarang): «قَدْ يَصْدُقُ الكَذُوبُ»"
+    },
+    {
+      "title": "السين وسوف",
+      "body": "Keduanya hanya masuk pada **مضارع** dan menjadikannya bermakna akan datang. السين untuk yang dekat, dan «سوف» untuk yang lebih jauh: «سَأَقْرَأُ، سَوْفَ أَقْرَأُ»."
+    },
+    {
+      "title": "تاء التأنيث الساكنة",
+      "body": "Hanya menempel di akhir **ماضٍ**: «كَتَبَتْ». Jika التاء itu berharakat, maka bukan itu yang dimaksud, seperti pada «فَاطِمَةٌ»."
+    },
+    {
+      "title": "علامة الحرف",
+      "body": "Tandanya adalah **tidak menerima** satu pun tanda اسم maupun tanda فعل. Jadi tandanya justru tidak bertanda."
+    }
+  ],
+  "why": {
+    "q1": "«قد» dipakai untuk ماضٍ dan مضارع, sedangkan السين dan سوف untuk مضارع.",
+    "q2": "السين dan سوف hanya masuk pada مضارع.",
+    "q3": "Ia masuk pada ماضٍ, maka maknanya kepastian bahwa hal itu terjadi.",
+    "q4": "Ia bersukun di akhir فعل ماضٍ, sedangkan التاء pada «كتبتُ» adalah ضمير yang berharakat.",
+    "q5": "التاء bersukun di akhir ماضٍ menunjukkan bahwa فاعل-nya مؤنث.",
+    "q6": "«في» adalah حرف, dan tandanya adalah tidak menerima tanda.",
+    "q7": "السين hanya masuk pada مضارع.",
+    "q8": "Inilah kaidah حرف dalam matan.",
+    "q9": "Waktu «سوف» lebih jauh daripada السين.",
+    "q10": "«قد» termasuk tanda-tanda فعل.",
+    "q11": "Ia masuk pada مضارع, dan maknanya: ia jarang berkata jujur."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Tanda mana yang khusus untuk فعل ماضٍ saja?"
+    },
+    "q2": {
+      "prompt": "Ungkapan mana yang benar?"
+    },
+    "q3": {
+      "prompt": "Apa makna «قد» di sini?"
+    },
+    "q4": {
+      "prompt": "Pada kata mana التاء menjadi تاء التأنيث الساكنة?"
+    },
+    "q5": {
+      "prompt": "Ketuk kata yang kita kenali sebagai فعل karena تاء التأنيث"
+    },
+    "q6": {
+      "prompt": "Ketuk kata yang tidak menerima tanda اسم maupun tanda فعل"
+    },
+    "q7": {
+      "text": "«سَأُسَافِرُ غَدًا»: السين adalah حرف {استقبال}, dan masuknya menjadi bukti bahwa kata itu {فعل} {مضارع}"
+    },
+    "q8": {
+      "text": "حرف adalah kata yang tidak menerima tanda {^الاسم} maupun tanda {^الفعل}"
+    },
+    "q9": {
+      "text": "Ubah menjadi masa depan yang jauh: «{سوف} أَزُورُ البَيْتَ الحَرَامَ»"
+    },
+    "q10": {
+      "text": "«قد» masuk pada kata «نَجَحَ», berarti kata itu adalah {فعل/فعل ماض}"
+    },
+    "q11": {
+      "prompt": "«قَدْ يَصْدُقُ الكَذُوبُ»: apa makna «قد»?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tanda",
+          "Masuk pada",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "قد",
+            "ماضٍ dan مضارع",
+            "قَدْ نَجَحَ، قَدْ يَصْدُقُ"
+          ],
+          [
+            "السين dan سوف",
+            "المضارع",
+            "سَأَقْرَأُ، سَوْفَ أَقْرَأُ"
+          ],
+          [
+            "تاء التأنيث الساكنة",
+            "الماضي",
+            "كَتَبَتْ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "«قد» bersama ماضٍ untuk تحقيق atau تقريب, dan bersama مضارع biasanya untuk تقليل.",
+        "Tanda **حرف** adalah tidak menerima tanda اسم maupun tanda فعل."
+      ]
+    }
+  ]
+}

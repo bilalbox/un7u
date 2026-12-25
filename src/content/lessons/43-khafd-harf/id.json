@@ -1,0 +1,137 @@
+{
+  "goal": "Mengenal حروف الخفض beserta maknanya.",
+  "cards": [
+    {
+      "title": "Tiga sebab خفض",
+      "body": "**الحرف**: «مِنَ البَيْتِ».\n**الإضافة**: «بَابُ البَيْتِ».\n**التبعية** kepada yang مخفوض: «مِنَ البَيْتِ الكَبِيرِ»."
+    },
+    {
+      "title": "Makna حروف الخفض (1)",
+      "body": "**مِنْ** untuk ابتداء (titik awal).\n**إِلَى** untuk انتهاء (titik akhir).\n**عَنْ** untuk مجاوزة (menjauh).\n**عَلَى** untuk استعلاء (di atas).\n**فِي** untuk ظرفية (di dalam)."
+    },
+    {
+      "title": "Makna حروف الخفض (2)",
+      "body": "**رُبَّ** untuk تقليل atau تكثير (sedikit atau banyak), dan hanya men-خفض-kan نكرة.\n**الباء** untuk تعدية dan استعانة (dengan alat).\n**الكاف** untuk تشبيه (seperti).\n**اللام** untuk ملك dan استحقاق (milik)."
+    },
+    {
+      "title": "القسم, واو رُبَّ, مُذْ, dan مُنْذُ",
+      "body": "**الواو**, **الباء**, dan **التاء** untuk sumpah.\n**واو رُبَّ**: «وَلَيْلٍ كَمَوْجِ البَحْرِ».\n**مُذْ** dan **مُنْذُ** untuk waktu: «مَا رَأَيْتُهُ مُنْذُ يَوْمِ الجُمُعَةِ»."
+    }
+  ],
+  "why": {
+    "q1": "Zaid diserupakan dengan singa dalam keberanian.",
+    "q2": "Rumah itu miliknya.",
+    "q3": "«رُبَّ» hanya masuk pada نكرة dan men-خفض-kannya.",
+    "q4": "Titik awal dengan «من» dan titik akhir dengan «إلى».",
+    "q5": "Di-خفض-kan oleh حرف خفض «في».",
+    "q6": "Ia علم yang مؤنث, maka لا ينصرف.",
+    "q7": "Inilah makna asal حرف-حرف itu.",
+    "q8": "Inilah pembagian dalam matan.",
+    "q9": "جمع المذكر السالم itu مخفوض dengan ياء.",
+    "q10": "الأسماء الخمسة itu مخفوض dengan ياء.",
+    "q11": "«عن» untuk مجاوزة (menjauh).",
+    "q12": "Ia menjadi جواب القسم, dan التاء dalam «تالله» adalah حرف قسم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa makna الكاف?"
+    },
+    "q2": {
+      "prompt": "Apa makna اللام?"
+    },
+    "q3": {
+      "prompt": "اسم mana yang benar setelah «رُبَّ»?"
+    },
+    "q4": {
+      "prompt": "حرف mana yang cocok untuk mengisi bagian kosong?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang مخفوض"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang مخفوض dengan فتحة"
+    },
+    "q7": {
+      "text": "من {للابتداء}, إلى {للانتهاء}, على {للاستعلاء}, dan في {للظرفية}"
+    },
+    "q8": {
+      "text": "المخفوضات ada tiga: yang مخفوض {^بالحرف}, yang مخفوض {^بالإضافة}, dan yang {تابع} للمخفوض"
+    },
+    "q9": {
+      "text": "Lengkapi dengan bentuk جمع dari «المُعَلِّم»: «سَلَّمْتُ عَلَى {المعلمين/معلمين}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «أَب» sebagai مضاف kepada الهاء: «أَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan حرف خفض yang bermakna مجاوزة: «رَمَيْتُ السَّهْمَ {عن} القَوْسِ»"
+    },
+    "q12": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Makna",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "مِنْ",
+            "الابتداء",
+            "مِنَ البَيْتِ"
+          ],
+          [
+            "إِلَى",
+            "الانتهاء",
+            "إِلَى المَسْجِدِ"
+          ],
+          [
+            "عَنْ",
+            "المجاوزة",
+            "عَنِ القَوْسِ"
+          ],
+          [
+            "عَلَى",
+            "الاستعلاء",
+            "عَلَى الكُرْسِيِّ"
+          ],
+          [
+            "فِي",
+            "الظرفية",
+            "فِي الدَّارِ"
+          ],
+          [
+            "رُبَّ",
+            "التقليل, التكثير",
+            "رُبَّ رَجُلٍ"
+          ],
+          [
+            "الباء",
+            "الاستعانة, التعدية",
+            "بِالقَلَمِ"
+          ],
+          [
+            "الكاف",
+            "التشبيه",
+            "كَالأَسَدِ"
+          ],
+          [
+            "اللام",
+            "الملك, الاستحقاق",
+            "لِزَيْدٍ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "حروف القسم: الواو, الباء, dan التاء. Untuk waktu: مُذْ dan مُنْذُ.",
+        "Sebab خفض ada tiga: الحرف, الإضافة, dan التبعية."
+      ]
+    }
+  ]
+}

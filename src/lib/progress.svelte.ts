@@ -1,0 +1,263 @@
+import { SvelteMap } from 'svelte/reactivity';
+import { drills, getLesson, lessons } from '../content';
+import type { Collection, DrillWord, Lesson, Passage } from '../content/types';
+import { clearAll, readAll, write } from './db';
+import { drillItem, drillKey } from './drills';
+import { fadeFor, type Fade } from './harakat';
+import { authored, findItem, lessonQuiz, shuffle, spread, type Item } from './questions';
+import { MASTERED, grade, type QuestionRecord } from './schedule';
+import { settings } from './settings.svelte';
+
+export interface LessonRecord {
+  key: string;
+  /** Best share of questions right at the first try, 0 to 1. */
+  best: number;
+  /** Step to resume the lesson from. */
+  step: number;
+  updated: number;
+}
+
+/** Share of right answers that completes a lesson. */
+export const PASS = 0.8;
+const REVIEW_SIZE = 15;
+
+const questions = new SvelteMap<string, QuestionRecord>();
+const visited = new SvelteMap<string, LessonRecord>();
+
+export async function loadProgress(): Promise<void> {
+  try {
+    for (const r of await readAll<QuestionRecord>('questions')) questions.set(r.key, r);
+    for (const r of await readAll<LessonRecord>('lessons')) visited.set(r.key, r);
+  } catch (error) {
+    console.warn('Progress could not be read', error);
+  }
+}
+
+const save = (store: 'questions' | 'lessons', value: object) =>
+  write(store, value).catch((error) => console.warn('Progress could not be saved', error));
+
+// --------------------------------------------------------------- lessons
+
+export type Status = 'new' | 'started' | 'done' | 'mastered';
+
+export function statusOf(lesson: Lesson): Status {
+  const record = visited.get(lesson.id);
+  if (!record) return 'new';
+  if (record.best < PASS) return 'started';
+  const all = authored(lesson).every((i) => (questions.get(i.key)?.box ?? 0) >= MASTERED);
+  return all ? 'mastered' : 'done';
+}
+
+export const recordOf = (id: string): LessonRecord | undefined => visited.get(id);
+
+function touch(id: string, change: Partial<LessonRecord>): void {
+  const old = visited.get(id) ?? { key: id, best: 0, step: 0, updated: 0 };
+  const next = { ...old, ...change, updated: Date.now() };
+  visited.set(id, next);
+  void save('lessons', next);
+}
+
+export const saveStep = (id: string, step: number): void => touch(id, { step });
+
+export function saveQuiz(id: string, share: number): void {
+  touch(id, { best: Math.max(visited.get(id)?.best ?? 0, share), step: 0 });
+  // Ask the browser not to evict progress; it may decline silently.
+  void navigator.storage?.persist?.().catch(() => {});
+}
+
+/**
+ * The lesson to continue: the last one opened if it is unfinished, else the
+ * next unfinished one after it, else the first unfinished one.
+ */
+export function currentLesson(): Lesson {
+  const open = (l: Lesson) => (visited.get(l.id)?.best ?? 0) < PASS;
+  const last = [...visited.values()].sort((a, b) => b.updated - a.updated)[0];
+  const from = last ? lessons.findIndex((l) => l.id === last.key) : -1;
+  return lessons.slice(Math.max(0, from)).find(open) ?? lessons.find(open) ?? lessons[0]!;
+}
+
+// ------------------------------------------------------------- questions
+
+export function answer(item: Item, correct: boolean): void {
+  const next = grade(questions.get(item.key), item.key, correct, Date.now());
+  questions.set(item.key, next);
+  void save('questions', next);
+}
+
+/** A lesson question saved by an earlier version that is no longer asked. */
+function isRetired(key: string): boolean {
+  const [id, question] = key.split('/');
+  if (id === 'drill') return false;
+  const lesson = getLesson(id!);
+  return !lesson || (!!lesson.early && !lesson.questions.some((q) => q.id === question));
+}
+
+const dueRecords = () => {
+  const now = Date.now();
+  return [...questions.values()]
+    .filter((r) => r.due <= now && !isRetired(r.key))
+    .sort((a, b) => a.due - b.due);
+};
+
+export const dueCount = (): number => dueRecords().length;
+
+/** How many vowel marks a question still shows: fewer the better it is known. */
+const levelOf = (key: string): Fade =>
+  settings.harakat === 'full' ? 0 : fadeFor(questions.get(key)?.box ?? 0);
+
+export const quizOf = (lesson: Lesson): Item[] => lessonQuiz(lesson, levelOf);
+
+export function reviewQuiz(): Item[] {
+  return spread(
+    dueRecords()
+      .slice(0, REVIEW_SIZE)
+      .map((r) => findDrill(r.key) ?? findItem(r.key, getLesson, levelOf))
+      .filter((i): i is Item => i !== undefined),
+  );
+}
+
+// --------------------------------------------------------------- drills
+
+const isDone = (id: string): boolean => (visited.get(id)?.best ?? 0) >= PASS;
+
+/** A word is asked once the lessons behind its i'rab are complete. */
+const isOpen = (w: DrillWord): boolean => w.role !== undefined && w.needs!.every(isDone);
+
+const DRILL_SIZE = 10;
+/** Words asked in a row about one passage. */
+const PER_PASSAGE = 4;
+
+function makeDrill(collection: Collection, passage: Passage, n: number): Item {
+  const key = drillKey(passage, n);
+  return drillItem(collection, passage, n, {
+    seen: questions.get(key)?.seen ?? 0,
+    level: levelOf(key),
+    known: knownRoles(),
+  });
+}
+
+function knownRoles(): Set<string> {
+  const roles = new Set<string>();
+  for (const list of Object.values(drills))
+    for (const p of list) for (const w of p.words) if (isOpen(w)) roles.add(w.role!);
+  return roles;
+}
+
+function findDrill(key: string): Item | undefined {
+  const [kind, id, n] = key.split('/');
+  if (kind !== 'drill') return undefined;
+  for (const [collection, list] of Object.entries(drills) as [Collection, Passage[]][]) {
+    const passage = list.find((p) => p.id === id);
+    if (passage?.words[Number(n)]?.role) return makeDrill(collection, passage, Number(n));
+  }
+  return undefined;
+}
+
+/**
+ * About ten words, passage by passage: words due for review first, then new
+ * ones, then (when nothing else is left) words already known.
+ */
+export function drillQuiz(collection: Collection): Item[] {
+  const now = Date.now();
+  const rank = (p: Passage, n: number) => {
+    const r = questions.get(drillKey(p, n));
+    return !r ? 1 : r.due <= now ? 0 : 2;
+  };
+  const candidates = shuffle(drills[collection])
+    .map((passage) => {
+      const open = passage.words.flatMap((w, n) => (isOpen(w) ? [n] : []));
+      const best = Math.min(...open.map((n) => rank(passage, n)));
+      const words = open.filter((n) => rank(passage, n) === best);
+      return { passage, best, words: shuffle(words).slice(0, PER_PASSAGE).sort((a, b) => a - b) };
+    })
+    .filter((c) => c.words.length > 0)
+    // Among equals, passages with more to ask come first.
+    .sort((a, b) => a.best - b.best || b.words.length - a.words.length);
+
+  const items: Item[] = [];
+  for (const { passage, words } of candidates) {
+    if (items.length && items.length + words.length > DRILL_SIZE) continue;
+    items.push(...words.map((n) => makeDrill(collection, passage, n)));
+    if (items.length >= DRILL_SIZE) break;
+  }
+  return items;
+}
+
+export interface DrillStatus {
+  /** Words that can be asked now. */
+  open: number;
+  total: number;
+  /** Open words answered right at least once and not missed since. */
+  known: number;
+}
+
+export function drillStatus(collection: Collection): DrillStatus {
+  const s = { open: 0, total: 0, known: 0 };
+  for (const p of drills[collection])
+    p.words.forEach((w, n) => {
+      if (!w.role) return;
+      s.total++;
+      if (!isOpen(w)) return;
+      s.open++;
+      if ((questions.get(drillKey(p, n))?.box ?? 0) > 0) s.known++;
+    });
+  return s;
+}
+
+/** The fewest lessons that open more words, and how many words they open. */
+export function nextUnlock(): { lessons: Lesson[]; words: number } | null {
+  const sets = new Map<string, number>();
+  for (const list of Object.values(drills))
+    for (const p of list)
+      for (const w of p.words) {
+        const missing = w.needs?.filter((id) => !isDone(id)) ?? [];
+        if (missing.length) sets.set(missing.join(' '), (sets.get(missing.join(' ')) ?? 0) + 1);
+      }
+  const order = (ids: string[]) => Math.max(...ids.map((id) => lessons.findIndex((l) => l.id === id)));
+  const best = [...sets].map(([k, words]) => ({ ids: k.split(' '), words }))
+    .sort((a, b) => a.ids.length - b.ids.length || order(a.ids) - order(b.ids))[0];
+  return best ? { lessons: best.ids.map((id) => getLesson(id)!), words: best.words } : null;
+}
+
+// ---------------------------------------------------- backup and reset
+
+interface Backup {
+  app: 'nahw';
+  version: 1;
+  questions: QuestionRecord[];
+  lessons: LessonRecord[];
+}
+
+export const exportProgress = (): string =>
+  JSON.stringify({
+    app: 'nahw',
+    version: 1,
+    questions: [...questions.values()],
+    lessons: [...visited.values()],
+  } satisfies Backup);
+
+export async function importProgress(json: string): Promise<boolean> {
+  let data: Partial<Backup>;
+  try {
+    data = JSON.parse(json) as Partial<Backup>;
+  } catch {
+    return false;
+  }
+  if (data?.app !== 'nahw' || !Array.isArray(data.questions) || !Array.isArray(data.lessons)) {
+    return false;
+  }
+  const num = (v: unknown) => typeof v === 'number' && Number.isFinite(v);
+  const qs = data.questions.filter((r) => typeof r?.key === 'string' && [r.box, r.due, r.seen, r.right].every(num));
+  const ls = data.lessons.filter((r) => typeof r?.key === 'string' && [r.best, r.step, r.updated].every(num));
+  await resetProgress();
+  for (const r of qs) questions.set(r.key, r);
+  for (const r of ls) visited.set(r.key, r);
+  await Promise.all([write('questions', ...qs), write('lessons', ...ls)]);
+  return true;
+}
+
+export async function resetProgress(): Promise<void> {
+  questions.clear();
+  visited.clear();
+  await clearAll();
+}

@@ -1,0 +1,114 @@
+{
+  "goal": "Mengetahui tiga tempat di mana فتحة menjadi tanda نصب.",
+  "cards": [
+    {
+      "title": "Lima tanda",
+      "body": "فتحة adalah tanda asal, dan penggantinya ada empat: **الألف**, **الكسرة**, **الياء**, dan **حذف النون**."
+    },
+    {
+      "title": "Tempat-tempat فتحة",
+      "body": "Ada tiga:\n**الاسم المفرد**: «رَأَيْتُ القَمَرَ»\n**جمع التكسير**: «رَأَيْتُ النُّجُومَ»\n**المضارع** yang didahului ناصب dan akhirnya tidak bersambung dengan apa pun: «لَنْ يَنَامَ»"
+    },
+    {
+      "title": "Bandingkan dengan ضمة",
+      "body": "Tempat-tempat فتحة sama dengan tempat-tempat ضمة, kecuali **جمع المؤنث السالم**, karena ia منصوب dengan كسرة, seperti yang akan dipelajari nanti."
+    },
+    {
+      "title": "Tampak dan dikira-kirakan",
+      "body": "فتحة tampak pada ياء dan واو karena ringan: «لَنْ يَدْعُوَ، رَأَيْتُ الدَّاعِيَ», dan dikira-kirakan (مقدَّر) pada ألف: «لَنْ يَرْضَى»."
+    }
+  ],
+  "why": {
+    "q1": "مفرد-nya «زهرة», dan bentuknya berubah ketika dijamakkan.",
+    "q2": "جمع المؤنث السالم itu منصوب dengan كسرة.",
+    "q3": "«لن» me-نصب-kan مضارع, dan «الحق» adalah فاعل yang مرفوع.",
+    "q4": "Akhirnya ألف yang tidak dapat menerima harakat.",
+    "q5": "Ia مفعول به yang مفرد.",
+    "q6": "Didahului «أن» yang me-نصب-kan.",
+    "q7": "Ada ناصب, dan akhirnya tidak bersambung dengan apa pun.",
+    "q8": "فتحة adalah tanda asal, dan yang empat adalah penggantinya.",
+    "q9": "Ia اسم مفرد yang منصوب.",
+    "q10": "مفرد-nya «جبل», dan bentuknya berubah.",
+    "q11": "فتحة itu ringan, maka ia tampak pada واو, tetapi mustahil pada ألف."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tanda نصب kata yang ditandai?",
+      "correct": "فتحة, karena ia جمع تكسير",
+      "wrong": [
+        "كسرة, karena ia جمع مؤنث سالم",
+        "ياء, karena ia جمع مذكر سالم",
+        "ألف, karena ia termasuk الأسماء الخمسة"
+      ]
+    },
+    "q2": {
+      "prompt": "Di tempat mana ضمة menjadi tanda رفع, tetapi فتحة tidak menjadi tanda نصب?",
+      "correct": "جمع المؤنث السالم",
+      "wrong": [
+        "الاسم المفرد",
+        "جمع التكسير",
+        "المضارع yang akhirnya tidak bersambung dengan apa pun"
+      ]
+    },
+    "q3": {
+      "prompt": "Mana yang harakatnya benar?"
+    },
+    "q4": {
+      "prompt": "Dengan apa فعل dalam «لَنْ يَنْهَى» menjadi منصوب?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang منصوب dengan فتحة"
+    },
+    "q6": {
+      "prompt": "Ketuk فعل yang منصوب"
+    },
+    "q8": {
+      "text": "Tanda نصب ada lima: الفتحة, {^الألف}, {^الكسرة}, {^الياء}, dan {^حذف النون}"
+    },
+    "q9": {
+      "text": "«قَابَلْتُ المُدِيرَ»: tanda نصب «المدير» adalah {الفتحة/الفتحة الظاهرة}"
+    },
+    "q10": {
+      "text": "«رَأَيْتُ الجِبَالَ»: kata «الجبال» adalah جمع {تكسير/التكسير}"
+    },
+    "q11": {
+      "prompt": "Pada huruf mana فتحة tampak?",
+      "correct": "واو dalam «لَنْ يَدْنُوَ»",
+      "wrong": [
+        "ألف dalam «لَنْ يَسْعَى»",
+        "ألف dalam «رَأَيْتُ الفَتَى»",
+        "ياء dalam «أَكْرَمْتُ أَخِي»"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الاسم المفرد",
+            "رَأَيْتُ **القَمَرَ**"
+          ],
+          [
+            "جمع التكسير",
+            "رَأَيْتُ **النُّجُومَ**"
+          ],
+          [
+            "المضارع setelah ناصب",
+            "لَنْ **يَنَامَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Tempat فتحة sama dengan tempat ضمة, kecuali جمع المؤنث السالم.",
+        "Ia tampak pada واو dan ياء, dan مقدَّر pada ألف."
+      ]
+    }
+  ]
+}

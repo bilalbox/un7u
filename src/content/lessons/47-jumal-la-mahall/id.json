@@ -1,0 +1,127 @@
+{
+  "goal": "Mengetahui tujuh tempat di mana جملة tidak punya محل.",
+  "cards": [
+    {
+      "title": "Mengapa tidak punya محل?",
+      "body": "Karena ia tidak menggantikan satu kata. Pada asalnya جملة **tidak punya محل**."
+    },
+    {
+      "title": "الابتدائية والصلة",
+      "body": "**الابتدائية**: di awal ucapan atau memulai lagi setelah terputus: «جَاءَ زَيْدٌ».\n**صلة الموصول**: «جَاءَ الَّذِي **أَكْرَمَنِي**», yang punya محل hanyalah الموصول."
+    },
+    {
+      "title": "المعترضة والمفسِّرة",
+      "body": "**المعترضة**: di antara dua hal yang berkaitan erat: «كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا».\n**المفسِّرة**: menjelaskan yang sebelumnya: «أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**»."
+    },
+    {
+      "title": "جواب القسم والشرط",
+      "body": "**جواب القسم**: «وَاللهِ **لَأَجْتَهِدَنَّ**».\n**جواب شرط غير جازم**: «إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**», atau شرط جازم yang جواب-nya tidak disertai الفاء maupun «إذا»."
+    },
+    {
+      "title": "التابعة",
+      "body": "**التابعة لجملة لا محل لها**: «قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**»."
+    }
+  ],
+  "why": {
+    "q1": "«من» adalah اسم موصول, dan hanya ia yang menjadi مفعول به.",
+    "q2": "Ia terletak di antara مبتدأ dan خبر-nya.",
+    "q3": "«إذا» adalah شرط غير جازم, sedangkan yang menjadi مضاف إليها adalah جملة «طلع الفجر».",
+    "q4": "جزم sudah tampak pada فعل-nya sendiri, maka جملة-nya tidak punya محل.",
+    "q5": "«قام زيد» adalah ابتدائية. Adapun «قام أبوه» adalah خبر, «يضحك» adalah نعت, dan «أنا صائم» adalah مفعول به.",
+    "q6": "صلة datang setelah موصول «الذين».",
+    "q7": "Jika menggantikan مفرد, ia mengambil إعراب-nya.",
+    "q8": "Semuanya tidak punya محل.",
+    "q9": "Ia doa yang tidak punya محل من الإعراب.",
+    "q10": "Disebut juga المستأنفة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis جملة yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa jenis جملة yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Apa jenis جملة yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Mengapa جملة «يَنْجَحْ» dalam «إِنْ يَجْتَهِدْ يَنْجَحْ» tidak punya محل?",
+      "correct": "Karena ia جواب شرط جازم yang tidak disertai الفاء",
+      "wrong": [
+        "Karena ia صلة موصول",
+        "Karena ia ابتدائية",
+        "Karena ia معترضة"
+      ]
+    },
+    "q5": {
+      "prompt": "جملة mana yang tidak punya محل من الإعراب?",
+      "correct": "«قَامَ زَيْدٌ» dalam «قَامَ زَيْدٌ وَقَعَدَ عَمْرٌو»",
+      "wrong": [
+        "«قَامَ أَبُوهُ» dalam «زَيْدٌ قَامَ أَبُوهُ»",
+        "«يَضْحَكُ» dalam «جَاءَ رَجُلٌ يَضْحَكُ»",
+        "«أَنَا صَائِمٌ» dalam «قَالَ: أَنَا صَائِمٌ»"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk فعل yang جملة-nya menjadi صلة bagi الموصول"
+    },
+    "q7": {
+      "text": "Pada asalnya جملة tidak punya {محل}, karena ia tidak menggantikan {مفرد}"
+    },
+    "q8": {
+      "text": "جملة {الصلة} datang setelah الموصول, جملة {جواب القسم} setelah sumpah, dan {المعترضة} di antara dua hal yang berkaitan erat"
+    },
+    "q9": {
+      "text": "«قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ»: جملة «رضي الله عنه» adalah جملة {معترضة/اعتراضية/دعائية}"
+    },
+    "q10": {
+      "text": "جملة di awal ucapan disebut {ابتدائية/مستأنفة/استئنافية/الابتدائية}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "جملة",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الابتدائية",
+            "**جَاءَ زَيْدٌ**"
+          ],
+          [
+            "صلة الموصول",
+            "جَاءَ الَّذِي **أَكْرَمَنِي**"
+          ],
+          [
+            "المعترضة",
+            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا"
+          ],
+          [
+            "المفسِّرة",
+            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**"
+          ],
+          [
+            "جواب القسم",
+            "وَاللهِ **لَأَجْتَهِدَنَّ**"
+          ],
+          [
+            "جواب شرط غير جازم",
+            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**"
+          ],
+          [
+            "التابعة لما لا محل له",
+            "قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Pada asalnya جملة tidak punya محل, karena ia tidak menggantikan مفرد.",
+        "Pada صلة, yang punya محل hanyalah الموصول."
+      ]
+    }
+  ]
+}

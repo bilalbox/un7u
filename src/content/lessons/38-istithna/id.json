@@ -1,0 +1,124 @@
+{
+  "goal": "Mengetahui hukum اسم setelah «إلا» dan أخوات-nya.",
+  "cards": [
+    {
+      "title": "Rukun استثناء",
+      "body": "«حَضَرَ **القَوْمُ** **إِلَّا** **زَيْدًا**»:\nالقوم: **المستثنى منه**\nإلا: **أداة الاستثناء**\nزيدًا: **المستثنى**"
+    },
+    {
+      "title": "تام موجب",
+      "body": "المستثنى منه disebutkan dan tidak ada نفي sebelumnya, maka مستثنى **wajib منصوب**: «حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا»."
+    },
+    {
+      "title": "تام منفي",
+      "body": "المستثنى منه disebutkan dan didahului نفي, maka boleh **نصب** sebagai استثناء, atau **mengikuti** المستثنى منه sebagai بدل: «مَا حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا» atau «إِلَّا خَالِدٌ»."
+    },
+    {
+      "title": "ناقص منفي",
+      "body": "المستثنى منه tidak disebutkan, maka kata setelah «إلا» di-إعراب **sesuai عامل-nya**, seakan-akan «إلا» tidak ada: «مَا حَضَرَ إِلَّا خَالِدٌ» menjadi فاعل, «مَا رَأَيْتُ إِلَّا خَالِدًا» menjadi مفعول به."
+    },
+    {
+      "title": "Kata استثناء lainnya",
+      "body": "Setelah **غير** dan **سوى**, مستثنى selalu مخفوض karena إضافة, sedangkan «غير» sendiri mengambil إعراب milik مستثنى setelah «إلا».\nSetelah **خلا**, **عدا**, dan **حاشا** boleh نصب dan boleh خفض. Jika «خلا» dan «عدا» didahului «**ما**», wajib نصب."
+    }
+  ],
+  "why": {
+    "q1": "المستثنى منه disebutkan dan tidak didahului نفي.",
+    "q2": "Kalimatnya ناقص, jadi seperti ucapan «قرأت كتابًا».",
+    "q3": "«ما نجح إلا المجتهدُ» itu ناقص, maka kata setelah «إلا» menjadi فاعل. Adapun «نجح القوم إلا زيدًا» itu تام موجب yang wajib نصب.",
+    "q4": "Kalimatnya تام منفي: boleh mengikuti sebagai بدل atau نصب sebagai استثناء.",
+    "q5": "Selalu مخفوض karena ia مضاف إليه.",
+    "q6": "Yaitu kata yang terletak setelah «إلا».",
+    "q7": "Yaitu kata umum yang darinya مستثنى dikeluarkan.",
+    "q8": "Yang pertama kadang dibuang, sehingga kalimatnya menjadi ناقص.",
+    "q9": "Inilah keadaan-keadaan مستثنى dengan «إلا».",
+    "q10": "Ia مستثنى yang مثنى, منصوب dengan ياء.",
+    "q11": "Kata setelah «غير» dan «سوى» selalu مخفوض, dan boleh خفض setelah «خلا», «عدا», dan «حاشا».",
+    "q12": "Kalimatnya ناقص, maka ia فاعل yang مرفوع dengan واو."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Mengapa مستثنى di sini wajib منصوب?",
+      "correct": "Karena kalimatnya تام موجب",
+      "wrong": [
+        "Karena kalimatnya تام منفي",
+        "Karena kalimatnya ناقص منفي",
+        "Karena ia مفعول به"
+      ]
+    },
+    "q2": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q4": {
+      "prompt": "Dua bentuk mana yang boleh dalam «مَا جَاءَ الضُّيُوفُ إِلَّا ...»?",
+      "correct": "«زَيْدٌ» atau «زَيْدًا»",
+      "wrong": [
+        "«زَيْدٌ» atau «زَيْدٍ»",
+        "«زَيْدًا» atau «زَيْدٍ»",
+        "«زَيْدًا» saja"
+      ]
+    },
+    "q5": {
+      "prompt": "Bagaimana harakat اسم setelah «سوى»?"
+    },
+    "q6": {
+      "prompt": "Ketuk مستثنى-nya"
+    },
+    "q7": {
+      "prompt": "Ketuk المستثنى منه"
+    },
+    "q8": {
+      "text": "Rukun استثناء: {^المستثنى منه}, {^أداة الاستثناء}, dan {^المستثنى}"
+    },
+    "q9": {
+      "text": "تام موجب: wajib {النصب}. تام منفي: boleh النصب atau {الإتباع}. ناقص منفي: sesuai {العوامل}"
+    },
+    "q10": {
+      "text": "Lengkapi dari «مُسَافِر»: «وَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan أداة استثناء yang kata setelahnya مخفوض: «جَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ»"
+    },
+    "q12": {
+      "text": "Lengkapi dari «أَخ» sebagai مضاف kepada الكاف: «مَا جَاءَ إِلَّا {أخوك}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Kalimat",
+          "Hukum setelah «إلا»",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "تام موجب",
+            "wajib نصب",
+            "حَضَرَ الطُّلَّابُ إِلَّا **خَالِدًا**"
+          ],
+          [
+            "تام منفي",
+            "نصب atau بدل",
+            "مَا حَضَرَ الطُّلَّابُ إِلَّا **خَالِدٌ**"
+          ],
+          [
+            "ناقص منفي",
+            "sesuai عامل",
+            "مَا حَضَرَ إِلَّا **خَالِدٌ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**تام**: المستثنى منه disebutkan. **موجب**: tidak ada نفي.",
+        "Setelah «غير» dan «سوى»: selalu خفض.",
+        "Setelah «خلا», «عدا», dan «حاشا»: نصب atau خفض. Jika didahului «ما», wajib نصب."
+      ]
+    }
+  ]
+}

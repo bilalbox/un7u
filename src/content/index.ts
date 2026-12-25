@@ -1,0 +1,55 @@
+import hadith from './drills/hadith.json';
+import hikam from './drills/hikam.json';
+import quran from './drills/quran.json';
+import type { Collection, Explanation, Lesson, Locale, Passage } from './types';
+
+export const UNITS: Record<number, string> = {
+  1: 'الجملة البسيطة',
+  2: 'الكلام والإعراب',
+  3: 'علامات الإعراب',
+  4: 'الأفعال',
+  5: 'المرفوعات',
+  6: 'التوابع',
+  7: 'المنصوبات',
+  8: 'المخفوضات',
+  9: 'الجمل وأشباه الجمل',
+};
+
+export const drills: Record<Collection, Passage[]> = { quran, hadith, hikam };
+
+const core = import.meta.glob<Lesson>('./lessons/*/core.json', { eager: true, import: 'default' });
+const explanations = import.meta.glob<Explanation>('./lessons/*/{ar,en,id}.json', {
+  import: 'default',
+});
+
+/** Folder name (`01-kalam`) by lesson id; folders sort into teaching order. */
+const folders = new Map<string, string>();
+
+export const lessons: Lesson[] = Object.keys(core)
+  .sort()
+  .map((path) => {
+    const lesson = core[path]!;
+    folders.set(lesson.id, path.split('/')[2]!);
+    return lesson;
+  });
+
+const byId = new Map(lessons.map((l) => [l.id, l]));
+
+export const getLesson = (id: string): Lesson | undefined => byId.get(id);
+export const lessonNumber = (id: string): number => lessons.findIndex((l) => l.id === id) + 1;
+export const nextLesson = (id: string): Lesson | undefined => lessons[lessonNumber(id)];
+
+/** Languages that have at least one explanation file. */
+export const locales: Locale[] = (['ar', 'en', 'id'] as const).filter((l) =>
+  Object.keys(explanations).some((path) => path.endsWith(`/${l}.json`)),
+);
+
+/** Explanations in `locale`, or in Arabic where the lesson is not translated yet. */
+export async function loadExplanation(
+  id: string,
+  locale: Locale,
+): Promise<{ locale: Locale; content: Explanation }> {
+  const path = (l: Locale) => `./lessons/${folders.get(id)}/${l}.json`;
+  const used = explanations[path(locale)] ? locale : 'ar';
+  return { locale: used, content: await explanations[path(used)]!() };
+}

@@ -1,0 +1,118 @@
+{
+  "goal": "Mengetahui empat tempat di mana ضمة menjadi tanda رفع.",
+  "cards": [
+    {
+      "title": "Empat tempat",
+      "body": "ضمة adalah tanda asal bagi رفع, dan terdapat pada:\n**الاسم المفرد**: «حَضَرَ الطَّالِبُ»\n**جمع التكسير**: «حَضَرَ الطُّلَّابُ»\n**جمع المؤنث السالم**: «حَضَرَتِ الطَّالِبَاتُ»\n**المضارع** yang akhirnya tidak bersambung dengan apa pun: «يَحْضُرُ»"
+    },
+    {
+      "title": "المفرد وجمع التكسير",
+      "body": "**مفرد** di sini: yang bukan مثنى, bukan جمع, dan bukan termasuk الأسماء الخمسة.\n**جمع التكسير**: jamak yang bentuk مفرد-nya berubah: «كِتَاب» → «كُتُب»."
+    },
+    {
+      "title": "جمع المؤنث السالم",
+      "body": "Jamak dengan **tambahan ألف dan تاء**: «مُسْلِمَة» → «مُسْلِمَات». Adapun «أَبْيَات» adalah جمع تكسير karena تاء-nya asli dari «بَيْت», dan «قُضَاة» juga جمع تكسير karena ألف-nya asli."
+    },
+    {
+      "title": "Tidak bersambung dengan apa pun di akhirnya",
+      "body": "Artinya tidak bersambung dengan ألف الاثنين, واو الجماعة, ياء المخاطبة, نون التوكيد, atau نون النسوة."
+    }
+  ],
+  "why": {
+    "q1": "ألف dan تاء padanya adalah tambahan. تاء pada «أبيات» dan «أصوات» itu asli, dan ألف pada «قضاة» juga asli.",
+    "q2": "مفرد-nya «حديقة», dan bentuknya berubah ketika dijamakkan.",
+    "q3": "Akhirnya tidak bersambung dengan apa pun, sedangkan yang lain مرفوع dengan ثبوت النون.",
+    "q4": "مفرد-nya «مسجد» dan bentuknya berubah, sedangkan «المسلمات» adalah جمع مؤنث سالم.",
+    "q5": "«تحرس» adalah مضارع yang tidak bersambung dengan salah satu dari hal-hal tadi, dan الهاء adalah مفعول به.",
+    "q6": "Inilah empat tempat itu dalam matan.",
+    "q7": "ألف dan تاء adalah tambahan pada «طالبة».",
+    "q8": "Bentuk مفرد-nya berubah, maka ia جمع تكسير.",
+    "q9": "تاء pada مفرد dibuang, lalu ditambahkan ألف dan تاء.",
+    "q10": "ضمة adalah tanda asal, sedangkan الواو, الألف, dan النون adalah penggantinya.",
+    "q11": "Akhir فعل itu ألف, dan ألف tidak dapat menerima harakat."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Kata mana yang جمع مؤنث سالم?"
+    },
+    "q2": {
+      "prompt": "Mengapa kata yang ditandai itu مرفوع dengan ضمة?",
+      "correct": "Karena ia جمع تكسير",
+      "wrong": [
+        "Karena ia اسم مفرد",
+        "Karena ia جمع مؤنث سالم",
+        "Karena ia فعل مضارع"
+      ]
+    },
+    "q3": {
+      "prompt": "فعل mana yang مرفوع dengan ضمة?"
+    },
+    "q4": {
+      "prompt": "Ketuk جمع التكسير-nya"
+    },
+    "q5": {
+      "prompt": "Ketuk فعل yang مرفوع dengan ضمة"
+    },
+    "q6": {
+      "text": "ضمة menjadi tanda رفع pada: اسم yang {المفرد}, جمع {التكسير}, «جمع {المؤنث} السالم», dan فعل {المضارع}"
+    },
+    "q8": {
+      "text": "Jadikan «كِتَاب» sebagai جمع تكسير: «هَذِهِ {كتب} مُفِيدَةٌ»"
+    },
+    "q9": {
+      "text": "Jadikan «مُؤْمِنَة» sebagai جمع مؤنث سالم: «{المؤمنات/مؤمنات} صَابِرَاتٌ»"
+    },
+    "q10": {
+      "prompt": "Ada berapa tanda رفع?",
+      "correct": "Empat",
+      "wrong": [
+        "Tiga",
+        "Lima",
+        "Satu"
+      ]
+    },
+    "q11": {
+      "prompt": "Dalam «يَرْضَى الأَبُ», bagaimana ضمة pada فعل «يرضى»?",
+      "correct": "مقدرة karena تعذر",
+      "wrong": [
+        "مقدرة karena ثقل",
+        "Tampak (ظاهرة)",
+        "Tidak ada ضمة karena فعل itu مبني"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الاسم المفرد",
+            "حَضَرَ **الطَّالِبُ**"
+          ],
+          [
+            "جمع التكسير",
+            "حَضَرَ **الطُّلَّابُ**"
+          ],
+          [
+            "جمع المؤنث السالم",
+            "حَضَرَتِ **الطَّالِبَاتُ**"
+          ],
+          [
+            "المضارع tanpa sambungan",
+            "**يَحْضُرُ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Pada جمع التكسير bentuk مفرد berubah, sedangkan pada جمع المؤنث السالم ditambahkan ألف dan تاء.",
+        "«أَبْيَات» dan «قُضَاة» adalah جمع تكسير karena salah satu hurufnya asli."
+      ]
+    }
+  ]
+}

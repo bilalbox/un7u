@@ -1,0 +1,166 @@
+{
+  "goal": "Membedakan makna satu أداة sesuai tempatnya.",
+  "cards": [
+    {
+      "title": "Mengapa perlu dibedakan?",
+      "body": "Makna dan pengaruh satu أداة bisa berubah. Karena itu إعراب belum bisa benar sebelum Anda tahu apa jenisnya."
+    },
+    {
+      "title": "ما الاسمية",
+      "body": "**موصولة**: «أَعْجَبَنِي مَا قُلْتَ», artinya «الذي».\n**شرطية**: «مَا تَزْرَعْ تَحْصُدْ».\n**استفهامية**: «مَا اسْمُكَ؟».\n**تعجبية**: «مَا أَجْمَلَ السَّمَاءَ!»."
+    },
+    {
+      "title": "ما الحرفية",
+      "body": "**نافية**: «مَا قَامَ زَيْدٌ».\n**مصدرية**: «سَرَّنِي مَا اجْتَهَدْتَ», artinya «اجتهادك».\n**كافّة**: «إِنَّمَا زَيْدٌ قَائِمٌ», menghentikan pengaruh «إنّ».\n**زائدة**: «إِذَا مَا جِئْتَ أَكْرَمْتُكَ»."
+    },
+    {
+      "title": "أنْ",
+      "body": "**مصدرية** yang me-نصب-kan: «أُحِبُّ أَنْ أَقْرَأَ».\n**مخففة** dari «أنّ» setelah kata yang bermakna mengetahui: «عَلِمْتُ أَنْ سَيَقُومُ زَيْدٌ».\n**مفسِّرة** setelah kata yang bermakna berkata: «أَشَرْتُ إِلَيْهِ أَنِ اجْلِسْ»."
+    },
+    {
+      "title": "إنْ",
+      "body": "**شرطية**: «إِنْ تَصْدُقْ تَنْجُ».\n**نافية** yang bermakna «ما»: «إِنْ هَذَا إِلَّا كِتَابٌ».\n**مخففة** dari «إنّ»: «إِنْ زَيْدٌ لَقَائِمٌ»."
+    }
+  ],
+  "why": {
+    "q1": "Ia menafikan فعل, dan ia حرف.",
+    "q2": "Artinya: yang dimasak oleh ibuku.",
+    "q3": "Bentuk تعجب adalah «ما أفعلَ».",
+    "q4": "اسم itu kembali menjadi مبتدأ yang مرفوع dengan واو.",
+    "q5": "Setelahnya ada «إلا», dan maknanya: «ما أنت إلا صديق».",
+    "q6": "Dalam «ناديته» ada makna berkata tanpa lafalnya, dan setelahnya ada أمر.",
+    "q7": "Yang pertama موصولة, artinya: yang engkau inginkan.",
+    "q8": "المصدر المؤول itu menjadi فاعل bagi «يسرّ».",
+    "q9": "Yang pertama men-جزم-kan dua فعل, dan setelah yang kedua ada «إلا».",
+    "q10": "Karena ia menghentikan pengaruh «إنّ».",
+    "q11": "Ia men-جزم-kan dua فعل."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis «ما»?"
+    },
+    "q2": {
+      "prompt": "Apa jenis «ما»?"
+    },
+    "q3": {
+      "prompt": "Apa jenis «ما»?"
+    },
+    "q4": {
+      "prompt": "Mengapa «المؤمنون» مرفوع dalam «إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ»?",
+      "correct": "Karena «ما» menghentikan pengaruh «إنّ»",
+      "wrong": [
+        "Karena «إنّ» me-رفع-kan اسم",
+        "Karena «ما» itu موصولة",
+        "Karena ia خبر مقدم"
+      ]
+    },
+    "q5": {
+      "prompt": "Apa jenis «إنْ»?"
+    },
+    "q6": {
+      "prompt": "Apa jenis «أنْ»?"
+    },
+    "q7": {
+      "prompt": "Ketuk «ما» النافية"
+    },
+    "q9": {
+      "text": "«إنْ» dalam «إِنْ تَدْرُسْ تَنْجَحْ» adalah {شرطية}, dan dalam «إِنْ هُوَ إِلَّا بَشَرٌ» adalah {نافية}"
+    },
+    "q10": {
+      "text": "«ما» dalam «إِنَّمَا» disebut {كافة/الكافة}"
+    },
+    "q11": {
+      "text": "«مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ»: «ما» adalah اسم {شرط/شرط جازم}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الأداة",
+        "children": [
+          {
+            "text": "«ما» yang اسم",
+            "children": [
+              {
+                "text": "موصولة",
+                "note": "أَعْجَبَنِي **مَا** قُلْتَ"
+              },
+              {
+                "text": "شرطية",
+                "note": "**مَا** تَزْرَعْ تَحْصُدْ"
+              },
+              {
+                "text": "استفهامية",
+                "note": "**مَا** اسْمُكَ؟"
+              },
+              {
+                "text": "تعجبية",
+                "note": "**مَا** أَجْمَلَ السَّمَاءَ"
+              }
+            ]
+          },
+          {
+            "text": "«ما» yang حرف",
+            "children": [
+              {
+                "text": "نافية",
+                "note": "**مَا** قَامَ زَيْدٌ"
+              },
+              {
+                "text": "مصدرية",
+                "note": "سَرَّنِي **مَا** اجْتَهَدْتَ"
+              },
+              {
+                "text": "كافّة",
+                "note": "إِنَّ**مَا** زَيْدٌ قَائِمٌ"
+              },
+              {
+                "text": "زائدة",
+                "note": "إِذَا **مَا** جِئْتَ"
+              }
+            ]
+          },
+          {
+            "text": "أَنْ",
+            "children": [
+              {
+                "text": "مصدرية",
+                "note": "أُحِبُّ **أَنْ** أَقْرَأَ"
+              },
+              {
+                "text": "مخففة",
+                "note": "عَلِمْتُ **أَنْ** سَيَقُومُ"
+              },
+              {
+                "text": "مفسِّرة",
+                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ"
+              }
+            ]
+          },
+          {
+            "text": "إِنْ",
+            "children": [
+              {
+                "text": "شرطية",
+                "note": "**إِنْ** تَصْدُقْ تَنْجُ"
+              },
+              {
+                "text": "نافية",
+                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ"
+              },
+              {
+                "text": "مخففة",
+                "note": "**إِنْ** زَيْدٌ لَقَائِمٌ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Tentukan jenis أداة sebelum meng-إعراب, karena pengaruhnya berubah mengikuti maknanya."
+      ]
+    }
+  ]
+}

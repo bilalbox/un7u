@@ -1,0 +1,114 @@
+{
+  "goal": "Mengenal حرف-حرف yang pengaruhnya kebalikan dari «كان».",
+  "cards": [
+    {
+      "title": "Pengaruhnya",
+      "body": "حرف yang masuk pada مبتدأ dan خبر, lalu **me-نصب-kan** اسم dan **me-رفع-kan** خبر:\n«اللهُ غَفُورٌ»\n«إِنَّ **اللهَ** غَفُورٌ»"
+    },
+    {
+      "title": "Maknanya",
+      "body": "**إِنَّ** dan **أَنَّ** untuk توكيد (penegasan).\n**لَكِنَّ** untuk استدراك (meluruskan).\n**كَأَنَّ** untuk تشبيه (penyerupaan).\n**لَيْتَ** untuk تمنٍّ (angan-angan).\n**لَعَلَّ** untuk ترجٍّ (harapan) dan توقع (kekhawatiran)."
+    },
+    {
+      "title": "التمني والترجي",
+      "body": "**التمني**: menginginkan yang mustahil atau jauh, «لَيْتَ الشَّبَابَ يَعُودُ».\n**الترجي**: mengharapkan hal baik yang mungkin terjadi, «لَعَلَّ اللهَ يَرْحَمُنَا». Adapun **التوقع** adalah menunggu hal yang tidak disukai, «لَعَلَّ العَدُوَّ قَرِيبٌ»."
+    },
+    {
+      "title": "Jangan terkecoh oleh urutan",
+      "body": "خبر kadang didahulukan jika berupa شبه جملة. اسم-nya tetap **منصوب** walaupun diakhirkan: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+    }
+  ],
+  "why": {
+    "q1": "«كَأَنَّ زَيْدًا أَسَدٌ», artinya Zaid menyerupai singa.",
+    "q2": "Masa muda mustahil kembali, maka yang cocok adalah تمنٍّ. Adapun «كان» me-رفع-kan اسم-nya.",
+    "q3": "اسم-nya منصوب dengan ياء, dan خبر-nya tetap مرفوع dengan ألف.",
+    "q4": "خبر yang berupa شبه جملة, yaitu «في السماء», didahulukan.",
+    "q5": "Dengannya makna menjadi sempurna, dan ia مرفوع.",
+    "q6": "Ia منصوب dengan فتحة.",
+    "q7": "Pengaruh keduanya berkebalikan: «إنّ» me-نصب-kan اسم, «كان» me-رفع-kannya.",
+    "q8": "Inilah maknanya dalam matan.",
+    "q9": "اسم «إنّ» di sini termasuk الأسماء الخمسة, maka منصوب dengan ألف.",
+    "q10": "اسم «إنّ» di sini جمع مذكر سالم, maka منصوب dengan ياء.",
+    "q11": "خبر «لكنّ» itu مرفوع, dan mengikuti اسم-nya dalam جمع dan تأنيث.",
+    "q12": "جمع المؤنث السالم itu منصوب dengan كسرة sebagai pengganti فتحة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa makna «كأنّ»?"
+    },
+    "q2": {
+      "prompt": "حرف mana yang cocok untuk mengisi bagian kosong?"
+    },
+    "q3": {
+      "prompt": "Pilih yang benar setelah «إنّ» masuk pada «المُجْتَهِدَانِ فَائِزَانِ»:"
+    },
+    "q4": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Ketuk خبر «إنّ»"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم «لعلّ»"
+    },
+    "q8": {
+      "text": "إنّ dan أنّ untuk {التوكيد}, لكنّ untuk {الاستدراك}, ليت untuk {التمني}, dan لعلّ untuk {الترجي}"
+    },
+    "q9": {
+      "text": "Masukkan «إنّ» pada «أَبُوكَ كَرِيمٌ»: «إِنَّ {أباك} كَرِيمٌ»"
+    },
+    "q10": {
+      "text": "Masukkan «إنّ» pada «المُؤْمِنُونَ مُتَحَابُّونَ»: «إِنَّ {المؤمنين} مُتَحَابُّونَ»"
+    },
+    "q11": {
+      "text": "Lengkapi dari «صَابِر»: «لَكِنَّ الأُمَّهَاتِ {صابرات}»"
+    },
+    "q12": {
+      "prompt": "Apa tanda نصب kata yang ditandai?",
+      "correct": "الكسرة",
+      "wrong": [
+        "الفتحة",
+        "الياء",
+        "Ia مخفوض"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Makna"
+        ],
+        "rows": [
+          [
+            "إِنَّ، أَنَّ",
+            "التوكيد"
+          ],
+          [
+            "لَكِنَّ",
+            "الاستدراك"
+          ],
+          [
+            "كَأَنَّ",
+            "التشبيه"
+          ],
+          [
+            "لَيْتَ",
+            "التمني"
+          ],
+          [
+            "لَعَلَّ",
+            "الترجي, التوقع"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**Me-نصب-kan** اسم dan **me-رفع-kan** خبر: «إِنَّ اللهَ غَفُورٌ», kebalikan dari «كان».",
+        "Jika خبر شبه جملة didahulukan, اسم-nya tetap منصوب: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+      ]
+    }
+  ]
+}

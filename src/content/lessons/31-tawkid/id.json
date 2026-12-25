@@ -1,0 +1,121 @@
+{
+  "goal": "Mengenal توكيد لفظي, توكيد معنوي, dan kata-katanya.",
+  "cards": [
+    {
+      "title": "Dua jenis",
+      "body": "**اللفظي**: dengan mengulang kata yang sama: «جَاءَ جَاءَ زَيْدٌ».\n**المعنوي**: dengan kata-kata tertentu."
+    },
+    {
+      "title": "النفس والعين",
+      "body": "Untuk menghilangkan kemungkinan makna kiasan: «جَاءَ المَلِكُ **نَفْسُهُ**», artinya raja itu sendiri, bukan utusannya.\nKeduanya dijamakkan menjadi «أَنْفُس» dan «أَعْيُن» bersama مثنى dan جمع: «جَاءَ الطُّلَّابُ أَنْفُسُهُمْ»."
+    },
+    {
+      "title": "كل وأجمع",
+      "body": "Untuk menghilangkan kemungkinan bahwa yang dimaksud hanya **sebagian**: «حَضَرَ الطُّلَّابُ **كُلُّهُمْ**», «حَضَرَ القَوْمُ **أَجْمَعُونَ**»."
+    },
+    {
+      "title": "Syarat ضمير",
+      "body": "«نفس», «عين», dan «كل» harus menjadi مضاف kepada **ضمير yang kembali kepada المؤكَّد**. Karena itu «كُلُّ» dalam «كُلُّ الطُّلَّابِ نَاجِحُونَ» adalah مبتدأ, bukan توكيد. Adapun «أجمع» tidak membutuhkan ضمير."
+    }
+  ],
+  "why": {
+    "q1": "Kata yang sama diulang.",
+    "q2": "Artinya, aku menemuinya langsung, bukan wakilnya.",
+    "q3": "Ia didahului المؤكَّد dan menjadi مضاف kepada ضمير-nya.",
+    "q4": "توكيد mengikuti المؤكَّد dalam نصب.",
+    "q5": "ضمير-nya kembali kepada «الدار», maka itulah المؤكَّد.",
+    "q6": "Kata sebelum توكيد adalah المؤكَّد.",
+    "q7": "Ia تابع bagi «القاضي» yang مرفوع dengan ضمة مقدرة.",
+    "q8": "Seperti yang telah dijelaskan dalam pelajaran.",
+    "q9": "ضمير-nya kembali kepada «المدينة».",
+    "q10": "Ia توكيد yang مرفوع dengan واو.",
+    "q11": "Bentuknya menjadi «أنفس» bersama جمع.",
+    "q12": "Ia ber-إعراب seperti جمع المذكر السالم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis توكيد-nya?",
+      "correct": "لفظي",
+      "wrong": [
+        "معنوي",
+        "Ia نعت",
+        "Ia معطوف"
+      ]
+    },
+    "q2": {
+      "prompt": "Apa fungsi kata yang ditandai?",
+      "correct": "Menghilangkan kemungkinan bahwa yang dimaksud adalah orang lain",
+      "wrong": [
+        "Menghilangkan kemungkinan bahwa yang dimaksud hanya sebagian",
+        "Menjelaskan keadaan الأمير",
+        "Menyifati الأمير dengan kemurahan hati"
+      ]
+    },
+    "q3": {
+      "prompt": "Dalam kalimat mana «كل» menjadi توكيد?"
+    },
+    "q4": {
+      "prompt": "Mana yang harakatnya benar?"
+    },
+    "q5": {
+      "prompt": "Ketuk توكيد-nya"
+    },
+    "q6": {
+      "prompt": "Ketuk المؤكَّد"
+    },
+    "q8": {
+      "text": "توكيد ada dua: {لفظي} dengan mengulang kata, dan {معنوي} dengan kata-kata tertentu seperti {النفس}, العين, dan كل"
+    },
+    "q9": {
+      "text": "Lengkapi dengan «كل» beserta ضمير yang sesuai: «زُرْتُ المَدِينَةَ {كلها}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «أَجْمَع»: «حَضَرَ النَّاسُ {أجمعون}»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan bentuk جمع dari «نفس» beserta ضمير: «جَاءَ المُدِيرُونَ {أنفسهم}»"
+    },
+    "q12": {
+      "prompt": "Apa tanda خفض kata yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "التوكيد",
+        "children": [
+          {
+            "text": "لفظي",
+            "note": "mengulang kata",
+            "children": [
+              {
+                "text": "جَاءَ جَاءَ زَيْدٌ"
+              }
+            ]
+          },
+          {
+            "text": "معنوي",
+            "note": "kata-kata tertentu",
+            "children": [
+              {
+                "text": "النفس، العين",
+                "note": "benar-benar dirinya"
+              },
+              {
+                "text": "كل، أجمع",
+                "note": "seluruhnya"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "«نفس», «عين», dan «كل» menjadi مضاف kepada ضمير milik المؤكَّد, sedangkan «أجمع» tidak membutuhkannya.",
+        "توكيد mengikuti إعراب المؤكَّد.",
+        "«**كُلُّ** الطُّلَّابِ نَاجِحُونَ» adalah مبتدأ, bukan توكيد."
+      ]
+    }
+  ]
+}

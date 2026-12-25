@@ -1,0 +1,136 @@
+{
+  "goal": "Membedakan kata yang akhirnya berubah dan kata yang akhirnya selalu tetap.",
+  "cards": [
+    {
+      "title": "المعرب",
+      "body": "Kata yang **akhirnya berubah** jika kedudukannya dalam kalimat berubah:\n«حَضَرَ **الضَّيْفُ**»\n«أَكْرَمْتُ **الضَّيْفَ**»\n«ذَهَبْتُ إِلَى **الضَّيْفِ**»"
+    },
+    {
+      "title": "المبني",
+      "body": "Kata yang **akhirnya selalu tetap** di mana pun letaknya:\n«حَضَرَ **هَؤُلَاءِ**»\n«أَكْرَمْتُ **هَؤُلَاءِ**»\n«ذَهَبْتُ إِلَى **هَؤُلَاءِ**»"
+    },
+    {
+      "title": "المعربات",
+      "body": "**Sebagian besar اسم**: «رَجُل، كِتَاب، مُحَمَّد».\n**فعل مضارع**: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ», kecuali jika bersambung dengan نون النسوة atau نون التوكيد, maka ia مبني."
+    },
+    {
+      "title": "المبنيات",
+      "body": "Semua **حرف**, فعل **ماضٍ**, dan فعل **أمر**.\nDari golongan اسم: **ضمير**, **اسم إشارة**, **اسم موصول**, اسم استفهام, dan اسم شرط, kecuali beberapa yang dikecualikan."
+    },
+    {
+      "title": "Bagaimana mengenalinya?",
+      "body": "Taruh kata itu di tiga tempat: «حَضَرَ …», «رَأَيْتُ …», «مَرَرْتُ بِـ…», lalu lihat akhirnya: berubah atau selalu tetap?"
+    }
+  ],
+  "why": {
+    "q1": "Kita mengatakan «كِتَابٌ، كِتَابًا، كِتَابٍ», jadi akhirnya berubah.",
+    "q2": "Ia اسم إشارة, dan akhirnya selalu فتحة.",
+    "q3": "Akhirnya berubah: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ».",
+    "q4": "Akhir حرف tidak berubah walaupun letaknya berubah.",
+    "q5": "Mula-mula ia menjadi فاعل, kemudian menjadi مفعول به.",
+    "q6": "اسم إشارة itu مبني. «من» juga مبني, tetapi ia حرف.",
+    "q7": "«من» adalah اسم استفهام dan «هذا» adalah اسم إشارة. Keduanya مبني.",
+    "q8": "Ia مضارع, sedangkan «جلس» itu ماضٍ dan مبني.",
+    "q9": "Inilah hal pertama yang Anda perhatikan ketika meng-إعراب suatu kata.",
+    "q10": "Sebagian besar اسم itu معرب.",
+    "q11": "Lawannya adalah معرب.",
+    "q12": "Semua ضمير itu مبني."
+  },
+  "notice": {
+    "e1": "Lihat akhir kata «الضيف», lalu bandingkan dengan akhirnya pada dua contoh berikutnya.",
+    "e2": "Apakah akhir kata «الضيف» masih seperti tadi?",
+    "e3": "Sudah berapa harakat yang Anda lihat di akhir «الضيف»?",
+    "e4": "Kita menaruh «هؤلاء» di tempat «الضيف». Lihat akhirnya.",
+    "e5": "Apakah akhir «هؤلاء» berubah seperti akhir «الضيف»?",
+    "e6": "Jadi, apa perbedaan «الضيف» dan «هؤلاء»?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "اسم mana yang معرب?"
+    },
+    "q2": {
+      "prompt": "اسم mana yang مبني?"
+    },
+    "q3": {
+      "prompt": "فعل mana yang معرب?"
+    },
+    "q4": {
+      "prompt": "Apa hukum حرف seperti «مِنْ» dan «هَلْ»?",
+      "correct": "Semuanya مبني",
+      "wrong": [
+        "Semuanya معرب",
+        "Sebagian معرب dan sebagian مبني",
+        "معرب jika terletak setelah فعل"
+      ]
+    },
+    "q5": {
+      "prompt": "Mengapa kita mengatakan «حَضَرَ الطَّبِيبُ» lalu «شَكَرْتُ الطَّبِيبَ»?",
+      "correct": "Karena «الطبيب» itu معرب, maka akhirnya berubah mengikuti kedudukannya",
+      "wrong": [
+        "Karena «الطبيب» itu مبني, maka akhirnya selalu tetap",
+        "Karena yang kedua adalah dokter lain",
+        "Karena فعل pada kedua kalimat itu ماضٍ"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang مبني"
+    },
+    "q7": {
+      "prompt": "Ketuk اسم yang معرب"
+    },
+    "q8": {
+      "prompt": "Ketuk فعل yang معرب"
+    },
+    "q9": {
+      "text": "Kata yang akhirnya berubah mengikuti kedudukannya disebut {معربة}, dan yang akhirnya selalu tetap disebut {مبنية}"
+    },
+    "q10": {
+      "text": "Di antara اسم yang مبني: {^الضمائر}, {^أسماء الإشارة}, dan الأسماء الموصولة"
+    },
+    "q11": {
+      "text": "اسم yang akhirnya selalu tetap disebut اسم {مبنيا/مبني/المبني}"
+    },
+    "q12": {
+      "text": "«هُوَ», «أَنْتَ», dan «نَحْنُ» itu مبني karena termasuk {ضمائر/ضمير/الضمائر}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "المعرب",
+          "المبني"
+        ],
+        "rows": [
+          [
+            "Akhirnya",
+            "berubah",
+            "tetap"
+          ],
+          [
+            "اسم",
+            "sebagian besar",
+            "ضمير, إشارة, موصول"
+          ],
+          [
+            "فعل",
+            "المضارع",
+            "ماضٍ dan أمر"
+          ],
+          [
+            "حرف",
+            "tidak ada",
+            "semuanya"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "مضارع menjadi مبني jika bersambung dengan نون النسوة atau نون التوكيد.",
+        "Untuk memeriksanya, taruh kata itu di tiga tempat dan lihat akhirnya."
+      ]
+    }
+  ]
+}

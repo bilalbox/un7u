@@ -1,0 +1,144 @@
+{
+  "goal": "Membedakan yang men-جزم-kan satu فعل dan yang men-جزم-kan dua فعل.",
+  "cards": [
+    {
+      "title": "Yang men-جزم-kan satu فعل",
+      "body": "«**لَمْ، لَمَّا، أَلَمْ، أَلَمَّا**»: untuk نفي.\n**لام الأمر والدعاء**: «لِيَكْتُبْ», «لِيَغْفِرْ لَنَا رَبُّنَا».\n«**لا في النهي والدعاء**»: «لَا تَكْذِبْ», «رَبَّنَا لَا تُؤَاخِذْنَا»."
+    },
+    {
+      "title": "لم ولما",
+      "body": "Keduanya menafikan مضارع dan mengubah waktunya menjadi lampau. Namun نفي pada **لَمَّا** berlanjut sampai sekarang dan kejadiannya masih ditunggu: «لَمَّا يَصِلِ القِطَارُ», artinya kereta itu belum tiba."
+    },
+    {
+      "title": "Yang men-جزم-kan dua فعل",
+      "body": "Yaitu أدوات الشرط. Yang pertama disebut **فعل الشرط** dan yang kedua disebut **جواب الشرط**: «مَنْ **يَزْرَعْ يَحْصُدْ**»."
+    },
+    {
+      "title": "Makna أدوات الشرط",
+      "body": "**إِنْ** dan **إِذْمَا** untuk syarat semata.\n**مَنْ** untuk yang berakal, **مَا** dan **مَهْمَا** untuk selainnya.\n**مَتَى** dan **أَيَّانَ** untuk waktu.\n**أَيْنَ**, **أَنَّى**, dan **حَيْثُمَا** untuk tempat.\n**كَيْفَمَا** untuk keadaan, dan **أَيّ** sesuai dengan مضاف إليه-nya."
+    }
+  ],
+  "why": {
+    "q1": "«متى» adalah اسم شرط untuk waktu, sedangkan yang lain hanya men-جزم-kan satu فعل.",
+    "q2": "Kita mengatakan «لَمَّا يَحْضُرْ» tentang orang yang masih ditunggu kehadirannya.",
+    "q3": "فعل الشرط dan جواب الشرط sama-sama مجزوم.",
+    "q4": "Ia meminta agar perbuatan itu ditinggalkan, maka ia men-جزم-kannya.",
+    "q5": "Pemahaman itu bergantung pada belajar.",
+    "q6": "Ia فعل pertama yang menjadi syarat bagi jawabannya.",
+    "q7": "«إن» men-جزم-kan dua فعل.",
+    "q8": "Setiap kata punya makna sendiri, dan semuanya men-جزم-kan dua فعل.",
+    "q9": "لام الأمر men-جزم-kan مضارع.",
+    "q10": "جزم-nya dengan حذف حرف العلة.",
+    "q11": "جزم-nya dengan حذف النون karena termasuk الأفعال الخمسة.",
+    "q12": "Ia termasuk أدوات الشرط.",
+    "q13": "Dalam نثر, «إذا» adalah أداة شرط yang tidak men-جزم-kan."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Mana yang men-جزم-kan dua فعل?"
+    },
+    "q2": {
+      "prompt": "Apa perbedaan «لم» dan «لما»?",
+      "correct": "نفي pada «لما» berlanjut sampai sekarang, dan kejadiannya masih ditunggu",
+      "wrong": [
+        "«لما» men-جزم-kan dua فعل, dan «لم» men-جزم-kan satu فعل",
+        "«لم» menafikan masa mendatang, dan «لما» menafikan masa kini",
+        "«لما» masuk pada اسم, dan «لم» masuk pada فعل"
+      ]
+    },
+    "q3": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q4": {
+      "prompt": "Apa jenis «لا» di sini?"
+    },
+    "q5": {
+      "prompt": "Ketuk جواب الشرط-nya"
+    },
+    "q6": {
+      "prompt": "Ketuk فعل الشرط-nya"
+    },
+    "q7": {
+      "text": "«إِنْ تَزُرْنَا نُكْرِمْكَ»: «تزر» itu مجزوم karena menjadi {فعل الشرط}, dan «نكرم» itu مجزوم karena menjadi {جواب الشرط}"
+    },
+    "q8": {
+      "text": "Di antara أدوات الشرط: {متى} untuk waktu, {أين} untuk tempat, dan {من} untuk yang berakal"
+    },
+    "q9": {
+      "text": "Masukkan لام الأمر pada «يُحْسِنُ»: «{ليحسن} كُلُّ وَاحِدٍ إِلَى جَارِهِ»"
+    },
+    "q10": {
+      "text": "Masukkan «لا» الناهية pada «تَنْسَى»: «لَا {تنس} ذِكْرَ اللهِ»"
+    },
+    "q11": {
+      "text": "Lengkapi جواب الشرط dari «يَرْبَحُونَ»: «إِنْ يَصْدُقُوا {يربحوا}»"
+    },
+    "q12": {
+      "text": "Berapa فعل yang di-جزم-kan oleh «حيثما»? {فعلين/فعلان/اثنين/اثنان/2/٢/dua}"
+    },
+    "q13": {
+      "prompt": "Mana yang menurut penulis matan hanya men-جزم-kan dalam شعر?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "جوازم المضارع",
+        "children": [
+          {
+            "text": "satu فعل",
+            "children": [
+              {
+                "text": "لَمْ، لَمَّا",
+                "note": "menafikan masa lampau"
+              },
+              {
+                "text": "لام الأمر",
+                "note": "لِيَكْتُبْ"
+              },
+              {
+                "text": "لا الناهية",
+                "note": "لَا تَكْذِبْ"
+              }
+            ]
+          },
+          {
+            "text": "dua فعل",
+            "children": [
+              {
+                "text": "إِنْ، إِذْمَا",
+                "note": "syarat semata"
+              },
+              {
+                "text": "مَنْ",
+                "note": "yang berakal"
+              },
+              {
+                "text": "مَا، مَهْمَا",
+                "note": "selain yang berakal"
+              },
+              {
+                "text": "مَتَى، أَيَّانَ",
+                "note": "waktu"
+              },
+              {
+                "text": "أَيْنَ، أَنَّى، حَيْثُمَا",
+                "note": "tempat"
+              },
+              {
+                "text": "كَيْفَمَا",
+                "note": "keadaan"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Dalam شرط: yang pertama **فعل الشرط**, yang kedua **جواب الشرط**.",
+        "نفي pada «لمّا» berlanjut sampai sekarang dan kejadiannya masih ditunggu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+<script lang="ts">
+  import { untrack } from 'svelte';
+  import { loadExplanation } from '../content';
+  import type { Lesson } from '../content/types';
+  import Example from '../components/Example.svelte';
+  import Mixed from '../components/Mixed.svelte';
+  import Rich from '../components/Rich.svelte';
+  import Summary from '../components/Summary.svelte';
+  import TopBar from '../components/TopBar.svelte';
+  import { recordOf, saveStep } from '../lib/progress.svelte';
+  import { go } from '../lib/router.svelte';
+  import { settings } from '../lib/settings.svelte';
+  import { bare } from '../lib/text';
+  import { term } from '../lib/terms';
+  import { digits, ui } from '../ui';
+
+  let { lesson }: { lesson: Lesson } = $props();
+  const explanation = $derived(loadExplanation(lesson.id, settings.locale));
+
+  let step = $state(untrack(() => recordOf(lesson.id)?.step ?? 0));
+  let area = $state<HTMLElement>();
+
+  function move(to: number) {
+    step = to;
+    saveStep(lesson.id, to);
+    window.scrollTo(0, 0);
+    area?.focus({ preventScroll: true });
+  }
+</script>
+
+{#await explanation then { content, locale }}
+  {const cards = $derived(content.cards.length)}
+  {const examples = $derived(lesson.examples.length)}
+  <!-- One idea per step: opening, cards and examples in either order, the matn, then the summary. -->
+  {const total = $derived(1 + cards + examples + (lesson.matn ? 1 : 0) + 1)}
+  {const at = $derived(Math.min(step, total - 1))}
+  {const last = $derived(at === total - 1)}
+  <!-- Positions of this step among the cards and among the examples, from 1. -->
+  {const cardAt = $derived(lesson.examplesFirst ? at - examples : at)}
+  {const exampleAt = $derived(lesson.examplesFirst ? at : at - cards)}
+
+  <main class="page">
+    <TopBar label={term(lesson.title)} done={at + 1} {total} />
+
+    <div class="step" bind:this={area} tabindex="-1">
+      {#key at}
+        {#if at === 0}
+          <h1 lang="ar" dir="rtl">{term(lesson.title)}</h1>
+          <div class="goal" lang={locale}><Rich text={content.goal} /></div>
+        {:else if cardAt >= 1 && cardAt <= cards}
+          {const card = $derived(content.cards[cardAt - 1]!)}
+          <div lang={locale}>
+            <h2><Mixed text={card.title} /></h2>
+            <Rich text={card.body} />
+          </div>
+        {:else if exampleAt >= 1 && exampleAt <= examples}
+          {const example = $derived(lesson.examples[exampleAt - 1]!)}
+          {const notice = $derived(content.notice?.[example.id])}
+          <h2 class="small">{ui.exampleOf(digits(exampleAt), digits(examples))}</h2>
+          {#if notice}<div class="notice" lang={locale}><Rich text={notice} /></div>{/if}
+          <Example {example} closed={!!notice} explain={exampleAt === 1} />
+        {:else if last}
+          <h2>{ui.summary}</h2>
+          <Summary blocks={content.summary} dir={locale === 'ar' ? 'rtl' : 'ltr'} />
+        {:else}
+          <h2><Mixed text={lesson.matnSource ? ui.matnOf(lesson.matnSource) : ui.matn} /></h2>
+          <blockquote lang="ar" dir="rtl">{lesson.matn}</blockquote>
+          {#if settings.terms === 'jarr' && lesson.matn && /خفض|مخفوض/.test(bare(lesson.matn))}
+            <p class="test-out"><Mixed text={ui.matnTerm} /></p>
+          {/if}
+        {/if}
+      {/key}
+    </div>
+
+    <nav>
+      {#if last}
+        <button class="button" onclick={() => go(`quiz-${lesson.id}`)}>{ui.startQuiz}</button>
+      {:else}
+        <button class="button" onclick={() => move(at + 1)}>{at === 0 ? ui.start : ui.next}</button>
+      {/if}
+      {#if at === 0}
+        <button class="button quiet" onclick={() => go(`quiz-${lesson.id}`)}>{ui.testOut}</button>
+        <p class="test-out">{ui.testOutNote}</p>
+      {:else}
+        <div class="more">
+          <button onclick={() => move(at - 1)}>{ui.back}</button>
+          {#if !last}<button onclick={() => go(`quiz-${lesson.id}`)}>{ui.toQuiz}</button>{/if}
+        </div>
+      {/if}
+    </nav>
+  </main>
+{/await}
+
+<style>
+  .page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    padding-bottom: calc(0.75rem + env(safe-area-inset-bottom));
+  }
+  .step {
+    flex: 1;
+    font-size: 1.1875rem;
+    line-height: 2;
+    outline: none;
+  }
+  h1 {
+    margin-top: 12vh;
+    font: 700 3.25rem/1.7 var(--naskh);
+  }
+  .goal {
+    margin-top: 0.75rem;
+    color: var(--muted);
+    font-size: 1.25rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+  .notice {
+    margin-top: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  h2.small {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin: 0;
+  }
+  blockquote {
+    margin: 0;
+    font: 400 1.75rem/2.15 var(--naskh);
+  }
+  nav {
+    position: sticky;
+    bottom: 0;
+    padding-top: 1rem;
+    background: var(--ground);
+  }
+  .more {
+    display: flex;
+    justify-content: space-between;
+    min-height: 3rem;
+    color: var(--muted);
+  }
+  .more button {
+    min-height: 3rem;
+    padding-inline: 0.25rem;
+  }
+  .button.quiet {
+    margin-top: 0.625rem;
+  }
+  .test-out {
+    padding: 0.5rem 0;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    text-align: center;
+  }
+</style>

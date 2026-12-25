@@ -1,0 +1,166 @@
+/**
+ * Two kinds of files describe a lesson:
+ *
+ * - `core.json`: Arabic only. Examples, i'rab, questions and terminology.
+ * - `<locale>.json`: the explanations, one file per language (`ar.json`, `id.json`;
+ *   `en.json` may come later). See README for how to add one.
+ */
+
+import type { State } from '../lib/irab';
+
+export type Locale = 'ar' | 'en' | 'id';
+
+export interface Word {
+  text: string;
+  /** Full i'rab of the word as it is taught. */
+  irab: string;
+  /** The word is the point of the example (a word the lesson is about). */
+  focus?: boolean;
+  /** Index of the word that governs it (العامل), where one word does. */
+  by?: number;
+}
+
+/** A word, a part of a word, or a hidden word in a syntax tree. */
+export interface TreeNode {
+  text: string;
+  /** Index of the example's word it is, or is part of. */
+  word?: number;
+  /** Its kind, such as "فعل ماضٍ", or the category the lesson is about. */
+  tag: string;
+  /** What the lesson adds: its sign, its state, or its place in the sentence. */
+  sign?: string;
+  /** Colours the sign, where it is a sign of i'rab. */
+  state?: State;
+  /** Understood, not said: "(هُوَ)". */
+  hidden?: boolean;
+}
+
+/**
+ * The part of the sentence that shows the lesson's point, not its full parse.
+ * An arc goes from a word to the word it depends on, and names the relation.
+ */
+export interface SyntaxTree {
+  nodes: TreeNode[];
+  arcs: { from: number; to: number; label: string; state?: State }[];
+  /** Phrases and clauses, by first and last node. */
+  groups?: { from: number; to: number; label: string }[];
+}
+
+export interface Example {
+  id: string;
+  words: Word[];
+  /** Set for a quotation, such as "الكوثر ١". */
+  source?: string;
+  tree: SyntaxTree;
+}
+
+/** A word of a drill passage. Words without a role are shown but not asked. */
+export interface DrillWord extends Word {
+  /** Its place in the sentence; `verb` for a past or imperative verb. */
+  role?: string;
+  /** Lessons to complete before the word is asked. */
+  needs?: string[];
+}
+
+/** A verse, hadith or saying with the i'rab of every word. Arabic only. */
+export interface Passage {
+  /** Stable: saved progress refers to it. */
+  id: string;
+  source: string;
+  words: DrillWord[];
+}
+
+export type Collection = 'quran' | 'hadith' | 'hikam';
+
+interface QuestionBase {
+  /** Stable: saved progress and translations refer to it. Never renumber. */
+  id: string;
+  /** Optional sentence. `*…*` marks the word asked about, `*...*` a gap. */
+  sentence?: string;
+}
+
+/** Multiple choice. */
+export interface ChoiceQuestion extends QuestionBase {
+  type: 'choice';
+  prompt: string;
+  correct: string;
+  wrong: string[];
+}
+
+/**
+ * Tap the right word in the sentence; `*…*` marks the answer. A word written
+ * `[…]` is the one asked about: it is underlined and cannot be tapped.
+ */
+export interface FindQuestion extends QuestionBase {
+  type: 'find';
+  prompt: string;
+  sentence: string;
+}
+
+/**
+ * Fill the blanks from a word bank. Blanks are written `{answer}`.
+ * Blanks written `{^answer}` may be filled in any order among themselves.
+ */
+export interface ClozeQuestion extends QuestionBase {
+  type: 'cloze';
+  text: string;
+  /** Extra words in the bank that fit no blank. */
+  extra: string[];
+}
+
+/** Type the missing word. One blank: `{answer/other accepted answer}`. */
+export interface TypeQuestion extends QuestionBase {
+  type: 'type';
+  text: string;
+}
+
+export type Question = ChoiceQuestion | FindQuestion | ClozeQuestion | TypeQuestion;
+
+/** Fields of a question that a language may reword; blanks keep their answers. */
+export type QuestionWording = Partial<
+  Pick<ChoiceQuestion, 'prompt' | 'correct' | 'wrong'> & Pick<ClozeQuestion, 'text' | 'extra'>
+>;
+
+export interface Lesson {
+  id: string;
+  unit: number;
+  title: string;
+  /** The classical passage the lesson explains, if any. */
+  matn?: string;
+  /** Book the passage is from; the Ajurrumiyyah when left out. */
+  matnSource?: string;
+  /** Comes before i'rab is taught: no i'rab questions are built from its examples. */
+  early?: boolean;
+  /** Shows the examples before the rule, each with a question to think about. */
+  examplesFirst?: boolean;
+  examples: Example[];
+  questions: Question[];
+}
+
+export interface Branch {
+  text: string;
+  note?: string;
+  children?: Branch[];
+}
+
+/** A piece of the summary that ends a lesson. Cells may use `**…**`. */
+export type SummaryBlock =
+  | { table: { head: string[]; rows: string[][] } }
+  | { diagram: Branch }
+  | { points: string[] };
+
+/** `**…**` marks a term or an example word; a new line starts a list item. */
+export interface Explanation {
+  goal: string;
+  cards: { title: string; body: string }[];
+  summary: SummaryBlock[];
+  /** What to look for in an example, by example id; for `examplesFirst`. */
+  notice?: Record<string, string>;
+  /**
+   * Questions reworded for this language, by question id. Only what differs from
+   * `core.json` is given: terms, examples and i'rab stay in Arabic.
+   */
+  questions?: Record<string, QuestionWording>;
+  /** Why the answer is right, by question id. */
+  why: Record<string, string>;
+}

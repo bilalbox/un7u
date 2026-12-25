@@ -1,0 +1,116 @@
+{
+  "goal": "Mengenal اسم yang menjelaskan sebab terjadinya فعل.",
+  "cards": [
+    {
+      "title": "المفعول من أجله",
+      "body": "مصدر yang منصوب dan menjelaskan **sebab** فعل. Ia menjawab pertanyaan **mengapa?** dan disebut juga المفعول له dan المفعول لأجله."
+    },
+    {
+      "title": "Syaratnya",
+      "body": "Harus **مصدر**.\n**قلبي**, yaitu perbuatan hati: ingin, takut, cinta, hormat.\nMenjadi **sebab** bagi yang sebelumnya.\nSama dengan فعل-nya dalam **waktu** dan **فاعل**."
+    },
+    {
+      "title": "Bentuk-bentuknya",
+      "body": "**Tanpa «ال» dan إضافة**, umumnya نصب: «قُمْتُ إِجْلَالًا لَهُ».\n**مضاف**, boleh نصب dan boleh خفض dengan حرف: «ابْتِغَاءَ الأَجْرِ».\n**Dengan «ال»**, umumnya خفض: «قُمْتُ لِلْإِجْلَالِ»."
+    },
+    {
+      "title": "مطلق atau لأجله?",
+      "body": "«خَافَ **خَوْفًا**»: seakar dengan فعل-nya, maka ia مفعول **مطلق**.\n«هَرَبَ **خَوْفًا**»: menjelaskan sebab lari, maka ia مفعول **لأجله**."
+    }
+  ],
+  "why": {
+    "q1": "Ia menjawab: mengapa Anda menjenguknya?",
+    "q2": "Rasa takut adalah sebab menangis.",
+    "q3": "Ia seakar dengan فعل-nya dan menjelaskan jenisnya.",
+    "q4": "Ia menjelaskan sebab terjadinya فعل.",
+    "q5": "الحرص (kepedulian) adalah sebab mendidiknya. Adapun «تأديبًا» adalah مفعول مطلق, «صباحًا» adalah ظرف, dan «صغيرًا» adalah حال.",
+    "q6": "المفعول لأجله adalah مصدر قلبي. Yang benar: «جئتك لكتابٍ».",
+    "q7": "Dan harus menjadi sebab bagi yang sebelumnya.",
+    "q8": "Ia menjawab: mengapa Anda berpuasa?",
+    "q9": "Ia مفعول لأجله tanpa «ال» dan إضافة, dan منصوب.",
+    "q10": "Cinta adalah sebab pengabdiannya.",
+    "q11": "Ia مفعول لأجله yang menjadi مضاف.",
+    "q12": "Yang tanpa «ال» dan إضافة umumnya منصوب dengan تنوين."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk المفعول لأجله-nya"
+    },
+    "q2": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Pertanyaan mana yang dijawab oleh المفعول لأجله?",
+      "correct": "Mengapa?",
+      "wrong": [
+        "Bagaimana?",
+        "Kapan?",
+        "Berapa?"
+      ]
+    },
+    "q5": {
+      "prompt": "Kalimat mana yang mengandung مفعول لأجله?"
+    },
+    "q6": {
+      "prompt": "Mengapa «كتابًا» tidak bisa di-إعراب sebagai مفعول لأجله dalam «جِئْتُكَ كِتَابًا»?",
+      "correct": "Karena ia bukan مصدر",
+      "wrong": [
+        "Karena ia نكرة",
+        "Karena ia منصوب",
+        "Karena ia مفرد"
+      ]
+    },
+    "q7": {
+      "text": "Syarat المفعول لأجله: harus {^مصدرًا} dan {^قلبيًّا}, serta sama dengan فعل-nya dalam waktu dan {الفاعل}"
+    },
+    "q9": {
+      "text": "Lengkapi dengan مصدر dari «أَكْرَمَ»: «وَقَفْتُ {إكراما} لِلضَّيْفِ»"
+    },
+    "q10": {
+      "text": "Lengkapi dengan مصدر dari «حَبَّ»: «يَخْدُمُ الجُنْدِيُّ وَطَنَهُ {حبا} لَهُ»"
+    },
+    "q11": {
+      "text": "Penulis matan berkata: «قَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ»"
+    },
+    "q12": {
+      "prompt": "Harakat mana yang paling umum?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "المفعول لأجله",
+          "المفعول المطلق"
+        ],
+        "rows": [
+          [
+            "Pertanyaan",
+            "Mengapa?",
+            "Bagaimana? Berapa kali?"
+          ],
+          [
+            "Hubungan dengan فعل",
+            "sebabnya",
+            "selafal atau semakna"
+          ],
+          [
+            "Contoh",
+            "هَرَبَ **خَوْفًا**",
+            "خَافَ **خَوْفًا**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Syaratnya: مصدر, قلبي, menjadi sebab, serta sama dengan فعل-nya dalam waktu dan فاعل.",
+        "Yang tanpa «ال» dan إضافة umumnya منصوب, dan yang diberi «ال» umumnya مخفوض."
+      ]
+    }
+  ]
+}

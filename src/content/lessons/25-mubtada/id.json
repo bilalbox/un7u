@@ -1,0 +1,116 @@
+{
+  "goal": "Meng-إعراب الجملة الاسمية dan membedakan jenis-jenis خبر.",
+  "cards": [
+    {
+      "title": "المبتدأ",
+      "body": "اسم yang **مرفوع** dan tidak didahului عامل لفظي seperti فعل atau حرف خفض. Kita memulai dengannya untuk memberitakan tentangnya: «**العَدْلُ** أَسَاسُ المُلْكِ»."
+    },
+    {
+      "title": "الخبر",
+      "body": "Yang **menyempurnakan makna** bersama مبتدأ. Ia مرفوع dan mengikuti مبتدأ: «الطَّالِبُ نَاجِحٌ، الطَّالِبَانِ نَاجِحَانِ، الطُّلَّابُ نَاجِحُونَ»."
+    },
+    {
+      "title": "الخبر المفرد وغير المفرد",
+      "body": "**المفرد**: yang bukan جملة dan bukan شبه جملة, walaupun مثنى atau جمع.\n**غير المفرد** ada empat: جار ومجرور «زَيْدٌ فِي الدَّارِ», ظرف «زَيْدٌ عِنْدَكَ», فعل beserta فاعل-nya «زَيْدٌ قَامَ أَبُوهُ», dan مبتدأ beserta خبر-nya «زَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ»."
+    },
+    {
+      "title": "المبتدأ المضمر",
+      "body": "مبتدأ bisa berupa ضمير منفصل yang مبني في محل رفع: «أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ، هُوَ، هِيَ، هُمَا، هُمْ، هُنَّ»."
+    }
+  ],
+  "why": {
+    "q1": "Ia menyempurnakan makna bersama مبتدأ, yaitu «العلم».",
+    "q2": "Ia مبتدأ مؤخر, dan ظرف sebelumnya adalah خبر مقدم.",
+    "q3": "«فوق» adalah ظرف مكان.",
+    "q4": "Dalam bab خبر, مفرد adalah yang bukan جملة dan bukan شبه جملة, walaupun ia مثنى.",
+    "q5": "«ثمرها» adalah مبتدأ ثانٍ dan «حلو» adalah خبر-nya.",
+    "q6": "مبتدأ dan خبر sama-sama مرفوع.",
+    "q7": "Pada اسم منقوص, ضمة dikira-kirakan (مقدَّر).",
+    "q8": "عامل-nya bersifat معنوي, yaitu الابتداء.",
+    "q9": "خبر mengikuti مبتدأ, dan di sini مرفوع dengan واو.",
+    "q10": "Ia mengikuti مبتدأ dalam تثنية dan تأنيث.",
+    "q11": "ضمير itu مبني, maka kita mengatakan «في محل رفع»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk خبر-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk مبتدأ-nya"
+    },
+    "q3": {
+      "prompt": "Apa jenis خبر-nya?"
+    },
+    "q4": {
+      "prompt": "Apa jenis خبر-nya?"
+    },
+    "q5": {
+      "prompt": "Apa jenis خبر-nya?"
+    },
+    "q6": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q8": {
+      "text": "مبتدأ adalah اسم yang {المرفوع} dan bebas dari العوامل {اللفظية}"
+    },
+    "q9": {
+      "text": "Lengkapi dengan خبر dari «مُخْلِص» yang sesuai dengan مبتدأ-nya: «العُمَّالُ {مخلصون}»"
+    },
+    "q10": {
+      "text": "Lengkapi dengan خبر dari «نَظِيف» yang sesuai dengan مبتدأ-nya: «الغُرْفَتَانِ {نظيفتان}»"
+    },
+    "q11": {
+      "text": "«أَنْتُمْ كِرَامٌ»: «أنتم» adalah ضمير منفصل في محل رفع {مبتدأ}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الخبر",
+        "children": [
+          {
+            "text": "مفرد",
+            "children": [
+              {
+                "text": "الطَّالِبُ **نَاجِحٌ**"
+              }
+            ]
+          },
+          {
+            "text": "جملة",
+            "children": [
+              {
+                "text": "فعلية",
+                "note": "زَيْدٌ **قَامَ أَبُوهُ**"
+              },
+              {
+                "text": "اسمية",
+                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ**"
+              }
+            ]
+          },
+          {
+            "text": "شبه جملة",
+            "children": [
+              {
+                "text": "جار ومجرور",
+                "note": "زَيْدٌ **فِي الدَّارِ**"
+              },
+              {
+                "text": "ظرف",
+                "note": "زَيْدٌ **عِنْدَكَ**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "مبتدأ dan خبر sama-sama مرفوع, dan خبر مفرد mengikuti مبتدأ-nya.",
+        "«مفرد» di sini berarti bukan جملة dan bukan شبه جملة, walaupun مثنى atau جمع.",
+        "مبتدأ yang نكرة diakhirkan jika خبر-nya شبه جملة: «فِي البَيْتِ **ضُيُوفٌ**»."
+      ]
+    }
+  ]
+}

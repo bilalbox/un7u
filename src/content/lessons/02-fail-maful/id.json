@@ -1,0 +1,132 @@
+{
+  "goal": "Membedakan antara yang melakukan فعل dan yang dikenai فعل.",
+  "cards": [
+    {
+      "title": "المفعول به",
+      "body": "اسم yang **dikenai فعل**. Akhirnya **منصوب**, asalnya dengan فتحة: «فَتَحَ الحَارِسُ **البَابَ**»."
+    },
+    {
+      "title": "Bagaimana membedakan keduanya?",
+      "body": "**Siapa yang melakukannya?** Itulah فاعل, dan ia مرفوع.\n**Apa yang dikenai perbuatan?** Itulah مفعول به, dan ia منصوب."
+    },
+    {
+      "title": "Harakat menunjukkan makna",
+      "body": "«أَكَلَ **الوَلَدُ** التُّفَّاحَةَ» dan «أَكَلَ التُّفَّاحَةَ **الوَلَدُ**»: maknanya sama walaupun urutannya berubah, karena ضمة menunjukkan فاعل di mana pun letaknya."
+    },
+    {
+      "title": "فعل tanpa مفعول به",
+      "body": "Sebagian فعل maknanya sempurna cukup dengan فاعل: «نَامَ الطِّفْلُ», «جَلَسَ الرَّجُلُ»."
+    }
+  ],
+  "why": {
+    "q1": "الزجاج adalah yang dipecahkan, dan di akhirnya ada فتحة.",
+    "q2": "فاعل-nya diakhirkan. Kita mengenalinya dari ضمة dan dari maknanya.",
+    "q3": "مفعول به-nya didahulukan. Kita mengenalinya dari فتحة.",
+    "q4": "Jawabannya: الدرس, dan itulah yang dikenai perbuatan menulis.",
+    "q5": "المعلم itu مرفوع, maka ia فاعل. الطالب itu منصوب, maka ia مفعول به.",
+    "q6": "ضمة pada «القط» menunjukkan bahwa ia فاعل walaupun diakhirkan.",
+    "q7": "Kita mengatakan «نام الطفل» dan maknanya sudah sempurna.",
+    "q8": "Yang diminta adalah sesuatu yang dipetik, dan ia منصوب.",
+    "q9": "الرجل membawa, الحقيبة dibawa.",
+    "q10": "Tanda-tanda lainnya akan Anda pelajari di unit «علامات الإعراب».",
+    "q11": "Ia منصوب.",
+    "q12": "Tanyakan: apa yang ia baca?"
+  },
+  "notice": {
+    "e1": "Siapa yang makan? Apa yang dimakan?",
+    "e2": "Apa yang dibuka? Harakat apa yang ada di akhirnya?",
+    "e3": "Bandingkan akhir kata «الطالب» dengan akhir kata «الكتاب».",
+    "e4": "Tanyakan: apa yang ia tanam?",
+    "e5": "Urutannya berubah. Siapa yang makan? Dari mana Anda tahu?",
+    "e6": "Siapa yang membunuh dan siapa yang dibunuh? Lihat akhir kedua اسم itu."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk مفعول به-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q3": {
+      "prompt": "Ketuk مفعول به-nya"
+    },
+    "q4": {
+      "prompt": "Apa pertanyaan untuk menemukan مفعول به dalam «كَتَبَ الطَّالِبُ الدَّرْسَ»?",
+      "correct": "Apa yang ia tulis?",
+      "wrong": [
+        "Siapa yang menulis?",
+        "Kapan ia menulis?",
+        "Di mana ia menulis?"
+      ]
+    },
+    "q5": {
+      "prompt": "Dalam kalimat mana المعلم menjadi orang yang memuliakan orang lain?"
+    },
+    "q6": {
+      "prompt": "Siapa yang makan dalam «أَكَلَ السَّمَكَةَ القِطُّ»?",
+      "correct": "القِطُّ",
+      "wrong": [
+        "السَّمَكَةُ",
+        "Keduanya",
+        "Tidak dapat diketahui dari kalimatnya"
+      ]
+    },
+    "q7": {
+      "prompt": "فعل mana yang maknanya sempurna tanpa مفعول به?"
+    },
+    "q8": {
+      "prompt": "Lengkapi kalimatnya"
+    },
+    "q9": {
+      "text": "«حَمَلَ الرَّجُلُ الحَقِيبَةَ»: «الرجل» adalah {فاعل} yang مرفوع, dan «الحقيبة» adalah {مفعول به} yang منصوب"
+    },
+    "q10": {
+      "text": "Asalnya, di akhir فاعل ada {ضمة}, dan di akhir مفعول به ada {فتحة}"
+    },
+    "q11": {
+      "text": "اسم yang dikenai فعل disebut {المفعول به/مفعول به/المفعول/مفعول}"
+    },
+    "q12": {
+      "text": "مفعول به dalam «قَرَأَ الطَّالِبُ القُرْآنَ» adalah {القرآن}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "الفاعل",
+          "المفعول به"
+        ],
+        "rows": [
+          [
+            "Pertanyaan",
+            "Siapa yang melakukan?",
+            "Apa yang dikenai?"
+          ],
+          [
+            "Hukum",
+            "**مرفوع**",
+            "**منصوب**"
+          ],
+          [
+            "Tanda asal",
+            "ضمة",
+            "فتحة"
+          ],
+          [
+            "Contoh",
+            "أَكَلَ **الوَلَدُ**",
+            "أَكَلَ الوَلَدُ **التُّفَّاحَةَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Harakat menunjukkan فاعل walaupun ia diakhirkan: «أَكَلَ التُّفَّاحَةَ **الوَلَدُ**».",
+        "Sebagian فعل tidak membutuhkan مفعول به: «نَامَ الطِّفْلُ»."
+      ]
+    }
+  ]
+}

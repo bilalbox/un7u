@@ -1,0 +1,107 @@
+{
+  "goal": "Mengenal المنصوبات dan memulai dengan yang paling dikenal.",
+  "cards": [
+    {
+      "title": "المنصوبات",
+      "body": "Yang sudah Anda pelajari adalah خبر «كان», اسم «إنّ», dua مفعول dari «ظنّ», dan التوابع. Di sini Anda mempelajari sisanya."
+    },
+    {
+      "title": "المفعول به",
+      "body": "اسم yang منصوب dan **dikenai perbuatan فاعل**: «قَرَأْتُ **الكِتَابَ**». Tanyakan: apa yang Anda baca?"
+    },
+    {
+      "title": "الظاهر والمضمر",
+      "body": "**الظاهر**: «أَكْرَمْتُ زَيْدًا».\n**المضمر المتصل**: «أَكْرَمَنِي، أَكْرَمَكَ، أَكْرَمَهُ».\n**المضمر المنفصل**: «إِيَّايَ، إِيَّاكَ، إِيَّاهُ»."
+    },
+    {
+      "title": "ضمير: فاعل atau مفعول?",
+      "body": "«أَكْرَمْ**نَا** زَيْدًا»: akhir فعل bersukun, maka «نا» adalah **فاعل**.\n«أَكْرَمَ**نَا** زَيْدٌ»: akhir فعل tetap فتحة, maka «نا» adalah **مفعول به**."
+    },
+    {
+      "title": "Urutan",
+      "body": "مفعول bisa mendahului فاعل atau فعل: «إِيَّاكَ نَعْبُدُ». Yang menjadi patokan adalah إعراب dan makna, bukan letaknya."
+    }
+  ],
+  "why": {
+    "q1": "Ia mendahului فاعل, dan kita mengenalinya dari نصب.",
+    "q2": "مفعول به boleh mendahului فعل.",
+    "q3": "فعل-nya مبني على الفتح, dan فاعل-nya adalah «الأستاذ».",
+    "q4": "Akhir فعل bersukun karena bersambung dengan ضمير رفع.",
+    "q5": "Ia termasuk الأسماء الخمسة.",
+    "q6": "Penanaman itu mengenai pohon.",
+    "q7": "Keduanya في محل نصب مفعول به.",
+    "q8": "Ia مفعول به yang منصوب dengan ياء.",
+    "q9": "مفعول به yang مثنى itu منصوب dengan ياء.",
+    "q10": "Ia menyebutkannya di awal bab.",
+    "q11": "جمع المؤنث السالم itu منصوب dengan كسرة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk مفعول به-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk مفعول به-nya"
+    },
+    "q3": {
+      "prompt": "Apa محل «نا» dalam «عَلَّمَنَا الأُسْتَاذُ»?"
+    },
+    "q4": {
+      "prompt": "Apa محل «نا» dalam «عَلَّمْنَا الأَوْلَادَ»?"
+    },
+    "q5": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q7": {
+      "text": "ضمير متصل dalam «أَكْرَمَهُ» adalah {الهاء}, dan ضمير منفصل dalam «إِيَّاهُ أَكْرَمْتُ» adalah {إياه}"
+    },
+    "q8": {
+      "text": "Jadikan «المُتَسَابِق» sebagai جمع مذكر سالم: «شَجَّعَ الجُمْهُورُ {المتسابقين/متسابقين}»"
+    },
+    "q9": {
+      "text": "Jadikan «الوَرْدَة» bentuk مثنى: «قَطَفَتِ البِنْتُ {الوردتين/وردتين}»"
+    },
+    "q10": {
+      "text": "Ada berapa اسم yang termasuk المنصوبات menurut penulis matan? {خمسة عشر/خمس عشرة/15/١٥/lima belas}"
+    },
+    "q11": {
+      "prompt": "Mana yang harakatnya benar?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "المفعول به",
+        "children": [
+          {
+            "text": "ظاهر",
+            "children": [
+              {
+                "text": "أَكْرَمْتُ **زَيْدًا**"
+              }
+            ]
+          },
+          {
+            "text": "مضمر",
+            "children": [
+              {
+                "text": "متصل",
+                "note": "أَكْرَمَ**كَ**، أَكْرَمَ**هُ**"
+              },
+              {
+                "text": "منفصل",
+                "note": "**إِيَّاكَ** نَعْبُدُ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Ia منصوب, dikenai perbuatan فاعل, dan boleh didahulukan.",
+        "«نا» setelah فعل yang akhirnya bersukun adalah **فاعل**: «أَكْرَمْنَا زَيْدًا».",
+        "«نا» setelah فعل yang akhirnya فتحة adalah **مفعول به**: «أَكْرَمَنَا زَيْدٌ»."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "goal": "Membedakan اسم yang menunjuk sesuatu yang tertentu dan اسم yang umum bagi jenisnya.",
+  "cards": [
+    {
+      "title": "النكرة والمعرفة",
+      "body": "**نكرة**: اسم yang umum, tidak menunjuk sesuatu yang tertentu: «رَجُلٌ، مَدِينَةٌ».\n**معرفة**: اسم yang menunjuk sesuatu yang tertentu: «زَيْدٌ، المَدِينَةُ»."
+    },
+    {
+      "title": "Lima jenis معرفة",
+      "body": "**ضمير**: «أَنَا، هُوَ».\n**علم**: «زَيْد، مَكَّة».\n**مبهم**: اسم إشارة «هَذَا» dan اسم موصول «الَّذِي».\n**Yang diberi «ال»**: «الرَّجُلُ».\n**Yang menjadi مضاف kepada salah satunya**, yaitu اسم yang disandarkan kepada اسم setelahnya: «كِتَابُ زَيْدٍ»."
+    },
+    {
+      "title": "Bagaimana mengenali نكرة?",
+      "body": "Coba masukkan **ال**: «كِتَابٌ» → «الكِتَابُ», berarti ia نكرة. Kita tidak mengatakan «الأنا» atau «الهذا»."
+    },
+    {
+      "title": "مضاف kepada نكرة",
+      "body": "«كِتَابُ **طَالِبٍ**» tetap نكرة karena disandarkan kepada نكرة, sedangkan «كِتَابُ **الطَّالِبِ**» adalah معرفة."
+    }
+  ],
+  "why": {
+    "q1": "مبهم mencakup أسماء الإشارة dan الأسماء الموصولة.",
+    "q2": "Umum dan dapat menerima «ال».",
+    "q3": "Ia disandarkan kepada معرفة, maka menjadi معرفة.",
+    "q4": "Yang menjadi مضاف kepada نكرة tidak menjadi معرفة.",
+    "q5": "Menunjuk orang tertentu dengan namanya, sedangkan «بلد» dan «بعيد» adalah نكرة.",
+    "q6": "Ia dapat menerima «ال», sedangkan «حديقتنا» menjadi معرفة karena disandarkan kepada ضمير.",
+    "q7": "ضمير termasuk معرفة.",
+    "q8": "مبهم adalah اسم إشارة dan اسم موصول.",
+    "q9": "Ini cara penulis matan memudahkan pemula.",
+    "q10": "Masuknya «ال» menjadikan نكرة sebagai معرفة.",
+    "q11": "Semuanya termasuk مبهم menurut penulis matan.",
+    "q12": "ضمير, علم, dan اسم إشارة semuanya معرفة, walaupun علم-nya ber-تنوين."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis معرفة pada kata yang ditandai?",
+      "correct": "مبهم, yaitu اسم إشارة",
+      "wrong": [
+        "علم",
+        "ضمير",
+        "معرفة karena إضافة"
+      ]
+    },
+    "q2": {
+      "prompt": "اسم mana yang نكرة?"
+    },
+    "q3": {
+      "prompt": "اسم mana yang menjadi معرفة karena إضافة?"
+    },
+    "q4": {
+      "prompt": "Mengapa «قَلَم» tetap نكرة dalam «قَلَمُ طَالِبٍ»?",
+      "correct": "Karena disandarkan kepada نكرة",
+      "wrong": [
+        "Karena tidak ber-تنوين",
+        "Karena مرفوع",
+        "Karena ia علم"
+      ]
+    },
+    "q5": {
+      "prompt": "Ketuk علم-nya"
+    },
+    "q6": {
+      "prompt": "Ketuk نكرة-nya"
+    },
+    "q7": {
+      "prompt": "Ketuk ضمير منفصل-nya"
+    },
+    "q8": {
+      "text": "معرفة ada lima: ضمير, {^العلم}, {^المبهم}, yang diberi «ال», dan yang menjadi مضاف kepada {معرفة}"
+    },
+    "q9": {
+      "text": "نكرة adalah setiap اسم yang {شائع} dalam jenisnya, dan dikenali karena dapat menerima {الألف واللام}"
+    },
+    "q10": {
+      "text": "Jadikan معرفة: «كِتَابٌ» → {الكتاب}"
+    },
+    "q11": {
+      "text": "«الَّذِي», «الَّتِي», dan «الَّذِينَ» termasuk أسماء {موصولة/موصول}"
+    },
+    "q12": {
+      "prompt": "Urutkan dari معرفة ke نكرة: pasangan mana yang benar?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الاسم",
+        "children": [
+          {
+            "text": "النكرة",
+            "note": "umum, menerima «ال»",
+            "children": [
+              {
+                "text": "رَجُلٌ، مَدِينَةٌ"
+              }
+            ]
+          },
+          {
+            "text": "المعرفة",
+            "note": "tertentu",
+            "children": [
+              {
+                "text": "الضمير",
+                "note": "أَنَا، هُوَ"
+              },
+              {
+                "text": "العلم",
+                "note": "زَيْد، مَكَّة"
+              },
+              {
+                "text": "المبهم",
+                "note": "هَذَا، الَّذِي"
+              },
+              {
+                "text": "المعرّف بـ«ال»",
+                "note": "الرَّجُلُ"
+              },
+              {
+                "text": "المضاف إلى معرفة",
+                "note": "كِتَابُ زَيْدٍ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Yang menjadi مضاف kepada نكرة tetap نكرة: «كِتَابُ طَالِبٍ».",
+        "تنوين tidak selalu berarti نكرة: «زَيْدٌ» adalah معرفة."
+      ]
+    }
+  ]
+}

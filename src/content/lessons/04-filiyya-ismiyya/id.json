@@ -1,0 +1,126 @@
+{
+  "goal": "Mengenali jenis kalimat dari awalnya, dan mengetahui apa yang dibutuhkannya agar sempurna.",
+  "cards": [
+    {
+      "title": "الجملة الفعلية",
+      "body": "Diawali **فعل** dan membutuhkan **فاعل**. Kadang disertai مفعول به: «حَضَرَ الضَّيْفُ», «يَكْتُبُ الطَّالِبُ الدَّرْسَ»."
+    },
+    {
+      "title": "الجملة الاسمية",
+      "body": "Diawali **اسم** dan tersusun dari **مبتدأ** dan **خبر**: «الضَّيْفُ حَاضِرٌ»."
+    },
+    {
+      "title": "Dari satu kalimat ke kalimat lain",
+      "body": "Satu makna dapat diungkapkan dengan dua jenis kalimat:\n«نَجَحَ الطَّالِبُ» adalah جملة فعلية, terdiri dari فعل dan فاعل.\n«الطَّالِبُ نَاجِحٌ» adalah جملة اسمية, terdiri dari مبتدأ dan خبر."
+    },
+    {
+      "title": "Apa yang sudah Anda ketahui?",
+      "body": "Yang **مرفوع**: فاعل, مبتدأ, dan خبر.\nYang **منصوب**: مفعول به.\nBab-bab نحو berikutnya dibangun di atas dasar ini."
+    }
+  ],
+  "why": {
+    "q1": "Diawali فعل, yaitu «نجح».",
+    "q2": "Diawali اسم, dan di dalamnya ada مبتدأ dan خبر.",
+    "q3": "Kita mulai dengan اسم, lalu memberitakannya dengan خبر yang sesuai.",
+    "q4": "Tidak ada فعل di dalamnya, maka ini جملة اسمية.",
+    "q5": "النجار membuat, الباب dibuat.",
+    "q6": "Itulah مفعول به, dan di akhirnya ada فتحة.",
+    "q7": "Ini جملة اسمية: diawali kata itu, lalu memberitakan tentangnya.",
+    "q8": "Ini جملة فعلية, dan فاعل-nya adalah yang مرفوع.",
+    "q9": "Kita melihat awal kalimatnya.",
+    "q10": "Dengan keduanya makna setiap kalimat menjadi sempurna.",
+    "q11": "Diawali فعل مضارع.",
+    "q12": "Diawali اسم."
+  },
+  "notice": {
+    "e1": "Apakah kata pertamanya فعل atau اسم?",
+    "e2": "Maknanya mirip dengan contoh sebelumnya. Apa yang berubah di awal kalimat?",
+    "e3": "Kata apa yang mengawalinya? Mana فاعل-nya? Apa مفعول به-nya?",
+    "e4": "Tadi «الدرس» menjadi مفعول به. Sekarang menjadi apa?",
+    "e5": "Apakah ini جملة فعلية atau جملة اسمية?",
+    "e6": "Apakah ini جملة فعلية atau جملة اسمية? Ada berapa خبر di dalamnya?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Mana yang merupakan جملة فعلية?"
+    },
+    "q2": {
+      "prompt": "Mana yang merupakan جملة اسمية?"
+    },
+    "q3": {
+      "prompt": "Ubah «نَضِجَتِ الثَّمَرَةُ» menjadi جملة اسمية"
+    },
+    "q4": {
+      "prompt": "Tersusun dari apa kalimat «العِلْمُ نُورٌ»?"
+    },
+    "q5": {
+      "prompt": "Tersusun dari apa kalimat «صَنَعَ النَّجَّارُ البَابَ»?",
+      "correct": "فعل وفاعل ومفعول به",
+      "wrong": [
+        "مبتدأ وخبر",
+        "فعل وفاعل saja",
+        "فعل ومفعول به saja"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk kata yang منصوب"
+    },
+    "q7": {
+      "prompt": "Ketuk مبتدأ-nya"
+    },
+    "q8": {
+      "prompt": "Ketuk فاعل-nya"
+    },
+    "q9": {
+      "text": "Kalimat yang diawali فعل disebut جملة {فعلية}, dan kalimat yang diawali اسم disebut جملة {اسمية}"
+    },
+    "q10": {
+      "text": "الجملة الفعلية membutuhkan فعل dan {فاعل}, sedangkan الجملة الاسمية membutuhkan مبتدأ dan {خبر}"
+    },
+    "q11": {
+      "text": "«يَلْعَبُ الأَوْلَادُ» adalah جملة {فعلية}"
+    },
+    "q12": {
+      "text": "«الحَقُّ وَاضِحٌ» adalah جملة {اسمية}"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الجملة",
+        "children": [
+          {
+            "text": "الجملة الفعلية",
+            "note": "diawali فعل",
+            "children": [
+              {
+                "text": "فعل + فاعل",
+                "note": "حَضَرَ الضَّيْفُ"
+              },
+              {
+                "text": "فعل + فاعل + مفعول به",
+                "note": "يَكْتُبُ الطَّالِبُ الدَّرْسَ"
+              }
+            ]
+          },
+          {
+            "text": "الجملة الاسمية",
+            "note": "diawali اسم",
+            "children": [
+              {
+                "text": "مبتدأ + خبر",
+                "note": "الضَّيْفُ حَاضِرٌ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Yang **مرفوع**: فاعل, مبتدأ, dan خبر.",
+        "Yang **منصوب**: مفعول به."
+      ]
+    }
+  ]
+}

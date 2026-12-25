@@ -1,0 +1,132 @@
+{
+  "goal": "Mengenal kata-kata yang me-نصب-kan فعل مضارع beserta maknanya.",
+  "cards": [
+    {
+      "title": "Empat yang me-نصب-kan dengan sendirinya",
+      "body": "**أَنْ**: مصدرية, «أُحِبُّ أَنْ أَقْرَأَ» artinya «أُحِبُّ القِرَاءَةَ».\n**لَنْ**: meniadakan masa mendatang.\n**إِذَنْ**: untuk jawaban dan balasan.\n**كَيْ**: menunjukkan sebab (تعليل)."
+    },
+    {
+      "title": "اللام وحتى",
+      "body": "مضارع setelahnya منصوب oleh «أن» yang **مضمرة** (tersembunyi):\n**لام كي** untuk sebab: «جِئْتُ لِأَتَعَلَّمَ»\n**لام الجحود** setelah «كان» yang dinafikan: «مَا كَانَ زَيْدٌ لِيَكْذِبَ»\n**حتى** untuk batas akhir (غاية): «اِجْلِسْ حَتَّى يَأْذَنَ لَكَ»"
+    },
+    {
+      "title": "الفاء والواو وأو",
+      "body": "**الفاء** untuk سببية dan **الواو** untuk معية jika didahului نفي atau طلب: «اِجْتَهِدْ فَتَنْجَحَ».\n**أو** yang bermakna «إلى أن» atau «إلا أن»: «لَأَلْزَمَنَّكَ أَوْ تَقْضِيَنِي حَقِّي»."
+    },
+    {
+      "title": "Bagaimana membedakan kedua لام itu?",
+      "body": "Jika didahului «ما كان» atau «لم يكن», ia **لام الجحود**. Jika menjelaskan sebab, ia **لام كي**."
+    }
+  ],
+  "why": {
+    "q1": "Didahului «كان» yang dinafikan, yaitu «ما كان».",
+    "q2": "Ia menjelaskan sebab kepergiannya.",
+    "q3": "«إذن» adalah حرف جواب وجزاء. Ia me-نصب-kan مضارع setelahnya karena berada di awal jawaban, dan فعل itu bermakna akan datang serta langsung bersambung dengannya.",
+    "q4": "فاء itu didahului أمر, dan أمر termasuk طلب.",
+    "q5": "Ia «أن» المصدرية, dan maknanya: «يسرني نجاحك».",
+    "q6": "«لن» meniadakan masa mendatang.",
+    "q7": "Yang kedua didahului «كان» yang dinafikan.",
+    "q8": "Termasuk الأفعال الخمسة, maka نصب-nya dengan حذف النون.",
+    "q9": "«لن» untuk meniadakan masa mendatang.",
+    "q10": "Maksudnya: «إلى أن تبلغ».",
+    "q11": "«أرى» itu منصوب dengan فتحة مقدرة pada ألف, sedangkan yang lain seharusnya dengan فتحة ظاهرة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis لام pada فعل yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa jenis لام pada فعل yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Teman Anda berkata: «سَأَجْتَهِدُ». Apa jawaban Anda?"
+    },
+    "q4": {
+      "prompt": "Mengapa فعل yang ditandai itu منصوب?",
+      "correct": "Karena terletak setelah فاء السببية yang didahului طلب",
+      "wrong": [
+        "Karena ia معطوف pada فعل أمر",
+        "Karena kemasukan «كي» dalam ucapan",
+        "Karena ia فعل ماضٍ"
+      ]
+    },
+    "q5": {
+      "prompt": "Ketuk kata yang me-نصب-kan"
+    },
+    "q7": {
+      "text": "لام dalam «جِئْتُ لِأَتَعَلَّمَ» adalah لام {كي}, dan dalam «مَا كُنْتُ لِأَكْذِبَ» adalah لام {الجحود}"
+    },
+    "q8": {
+      "text": "Masukkan «أن» pada «يُسَافِرُونَ»: «يُرِيدُونَ أَنْ {يسافروا}»"
+    },
+    "q9": {
+      "text": "Isi dengan حرف نصب yang meniadakan masa mendatang: «{لن} أَكْذِبَ أَبَدًا»"
+    },
+    "q10": {
+      "text": "Isi dengan حرف نصب yang menunjukkan batas akhir (غاية): «سِرْ {حتى} تَبْلُغَ المَسْجِدَ»"
+    },
+    "q11": {
+      "prompt": "Kalimat mana yang harakatnya benar?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "نواصب المضارع",
+        "children": [
+          {
+            "text": "me-نصب-kan sendiri",
+            "children": [
+              {
+                "text": "أَنْ",
+                "note": "مصدرية"
+              },
+              {
+                "text": "لَنْ",
+                "note": "meniadakan masa depan"
+              },
+              {
+                "text": "إِذَنْ",
+                "note": "jawaban dan balasan"
+              },
+              {
+                "text": "كَيْ",
+                "note": "sebab"
+              }
+            ]
+          },
+          {
+            "text": "dengan «أن» مضمرة",
+            "children": [
+              {
+                "text": "لام كي",
+                "note": "جِئْتُ لِأَتَعَلَّمَ"
+              },
+              {
+                "text": "لام الجحود",
+                "note": "مَا كَانَ لِيَكْذِبَ"
+              },
+              {
+                "text": "حتى",
+                "note": "حَتَّى يَأْذَنَ"
+              },
+              {
+                "text": "الفاء والواو",
+                "note": "setelah نفي atau طلب"
+              },
+              {
+                "text": "أو",
+                "note": "bermakna «إلى أن» atau «إلا أن»"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "لام الجحود didahului «كان» yang dinafikan, sedangkan لام كي menjelaskan sebab."
+      ]
+    }
+  ]
+}

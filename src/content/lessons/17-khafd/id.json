@@ -1,0 +1,119 @@
+{
+  "goal": "Mengetahui kapan خفض memakai كسرة, ياء, atau فتحة.",
+  "cards": [
+    {
+      "title": "الكسرة",
+      "body": "Inilah tanda asal, dan terdapat pada:\nمفرد yang **منصرف**: «فِي بَيْتٍ»\nجمع التكسير yang **منصرف**: «فِي بُيُوتٍ»\nجمع المؤنث السالم: «فِي سَاحَاتٍ»"
+    },
+    {
+      "title": "الياء",
+      "body": "Menggantikan كسرة pada:\nالأسماء الخمسة: «إِلَى أَبِيكَ»\nالمثنى: «مِنَ الرَّجُلَيْنِ»\nجمع المذكر السالم: «عَلَى المُؤْمِنِينَ»"
+    },
+    {
+      "title": "الفتحة",
+      "body": "Menggantikan كسرة pada **الاسم الذي لا ينصرف**, yaitu yang tidak menerima تنوين: «سَلَّمْتُ عَلَى إِبْرَاهِيمَ»."
+    },
+    {
+      "title": "الاسم الذي لا ينصرف yang paling dikenal",
+      "body": "علم yang مؤنث «فَاطِمَة», nama non-Arab «يُوسُف», yang berakhiran tambahan ألف dan نون «عُثْمَان», yang mengikuti وزن الفعل «أَحْمَد», dan «عُمَر».\nSelain علم: صيغة منتهى الجموع «مَسَاجِد», sifat dengan pola «أَفْعَل» seperti «أَحْسَن», dan yang berakhiran ألف التأنيث «صَحْرَاء»."
+    },
+    {
+      "title": "Kapan kembali memakai كسرة?",
+      "body": "Jika kemasukan **ال** atau menjadi **مضاف**, ia مخفوض dengan كسرة: «فِي المَسَاجِدِ», «فِي مَسَاجِدِ المَدِينَةِ»."
+    }
+  ],
+  "why": {
+    "q1": "Ia علم yang مؤنث, maka لا ينصرف.",
+    "q2": "الممنوع من الصرف yang menjadi مضاف itu مخفوض dengan كسرة.",
+    "q3": "Akhirnya adalah tambahan ألف dan نون, maka لا ينصرف.",
+    "q4": "«محمد» menerima تنوين dan كسرة.",
+    "q5": "Ia termasuk الأسماء الخمسة, dan di sini menjadi مضاف إليه.",
+    "q6": "Ia علم yang مؤنث dan tidak kemasukan تنوين.",
+    "q7": "Ia علم yang mengikuti وزن الفعل.",
+    "q8": "Tiga tempat bagi ياء.",
+    "q9": "مثنى itu مخفوض dengan ياء.",
+    "q10": "الأسماء الخمسة itu مخفوض dengan ياء.",
+    "q11": "ألف adalah tanda رفع pada مثنى dan tanda نصب pada الأسماء الخمسة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tanda خفض kata yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Mengapa «مَدَارِس» di sini مخفوض dengan كسرة?",
+      "correct": "Karena ia مضاف",
+      "wrong": [
+        "Karena pada asalnya منصرف",
+        "Karena ia جمع مؤنث سالم",
+        "Karena diberi «ال»"
+      ]
+    },
+    "q3": {
+      "prompt": "Mana yang harakatnya benar?"
+    },
+    "q4": {
+      "prompt": "Kata mana yang منصرف?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang مخفوض dengan ياء"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang لا ينصرف"
+    },
+    "q8": {
+      "text": "Yang مخفوض dengan ياء: «الأسماء {الخمسة}», {المثنى}, dan «جمع {المذكر} السالم»"
+    },
+    "q9": {
+      "text": "Jadikan «الرَّجُل» bentuk مثنى: «سَلَّمْتُ عَلَى {الرجلين/رجلين}»"
+    },
+    "q10": {
+      "text": "Masukkan kata «أَخ» sebagai مضاف kepada الكاف: «أَخَذْتُ الكِتَابَ مِنْ {أخيك}»"
+    },
+    "q11": {
+      "prompt": "Mana yang bukan tanda خفض?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tanda",
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الكسرة",
+            "مفرد dan جمع التكسير yang منصرف",
+            "فِي **بَيْتٍ**، فِي **بُيُوتٍ**"
+          ],
+          [
+            "الكسرة",
+            "جمع المؤنث السالم",
+            "فِي **سَاحَاتٍ**"
+          ],
+          [
+            "الياء",
+            "الأسماء الخمسة",
+            "إِلَى **أَبِيكَ**"
+          ],
+          [
+            "الياء",
+            "المثنى dan جمع المذكر السالم",
+            "مِنَ **الرَّجُلَيْنِ**"
+          ],
+          [
+            "الفتحة",
+            "الاسم الذي لا ينصرف",
+            "عَلَى **إِبْرَاهِيمَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "الاسم الذي لا ينصرف kembali memakai كسرة jika kemasukan «ال» atau menjadi مضاف: «فِي **المَسَاجِدِ**»."
+      ]
+    }
+  ]
+}

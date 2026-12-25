@@ -1,0 +1,133 @@
+{
+  "goal": "Mengetahui kepada apa الجار والمجرور dan الظرف terkait (تعلّق).",
+  "cards": [
+    {
+      "title": "شبه الجملة",
+      "body": "Yaitu **الظرف** dan **الجار والمجرور**. Disebut demikian karena keduanya sering menggantikan فعل atau وصف: «زَيْدٌ فِي الدَّارِ», artinya «مستقر فيها»."
+    },
+    {
+      "title": "التعلّق",
+      "body": "Makna شبه الجملة tidak berdiri sendiri, maka ia harus terkait dengan **فعل** atau **kata yang mengandung makna فعل**:\n«كَتَبْتُ **بِالقَلَمِ**»: terkait dengan «كتب».\n«أَنَا رَاغِبٌ **فِي العِلْمِ**»: terkait dengan «راغب»."
+    },
+    {
+      "title": "المتعلَّق المحذوف",
+      "body": "Wajib dibuang jika شبه الجملة menjadi خبر, نعت, حال, atau صلة, dan diperkirakan sebagai «كائن» atau «استقر»: «الكِتَابُ **عَلَى المَكْتَبِ**»."
+    },
+    {
+      "title": "Setelah نكرة dan معرفة",
+      "body": "Kaidahnya sama dengan kaidah جملة:\n«رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**»: نعت.\n«رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**»: حال."
+    },
+    {
+      "title": "Yang tidak punya متعلَّق",
+      "body": "حرف خفض yang **زائد** dan yang شبيه بالزائد: «كَفَى بِاللهِ شَهِيدًا», «رُبَّ رَجُلٍ لَقِيتُهُ»."
+    }
+  ],
+  "why": {
+    "q1": "Perbuatan pergi itulah yang berakhir di sekolah.",
+    "q2": "شبه الجملة itu menjadi خبر.",
+    "q3": "Ia datang setelah نكرة.",
+    "q4": "Ia زائدة untuk توكيد. Asalnya: «كفى اللهُ».",
+    "q5": "«مشتاقة» adalah اسم فاعل yang mengandung makna فعل.",
+    "q6": "Kesabaran itulah yang ada dalam menghadapi cobaan.",
+    "q7": "Keduanya harus punya متعلَّق.",
+    "q8": "Pada ketiganya متعلَّق-nya dibuang.",
+    "q9": "Atau «استقر» menurut yang memperkirakannya sebagai فعل.",
+    "q10": "شبه الجملة itu datang setelah نكرة."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Terkait dengan apa الجار والمجرور itu?",
+      "correct": "Dengan فعل «ذهب»",
+      "wrong": [
+        "Dengan «الطفل»",
+        "Dengan خبر yang dibuang",
+        "Tidak punya متعلَّق"
+      ]
+    },
+    "q2": {
+      "prompt": "Terkait dengan apa ظرف itu?",
+      "correct": "Dengan خبر yang dibuang, perkiraannya «كائن»",
+      "wrong": [
+        "Dengan «المسجد»",
+        "Dengan «البيت»",
+        "Dengan فعل yang disebutkan"
+      ]
+    },
+    "q3": {
+      "prompt": "Apa إعراب شبه الجملة itu?"
+    },
+    "q4": {
+      "prompt": "حرف خفض mana yang tidak terkait dengan apa pun?",
+      "correct": "الباء dalam «كَفَى بِاللهِ شَهِيدًا»",
+      "wrong": [
+        "الباء dalam «كَتَبْتُ بِالقَلَمِ»",
+        "«في» dalam «جَلَسْتُ فِي البَيْتِ»",
+        "«من» dalam «خَرَجْتُ مِنَ البَيْتِ»"
+      ]
+    },
+    "q5": {
+      "prompt": "Terkait dengan apa الجار والمجرور itu?",
+      "correct": "Dengan «مشتاقة»",
+      "wrong": [
+        "Dengan «الأم»",
+        "Dengan خبر yang dibuang",
+        "Tidak punya متعلَّق"
+      ]
+    },
+    "q6": {
+      "prompt": "Ketuk kata yang menjadi متعلَّق bagi الجار والمجرور"
+    },
+    "q7": {
+      "text": "شبه الجملة ada dua jenis: {^الظرف} dan {^الجار والمجرور}"
+    },
+    "q8": {
+      "text": "شبه الجملة setelah نكرة adalah {نعت}, setelah معرفة adalah {حال}, dan setelah مبتدأ adalah {خبر}"
+    },
+    "q9": {
+      "text": "متعلَّق yang dibuang dalam «العُصْفُورُ فَوْقَ الشَّجَرَةِ» diperkirakan sebagai «{كائن/مستقر/موجود/استقر/يستقر}»"
+    },
+    "q10": {
+      "text": "«هَذِهِ هَدِيَّةٌ مِنْ أَخِي»: الجار والمجرور terkait dengan محذوف yang menjadi {نعت/صفة}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Kedudukannya",
+          "متعلَّق",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "setelah فعل atau وصف",
+            "yang disebutkan",
+            "كَتَبْتُ **بِالقَلَمِ**"
+          ],
+          [
+            "خبر",
+            "dibuang",
+            "الكِتَابُ **عَلَى المَكْتَبِ**"
+          ],
+          [
+            "نعت setelah نكرة",
+            "dibuang",
+            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**"
+          ],
+          [
+            "حال setelah معرفة",
+            "dibuang",
+            "رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "شبه الجملة: **الظرف** dan **الجار والمجرور**.",
+        "Yang dibuang diperkirakan sebagai «كائن» atau «استقر».",
+        "حرف الخفض yang زائد tidak terkait dengan apa pun: «كَفَى **بِاللهِ** شَهِيدًا»."
+      ]
+    }
+  ]
+}

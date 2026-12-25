@@ -1,0 +1,137 @@
+# اُنْحُ (Unhu, un7u)
+
+A minimal, offline-first PWA for learning Arabic grammar, in Arabic or with
+Indonesian explanations. It opens with a
+unit of simple sentences, examples first, then follows the chapter order of *al-Ājurrūmiyyah* (with
+definite and indefinite nouns, and inflected and fixed words, brought forward), and ends with a unit on
+sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 292 examples
+parsed word by word, and 581 written questions, plus i'rab practice generated from the examples. A
+separate section drills i'rab on 262 passages from the Qur'an, hadith, and proverbs and wise sayings
+(895 words asked).
+
+Built with Svelte 5, TypeScript 7.1 and Vite 8. It has no runtime dependencies and no server.
+
+## Run it
+
+Needs Node 22.19 or later.
+
+```sh
+npm install
+npm run dev           # development server
+npm test              # content and engine tests
+npm run check         # type check
+npm run build         # production build in .cloudflare/output/
+npm run preview       # serve the build locally in the Workers runtime, service worker included
+npm run build:single  # one self-contained HTML file in dist-single/ (no install, no service worker)
+```
+
+## Deploy it
+
+The app is live at <https://un7u.23p.dev>, served by an assets-only Cloudflare Worker. `master` is the
+production branch. Deploys are run by hand with the [`cf` CLI](https://developers.cloudflare.com/cf/):
+
+```sh
+npx cf auth login     # once
+npm run deploy        # build and deploy
+```
+
+`cloudflare.config.ts` sets the Worker's name and domain; `public/_headers` sets its caching and
+security headers. `sw.js` and the page are always checked for a new version, while files in `assets/`
+have hashed names and are cached forever.
+
+Any other static host works too, from a subfolder if needed: upload
+`.cloudflare/output/v1/workers/default/assets/`. HTTPS is required for offline use and installing.
+
+## Content
+
+Each lesson is a folder in `src/content/lessons/`, numbered in teaching order:
+
+- `core.json` is **Arabic only**: title, matn, examples with i'rab, questions.
+- `ar.json` and `id.json` hold the **explanations**: goal, cards, and why each answer is right (`why`, by question id).
+
+Every example has a `tree`: the part of its syntax that shows the lesson's point, not a full parse. It
+follows the conventions of the NoorBayan Quranic treebank (words in a row with their kind below, an arc
+from each word to the one it depends on, brackets for phrases, hidden words in dashed boxes), and takes
+no data from it. Arcs are coloured by i'rab state. `src/lib/tree.ts` places it and
+`src/components/Tree.svelte` draws it; quizzes and drills never show it.
+
+Every lesson ends with a `summary` in `ar.json` and `id.json`, made of tables, branching diagrams and
+points. Its shape must be the same in every language.
+
+Two optional fields in `core.json` change how a lesson runs. `early` marks a lesson that comes before
+i'rab is taught, so no i'rab questions are built from its examples. `examplesFirst` shows the examples
+before the rule; `ar.json` then has a question to think about for each one (`notice`, by example id).
+
+Write the genitive as خفض everywhere. Learners who choose الجر in the settings see it converted by
+`toJarr` in `src/lib/text.ts`; the matn stays as its author wrote it, and typed answers accept both.
+
+`src/content/types.ts` documents every field. Question types:
+
+| type | what the learner does | how the answer is written |
+| --- | --- | --- |
+| `choice` | picks one of four | `correct` and `wrong` |
+| `find` | taps a word in the sentence | the word between `*…*`; `[…]` marks the word asked about |
+| `cloze` | fills blanks from a word bank | `{answer}`; `{^answer}` when blanks may be swapped |
+| `type` | types the word | `{answer/another accepted answer}` |
+
+Typed answers ignore vowel marks and hamza seats, but `ال` and the letters that carry i'rab must be
+right: `أخوك` is not `أخاك`.
+
+Keep question ids stable, because saved progress refers to them. `npm test` checks every lesson for
+at least 5 examples and 10 questions, one right answer per question, an explanation for each answer,
+and that each word's final vowel agrees with its written i'rab.
+
+## I'rab drills
+
+`src/content/drills/{quran,hadith,hikam}.json` hold the passages. Every word has its full `irab`; a
+word that is asked also has:
+
+- `role`: its place in the sentence (`verb` for a past or imperative verb);
+- `needs`: the lessons that must be complete before it is asked;
+- `by`: the index of the word that governs it, where one word does. Lesson examples use `by` too.
+
+`src/lib/drills.ts` turns a word into a question, and the kind changes each time it is seen: its place,
+its governor, its sign, then the whole i'rab from a word bank. To add a passage, copy an existing one,
+give it a new id, and run `npm test`.
+
+Qur'an passages were checked letter by letter and vowel by vowel against the Tanzil text, and their
+cases, moods and passives against the Quranic Arabic Corpus. Hadith wording was checked against the
+named collections. The full i'rab of each word was written for this app and is worth a teacher's review.
+
+As a question becomes known its sentence loses vowel marks (`src/lib/harakat.ts`): first the word
+endings, then everything but shadda. All marks come back after the answer. Learners can turn this off
+in the settings.
+
+## Languages
+
+Arabic is the default; Indonesian is chosen in the settings. In every language the terms, examples,
+matn and i'rab stay in Arabic, and so do lesson and unit titles.
+
+To add English:
+
+1. Copy `id.json` to `en.json` in each lesson folder and translate the values. Keep the keys, the
+   number of cards and the shape of the summary. `questions` holds only what differs from `core.json`: a `prompt`, a `text` with the
+   same `{blanks}`, or reworded choices. A question that is pure i'rab needs no entry.
+2. Copy `src/ui/id.ts` to `en.ts` and register it in `src/ui/index.ts`.
+
+The language choice appears as soon as one file exists. Lessons without a file fall back to Arabic.
+`npm test` checks that every lesson is complete and that blanks still accept the same answers.
+
+Inside a left-to-right sentence, `mixed` and `clozeGroups` set each Arabic run apart, so write `«…»`
+around whole phrases and sentences to keep them together. Answers to choice questions are shuffled:
+never refer to them as "the first" or "the second" in `why`.
+
+## Storage
+
+- IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
+- localStorage (`nahw-settings`): theme, text size, explanation language.
+- Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a
+  new build is deployed, the app offers to update on the home screen.
+
+Missed questions are due at once. After each success the wait grows: 1, 3, 7, 16, then 35 days.
+A lesson is complete at 80% right on the first try, whether it was read or tested out of, and mastered when all its questions have reached
+the 7-day step.
+
+## Fonts
+
+Scheherazade New and IBM Plex Sans Arabic, both under the SIL Open Font License.

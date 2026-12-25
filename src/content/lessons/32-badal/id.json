@@ -1,0 +1,117 @@
+{
+  "goal": "Mengenal تابع yang menjadi tujuan pembicaraan beserta empat jenisnya.",
+  "cards": [
+    {
+      "title": "البدل",
+      "body": "تابع yang **menjadi tujuan pembicaraan** tanpa perantara: «جَاءَ الخَلِيفَةُ **عُمَرُ**». Seandainya «الخليفة» dibuang, maknanya tetap utuh."
+    },
+    {
+      "title": "كل من كل",
+      "body": "بدل **sama persis** dengan المبدل منه: «حَضَرَ أَخُوكَ **زَيْدٌ**»."
+    },
+    {
+      "title": "بعض من كل",
+      "body": "بدل adalah **bagian nyata** dari المبدل منه: «أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**»."
+    },
+    {
+      "title": "اشتمال",
+      "body": "Antara بدل dan المبدل منه ada **hubungan, tetapi bukan sebagai bagian** dan bukan pula sama persis: «أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**»."
+    },
+    {
+      "title": "الغلط",
+      "body": "Lidah telanjur menyebut yang pertama, padahal yang dimaksud adalah yang kedua: «رَأَيْتُ زَيْدًا **الفَرَسَ**». Maksudnya «الفرس», lalu keliru."
+    },
+    {
+      "title": "الضمير",
+      "body": "بدل **البعض** dan بدل **الاشتمال** harus memiliki ضمير yang kembali kepada المبدل منه."
+    }
+  ],
+  "why": {
+    "q1": "Kaki adalah bagian dari kursi.",
+    "q2": "Suara bukan bagian dari burung bulbul, tetapi berhubungan dengannya.",
+    "q3": "الفاروق adalah Umar sendiri.",
+    "q4": "Seperti «نصفَهُ» dan «أدبُهُ».",
+    "q5": "الشافعي adalah tujuan pembicaraannya.",
+    "q6": "«نصحه» adalah بدل اشتمال dari «المعلم».",
+    "q7": "Ayahmu adalah Muhammad itu sendiri.",
+    "q8": "Empat jenis dalam matan.",
+    "q9": "Ia بدل بعض من كل yang منصوب, dan الهاء kembali kepada «الكتاب».",
+    "q10": "Inilah bedanya dengan معطوف, karena antara معطوف dan متبوع-nya ada حرف.",
+    "q11": "Ia بدل بعض من كل yang منصوب dengan ياء karena مثنى, dan نون-nya dibuang karena إضافة.",
+    "q12": "Ia mengikuti المبدل منه dalam خفض."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis بدل-nya?"
+    },
+    "q2": {
+      "prompt": "Apa jenis بدل-nya?"
+    },
+    "q3": {
+      "prompt": "Apa jenis بدل-nya?"
+    },
+    "q4": {
+      "prompt": "Dua jenis بدل mana yang membutuhkan ضمير yang kembali kepada المبدل منه?"
+    },
+    "q5": {
+      "prompt": "Ketuk بدل-nya"
+    },
+    "q6": {
+      "prompt": "Ketuk المبدل منه"
+    },
+    "q8": {
+      "text": "Jenis-jenis بدل: {^كل من كل}, {^بعض من كل}, {^اشتمال}, dan {^غلط}"
+    },
+    "q9": {
+      "text": "Lengkapi dari «رُبُع» beserta ضمير: «قَرَأْتُ الكِتَابَ {ربعه}»"
+    },
+    "q10": {
+      "text": "تابع yang menjadi tujuan pembicaraan tanpa perantara adalah {البدل/بدل}"
+    },
+    "q11": {
+      "text": "Lengkapi dari «ثُلُثَانِ» sebagai مضاف kepada الهاء: «أَكَلْتُ الرَّغِيفَ {ثلثيه}»"
+    },
+    "q12": {
+      "prompt": "Bagaimana harakat kata yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Jenis",
+          "Hubungannya",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "كل من كل",
+            "sama persis",
+            "حَضَرَ أَخُوكَ **زَيْدٌ**"
+          ],
+          [
+            "بعض من كل",
+            "bagiannya",
+            "أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**"
+          ],
+          [
+            "الاشتمال",
+            "berhubungan, bukan bagian",
+            "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**"
+          ],
+          [
+            "الغلط",
+            "keliru ucap",
+            "رَأَيْتُ زَيْدًا **الفَرَسَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "بدل adalah tujuan pembicaraan, dan mengikuti إعراب المبدل منه tanpa حرف.",
+        "بدل البعض dan بدل الاشتمال memiliki ضمير yang kembali kepada المبدل منه."
+      ]
+    }
+  ]
+}

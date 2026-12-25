@@ -1,0 +1,111 @@
+{
+  "goal": "Mengenali اسم dengan empat tanda.",
+  "cards": [
+    {
+      "title": "Empat tanda",
+      "body": "Cukup satu tanda untuk memastikan bahwa sebuah kata adalah اسم:\n**خفض** di akhirnya: «كِتَابِ اللهِ»\n**تنوين**: «رَجُلٌ»\n**ال** di awalnya: «الرَّجُل»\n**حرف خفض** sebelumnya: «إِلَى رَجُلٍ»"
+    },
+    {
+      "title": "التنوين",
+      "body": "نون bersukun yang mengikuti akhir اسم **dalam pengucapan**, bukan tulisan. Tandanya adalah harakat yang digandakan: «كِتَابٌ، كِتَابًا، كِتَابٍ»."
+    },
+    {
+      "title": "حروف القسم",
+      "body": "Ada tiga, dan semuanya termasuk حروف الخفض:\n**الواو**: «وَاللهِ»\n**الباء**: «بِاللهِ»\n**التاء**: «تَاللهِ», dan ia hanya masuk pada لفظ الجلالة."
+    }
+  ],
+  "why": {
+    "q1": "تنوين tidak bertemu dengan «ال», dan kata ini مرفوع, bukan مخفوض.",
+    "q2": "الباء adalah حرف خفض, di awalnya ada «ال», dan كسرة adalah tanda خفض-nya.",
+    "q3": "Kita mengatakan «تَاللهِ», tetapi tidak mengatakan «تالبيتِ».",
+    "q4": "الواو dalam «والله» untuk sumpah, sedangkan dalam «وعمرو» untuk عطف.",
+    "q5": "«كتابًا» berakhir dengan تنوين نصب.",
+    "q6": "«في» termasuk حروف الخفض, dan ia men-خفض-kan «الحقيبةِ».",
+    "q7": "Inilah tanda-tanda اسم dalam matan.",
+    "q8": "حرف خفض hanya masuk pada اسم.",
+    "q9": "Tandanya dalam tulisan adalah harakat yang digandakan.",
+    "q10": "«عن» menunjukkan مجاوزة (menjauh), dan ia termasuk حروف الخفض.",
+    "q11": "«يكتب» adalah فعل, maka ia tidak menerima «ال», تنوين, maupun خفض."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Dengan tanda apa kita tahu bahwa «قَمَر» adalah اسم dalam «طَلَعَ القَمَرُ»?"
+    },
+    "q2": {
+      "prompt": "Kata mana yang mengumpulkan tiga tanda اسم?",
+      "correct": "«بِالحَدِيقَةِ»: حرف خفض, «ال», dan خفض",
+      "wrong": [
+        "«بِالحَدِيقَةِ»: تنوين, «ال», dan خفض",
+        "«مَرَرْتُ»: تنوين, خفض, dan «ال»",
+        "Tidak ada kata seperti itu dalam kalimatnya"
+      ]
+    },
+    "q3": {
+      "prompt": "Huruf sumpah mana yang hanya dipakai dengan لفظ الجلالة?"
+    },
+    "q4": {
+      "prompt": "Kalimat mana yang mengandung sumpah?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang ber-تنوين"
+    },
+    "q6": {
+      "prompt": "Ketuk حرف خفض-nya"
+    },
+    "q7": {
+      "text": "اسم dikenali dengan خفض, {التنوين}, masuknya {الألف واللام}, dan حروف {الخفض}"
+    },
+    "q8": {
+      "text": "«سِرْتُ إِلَى البَيْتِ»: «إلى» adalah حرف {خفض}, dan «البيت» adalah اسم yang {مخفوض}"
+    },
+    "q9": {
+      "text": "نون bersukun yang mengikuti akhir اسم dalam pengucapan, bukan tulisan, adalah {التنوين/تنوين}"
+    },
+    "q10": {
+      "text": "Lengkapi dengan حرف خفض yang sesuai: «اِبْتَعِدْ {عن} الشَّرِّ»"
+    },
+    "q11": {
+      "prompt": "Kata mana yang tidak menerima satu pun tanda اسم?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tanda",
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الخفض",
+            "akhir",
+            "كِتَابِ **اللهِ**"
+          ],
+          [
+            "التنوين",
+            "akhir",
+            "**رَجُلٌ**"
+          ],
+          [
+            "ال",
+            "awal",
+            "**الرَّجُل**"
+          ],
+          [
+            "حرف الخفض",
+            "sebelum",
+            "**إِلَى** رَجُلٍ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Satu tanda cukup untuk memastikan bahwa sebuah kata adalah اسم.",
+        "تنوين dan «ال» tidak berkumpul.",
+        "Huruf sumpah الواو, الباء, dan التاء termasuk حروف الخفض."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+import { describe, expect, it } from 'vitest';
+import { getLesson, lessons } from '../src/content';
+import { fadeWord, type Fade } from '../src/lib/harakat';
+import { stateOf } from '../src/lib/irab';
+import { authored, checkCloze, checkTyped, clozeGroups, derived, findItem, lessonQuiz } from '../src/lib/questions';
+import { grade } from '../src/lib/schedule';
+import { mixed, toJarr } from '../src/lib/text';
+
+const typed = (text: string) => ({ id: 'q', type: 'type', text }) as const;
+
+describe('typed answers', () => {
+  it('ignores vowel marks and hamza seats', () => {
+    expect(checkTyped(typed('{المعلمون}'), 'المُعَلِّمُونَ ')).toBe(true);
+    expect(checkTyped(typed('{أخوك}'), 'اخوك')).toBe(true);
+  });
+  it('still tells i\'rab letters apart', () => {
+    expect(checkTyped(typed('{أخوك}'), 'أخاك')).toBe(false);
+    expect(checkTyped(typed('{المعلمين}'), 'المعلمون')).toBe(false);
+    expect(checkTyped(typed('{يكتبوا}'), 'يكتبون')).toBe(false);
+    expect(checkTyped(typed('{مفيدا}'), 'مفيد')).toBe(false);
+    expect(checkTyped(typed('{البارد}'), 'باردا')).toBe(false);
+    expect(checkTyped(typed('{البارد}'), 'بارد')).toBe(false);
+  });
+});
+
+describe('word bank', () => {
+  const q = { id: 'q', type: 'cloze', text: '{^أ} و{^ب} ثم {ج}', extra: ['د'] } as const;
+  const check = (...w: string[]) => checkCloze({ ...q, extra: [...q.extra] }, w);
+  it('accepts free blanks in any order, but not twice', () => {
+    expect(check('ب', 'أ', 'ج')).toEqual([true, true, true]);
+    expect(check('أ', 'أ', 'ج')).toEqual([true, false, true]);
+  });
+  it('holds other blanks to their place', () => {
+    expect(check('ج', 'ب', 'أ')).toEqual([false, true, false]);
+  });
+});
+
+describe('sessions', () => {
+  it('asks every written question once', () => {
+    for (const lesson of lessons) {
+      const keys = lessonQuiz(lesson).map((i) => i.key);
+      expect(new Set(keys).size).toBe(keys.length);
+      expect(authored(lesson).every((i) => keys.includes(i.key))).toBe(true);
+    }
+  });
+  it('finds any question again by its key', () => {
+    for (const lesson of lessons)
+      for (const i of [...authored(lesson), ...derived(lesson)]) expect(findItem(i.key, getLesson)?.key).toBe(i.key);
+  });
+});
+
+describe('spaced repetition', () => {
+  const day = 86_400_000;
+  const now = new Date(2026, 0, 1, 9).getTime();
+  it('waits longer after each success and starts over after a miss', () => {
+    const one = grade(undefined, 'k', true, now);
+    const two = grade(one, 'k', true, now + day);
+    expect([one.box, two.box]).toEqual([1, 2]);
+    expect(two.due - now).toBeGreaterThan(3 * day);
+    expect(grade(two, 'k', false, now + 5 * day)).toMatchObject({ box: 0, due: now + 5 * day });
+  });
+  it('does not count repeats on the same day', () => {
+    const one = grade(undefined, 'k', true, now);
+    expect(grade(one, 'k', true, now + 1000).box).toBe(1);
+  });
+});
+
+it('reads the i\'rab state from the text', () => {
+  expect(stateOf('فاعل مرفوع، وهو مضاف، والكاف: ضمير في محل خفض مضاف إليه')).toBe('raf');
+  expect(stateOf('الباء حرف خفض، والقلم: اسم مخفوض')).toBe('khafd');
+  expect(stateOf('فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل')).toBe(null);
+});
+
+describe('fading vowel marks', () => {
+  const word = (text: string, irab: string) => ({ text, irab });
+  it('hides the ending first, then all but shadda', () => {
+    const w = word('المُعَلِّمُ', 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة');
+    expect([0, 1, 2].map((l) => fadeWord(w, l as Fade))).toEqual(['المُعَلِّمُ', 'المُعَلِّم', 'المعلّم']);
+  });
+  it('hides the vowel before an attached pronoun', () => {
+    const irab = 'مفعول به منصوب، وعلامة نصبه الفتحة الظاهرة، وهو مضاف، والكاف: ضمير في محل خفض مضاف إليه';
+    expect(fadeWord(word('صَدْرَكَ', irab), 1)).toBe('صَدْركَ');
+  });
+  it('keeps built words and passive verbs readable', () => {
+    expect(fadeWord(word('قُلْتُ', 'فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل'), 1)).toBe('قُلْتُ');
+    expect(fadeWord(word('قُرِئَ', 'فعل ماضٍ مبني للمجهول، مبني على الفتح'), 2)).toBe('قُرِئَ');
+  });
+});
+
+describe('Arabic inside another language', () => {
+  const arabic = (s: string) => mixed(s).filter((p) => p.arabic).map((p) => p.runs.map((r) => r.text).join(''));
+  it('sets each term or quotation apart', () => {
+    expect(arabic('الفاعل, المبتدأ, dan الخبر.')).toEqual(['الفاعل', 'المبتدأ', 'الخبر']);
+    expect(arabic('Ketuk اسم «كان» pada «أَنَا، هُوَ».')).toEqual(['اسم «كان»', '«أَنَا، هُوَ»']);
+    expect(arabic('فاعل-nya مرفوع')).toEqual(['فاعل', 'مرفوع']);
+  });
+  it('keeps bold across the pieces', () => {
+    const bold = mixed('**Yang diberi «ال»**: x').flatMap((p) => p.runs).filter((r) => r.bold);
+    expect(bold.map((r) => r.text)).toEqual(['Yang diberi ', '«ال»']);
+  });
+  it('leaves an Arabic sentence whole', () => {
+    expect(mixed('الفاعل اسم **مرفوع**.').length).toBe(1);
+  });
+  it('keeps a blank inside its Arabic phrase', () => {
+    const groups = clozeGroups('Lengkapi: «نَجَحَ {أخوك} اليَوْمَ» dan {فاعل}');
+    expect(groups.map((g) => [g.arabic, g.parts.length])).toEqual([[false, 1], [true, 3], [false, 1], [true, 1]]);
+  });
+  it('changes the term there too', () => {
+    expect(toJarr('Ketuk اسم yang مخفوض')).toBe('Ketuk اسم yang مجرور');
+  });
+});

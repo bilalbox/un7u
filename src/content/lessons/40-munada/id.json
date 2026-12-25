@@ -1,0 +1,112 @@
+{
+  "goal": "Mengenal lima jenis منادى, mana yang مبني dan mana yang منصوب.",
+  "cards": [
+    {
+      "title": "النداء",
+      "body": "Meminta yang dipanggil agar menghadap, dengan حرف seperti **يَا**, **أَيَا**, **هَيَا**, **أَيْ**, dan الهمزة: «يَا زَيْدُ»."
+    },
+    {
+      "title": "مبني dengan tanda رفع-nya",
+      "body": "**المفرد العلم**: «يَا زَيْدُ، يَا زَيْدَانِ، يَا زَيْدُونَ».\n**النكرة المقصودة**: memanggil orang tertentu di hadapan Anda, «يَا رَجُلُ».\nKeduanya في محل نصب."
+    },
+    {
+      "title": "Hanya منصوب",
+      "body": "**النكرة غير المقصودة**: seperti ucapan orang buta «يَا رَجُلًا خُذْ بِيَدِي».\n**المضاف**: «يَا طَالِبَ العِلْمِ».\n**الشبيه بالمضاف**: yang bersambung dengan sesuatu yang menyempurnakan maknanya, «يَا طَالِعًا جَبَلًا»."
+    },
+    {
+      "title": "Makna مفرد di sini",
+      "body": "Yang bukan مضاف dan bukan شبيه بالمضاف. Jadi مثنى dan جمع termasuk di dalamnya."
+    }
+  ],
+  "why": {
+    "q1": "Setelahnya ada مضاف إليه yang مخفوض.",
+    "q2": "Ia me-نصب-kan «كتبًا», jadi ia bersambung dengan penyempurna maknanya tanpa إضافة.",
+    "q3": "Ia نكرة مقصودة, maka مبني على الضم tanpa تنوين.",
+    "q4": "Ia مبني dengan tanda رفع-nya, dan مثنى itu مرفوع dengan ألف.",
+    "q5": "مضاف itu منصوب.",
+    "q6": "Ia مفرد علم yang مبني على الضم في محل نصب.",
+    "q7": "Asal منادى adalah نصب, maka lafalnya مبني dan محل-nya نصب.",
+    "q8": "Lima jenis: yang مبني adalah المفرد العلم dan النكرة المقصودة, sedangkan tiga lainnya منصوب.",
+    "q9": "Ia منادى مضاف dari الأسماء الخمسة, maka منصوب dengan ألف.",
+    "q10": "منصوب dengan ياء karena ia جمع مذكر سالم, dan نون-nya dibuang karena إضافة.",
+    "q11": "«يا» adalah induk حروف النداء.",
+    "q12": "منادى-nya adalah «عبد» yang menjadi مضاف, dan لفظ الجلالة adalah مضاف إليه."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa jenis منادى-nya?"
+    },
+    "q2": {
+      "prompt": "Apa jenis منادى-nya?"
+    },
+    "q3": {
+      "prompt": "Anda melihat seorang polisi di depan Anda, lalu memanggilnya secara khusus. Harakat mana yang Anda pilih?"
+    },
+    "q4": {
+      "prompt": "منادى-nya مبني dengan apa?"
+    },
+    "q5": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q6": {
+      "prompt": "Ketuk منادى-nya"
+    },
+    "q9": {
+      "text": "Masukkan kata «أَب» sebagai مضاف kepada «بكر»: «يَا {أبا} بَكْرٍ»"
+    },
+    "q10": {
+      "text": "Panggil «مُعَلِّمُونَ» sebagai مضاف kepada «الخير»: «يَا {معلمي} الخَيْرِ»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan حرف النداء yang paling dikenal: «{يا} عَبْدَ اللهِ»"
+    },
+    "q12": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "المنادى",
+        "children": [
+          {
+            "text": "مبني dengan tanda رفع-nya",
+            "children": [
+              {
+                "text": "المفرد العلم",
+                "note": "يَا **زَيْدُ**"
+              },
+              {
+                "text": "النكرة المقصودة",
+                "note": "يَا **رَجُلُ**"
+              }
+            ]
+          },
+          {
+            "text": "منصوب",
+            "children": [
+              {
+                "text": "النكرة غير المقصودة",
+                "note": "يَا **رَجُلًا**"
+              },
+              {
+                "text": "المضاف",
+                "note": "يَا **طَالِبَ** العِلْمِ"
+              },
+              {
+                "text": "الشبيه بالمضاف",
+                "note": "يَا **طَالِعًا** جَبَلًا"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "منادى yang مبني itu في محل نصب.",
+        "مثنى itu مبني على الألف, dan جمع المذكر السالم itu مبني على الواو: «يَا مُسْلِمُونَ»."
+      ]
+    }
+  ]
+}

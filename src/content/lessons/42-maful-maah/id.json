@@ -1,0 +1,99 @@
+{
+  "goal": "Mengenal اسم yang terletak setelah واو المعية.",
+  "cards": [
+    {
+      "title": "المفعول معه",
+      "body": "اسم yang منصوب setelah **واو yang bermakna «مع»**: «سِرْتُ **وَالنَّهْرَ**», artinya bersama (menyusuri) sungai, karena sungai tidak berjalan."
+    },
+    {
+      "title": "Tiga ketentuan",
+      "body": "Harus **اسم**.\n**فضلة**, artinya kalimat sudah sempurna tanpanya.\n**Setelah واو** yang menunjukkan kebersamaan, dan sebelumnya ada فعل atau kata yang mengandung maknanya."
+    },
+    {
+      "title": "معية atau عطف?",
+      "body": "**Wajib معية** jika keduanya tidak mungkin bersama-sama melakukan فعل itu: «ذَاكَرْتُ وَالمِصْبَاحَ».\n**Wajib عطف** jika فعل itu hanya terjadi antara dua pihak: «تَخَاصَمَ زَيْدٌ وَعَمْرٌو».\n**Boleh keduanya** jika kebersamaan itu mungkin: «جَاءَ الأَمِيرُ وَالجَيْشُ» atau «وَالجَيْشَ»."
+    },
+    {
+      "title": "Penutup المنصوبات",
+      "body": "Yang tersisa adalah خبر «كان», اسم «إنّ», dan التوابع. Semuanya sudah dibahas dalam المرفوعات."
+    }
+  ],
+  "why": {
+    "q1": "Gunung tidak berjalan, maka واو itu untuk معية.",
+    "q2": "اشتراك hanya terjadi antara dua pihak, maka wajib عطف.",
+    "q3": "Jalan tidak berjalan, maka ia مفعول معه yang منصوب.",
+    "q4": "Ia men-خفض-kan لفظ الجلالة.",
+    "q5": "Anak-anak bisa datang sebagaimana ayah datang.",
+    "q6": "Berjabat tangan terjadi antara dua pihak, maka wajib عطف pada yang مرفوع.",
+    "q7": "Maknanya: «ذاكرت مع القمر».",
+    "q8": "Ia menjelaskan bersama siapa فعل itu dilakukan.",
+    "q9": "Disebutkan oleh penulis matan, maksudnya «استوى الماء مع الخشبة».",
+    "q10": "Ia مفعول معه yang منصوب dan menjadi مضاف.",
+    "q11": "اسم setelahnya منصوب."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk المفعول معه-nya"
+    },
+    "q2": {
+      "prompt": "Apa jenis واو-nya?"
+    },
+    "q3": {
+      "prompt": "Apa jenis واو-nya?"
+    },
+    "q4": {
+      "prompt": "Apa jenis واو-nya?"
+    },
+    "q5": {
+      "prompt": "Kalimat mana yang boleh نصب dan boleh رفع setelah واو?"
+    },
+    "q6": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q8": {
+      "text": "المفعول معه adalah {^اسم} yang {^فضلة} dan منصوب, terletak setelah واو yang bermakna «{مع}»"
+    },
+    "q9": {
+      "text": "Contoh yang terkenal: «اسْتَوَى المَاءُ وَ{الخشبة}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «شُرُوق»: «سَافَرْتُ وَ{شروق} الشَّمْسِ»"
+    },
+    "q11": {
+      "text": "واو yang bermakna «مع» disebut واو {المعية/معية}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Makna",
+          "Hukum",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "tidak bersama-sama melakukan فعل",
+            "معية, نصب",
+            "سِرْتُ وَ**النَّهْرَ**"
+          ],
+          [
+            "hanya terjadi antara dua pihak",
+            "عطف",
+            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو**"
+          ],
+          [
+            "keduanya mungkin",
+            "boleh keduanya",
+            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "اسم yang منصوب setelah واو bermakna «**مع**», dan kalimatnya sempurna tanpanya."
+      ]
+    }
+  ]
+}

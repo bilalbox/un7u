@@ -1,0 +1,9 @@
+import './app.css';
+import { mount } from 'svelte';
+import App from './App.svelte';
+import { loadProgress } from './lib/progress.svelte';
+import { startPwa } from './lib/pwa.svelte';
+
+await loadProgress();
+mount(App, { target: document.getElementById('app')! });
+void startPwa();

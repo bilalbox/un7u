@@ -1,0 +1,82 @@
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
+import { cloudflare } from '@cloudflare/vite-plugin';
+import { svelte } from '@sveltejs/vite-plugin-svelte';
+import { defineConfig, type Plugin } from 'vite';
+import { viteSingleFile } from 'vite-plugin-singlefile';
+
+/**
+ * Fills the service worker's precache list with every file of the build, so
+ * the whole app (all lessons and fonts included) is available offline after
+ * the first visit.
+ */
+function precache(): Plugin {
+  return {
+    name: 'nahw-precache',
+    apply: 'build',
+    generateBundle: {
+      order: 'post',
+      handler(_options, bundle) {
+        const sw = bundle['sw.js'];
+        if (!sw || sw.type !== 'chunk') return;
+
+        const hash = createHash('sha256');
+        const files = Object.values(bundle).filter((f) => f !== sw && !f.fileName.endsWith('.map'));
+        for (const f of files.sort((a, b) => a.fileName.localeCompare(b.fileName))) {
+          hash.update(f.fileName).update(f.type === 'chunk' ? f.code : f.source);
+        }
+        // Files such as `_headers` configure the host and are never served.
+        const fromPublic = readdirSync('public').filter((name) => !name.startsWith('_')).sort();
+        for (const name of fromPublic) hash.update(name).update(readFileSync(`public/${name}`));
+
+        // The page is stored as `./`: hosts may redirect `index.html` there, and browsers
+        // refuse a redirected response for a navigation.
+        const names = [...files.map((f) => f.fileName), ...fromPublic].filter((name) => name !== 'index.html');
+        const urls = [...new Set(['./', ...names])];
+        sw.code = sw.code
+          .replace('self.__PRECACHE__', JSON.stringify(urls))
+          .replace('self.__VERSION__', JSON.stringify(hash.digest('hex').slice(0, 12)));
+      },
+    },
+  };
+}
+
+/** The single file has no manifest or icon files beside it, so drop the links. */
+function standalone(): Plugin {
+  return {
+    name: 'nahw-standalone',
+    transformIndexHtml: {
+      order: 'pre',
+      handler: (html) =>
+        html
+          .replace(/^\s*<link .*\n/gm, '')
+          .replace(
+            '</title>',
+            '</title>\n    <meta name="claude:search" content="An Arabic grammar (nahw) course that follows the chapters of al-Ajurrumiyyah, in Arabic or with Indonesian explanations. The learner reads short lesson cards, taps the words of example sentences to see their i\'rab, takes quizzes with multiple choice, word bank and typed blanks, and drills i\'rab on Qur\'an verses, hadith and proverbs that open as lessons are completed. Minimal right-to-left layout with coloured i\'rab dots; works like a language-learning app." />',
+          ),
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => {
+  // `npm run build:single` makes one self-contained HTML file for quick sharing.
+  if (mode === 'single') {
+    return {
+      plugins: [standalone(), svelte(), viteSingleFile()],
+      publicDir: false as const,
+      build: { outDir: 'dist-single', assetsInlineLimit: 1e8 },
+    };
+  }
+  return {
+    base: './',
+    plugins: [svelte(), precache(), cloudflare()],
+    build: {
+      rollupOptions: {
+        input: { index: 'index.html', sw: 'src/sw.ts' },
+        output: {
+          entryFileNames: (chunk) => (chunk.name === 'sw' ? 'sw.js' : 'assets/[name]-[hash].js'),
+        },
+      },
+    },
+  };
+});

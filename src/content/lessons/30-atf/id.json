@@ -1,0 +1,139 @@
+{
+  "goal": "Mengenal sepuluh حروف العطف beserta maknanya.",
+  "cards": [
+    {
+      "title": "عطف النسق",
+      "body": "تابع yang dipisahkan dari متبوع-nya oleh **حرف عطف**: «جَاءَ زَيْدٌ **وَعَمْرٌو**». Yang pertama disebut **معطوف عليه** dan yang kedua disebut **معطوف**. إعراب keduanya sama."
+    },
+    {
+      "title": "Urutan dan gabungan",
+      "body": "«**الواو**» untuk menggabungkan semata.\n«**الفاء**» untuk urutan yang langsung, tanpa jeda.\n«**ثُمَّ**» untuk urutan dengan jeda.\n«**حَتَّى**» untuk batas akhir (غاية)."
+    },
+    {
+      "title": "Memilih dan menentukan",
+      "body": "«**أَوْ**» untuk pilihan atau keraguan.\n«**أَمْ**» untuk meminta penentuan setelah همزة الاستفهام.\n«**إِمَّا**» maknanya seperti «أو»."
+    },
+    {
+      "title": "Beralih dan menafikan",
+      "body": "«**بَلْ**» untuk إضراب, yaitu meninggalkan yang pertama dan beralih ke yang kedua.\n«**لَا**» untuk menafikan hukum dari yang kedua.\n«**لَكِنْ**» untuk menetapkan hukum bagi yang kedua setelah نفي atau نهي."
+    },
+    {
+      "title": "عطف البيان",
+      "body": "Jenis lain tanpa حرف, yaitu تابع yang جامد dan menjelaskan متبوع-nya: «أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ**»."
+    }
+  ],
+  "why": {
+    "q1": "Para siswa masuk tepat setelahnya.",
+    "q2": "«ثم» untuk urutan dengan jeda.",
+    "q3": "Ia menetapkan kelulusan bagi yang pertama dan menafikannya dari yang kedua.",
+    "q4": "Yang معطوف pada منصوب itu منصوب, dan الأسماء الخمسة itu منصوب dengan ألف.",
+    "q5": "«أم» adalah حرف عطف, dan setelahnya adalah معطوف.",
+    "q6": "«لكنْ» yang bersukun adalah حرف عطف. نون-nya berharakat كسرة karena dua سكون bertemu.",
+    "q7": "معطوف mengikuti إعراب معطوف عليه.",
+    "q8": "Setiap حرف punya makna: menggabungkan, urutan dengan jeda, pilihan, dan beralih.",
+    "q9": "معطوف pada yang مرفوع, maka ia مرفوع.",
+    "q10": "معطوف pada yang منصوب. Karena مثنى, ia منصوب dengan ياء.",
+    "q11": "«أم» datang setelah همزة الاستفهام untuk meminta penentuan.",
+    "q12": "عطف berlaku pada فعل sebagaimana berlaku pada اسم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa makna الفاء di sini?",
+      "correct": "Urutan langsung (ترتيب وتعقيب)",
+      "wrong": [
+        "Urutan dengan jeda (ترتيب وتراخٍ)",
+        "Menggabungkan semata (مطلق الجمع)",
+        "Pilihan (تخيير)"
+      ]
+    },
+    "q2": {
+      "prompt": "حرف mana yang cocok jika ada jarak waktu yang panjang di antara keduanya?"
+    },
+    "q3": {
+      "prompt": "Apa makna «لا» di sini?",
+      "correct": "Menafikan hukum dari معطوف",
+      "wrong": [
+        "Melarang suatu perbuatan",
+        "نفي الجنس",
+        "إضراب"
+      ]
+    },
+    "q4": {
+      "prompt": "Pilih harakat yang benar:"
+    },
+    "q5": {
+      "prompt": "Ketuk معطوف-nya"
+    },
+    "q6": {
+      "prompt": "Ketuk حرف العطف-nya"
+    },
+    "q8": {
+      "text": "الواو {لمطلق الجمع}, ثم {للترتيب مع التراخي}, أو {للتخيير}, dan بل {للإضراب}"
+    },
+    "q9": {
+      "text": "Lengkapi dari «المُهَنْدِس»: «حَضَرَ العُمَّالُ وَ{المهندسون/المهندس}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «فَرَس»: «رَكِبْتُ نَاقَةً وَ{فرسين} اثْنَيْنِ»"
+    },
+    "q11": {
+      "text": "Lengkapi dengan حرف عطف yang meminta penentuan: «أَقَمْحًا زَرَعْتَ {أم} شَعِيرًا؟»"
+    },
+    "q12": {
+      "prompt": "Apa إعراب bagi فعل yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "حرف",
+          "Makna"
+        ],
+        "rows": [
+          [
+            "الواو",
+            "menggabungkan"
+          ],
+          [
+            "الفاء",
+            "urutan tanpa jeda"
+          ],
+          [
+            "ثُمَّ",
+            "urutan dengan jeda"
+          ],
+          [
+            "حَتَّى",
+            "batas akhir"
+          ],
+          [
+            "أَوْ، إِمَّا",
+            "pilihan atau keraguan"
+          ],
+          [
+            "أَمْ",
+            "meminta penentuan"
+          ],
+          [
+            "بَلْ",
+            "beralih"
+          ],
+          [
+            "لَا",
+            "menafikan yang kedua"
+          ],
+          [
+            "لَكِنْ",
+            "menetapkan yang kedua setelah نفي"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "معطوف mengikuti إعراب معطوف عليه, baik اسم maupun فعل."
+      ]
+    }
+  ]
+}

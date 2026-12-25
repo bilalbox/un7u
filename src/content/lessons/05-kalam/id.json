@@ -1,0 +1,133 @@
+{
+  "goal": "Mengetahui kapan ucapan kita disebut «كلام» menurut ahli نحو.",
+  "cards": [
+    {
+      "title": "Apa itu كلام?",
+      "body": "Menurut ahli نحو, كلام adalah sesuatu yang memenuhi empat syarat: **لفظ**, **تركيب**, **إفادة**, dan **وضع**. Jika kurang satu syarat saja, ia bukan كلام."
+    },
+    {
+      "title": "اللفظ والمركب",
+      "body": "**لفظ**: suara yang mengandung sebagian huruf hijaiyah. Karena itu isyarat dan tulisan bukan لفظ.\n**مركب**: yang tersusun dari dua kata atau lebih, walaupun salah satunya tersembunyi (مقدَّر), seperti «اِجْلِسْ», maksudnya: «اجلس أنت»."
+    },
+    {
+      "title": "المفيد بالوضع",
+      "body": "**مفيد**: yang pantas untuk diam setelahnya, sehingga pendengar tidak menunggu apa-apa lagi.\n**بالوضع**: kata-katanya termasuk yang ditetapkan orang Arab untuk menunjukkan suatu makna."
+    }
+  ],
+  "why": {
+    "q1": "Ia مركب dan مفيد, pantas untuk diam setelahnya. Pada yang lain, pendengar masih menunggu lanjutannya.",
+    "q2": "Ia لفظ berbahasa Arab dan مركب, tetapi pendengar masih menunggu جواب الشرط.",
+    "q3": "Isyarat memang memberi makna, tetapi ia bukan suara yang mengandung huruf.",
+    "q4": "تركيب bisa diucapkan, bisa juga dikira-kirakan (مقدَّر). Asalnya: «قم أنت».",
+    "q5": "Ini definisi penulis الآجرومية dengan keempat syaratnya.",
+    "q6": "Lawan dari مركب adalah مفرد, sedangkan مفيد adalah yang setelahnya pendengar tidak menunggu apa-apa lagi.",
+    "q7": "Ini syarat pertama dari syarat-syarat كلام.",
+    "q8": "Pendengar menunggu جواب الشرط, misalnya: «ذهب الليل».",
+    "q9": "«الطالب المجتهد» saja tidak pantas untuk diam setelahnya. Ketika ditambah «ناجح», maknanya menjadi sempurna.",
+    "q10": "اللفظ, التركيب, الإفادة, dan الوضع.",
+    "q11": "«باب المسجد» terdiri dari dua kata tetapi tidak pantas untuk diam setelahnya, sedangkan «مسجد» itu مفرد, bukan مركب."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Mana yang merupakan كلام menurut ahli نحو?"
+    },
+    "q2": {
+      "prompt": "Mengapa «إِنْ حَضَرَ المُعَلِّمُ» tidak dianggap كلام?",
+      "correct": "Karena tidak مفيد",
+      "wrong": [
+        "Karena tidak مركب",
+        "Karena bukan لفظ",
+        "Karena bukan bahasa Arab"
+      ]
+    },
+    "q3": {
+      "prompt": "Teman Anda melambaikan tangan, maksudnya «تعال». Mengapa isyarat itu bukan كلام menurut ilmu نحو?",
+      "correct": "Karena bukan لفظ",
+      "wrong": [
+        "Karena tidak memberi makna",
+        "Karena tidak dapat dipahami",
+        "Karena terdiri dari dua kata"
+      ]
+    },
+    "q4": {
+      "prompt": "Kata «قُمْ» adalah كلام yang sempurna. Lalu di mana تركيب-nya?",
+      "correct": "Pada فعل dan فاعل yang tersembunyi, yaitu «أنت»",
+      "wrong": [
+        "Pada dua huruf القاف dan الميم",
+        "Pada فعل dan مفعول yang dibuang",
+        "Tidak ada تركيب di dalamnya, maka ia bukan كلام"
+      ]
+    },
+    "q5": {
+      "text": "كلام adalah {اللفظ} yang مركب dan {المفيد} dengan {الوضع}",
+      "extra": [
+        "الإشارة",
+        "الطويل",
+        "الكتابة"
+      ]
+    },
+    "q6": {
+      "text": "Yang tersusun dari dua kata atau lebih disebut {مركبًا}, dan yang pantas untuk diam setelahnya disebut {مفيدًا}"
+    },
+    "q7": {
+      "text": "Suara yang mengandung sebagian huruf hijaiyah disebut {لفظ/لفظا/اللفظ}"
+    },
+    "q8": {
+      "text": "«إِذَا أَشْرَقَتِ الشَّمْسُ» tidak pantas untuk diam setelahnya, maka ia لفظ yang مركب tetapi tidak {مفيد}"
+    },
+    "q9": {
+      "prompt": "Ketuk kata yang menyempurnakan makna sehingga ucapannya menjadi مفيد"
+    },
+    "q10": {
+      "prompt": "Ada berapa syarat كلام menurut ahli نحو?",
+      "correct": "Empat",
+      "wrong": [
+        "Dua",
+        "Tiga",
+        "Lima"
+      ]
+    },
+    "q11": {
+      "prompt": "Mana yang مركب tetapi tidak مفيد?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Syarat",
+          "Artinya",
+          "Yang tidak termasuk"
+        ],
+        "rows": [
+          [
+            "اللفظ",
+            "suara yang berhuruf",
+            "isyarat dan tulisan"
+          ],
+          [
+            "التركيب",
+            "dua kata atau lebih",
+            "زَيْدٌ"
+          ],
+          [
+            "الإفادة",
+            "pantas diam setelahnya",
+            "إِنْ حَضَرَ زَيْدٌ"
+          ],
+          [
+            "الوضع",
+            "ditetapkan orang Arab",
+            "selain bahasa Arab"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Jika kurang satu syarat, ia bukan كلام menurut ahli نحو.",
+        "Salah satu kata bisa tersembunyi: «قُمْ», yaitu «قم أنت»."
+      ]
+    }
+  ]
+}

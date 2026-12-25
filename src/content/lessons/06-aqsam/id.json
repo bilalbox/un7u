@@ -1,0 +1,128 @@
+{
+  "goal": "Membedakan اسم, فعل, dan حرف dalam kalimat apa pun.",
+  "cards": [
+    {
+      "title": "الاسم",
+      "body": "Kata yang menunjukkan makna dengan sendirinya dan **tidak terikat waktu**, seperti: «مُحَمَّد، شَجَرَة، صِدْق»."
+    },
+    {
+      "title": "الفعل",
+      "body": "Kata yang menunjukkan makna dengan sendirinya dan **terikat waktu**:\nماضٍ: «كَتَبَ»\nمضارع: «يَكْتُبُ»\nأمر: «اُكْتُبْ»"
+    },
+    {
+      "title": "الحرف",
+      "body": "Kata yang maknanya baru tampak **bersama kata lain**, seperti: «مِنْ، هَلْ، لَمْ». Adapun huruf penyusun kata, seperti الزاي pada «زيد», bukan itu yang dimaksud di sini."
+    }
+  ],
+  "why": {
+    "q1": "«يُحِبُّ» menunjukkan makna dan waktu, dan ia مضارع.",
+    "q2": "Makna «إلى» baru tampak bersama kata lain.",
+    "q3": "«الطفل» menunjukkan suatu zat tanpa waktu.",
+    "q4": "Keduanya punya makna dengan sendirinya. Bedanya, فعل terikat dengan salah satu dari tiga waktu.",
+    "q5": "«أمانة» adalah اسم معنى, «فاطمة» adalah اسم علم, dan «بيت» adalah اسم ذات.",
+    "q6": "Menunjukkan permintaan agar mendengarkan pada masa mendatang.",
+    "q7": "Inilah pembagian yang disebutkan penulis matan.",
+    "q8": "Setiap kata punya jenisnya.",
+    "q9": "Makna \"di atas\" padanya baru tampak bersama kata lain.",
+    "q10": "Menunjukkan makna tanpa terikat waktu.",
+    "q11": "Keduanya adalah «من» dan «إلى»."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk فعل-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk حرف-nya"
+    },
+    "q3": {
+      "prompt": "Ketuk اسم-nya"
+    },
+    "q4": {
+      "prompt": "Apa perbedaan اسم dan فعل?",
+      "correct": "فعل terikat waktu, sedangkan اسم tidak",
+      "wrong": [
+        "فعل punya makna, sedangkan اسم tidak",
+        "اسم hanya dapat dipahami bersama kata lain",
+        "اسم terikat waktu, sedangkan فعل tidak"
+      ]
+    },
+    "q5": {
+      "prompt": "Kelompok mana yang semuanya اسم?"
+    },
+    "q6": {
+      "prompt": "Apa jenis kata «اِسْمَعْ»?"
+    },
+    "q7": {
+      "text": "Kata terbagi tiga: اسم, {فعل}, dan {حرف} yang datang membawa makna"
+    },
+    "q8": {
+      "text": "«قَدْ خَرَجَ سَعِيدٌ»: «قد» adalah {حرف}, «خرج» adalah {فعل}, dan «سعيد» adalah {اسم}"
+    },
+    "q9": {
+      "text": "Jenis kata «عَلَى» dalam «جَلَسْتُ عَلَى الكُرْسِيِّ» adalah {حرف/حرف خفض/حرف جر}"
+    },
+    "q10": {
+      "text": "Jenis kata «الصَّبْر» dalam «الصَّبْرُ جَمِيلٌ» adalah {اسم/الاسم}"
+    },
+    "q11": {
+      "prompt": "Ada berapa حرف خفض dalam «خَرَجْنَا مِنَ البَيْتِ إِلَى المَسْجِدِ»?",
+      "correct": "Dua",
+      "wrong": [
+        "Satu",
+        "Tiga",
+        "Tidak ada"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "الكلمة",
+        "children": [
+          {
+            "text": "الاسم",
+            "note": "bermakna tanpa waktu",
+            "children": [
+              {
+                "text": "مُحَمَّد، شَجَرَة، صِدْق"
+              }
+            ]
+          },
+          {
+            "text": "الفعل",
+            "note": "bermakna dengan waktu",
+            "children": [
+              {
+                "text": "ماضٍ",
+                "note": "كَتَبَ"
+              },
+              {
+                "text": "مضارع",
+                "note": "يَكْتُبُ"
+              },
+              {
+                "text": "أمر",
+                "note": "اُكْتُبْ"
+              }
+            ]
+          },
+          {
+            "text": "الحرف",
+            "note": "bermakna bersama kata lain",
+            "children": [
+              {
+                "text": "مِنْ، هَلْ، لَمْ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Tanyakan dulu: apakah ia bermakna sendiri? Jika tidak, ia حرف.",
+        "Lalu tanyakan: apakah terikat waktu? Jika ya, ia فعل. Jika tidak, ia اسم."
+      ]
+    }
+  ]
+}

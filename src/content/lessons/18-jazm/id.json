@@ -1,0 +1,121 @@
+{
+  "goal": "Mengetahui kapan مضارع menjadi مجزوم dengan سكون dan kapan dengan حذف.",
+  "cards": [
+    {
+      "title": "السكون",
+      "body": "Tanda جزم bagi مضارع yang **صحيح الآخر**, yaitu yang akhirnya bukan ألف, واو, atau ياء: «لَمْ يَكْتُبْ»."
+    },
+    {
+      "title": "حذف حرف العلة",
+      "body": "Tanda جزم bagi مضارع yang **معتل الآخر**, sedangkan harakat sebelumnya tetap sebagai petunjuk:\n«يَخْشَى» → «لَمْ يَخْشَ»\n«يَدْعُو» → «لَمْ يَدْعُ»\n«يَرْمِي» → «لَمْ يَرْمِ»"
+    },
+    {
+      "title": "حذف النون",
+      "body": "Tanda جزم bagi **الأفعال الخمسة**, sama seperti tanda نصب-nya: «يَكْتُبَانِ» → «لَمْ يَكْتُبَا»."
+    },
+    {
+      "title": "Satu kaidah untuk semuanya",
+      "body": "الأفعال الخمسة: مرفوع dengan ثبوت النون, serta منصوب dan مجزوم dengan حذف النون."
+    }
+  ],
+  "why": {
+    "q1": "Asalnya «يقضي», dan كسرة adalah petunjuk atas ياء yang dibuang.",
+    "q2": "واو dibuang karena جزم, dan ضمة tetap sebagai petunjuknya.",
+    "q3": "Akhirnya لام, dan itu bukan حرف علة. همزة juga bukan حرف علة.",
+    "q4": "«لن يكتبوا» dan «لم يكتبوا».",
+    "q5": "Didahului «لم», dan tanda جزم-nya سكون pada راء.",
+    "q6": "Asalnya «يسعى».",
+    "q7": "Ada dua tanda: سكون dan حذف, dan حذف ada dua macam.",
+    "q8": "ياء dibuang karena جزم.",
+    "q9": "نون dibuang karena جزم, dan ألف adalah فاعل.",
+    "q10": "ألف dibuang karena جزم, dan فتحة pada هاء adalah petunjuknya.",
+    "q11": "Termasuk الأفعال الخمسة, maka جزم-nya dengan حذف النون.",
+    "q12": "Akhir «ينام» adalah ميم yang صحيح. ألف di tengahnya dibuang karena dua سكون bertemu, bukan karena جزم."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tanda جزم bagi فعل yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Kalimat mana yang benar?"
+    },
+    "q3": {
+      "prompt": "فعل mana yang صحيح الآخر?"
+    },
+    "q4": {
+      "prompt": "Dalam hal apa نصب dan جزم sama pada الأفعال الخمسة?"
+    },
+    "q5": {
+      "prompt": "Ketuk فعل yang مجزوم"
+    },
+    "q7": {
+      "text": "Yang صحيح الآخر itu مجزوم dengan {السكون}, yang معتل الآخر dengan membuang {حرف العلة}, dan الأفعال الخمسة dengan membuang {النون}"
+    },
+    "q8": {
+      "text": "Masukkan «لم» pada «يَرْمِي»: «لَمْ {يرم} اللَّاعِبُ الكُرَةَ»"
+    },
+    "q9": {
+      "text": "Masukkan «لم» pada «يَلْعَبَانِ»: «الوَلَدَانِ لَمْ {يلعبا}»"
+    },
+    "q10": {
+      "text": "Masukkan «لم» pada «يَنْهَى»: «لَمْ {ينه} زَيْدٌ أَخَاهُ»"
+    },
+    "q11": {
+      "text": "Masukkan «لا» الناهية pada «تُسْرِعِينَ»: «لَا {تسرعي} فِي الكَلَامِ»"
+    },
+    "q12": {
+      "prompt": "فعل mana yang مجزوم dengan سكون?"
+    }
+  },
+  "summary": [
+    {
+      "diagram": {
+        "text": "المضارع المجزوم",
+        "children": [
+          {
+            "text": "صحيح الآخر",
+            "note": "السكون",
+            "children": [
+              {
+                "text": "لَمْ يَكْتُبْ"
+              }
+            ]
+          },
+          {
+            "text": "معتل الآخر",
+            "note": "حذف حرف العلة",
+            "children": [
+              {
+                "text": "لَمْ يَخْشَ",
+                "note": "ألف dibuang"
+              },
+              {
+                "text": "لَمْ يَدْعُ",
+                "note": "واو dibuang"
+              },
+              {
+                "text": "لَمْ يَرْمِ",
+                "note": "ياء dibuang"
+              }
+            ]
+          },
+          {
+            "text": "الأفعال الخمسة",
+            "note": "حذف النون",
+            "children": [
+              {
+                "text": "لَمْ يَكْتُبُوا"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "points": [
+        "Harakat sebelum huruf yang dibuang tetap ada sebagai petunjuk.",
+        "Pada الأفعال الخمسة, نصب dan جزم sama: keduanya dengan حذف النون."
+      ]
+    }
+  ]
+}

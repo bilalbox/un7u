@@ -1,0 +1,115 @@
+{
+  "goal": "Mengetahui pengaruh «كان» pada مبتدأ dan خبر, serta makna أخوات-nya.",
+  "cards": [
+    {
+      "title": "Pengaruhnya",
+      "body": "Masuk pada مبتدأ dan خبر, lalu **me-رفع-kan** مبتدأ yang disebut اسم-nya, dan **me-نصب-kan** خبر yang disebut خبر-nya:\n«الجَوُّ بَارِدٌ»\n«كَانَ الجَوُّ **بَارِدًا**»"
+    },
+    {
+      "title": "Maknanya",
+      "body": "«**كان**» untuk masa lampau.\n«**أصبح، أضحى، ظلّ، أمسى، بات**» untuk waktu-waktu dalam sehari.\n«**صار**» untuk perubahan.\n«**ليس**» untuk نفي.\n«**ما زال، ما انفك، ما فتئ، ما برح**» untuk kelangsungan.\n«**ما دام**» untuk menjelaskan jangka waktu."
+    },
+    {
+      "title": "Bentuk turunannya",
+      "body": "Bentuk مضارع dan أمر berpengaruh sama seperti ماضٍ: «يَكُونُ الجَوُّ بَارِدًا», «كُنْ صَادِقًا». Adapun «**ليس**» dan «**ما دام**» hanya ada bentuk ماضٍ-nya."
+    },
+    {
+      "title": "Bentuk اسم dan خبر",
+      "body": "اسم-nya bisa berupa ضمير: «كُنْتُ مَرِيضًا».\nخبر-nya bisa berupa جملة atau شبه جملة في محل نصب: «كَانَ زَيْدٌ يَقْرَأُ»."
+    }
+  ],
+  "why": {
+    "q1": "اسم-nya tetap مرفوع dengan واو, dan خبر-nya منصوب dengan ياء.",
+    "q2": "«صَارَ الطِّينُ خَزَفًا», artinya tanah liat itu berubah menjadi tembikar.",
+    "q3": "Kita mengatakan «يكون», «يصبح», dan «يصير», tetapi «ليس» tidak punya مضارع.",
+    "q4": "اسم-nya diakhirkan, dan خبر yang شبه جملة didahulukan.",
+    "q5": "Ia خبر «ظل» yang منصوب dengan فتحة.",
+    "q6": "التاء adalah ضمير متصل في محل رفع اسم «كان».",
+    "q7": "الأسماء الخمسة itu مرفوع dengan واو.",
+    "q8": "Artinya ia me-رفع-kan اسم dan me-نصب-kan خبر. Karena itu, bersama «إنّ» dan «ظن», ia disebut نواسخ.",
+    "q9": "خبر «ليس» itu منصوب dengan فتحة.",
+    "q10": "خبر «ما زال» itu منصوب dengan ياء karena ia جمع مذكر سالم.",
+    "q11": "خبر-nya termasuk الأسماء الخمسة, maka منصوب dengan ألف.",
+    "q12": "الجملة الفعلية menempati kedudukan خبر yang منصوب."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Pilih yang benar setelah «كان» masuk pada «المُعَلِّمُونَ حَاضِرُونَ»:"
+    },
+    "q2": {
+      "prompt": "فعل mana yang bermakna perubahan?"
+    },
+    "q3": {
+      "prompt": "فعل mana yang hanya ada bentuk ماضٍ-nya?"
+    },
+    "q4": {
+      "prompt": "Ketuk اسم «كان»"
+    },
+    "q5": {
+      "prompt": "Ketuk خبر-nya"
+    },
+    "q6": {
+      "prompt": "Mana اسم «كان» dalam «كُنْتُ نَائِمًا»?",
+      "correct": "التاء",
+      "wrong": [
+        "نَائِمًا",
+        "ضمير مستتر",
+        "Dibuang (محذوف)"
+      ]
+    },
+    "q9": {
+      "text": "Masukkan «ليس» pada «الكَسَلُ مُفِيدٌ»: «لَيْسَ الكَسَلُ {مفيدا}»"
+    },
+    "q10": {
+      "text": "Lengkapi dari «مُجْتَهِد»: «مَا زَالَ الطُّلَّابُ {مجتهدين}»"
+    },
+    "q11": {
+      "text": "Masukkan «كان» pada «أَخُوكَ ذُو عِلْمٍ»: «كَانَ أَخُوكَ {ذا} عِلْمٍ»"
+    },
+    "q12": {
+      "prompt": "Apa محل kalimat yang ditandai?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "فعل",
+          "Makna"
+        ],
+        "rows": [
+          [
+            "كان",
+            "masa lampau"
+          ],
+          [
+            "أصبح، أضحى، ظلّ، أمسى، بات",
+            "waktu dalam sehari"
+          ],
+          [
+            "صار",
+            "perubahan"
+          ],
+          [
+            "ليس",
+            "نفي"
+          ],
+          [
+            "ما زال، ما انفك، ما فتئ، ما برح",
+            "kelangsungan"
+          ],
+          [
+            "ما دام",
+            "jangka waktu"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "**Me-رفع-kan** اسم dan **me-نصب-kan** خبر: «كَانَ الجَوُّ بَارِدًا».",
+        "مضارع dan أمر berpengaruh sama. «ليس» dan «ما دام» hanya ada bentuk ماضٍ-nya."
+      ]
+    }
+  ]
+}

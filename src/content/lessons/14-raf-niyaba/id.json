@@ -1,0 +1,116 @@
+{
+  "goal": "Mengetahui tiga tanda yang menggantikan ضمة.",
+  "cards": [
+    {
+      "title": "الواو",
+      "body": "Menggantikan ضمة di dua tempat:\n**جمع المذكر السالم**: «فَازَ المُجْتَهِدُونَ»\n**الأسماء الخمسة**: «أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ»"
+    },
+    {
+      "title": "Syarat الأسماء الخمسة",
+      "body": "Ia مرفوع dengan واو jika **مفرد, bukan bentuk تصغير, dan menjadi مضاف kepada selain ياء المتكلم**. Pada «جَاءَ أَبٌ» tandanya ضمة karena ia tidak menjadi مضاف, dan pada «أَبِي» tandanya ضمة مقدرة."
+    },
+    {
+      "title": "الألف",
+      "body": "Menggantikan ضمة khusus pada **مثنى**: «حَضَرَ الطَّالِبَانِ»."
+    },
+    {
+      "title": "ثبوت النون",
+      "body": "نون menggantikan ضمة pada **الأفعال الخمسة**, yaitu setiap مضارع yang bersambung dengan ألف الاثنين, واو الجماعة, atau ياء المخاطبة: «يَكْتُبَانِ، تَكْتُبَانِ، يَكْتُبُونَ، تَكْتُبُونَ، تَكْتُبِينَ»."
+    }
+  ],
+  "why": {
+    "q1": "Ia جمع مذكر سالم. نون-nya adalah pengganti تنوين, bukan tanda رفع.",
+    "q2": "Ia termasuk الأفعال الخمسة, dan واو padanya adalah فاعل, bukan tanda إعراب.",
+    "q3": "«أب» tidak menjadi مضاف, maka salah satu syarat الأسماء الخمسة tidak terpenuhi.",
+    "q4": "Ia bersambung dengan ياء المخاطبة. «يسمعن» bersambung dengan نون النسوة sehingga مبني, dan «سمعوا» itu ماضٍ.",
+    "q5": "Ia مثنى, maka tanda رفع-nya ألف.",
+    "q6": "Ia مفرد, bukan bentuk تصغير, dan menjadi مضاف kepada selain ياء المتكلم.",
+    "q7": "Setiap tanda menggantikan ضمة di tempatnya masing-masing.",
+    "q8": "فاعل yang مثنى itu مرفوع dengan ألف.",
+    "q9": "Ia فاعل dari الأسماء الخمسة, maka مرفوع dengan واو.",
+    "q10": "فاعل yang جمع مذكر سالم itu مرفوع dengan واو.",
+    "q11": "Ia bersambung dengan ياء المخاطبة, maka مرفوع dengan ثبوت النون.",
+    "q12": "Maka ia مرفوع dengan ضمة مقدرة pada huruf sebelum ياء."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Apa tanda رفع kata yang ditandai?"
+    },
+    "q2": {
+      "prompt": "Apa tanda رفع kata yang ditandai?"
+    },
+    "q3": {
+      "prompt": "Apa tanda رفع kata yang ditandai?"
+    },
+    "q4": {
+      "prompt": "فعل mana yang termasuk الأفعال الخمسة?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang مرفوع dengan ألف"
+    },
+    "q7": {
+      "text": "الواو untuk «جمع {المذكر} السالم», الألف untuk {المثنى}, dan ثبوت النون untuk {الأفعال الخمسة}"
+    },
+    "q8": {
+      "text": "Jadikan «المُعَلِّم» bentuk مثنى: «حَضَرَ {المعلمان/معلمان} مُبَكِّرَيْنِ»"
+    },
+    "q9": {
+      "text": "Masukkan kata «أَخ» sebagai مضاف kepada الكاف: «نَجَحَ {أخوك} فِي الِامْتِحَانِ»"
+    },
+    "q10": {
+      "text": "Jadikan «المُسْلِم» sebagai جمع مذكر سالم: «صَامَ {المسلمون/مسلمون} رَمَضَانَ»"
+    },
+    "q11": {
+      "text": "Ubah «يَكْتُبُ» untuk مخاطبة: «أَنْتِ {تكتبين} الرِّسَالَةَ»"
+    },
+    "q12": {
+      "prompt": "Mengapa «أَبِي» dalam «جَاءَ أَبِي» tidak ber-إعراب dengan واو?",
+      "correct": "Karena menjadi مضاف kepada ياء المتكلم",
+      "wrong": [
+        "Karena ia مؤنث",
+        "Karena ia جمع",
+        "Karena ia bentuk تصغير"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Tanda",
+          "Tempat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "الواو",
+            "جمع المذكر السالم",
+            "**المُجْتَهِدُونَ**"
+          ],
+          [
+            "الواو",
+            "الأسماء الخمسة",
+            "**أَبُوكَ**"
+          ],
+          [
+            "الألف",
+            "المثنى",
+            "**الطَّالِبَانِ**"
+          ],
+          [
+            "ثبوت النون",
+            "الأفعال الخمسة",
+            "**يَكْتُبُونَ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "الأسماء الخمسة: «أَب، أَخ، حَم، فُو، ذُو».",
+        "Syaratnya: مفرد, bukan تصغير, dan menjadi مضاف kepada selain ياء المتكلم.",
+        "الواو, الألف, dan الياء pada الأفعال الخمسة adalah **فاعل**, sedangkan tandanya adalah النون."
+      ]
+    }
+  ]
+}

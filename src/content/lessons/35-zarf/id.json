@@ -1,0 +1,105 @@
+{
+  "goal": "Mengenal المفعول فيه: kapan dan di mana فعل terjadi.",
+  "cards": [
+    {
+      "title": "ظرف الزمان",
+      "body": "Menjawab pertanyaan **kapan?** Maknanya mengandung «في»: «سَافَرْتُ **لَيْلًا**», yaitu «في الليل»."
+    },
+    {
+      "title": "ظرف المكان",
+      "body": "Menjawab pertanyaan **di mana?**: «وَقَفْتُ **أَمَامَ** البَابِ». اسم setelahnya biasanya **مضاف إليه** yang مخفوض."
+    },
+    {
+      "title": "Syarat «في»",
+      "body": "Jika maknanya tidak mengandung «في», ia bukan ظرف: pada «**يَوْمُ** الجُمُعَةِ مُبَارَكٌ» ia مبتدأ, dan pada «أُحِبُّ **يَوْمَ** الجُمُعَةِ» ia مفعول به."
+    },
+    {
+      "title": "ظرف yang مبني",
+      "body": "Sebagian ظرف itu مبني في محل نصب, seperti «**هُنَا، ثَمَّ، حَيْثُ، الآنَ، أَمْسِ**»."
+    }
+  ],
+  "why": {
+    "q1": "Ia menjawab pertanyaan: kapan?",
+    "q2": "Ia menjawab pertanyaan: di mana?",
+    "q3": "Maknanya: aku bepergian pada hari Kamis.",
+    "q4": "اسم setelah ظرف adalah مضاف إليه.",
+    "q5": "«أمس» itu مبني على الكسر في محل نصب jika yang dimaksud adalah hari sebelum hari ini.",
+    "q6": "«أبدًا» adalah ظرف yang mencakup seluruh masa mendatang.",
+    "q7": "ظرف ini menjawab pertanyaan: di mana?",
+    "q8": "Jika makna itu tidak bisa dikira-kirakan, ia bukan ظرف.",
+    "q9": "Ia ظرف مكان yang منصوب dengan فتحة.",
+    "q10": "Ia ظرف زمان yang منصوب.",
+    "q11": "Karena فعل terjadi di dalamnya."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk ظرف الزمان-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk ظرف المكان-nya"
+    },
+    "q3": {
+      "prompt": "Dalam kalimat mana «يوم» menjadi ظرف زمان?"
+    },
+    "q4": {
+      "prompt": "Apa إعراب kata yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Kata mana yang ظرف مبني?"
+    },
+    "q6": {
+      "prompt": "ظرف mana yang cocok untuk mengisi bagian kosong?"
+    },
+    "q8": {
+      "text": "ظرف adalah اسم waktu atau tempat yang {منصوب} dan mengandung makna «{في}»"
+    },
+    "q9": {
+      "text": "Isi dengan ظرف مكان lawan dari «فَوْقَ»: «دَفَنَ الكَنْزَ {تحت} الأَرْضِ»"
+    },
+    "q10": {
+      "text": "Lengkapi dengan ظرف زمان untuk hari setelah hari ini: «سَنَلْتَقِي {غدا}»"
+    },
+    "q11": {
+      "text": "ظرف juga disebut «المفعول {فيه}»"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "ظرف الزمان",
+          "ظرف المكان"
+        ],
+        "rows": [
+          [
+            "Pertanyaan",
+            "Kapan?",
+            "Di mana?"
+          ],
+          [
+            "Contoh",
+            "سَافَرْتُ **لَيْلًا**",
+            "وَقَفْتُ **أَمَامَ** البَابِ"
+          ],
+          [
+            "Kata-katanya",
+            "يَوْمَ، مَسَاءً، غَدًا، أَبَدًا",
+            "فَوْقَ، تَحْتَ، أَمَامَ، عِنْدَ"
+          ],
+          [
+            "Yang مبني",
+            "الآنَ، أَمْسِ",
+            "هُنَا، ثَمَّ، حَيْثُ"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Ia منصوب dengan makna «**في**». Jika makna itu tidak cocok, ia bukan ظرف.",
+        "Kata setelah ظرف biasanya مضاف إليه yang مخفوض."
+      ]
+    }
+  ]
+}

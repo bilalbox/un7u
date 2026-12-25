@@ -1,0 +1,121 @@
+{
+  "goal": "Menyusun kalimat tanpa فعل: menyebut sesuatu, lalu memberitakan tentangnya.",
+  "cards": [
+    {
+      "title": "المبتدأ",
+      "body": "اسم yang menjadi **awal kalimat** untuk kita beritakan, dan ia **مرفوع**: «**السَّمَاءُ** صَافِيَةٌ»."
+    },
+    {
+      "title": "الخبر",
+      "body": "Apa yang kita beritakan tentang مبتدأ. **Dengannya makna menjadi sempurna**, dan ia juga **مرفوع**: «السَّمَاءُ **صَافِيَةٌ**»."
+    },
+    {
+      "title": "Bagaimana menemukan keduanya?",
+      "body": "**Tentang apa kita berbicara?** Itulah مبتدأ.\n**Apa yang kita katakan tentangnya?** Itulah خبر."
+    },
+    {
+      "title": "خبر mengikuti مبتدأ",
+      "body": "Jika مبتدأ-nya مذكر, خبر-nya juga مذكر: «الطَّالِبُ **مُجْتَهِدٌ**».\nJika مبتدأ-nya مؤنث, خبر-nya juga مؤنث: «الطَّالِبَةُ **مُجْتَهِدَةٌ**»."
+    }
+  ],
+  "why": {
+    "q1": "Kalimat dimulai dengannya, lalu kita memberitakan tentangnya.",
+    "q2": "Dengannya makna menjadi sempurna, dan ia مرفوع seperti مبتدأ.",
+    "q3": "Tanyakan: apa yang kita katakan tentang الحديقة?",
+    "q4": "خبر itu مرفوع, dan di sini مؤنث karena مبتدأ-nya مؤنث.",
+    "q5": "الماء adalah مبتدأ, dan kita memberitakan bahwa ia عذب.",
+    "q6": "Kalimat itu diawali اسم, sedangkan yang lain diawali فعل.",
+    "q7": "مبتدأ dan خبر sama-sama مرفوع.",
+    "q8": "مبتدأ membutuhkan خبر agar maknanya sempurna.",
+    "q9": "Tidak ada فعل dalam kalimat ini, maka tidak ada فاعل.",
+    "q10": "Keduanya adalah rukun kalimat ini.",
+    "q11": "Ia مرفوع.",
+    "q12": "Dengannya kita memberitakan tentang الصبر."
+  },
+  "notice": {
+    "e1": "Tentang apa kita berbicara? Apa yang kita katakan tentangnya?",
+    "e2": "Harakat apa yang ada di akhir kedua kata itu?",
+    "e3": "Jika kata kedua dibuang, apakah maknanya masih sempurna?",
+    "e4": "«الطالبة» itu مؤنث. Bagaimana bentuk kata setelahnya?",
+    "e5": "Apakah ada فعل dalam kalimat ini?",
+    "e6": "Apa yang Allah beritakan tentang الصلح?"
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Ketuk مبتدأ-nya"
+    },
+    "q2": {
+      "prompt": "Ketuk خبر-nya"
+    },
+    "q3": {
+      "prompt": "Ketuk خبر-nya"
+    },
+    "q4": {
+      "prompt": "Lengkapi kalimatnya"
+    },
+    "q5": {
+      "prompt": "Tentang apa kita berbicara dalam «المَاءُ عَذْبٌ»?"
+    },
+    "q6": {
+      "prompt": "Kalimat mana yang diawali dengan مبتدأ?"
+    },
+    "q7": {
+      "prompt": "Kalimat mana yang harakatnya benar?"
+    },
+    "q8": {
+      "prompt": "Mengapa kata «المَدْرَسَةُ» sendirian belum cukup menjadi kalimat?",
+      "correct": "Karena kita belum memberitakan apa pun tentangnya",
+      "wrong": [
+        "Karena ia مؤنث",
+        "Karena ia diawali «ال»",
+        "Karena akhirnya مرفوع"
+      ]
+    },
+    "q9": {
+      "text": "«الصِّدْقُ نَجَاةٌ»: «الصدق» adalah {مبتدأ}, dan «نجاة» adalah {خبر}"
+    },
+    "q10": {
+      "text": "Kita berbicara tentang {المبتدأ}, makna menjadi sempurna dengan {الخبر}, dan keduanya {مرفوع}"
+    },
+    "q11": {
+      "text": "اسم di awal kalimat yang kita beritakan disebut {المبتدأ/مبتدأ}"
+    },
+    "q12": {
+      "text": "خبر dalam «الصَّبْرُ جَمِيلٌ» adalah {جميل}"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "",
+          "المبتدأ",
+          "الخبر"
+        ],
+        "rows": [
+          [
+            "Pertanyaan",
+            "Tentang apa?",
+            "Apa katanya?"
+          ],
+          [
+            "Hukum",
+            "**مرفوع**",
+            "**مرفوع**"
+          ],
+          [
+            "Contoh",
+            "**السَّمَاءُ** صَافِيَةٌ",
+            "السَّمَاءُ **صَافِيَةٌ**"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "خبر mengikuti مبتدأ dalam مذكر dan مؤنث.",
+        "Maknanya baru sempurna dengan keduanya."
+      ]
+    }
+  ]
+}

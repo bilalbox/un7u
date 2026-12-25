@@ -1,0 +1,109 @@
+{
+  "goal": "Mengenal empat jenis إعراب, mana yang khusus untuk اسم dan mana yang khusus untuk فعل.",
+  "cards": [
+    {
+      "title": "Empat jenis",
+      "body": "Setiap jenis punya tanda asal:\n**رفع** tandanya ضمة\n**نصب** tandanya فتحة\n**خفض** tandanya كسرة\n**جزم** tandanya سكون"
+    },
+    {
+      "title": "Yang bersama dan yang khusus",
+      "body": "**رفع** dan **نصب** dimiliki اسم dan فعل. **خفض** khusus untuk اسم, dan **جزم** khusus untuk فعل مضارع."
+    },
+    {
+      "title": "Satu titik untuk setiap jenis",
+      "body": "Pada contoh-contoh ada titik berwarna di akhir kata: **رفع** di depannya, **نصب** di atasnya, **خفض** di bawahnya, dan **جزم** berupa lingkaran di atasnya.\nIni mirip dengan titik yang dipakai Abul Aswad ad-Du'ali ketika menandai akhir kata dalam mushaf."
+    }
+  ],
+  "why": {
+    "q1": "Tidak ada خفض pada فعل.",
+    "q2": "Tidak ada جزم pada اسم.",
+    "q3": "Didahului «لم» yang men-جزم-kan, maka akhirnya bersukun.",
+    "q4": "Ia yang diminum, maka ia مفعول به yang منصوب.",
+    "q5": "Didahului حرف خفض, yaitu «على».",
+    "q6": "Akhirnya ضمة, dan ia فاعل.",
+    "q7": "Inilah tanda-tanda asal. Tanda-tanda penggantinya akan dipelajari nanti.",
+    "q8": "Sebagaimana dalam matan.",
+    "q9": "«لن» adalah حرف نصب, dan tandanya فتحة.",
+    "q10": "Didahului حرف خفض, yaitu «في».",
+    "q11": "جزم khusus untuk فعل مضارع, sedangkan ماضٍ itu مبني."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Jenis إعراب mana yang khusus untuk اسم?"
+    },
+    "q2": {
+      "prompt": "Jenis إعراب mana yang khusus untuk فعل?"
+    },
+    "q3": {
+      "prompt": "Apa jenis إعراب kata yang ditandai?"
+    },
+    "q4": {
+      "prompt": "Apa jenis إعراب kata yang ditandai?"
+    },
+    "q5": {
+      "prompt": "Ketuk اسم yang مخفوض"
+    },
+    "q6": {
+      "prompt": "Ketuk اسم yang مرفوع"
+    },
+    "q7": {
+      "text": "Tanda-tanda asal: ضمة untuk {الرفع}, فتحة untuk {النصب}, كسرة untuk {الخفض}, dan سكون untuk {الجزم}"
+    },
+    "q8": {
+      "text": "اسم memiliki الرفع, النصب, dan {الخفض}, dan tidak memiliki {جزم}"
+    },
+    "q9": {
+      "text": "«لَنْ يَكْسَلَ المُجْتَهِدُ»: فعل «يكسل» itu {منصوب} oleh «لن»"
+    },
+    "q10": {
+      "text": "«فِي البَيْتِ رَجُلٌ»: kata «البيت» adalah اسم yang {مخفوض/مجرور}"
+    },
+    "q11": {
+      "prompt": "Kata mana yang bisa menjadi مجزوم?"
+    }
+  },
+  "summary": [
+    {
+      "table": {
+        "head": [
+          "Jenis",
+          "Tanda",
+          "الاسم",
+          "الفعل"
+        ],
+        "rows": [
+          [
+            "الرفع",
+            "الضمة",
+            "✓",
+            "✓"
+          ],
+          [
+            "النصب",
+            "الفتحة",
+            "✓",
+            "✓"
+          ],
+          [
+            "الخفض",
+            "الكسرة",
+            "✓",
+            "—"
+          ],
+          [
+            "الجزم",
+            "السكون",
+            "—",
+            "✓"
+          ]
+        ]
+      }
+    },
+    {
+      "points": [
+        "خفض khusus untuk اسم, dan جزم khusus untuk فعل مضارع.",
+        "ماضٍ dan أمر itu مبني, maka tidak termasuk dalam tabel ini."
+      ]
+    }
+  ]
+}

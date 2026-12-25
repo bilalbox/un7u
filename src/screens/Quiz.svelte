@@ -1,0 +1,227 @@
+<script lang="ts">
+  import { tick, untrack } from 'svelte';
+  import { loadExplanation, nextLesson } from '../content';
+  import type { Collection, Lesson, Passage } from '../content/types';
+  import Example from '../components/Example.svelte';
+  import Icon from '../components/Icon.svelte';
+  import Mixed from '../components/Mixed.svelte';
+  import Question from '../components/Question.svelte';
+  import Rich from '../components/Rich.svelte';
+  import TopBar from '../components/TopBar.svelte';
+  import { PASS, answer, drillQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
+  import { localize, type Item } from '../lib/questions';
+  import { dirOf } from '../lib/text';
+  import { settings } from '../lib/settings.svelte';
+  import { term } from '../lib/terms';
+  import { digits, ui } from '../ui';
+
+  /** Quiz of one lesson, an i'rab drill, or (with neither) a review of due questions. */
+  let { lesson, drill }: { lesson?: Lesson; drill?: Collection } = $props();
+
+  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : reviewQuiz());
+  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : ui.reviewTitle));
+
+  const opening = untrack(make);
+  let queue = $state.raw<Item[]>(opening);
+  let total = $state(opening.length);
+  let at = $state(0);
+  let firstTry = $state(0);
+  let result = $state<{ correct: boolean; solution: string } | null>(null);
+  let nextButton = $state<HTMLButtonElement>();
+
+  const item = $derived(queue[at]);
+  /** Missed questions come back at the end until they are answered right. */
+  const retry = $derived(at >= total);
+  const solved = $derived(at - (queue.length - total) + (result ? 1 : 0));
+
+  async function onanswer(correct: boolean, solution: string) {
+    if (!item) return;
+    result = { correct, solution };
+    if (retry) {
+      if (!correct) queue = [...queue, item];
+    } else {
+      answer(item, correct);
+      if (correct) firstTry++;
+      else queue = [...queue, item];
+    }
+    await tick();
+    nextButton?.focus({ preventScroll: true });
+  }
+
+  function next() {
+    result = null;
+    at++;
+    window.scrollTo(0, 0);
+    if (at >= queue.length && lesson) saveQuiz(lesson.id, firstTry / total);
+  }
+
+  function restart() {
+    queue = make();
+    total = queue.length;
+    at = 0;
+    firstTry = 0;
+    result = null;
+  }
+
+  /** The question in the learner's language. */
+  const shown = $derived(
+    item?.lesson
+      ? loadExplanation(item.lesson.id, settings.locale).then(({ content }) => localize(item, content))
+      : Promise.resolve(item),
+  );
+  const why = $derived(
+    item?.lesson && !item.note
+      ? loadExplanation(item.lesson.id, settings.locale).then(({ content, locale }) => ({
+        text: content.why[item.question.id],
+        locale,
+      }))
+      : undefined,
+  );
+
+  /** Passages met in this session, to read their full i'rab at the end. */
+  const passages = $derived([...new Set(queue.map((i) => i.passage).filter((p): p is Passage => p !== undefined))]);
+</script>
+
+<main class={['page', result && 'answered']}>
+  {#if total === 0}
+    <TopBar label={title} done={0} total={1} />
+    <h1>{title}</h1>
+    <p class="note">{drill ? ui.drillsLocked : ui.reviewEmpty}</p>
+    <a class="button" href="#home">{ui.home}</a>
+  {:else if item}
+    <TopBar label={title} done={solved} {total} />
+    {#if retry}<p class="retry">{ui.retryNote}</p>{/if}
+    {#key at}
+      {#await shown then q}{#if q}<Question item={q} {onanswer} />{/if}{/await}
+    {/key}
+
+    {#if result}
+      <section class={['result', result.correct ? 'right' : 'wrong']} aria-live="polite">
+        <div class="inner">
+          <p class="verdict">
+            <Icon name={result.correct ? 'check' : 'close'} />
+            {result.correct ? ui.right : ui.wrong}
+          </p>
+          {#if !result.correct && !item.note?.endsWith(result.solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(result.solution)}>{term(result.solution)}</bdi></p>{/if}
+          {#if item.note}<Rich text={item.note} />{/if}
+          {#await why then w}
+            {#if w?.text}<div lang={w.locale}><Rich text={w.text} /></div>{/if}
+          {/await}
+          <button class="button" bind:this={nextButton} onclick={next}>
+            {at + 1 >= queue.length ? ui.finish : ui.next}
+          </button>
+        </div>
+      </section>
+    {/if}
+  {:else}
+    {const share = $derived(firstTry / total)}
+    {const following = $derived(lesson && nextLesson(lesson.id))}
+    <div class="end">
+      <p class="score">{ui.score(digits(firstTry), digits(total))}</p>
+      <p>{ui.scoreLabel}</p>
+      <p class="note"><Mixed text={drill ? ui.drillDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
+      {#if lesson && share >= PASS && following}
+        <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
+      {/if}
+      {#if lesson}
+        <button class={['button', share >= PASS && following && 'quiet']} onclick={restart}>{ui.again}</button>
+        {#if share < PASS}<a class="button quiet" href="#lesson-{lesson.id}">{ui.lessonAgain}</a>{/if}
+      {/if}
+      {#if drill}<button class="button" onclick={restart}>{ui.drillAgain}</button>{/if}
+      <a class={['button', (lesson || drill) && 'quiet']} href="#home">{ui.home}</a>
+      {#if passages.length}
+        <h2><Mixed text={ui.readParsing} /></h2>
+        {#each passages as passage}
+          <details>
+            <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
+            <Example example={passage} />
+          </details>
+        {/each}
+      {/if}
+    </div>
+  {/if}
+</main>
+
+<style>
+  .page {
+    min-height: 100dvh;
+  }
+  .answered {
+    /* Room to scroll the question above the result panel. */
+    padding-bottom: 19rem;
+  }
+  h1 {
+    font: 700 2.5rem/1.7 var(--naskh);
+  }
+  .note {
+    margin: 0.75rem 0 1.75rem;
+    color: var(--muted);
+  }
+  .retry {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  .result {
+    position: fixed;
+    inset: auto 0 0;
+    background: var(--tone-tint);
+    border-top: 3px solid var(--tone);
+    max-height: 70dvh;
+    overflow: auto;
+    animation: rise 0.18s ease-out;
+  }
+  .result.right {
+    --tone: var(--right);
+    --tone-tint: var(--right-tint);
+  }
+  .result.wrong {
+    --tone: var(--wrong);
+    --tone-tint: var(--wrong-tint);
+  }
+  .inner {
+    max-width: 38rem;
+    margin-inline: auto;
+    padding: 1rem var(--gutter) calc(1rem + env(safe-area-inset-bottom));
+  }
+  .verdict {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--tone);
+    font-size: 1.1875rem;
+    font-weight: 600;
+  }
+  .result .button {
+    margin-top: 1rem;
+  }
+  @keyframes rise {
+    from {
+      transform: translateY(1rem);
+      opacity: 0;
+    }
+  }
+
+  .end {
+    padding-top: 14vh;
+  }
+  .score {
+    font: 700 3.25rem/1.6 var(--naskh);
+  }
+  .end h2 {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+  details {
+    border-top: 1px solid var(--line);
+  }
+  summary {
+    padding: 0.35rem 0;
+    font: 400 1.6rem/1.9 var(--naskh);
+    cursor: pointer;
+  }
+  .end .button + .button {
+    margin-top: 0.625rem;
+  }
+</style>
