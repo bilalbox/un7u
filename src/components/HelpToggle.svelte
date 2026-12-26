@@ -1,6 +1,6 @@
 <script lang="ts">
   /** Shows the page in the help language and back. Only for learners in Arabic who chose one. */
-  import { helpLocale, shownLocale, switchLocale } from '../lib/settings.svelte';
+  import { helpLocale, shownLocale, switchLocale } from '../lib/display.svelte';
   import { ui } from '../ui';
 
   const help = $derived(helpLocale());

@@ -1,32 +1,34 @@
+/**
+ * Pure, cached Example and Drill Passage search index + quiz-spoiler gating
+ * (`askedIn`). Zero Svelte runes and zero navigation side-channels.
+ */
 import { drills, lessons, loadExplanations, type Explanations } from '../content';
 import type { Collection, Example, Lesson, Locale, Passage } from '../content/types';
+import { catalog } from './catalog';
 import { bare, normalize, toJarr } from './text';
 
-/**
- * Search in the examples of all lessons: by a word, by its translation, or by a
- * grammar term; and in the passages of the i'rab drills, which have no translation.
- */
 export interface Found {
-  key: string;
-  lesson: Lesson;
-  example: Example;
+  readonly key: string;
+  readonly lesson: Lesson;
+  readonly example: Example;
   /** The lesson's explanations, by language. */
-  texts: Explanations;
+  readonly texts: Explanations;
 }
 
 interface Searchable {
-  words: string[];
+  readonly words: readonly string[];
   /** What the lesson is about: its title, its id and the i'rab of the words it marks. */
-  topic: string;
-  irab: string;
-  translation: string;
+  readonly topic: string;
+  readonly irab: string;
+  readonly translation: string;
 }
+
 type Entry = Found & Searchable;
 
 export interface FoundPassage extends Searchable {
-  key: string;
-  collection: Collection;
-  passage: Passage;
+  readonly key: string;
+  readonly collection: Collection;
+  readonly passage: Passage;
 }
 
 /** Either term for the genitive finds both. */
@@ -35,41 +37,49 @@ const arabic = (s: string): string => normalize(toJarr(s));
 const latin = (s: string): string =>
   s.normalize('NFD').replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-/** Finds translations in any of `wanted`. */
-export async function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
-  const all = await Promise.all(
-    lessons.map(async (lesson) => {
-      const texts = await loadExplanations(lesson.id, wanted);
-      return lesson.examples.map((example): Entry => ({
-        key: `${lesson.id}/${example.id}`,
-        lesson,
-        example,
-        texts,
-        words: example.words.map((w) => arabic(w.text)),
-        topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
-        irab: arabic(example.words.map((w) => w.irab).join(' ')),
-        translation: latin(
-          Object.values(texts)
-            .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
-            .join(' '),
-        ),
-      }));
-    }),
-  );
-  return all.flat();
+const indexCache = new Map<string, Promise<Entry[]>>();
+
+/** Finds translations in any of `wanted`. Cached per locale set so revisiting `#examples` is instant. */
+export function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
+  const cacheKey = [...new Set(wanted)].sort().join(',');
+  let pending = indexCache.get(cacheKey);
+  if (!pending) {
+    pending = Promise.all(
+      lessons.map(async (lesson) => {
+        const texts = await loadExplanations(lesson.id, wanted);
+        return lesson.examples.map((example): Entry => ({
+          key: `${lesson.id}/${example.id}`,
+          lesson,
+          example,
+          texts,
+          words: example.words.map((w) => arabic(w.text)),
+          topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
+          irab: arabic(example.words.map((w) => w.irab).join(' ')),
+          translation: latin(
+            Object.values(texts)
+              .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
+              .join(' '),
+          ),
+        }));
+      }),
+    ).then((all) => all.flat());
+    indexCache.set(cacheKey, pending);
+  }
+  return pending;
 }
 
 /** The passages, found by where they are from too. */
-export const passageIndex: FoundPassage[] = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(([collection, list]) =>
-  list.map((passage) => ({
-    key: `drill/${passage.id}`,
-    collection,
-    passage,
-    words: passage.words.map((w) => arabic(w.text)),
-    topic: arabic(passage.source),
-    irab: arabic(passage.words.map((w) => w.irab).join(' ')),
-    translation: '',
-  })),
+export const passageIndex: readonly FoundPassage[] = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(
+  ([collection, list]) =>
+    list.map((passage) => ({
+      key: `drill/${passage.id}`,
+      collection,
+      passage,
+      words: passage.words.map((w) => arabic(w.text)),
+      topic: arabic(passage.source),
+      irab: arabic(passage.words.map((w) => w.irab).join(' ')),
+      translation: '',
+    })),
 );
 
 /** What may stand before a word without being part of it. */
@@ -83,7 +93,8 @@ function rank(e: Searchable, query: string): number | null {
     const asked = arabic(query);
     if (!asked) return null;
     const parts = asked.split(' ');
-    const said = (part: string) => e.words.some((w) => w.startsWith(part) || w.replace(PREFIX, '').startsWith(part.replace(/^ال(?=..)/, '')));
+    const said = (part: string) =>
+      e.words.some((w) => w.startsWith(part) || w.replace(PREFIX, '').startsWith(part.replace(/^ال(?=..)/, '')));
     if (parts.every(said)) return 0;
     // Every i'rab is written with words like «من» and «في».
     if (asked.length < 3) return null;
@@ -99,7 +110,7 @@ function rank(e: Searchable, query: string): number | null {
 }
 
 /** The sentences that fit, best first and then in the order they were in. */
-export function searchExamples<T extends Searchable>(index: T[], query: string): T[] {
+export function searchExamples<T extends Searchable>(index: readonly T[], query: string): T[] {
   return index
     .flatMap((e) => {
       const r = rank(e, query);
@@ -109,21 +120,19 @@ export function searchExamples<T extends Searchable>(index: T[], query: string):
     .map(({ e }) => e);
 }
 
-const letters = (s: string): string => bare(s).replace(/[{}*[\]^]/g, '').split(/[^\u0621-\u064a]+/).filter(Boolean).join(' ');
+const letters = (s: string): string => bare(s).split(/[^\u0621-\u064a]+/).filter(Boolean).join(' ');
 
 /**
  * Examples and passages whose very sentence a written question asks about, by the lessons that
  * ask. Their i'rab is not shown in the search before those lessons are complete.
  */
-export const askedIn: Map<string, Lesson[]> = (() => {
+export const askedIn: ReadonlyMap<string, readonly Lesson[]> = (() => {
   const asked = lessons.map((lesson) => ({
     lesson,
-    texts: lesson.questions.flatMap((q) =>
-      q.type === 'choice' ? [q.prompt, q.sentence ?? '', q.correct, ...q.wrong] : q.type === 'find' ? [q.sentence] : [q.text],
-    ).map((t) => ` ${letters(t)} `),
+    texts: catalog.plainTexts(lesson).map((t) => ` ${letters(t)} `),
   }));
   const map = new Map<string, Lesson[]>();
-  const look = (key: string, words: { text: string }[]) => {
+  const look = (key: string, words: readonly { text: string }[]) => {
     const sentence = ` ${letters(words.map((w) => w.text).join(' '))} `;
     const found = asked.filter((a) => a.texts.some((t) => t.includes(sentence))).map((a) => a.lesson);
     if (found.length) map.set(key, found);
@@ -132,6 +141,3 @@ export const askedIn: Map<string, Lesson[]> = (() => {
   for (const { key, passage } of passageIndex) look(key, passage.words);
   return map;
 })();
-
-/** Kept while the app is open, so that the learner comes back to the same search. */
-export const search = $state<{ query: string; practise: string[] | null; passages: string[] | null }>({ query: '', practise: null, passages: null });

@@ -1,87 +1,88 @@
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { drills, getLesson, lessons } from '../src/content';
-import { drillKey } from '../src/lib/drills';
-import { answer, masteries, masteryOf, meanMastery, resetProgress, saveQuiz, statusOf } from '../src/lib/progress.svelte';
-import { authored, type Item } from '../src/lib/questions';
+import { describe, expect, it } from 'vitest';
+import { getLesson, lessons } from '../src/content';
+import { catalog } from '../src/lib/catalog';
+import { createClock, openLearnerProgress, type LearnerProgress } from '../src/lib/progress';
+import { appCurriculum } from '../src/lib/progress.svelte';
 import { wholePercent } from '../src/ui';
 
-const DAY = 86_400_000;
 const first = getLesson('fil-fail')!;
 const hal = getLesson('hal')!;
-const halWords = Object.values(drills)
-  .flat()
-  .flatMap((p) => p.words.flatMap((w, n) => (w.role && w.needs!.includes('hal') ? [drillKey(p, n)] : [])));
+const halWords = [...catalog.drillKeysForLesson('hal')];
+const written = (l: typeof hal) => catalog.authoredKeys(l.id);
 
-const right = (keys: string[], correct = true) => keys.forEach((key) => answer({ key } as Item, correct));
-const written = (l: typeof hal) => authored(l).map((i) => i.key);
-/** Right on three due days: at once, after a day, and after three more. */
-function known(keys: string[]) {
-  for (const wait of [0, 1, 3]) {
-    vi.setSystemTime(Date.now() + wait * DAY);
-    right(keys);
-  }
+async function fresh() {
+  const clock = createClock(new Date(2026, 0, 1, 12));
+  const progress = await openLearnerProgress({ curriculum: appCurriculum, clock: clock.now });
+  const answerKeys = (keys: readonly string[], correct = true) =>
+    keys.forEach((key) => progress.record({ type: 'answer', key, correct }));
+  const know = (keys: readonly string[]) => {
+    for (const wait of [0, 1, 3]) {
+      clock.advanceDays(wait);
+      answerKeys(keys);
+    }
+  };
+  const masteryOf = (p: LearnerProgress, id: string) => p.snapshot().lessons.get(id)!.mastery;
+  return { clock, progress, answerKeys, know, masteryOf };
 }
 
 describe('mastery of a lesson', () => {
-  beforeEach(async () => {
-    vi.useFakeTimers({ toFake: ['Date'], now: new Date(2026, 0, 1, 12) });
-    await resetProgress();
+  it('starts at nothing and grows with each day its questions are right', async () => {
+    const { clock, progress, answerKeys, masteryOf } = await fresh();
+    expect(masteryOf(progress, first.id)).toBe(0);
+    answerKeys(written(first));
+    expect(masteryOf(progress, first.id)).toBeCloseTo(1 / 3);
+    answerKeys(written(first));
+    expect(masteryOf(progress, first.id)).toBeCloseTo(1 / 3);
+    clock.advanceDays(1);
+    answerKeys(written(first));
+    expect(masteryOf(progress, first.id)).toBeCloseTo(2 / 3);
   });
-  afterEach(() => void vi.useRealTimers());
-
-  it('starts at nothing and grows with each day its questions are right', () => {
-    expect(masteryOf(first)).toBe(0);
-    right(written(first));
-    expect(masteryOf(first)).toBeCloseTo(1 / 3);
-    right(written(first));
-    expect(masteryOf(first)).toBeCloseTo(1 / 3);
-    vi.setSystemTime(Date.now() + DAY);
-    right(written(first));
-    expect(masteryOf(first)).toBeCloseTo(2 / 3);
+  it('is complete from questions alone only where the passages do not use the lesson', async () => {
+    const { progress, know, masteryOf } = await fresh();
+    know(written(first));
+    know(written(hal));
+    expect(masteryOf(progress, first.id)).toBe(1);
+    expect(masteryOf(progress, hal.id)).toBe(0.5);
+    know(halWords);
+    expect(masteryOf(progress, hal.id)).toBe(1);
   });
-  it('is complete from questions alone only where the passages do not use the lesson', () => {
-    known(written(first));
-    known(written(hal));
-    expect(masteryOf(first)).toBe(1);
-    expect(masteryOf(hal)).toBe(0.5);
-    known(halWords);
-    expect(masteryOf(hal)).toBe(1);
-  });
-  it('grows with each new word parsed in a passage, and drops when one is missed', () => {
-    right(halWords.slice(0, 1));
-    const one = masteryOf(hal);
-    right(halWords.slice(1, 2));
+  it('grows with each new word parsed in a passage, and drops when one is missed', async () => {
+    const { clock, progress, answerKeys, masteryOf } = await fresh();
+    answerKeys(halWords.slice(0, 1));
+    const one = masteryOf(progress, hal.id);
+    answerKeys(halWords.slice(1, 2));
     expect(one).toBeGreaterThan(0);
-    expect(masteryOf(hal)).toBeGreaterThan(one);
-    vi.setSystemTime(Date.now() + DAY);
-    right(halWords.slice(1, 2), false);
-    expect(masteryOf(hal)).toBeCloseTo(one);
+    expect(masteryOf(progress, hal.id)).toBeGreaterThan(one);
+    clock.advanceDays(1);
+    answerKeys(halWords.slice(1, 2), false);
+    expect(masteryOf(progress, hal.id)).toBeCloseTo(one);
   });
-  it('does not ask for every word of a common lesson', () => {
-    const keys = Object.values(drills)
-      .flat()
-      .flatMap((p) => p.words.flatMap((w, n) => (w.role && w.needs!.includes('fail') ? [drillKey(p, n)] : [])));
+  it('does not ask for every word of a common lesson', async () => {
+    const { progress, answerKeys, know, masteryOf } = await fresh();
+    const keys = [...catalog.drillKeysForLesson('fail')];
     expect(keys.length).toBeGreaterThan(20);
-    right(keys.slice(0, 20));
-    const some = masteryOf(getLesson('fail')!);
-    right(keys.slice(20, 25));
-    expect(masteryOf(getLesson('fail')!)).toBeGreaterThan(some);
-    known(keys.slice(0, 20));
-    expect(masteryOf(getLesson('fail')!)).toBe(0.5);
+    answerKeys(keys.slice(0, 20));
+    const some = masteryOf(progress, 'fail');
+    answerKeys(keys.slice(20, 25));
+    expect(masteryOf(progress, 'fail')).toBeGreaterThan(some);
+    know(keys.slice(0, 20));
+    expect(masteryOf(progress, 'fail')).toBe(0.5);
   });
-  it('is called mastered only when it is full', () => {
-    saveQuiz('hal', 1);
-    known(written(hal));
-    expect(statusOf(hal)).toBe('done');
-    known(halWords);
-    expect(statusOf(hal)).toBe('mastered');
+  it('is called mastered only when it is full', async () => {
+    const { progress, know } = await fresh();
+    progress.record({ type: 'quiz', lessonId: 'hal', share: 1 });
+    know(written(hal));
+    expect(progress.snapshot().lessons.get('hal')!.status).toBe('done');
+    know(halWords);
+    expect(progress.snapshot().lessons.get('hal')!.status).toBe('mastered');
   });
-  it('is averaged over lessons, and kept for comparison', () => {
-    const before = masteries();
-    known(written(first));
-    expect(before.get('fil-fail')).toBe(0);
-    expect(masteries().get('fil-fail')).toBe(1);
-    expect(meanMastery(lessons)).toBeCloseTo(1 / lessons.length);
+  it('is averaged over lessons, and kept for comparison', async () => {
+    const { progress, know } = await fresh();
+    const before = progress.snapshot();
+    know(written(first));
+    expect(before.lessons.get('fil-fail')!.mastery).toBe(0);
+    expect(progress.snapshot().lessons.get('fil-fail')!.mastery).toBe(1);
+    expect(progress.snapshot().overallMastery).toBeCloseTo(1 / lessons.length);
   });
 });
 

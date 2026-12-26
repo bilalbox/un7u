@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { drills, getLesson, lessons, loadExplanation, locales } from '../src/content';
 import type { Word, Branch, SummaryBlock } from '../src/content/types';
-import { drillItem } from '../src/lib/drills';
-import type { Fade } from '../src/lib/harakat';
-import { bank, checkCloze, checkTyped, clozeGroups, derived, findWords, localize, parseBlanks } from '../src/lib/questions';
+import { catalog } from '../src/lib/catalog';
+import type { Fade } from '../src/lib/irab';
+import { createAttempt } from '../src/lib/question';
 import { bare, normalize, toJarr } from '../src/lib/text';
 import { layoutTree } from '../src/lib/tree';
 
@@ -65,33 +65,42 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
 
   it('has sound questions', () => {
     expect(new Set(lesson.questions.map((q) => q.id)).size).toBe(lesson.questions.length);
-    for (const q of lesson.questions) {
-      if (q.type === 'choice') {
+    for (const item of catalog.authored(lesson)) {
+      const q = item.question;
+      const attempt = createAttempt(item);
+      if (attempt.kind === 'choice' && q.type === 'choice') {
         expect(new Set([q.correct, ...q.wrong]).size, q.id).toBe(4);
-      } else if (q.type === 'find') {
-        const words = findWords(q);
-        expect(words.filter((w) => w.correct).length, q.id).toBe(1);
-        expect(words.length, q.id).toBeGreaterThanOrEqual(3);
-      } else if (q.type === 'cloze') {
-        const answers = parseBlanks(q.text).blanks.map((b) => b.accepted[0]!);
-        expect(checkCloze(q, answers).every(Boolean), q.id).toBe(true);
-        expect(bank(q).length, q.id).toBeGreaterThan(answers.length);
+      } else if (attempt.kind === 'find') {
+        expect(attempt.words.filter((w) => w.correct).length, q.id).toBe(1);
+        expect(attempt.words.length, q.id).toBeGreaterThanOrEqual(3);
+      } else if (attempt.kind === 'cloze' && q.type === 'cloze') {
+        expect(attempt.blanks.length, q.id).toBeGreaterThanOrEqual(1);
+        expect(attempt.bank.length, q.id).toBeGreaterThan(attempt.blanks.length);
+        let a = attempt;
+        const answers = [...q.text.matchAll(/\{\^?([^/}]+)/g)].map((m) => m[1]!);
+        for (const ans of answers) {
+          const chip = a.bank.find((c) => !c.used && c.text === ans);
+          expect(chip, q.id).toBeDefined();
+          a = a.toggleBank(chip!.index);
+        }
+        expect(a.submit().result?.correct, q.id).toBe(true);
         for (const extra of q.extra) expect(answers, q.id).not.toContain(extra);
-      } else {
-        const { blanks } = parseBlanks(q.text);
-        expect(blanks.length, q.id).toBe(1);
-        for (const a of blanks[0]!.accepted) {
-          expect(checkTyped(q, a), q.id).toBe(true);
-          expect(normalize(a), q.id).not.toBe('');
+      } else if (attempt.kind === 'type' && q.type === 'type') {
+        const matches = [...q.text.matchAll(/\{([^}]+)\}/g)];
+        expect(matches.length, q.id).toBe(1);
+        for (const accepted of matches[0]![1]!.split('/')) {
+          expect(attempt.setInput(accepted).submit().result?.correct, q.id).toBe(true);
+          expect(normalize(accepted), q.id).not.toBe('');
         }
       }
     }
   });
 
   it('builds example questions with one right answer', () => {
-    for (const { question: q } of derived(lesson)) {
-      if (q.type === 'choice') expect(new Set([q.correct, ...q.wrong]).size).toBe(q.wrong.length + 1);
-      if (q.type === 'find') expect(findWords(q).filter((w) => w.correct).length).toBe(1);
+    for (const item of catalog.derived(lesson)) {
+      const attempt = createAttempt(item);
+      if (attempt.kind === 'choice') expect(new Set(attempt.options.map((o) => o.text)).size).toBe(attempt.options.length);
+      if (attempt.kind === 'find') expect(attempt.words.filter((w) => w.correct).length).toBe(1);
     }
   });
 
@@ -123,19 +132,29 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
       if ('table' in b) for (const r of b.table.rows) expect(r.length).toBe(b.table.head.length);
     expect(Object.keys(content.notice ?? {})).toEqual(lesson.examplesFirst ? lesson.examples.map((e) => e.id) : []);
     expect(Object.keys(content.questions ?? {}).filter((id) => !lesson.questions.some((q) => q.id === id))).toEqual([]);
-    for (const question of lesson.questions) {
-      const { question: q } = localize({ key: '', lesson, question }, content);
-      if (q.type === 'choice') expect(new Set([q.correct, ...q.wrong]).size, q.id).toBe(4);
-      if (q.type === 'cloze' || q.type === 'type') {
-        const { blanks } = parseBlanks(q.text);
-        const original = parseBlanks((question as typeof q).text).blanks;
+    for (const item of catalog.authored(lesson)) {
+      const base = createAttempt(item);
+      const loc = base.localize(content);
+      const q = loc.item.question;
+      if (loc.kind === 'choice' && q.type === 'choice') expect(new Set([q.correct, ...q.wrong]).size, q.id).toBe(4);
+      if ((loc.kind === 'cloze' && base.kind === 'cloze') || (loc.kind === 'type' && base.kind === 'type')) {
+        const parse = (t: string) =>
+          [...t.matchAll(/\{(\^?)([^}]+)\}/g)].map((m) => ({ free: m[1] === '^', accepted: m[2]!.split('/') }));
+        const blanks = parse(loc.text);
+        const original = parse(base.text);
         expect(blanks.map((b) => b.free), q.id).toEqual(original.map((b) => b.free));
         // Answers are Arabic terms and examples in every language.
         for (const [i, b] of blanks.entries())
           if (/[\u0600-\u06ff]/.test(b.accepted[0]!)) expect(b.accepted, q.id).toEqual(expect.arrayContaining(original[i]!.accepted));
-        expect(clozeGroups(q.text).flatMap((g) => g.parts).filter((p) => 'blank' in p).length, q.id).toBe(blanks.length);
-        if (q.type === 'cloze') {
-          expect(checkCloze(q, blanks.map((b) => b.accepted[0]!)).every(Boolean), q.id).toBe(true);
+        expect(loc.groups.flatMap((g) => g.parts).filter((p) => 'blank' in p).length, q.id).toBe(blanks.length);
+        if (loc.kind === 'cloze' && q.type === 'cloze') {
+          let a = loc;
+          for (const b of blanks) {
+            const chip = a.bank.find((c) => !c.used && c.text === b.accepted[0]!);
+            expect(chip, q.id).toBeDefined();
+            a = a.toggleBank(chip!.index);
+          }
+          expect(a.submit().result?.correct, q.id).toBe(true);
           for (const extra of q.extra) expect(blanks.map((b) => b.accepted[0]), q.id).not.toContain(extra);
         }
       }
@@ -266,19 +285,21 @@ describe.each(Object.entries(drills))('drills: %s', (collection, passages) => {
         if (!w.role) return;
         for (let seen = 0; seen < 4; seen++)
           for (const level of [0, 1, 2] as Fade[]) {
-            const { question: q, reveal } = drillItem(collection as 'quran', p, n, { seen, level, known: new Set() });
+            const item = catalog.drillItem(collection as 'quran', p, n, { seen, level, knownRoles: new Set() });
+            const q = item.question;
+            const attempt = createAttempt(item);
             const at = `${p.id} ${w.text} ${q.type}`;
-            if (q.type === 'choice') {
+            if (attempt.kind === 'choice' && q.type === 'choice') {
               expect(q.correct, at).toBeTruthy();
               expect(new Set([q.correct, ...q.wrong]).size, at).toBe(4);
-            } else if (q.type === 'find') {
-              const words = findWords(q);
-              expect(words.length, at).toBe(p.words.length);
-              expect(words.filter((x) => x.correct).length, at).toBe(1);
-              expect(words.filter((x) => x.about).length, at).toBe(1);
-              expect(findWords({ ...q, sentence: reveal! }).length, at).toBe(words.length);
-            } else if (q.type === 'cloze') {
-              const answers = parseBlanks(q.text).blanks.map((b) => b.accepted[0]!);
+            } else if (attempt.kind === 'find') {
+              expect(attempt.words.length, at).toBe(p.words.length);
+              expect(attempt.words.filter((x) => x.correct).length, at).toBe(1);
+              expect(attempt.words.filter((x) => x.about).length, at).toBe(1);
+              const rightIdx = attempt.words.findIndex((x) => x.correct);
+              expect(attempt.pick(rightIdx).words.length, at).toBe(attempt.words.length);
+            } else if (attempt.kind === 'cloze' && q.type === 'cloze') {
+              const answers = [...q.text.matchAll(/\{\^?([^/}]+)/g)].map((m) => m[1]!);
               expect(answers.length, at).toBeGreaterThanOrEqual(1);
               expect(new Set([...answers, ...q.extra]).size, at).toBe(answers.length + q.extra.length);
               for (const a of answers) expect(q.text.split(a).length, `${at}: ${q.text}`).toBe(2);

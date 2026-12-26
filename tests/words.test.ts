@@ -1,9 +1,11 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { getLesson, lessons, loadExplanation } from '../src/content';
-import { dueCount, exportProgress, importProgress, resetProgress, saveQuiz, recordOf } from '../src/lib/progress.svelte';
+import { catalog } from '../src/lib/catalog';
+import { openLearnerProgress } from '../src/lib/progress';
+import { appCurriculum } from '../src/lib/progress.svelte';
 import { bare } from '../src/lib/text';
 import exempt from './not-asked.json';
-import { clearWords, findWord, isKnown, recordWord, savedWords, vocabulary, wordQuestion, wordsToAsk } from '../src/lib/words.svelte';
+import { findWord, isKnown, vocabulary, wordsToAsk } from '../src/lib/words';
 
 /** Words a warm-up asks at most. */
 const LIMIT = 12;
@@ -34,7 +36,7 @@ describe('word list', () => {
   it('offers one right meaning and three different wrong ones', () => {
     for (const w of vocabulary)
       for (const locale of ['en', 'id'] as const) {
-        const { question: q } = wordQuestion(w, locale, '?');
+        const { question: q } = catalog.wordItem(w, locale);
         if (q.type !== 'choice') throw new Error('not a choice');
         expect(new Set([q.correct, ...q.wrong]).size, w.id).toBe(4);
       }
@@ -74,60 +76,71 @@ describe.each(withWarmUp.map((l) => [l.id, l] as const))('words of %s', (id, les
 describe('warm-up', () => {
   const first = getLesson('fil-fail')!;
   const second = getLesson('fail-maful')!;
-  const ids = (l: typeof first) => wordsToAsk(l, 'id').map((w) => w.id);
-  beforeEach(clearWords);
+  const fresh = () => openLearnerProgress({ curriculum: appCurriculum });
 
-  it('asks the new words only, and none in Arabic', () => {
-    expect(wordsToAsk(first, 'id').every((w) => w.lesson === first.id)).toBe(true);
-    expect(wordsToAsk(first, 'en').length).toBeGreaterThan(5);
-    expect(wordsToAsk(first, 'ar')).toEqual([]);
+  it('asks the new words only, and none in Arabic', async () => {
+    const progress = await fresh();
+    const states = progress.snapshot().words;
+    expect(wordsToAsk(first, 'id', states).every((w) => w.lesson === first.id)).toBe(true);
+    expect(wordsToAsk(first, 'en', states).length).toBeGreaterThan(5);
+    expect(wordsToAsk(first, 'ar', states)).toEqual([]);
   });
-  it('asks a missed word again in a later lesson that uses it, but not a skipped one', () => {
+  it('asks a missed word again in a later lesson that uses it, but not a skipped one', async () => {
+    const progress = await fresh();
+    const ids = (l: typeof first) => wordsToAsk(l, 'id', progress.snapshot().words).map((w) => w.id);
     expect(ids(second)).not.toContain('talib');
-    recordWord(word('talib'), false);
-    recordWord(word('haqq'), false);
+    progress.record({ type: 'word', wordId: word('talib').id, correct: false });
+    progress.record({ type: 'word', wordId: word('haqq').id, correct: false });
     expect(ids(second)).toContain('talib');
     expect(ids(second)).not.toContain('haqq');
     expect(ids(getLesson('hal')!)).toContain('talib');
   });
-  it('counts a word as known, in every form, once it is answered right', () => {
+  it('counts a word as known, in every form, once it is answered right', async () => {
+    const progress = await fresh();
     const { words } = first.examples[0]!;
-    expect(isKnown(first, words[1]!.text)).toBe(false);
-    recordWord(word('talib'), true);
-    expect(isKnown(first, words[1]!.text)).toBe(true);
-    expect(isKnown(second, 'الطَّالِبَ')).toBe(true);
-    expect(isKnown(lessons.find((l) => l.unit === 2)!, 'الطَّالِبُ')).toBe(true);
-    expect(ids(first)).not.toContain('talib');
+    expect(isKnown(first, words[1]!.text, progress.snapshot().words)).toBe(false);
+    progress.record({ type: 'word', wordId: word('talib').id, correct: true });
+    const states = progress.snapshot().words;
+    expect(isKnown(first, words[1]!.text, states)).toBe(true);
+    expect(isKnown(second, 'الطَّالِبَ', states)).toBe(true);
+    expect(isKnown(lessons.find((l) => l.unit === 2)!, 'الطَّالِبُ', states)).toBe(true);
+    expect(wordsToAsk(first, 'id', states).map((w) => w.id)).not.toContain('talib');
   });
 });
 
 describe('copy of the progress', () => {
-  beforeEach(resetProgress);
+  const fresh = () => openLearnerProgress({ curriculum: appCurriculum });
 
-  it('includes the words', async () => {
-    recordWord(word('talib'), true);
-    recordWord(word('bab'), false);
-    saveQuiz('fil-fail', 0.9);
-    const copy = exportProgress();
-    await resetProgress();
-    expect(savedWords()).toEqual({});
-    expect(await importProgress(copy)).toBe(true);
-    expect(savedWords()).toEqual({ talib: 'known', bab: 'missed' });
-    expect(recordOf('fil-fail')?.best).toBe(0.9);
+  it('includes the words and hints', async () => {
+    const progress = await fresh();
+    progress.record({ type: 'word', wordId: word('talib').id, correct: true });
+    progress.record({ type: 'word', wordId: word('bab').id, correct: false });
+    progress.record({ type: 'hint', hint: 'choice' });
+    progress.record({ type: 'quiz', lessonId: 'fil-fail', share: 0.9 });
+    const copy = progress.exportBackup();
+    await progress.reset();
+    expect(progress.snapshot().words.size).toBe(0);
+    expect(progress.snapshot().hints.size).toBe(0);
+    expect(await progress.importBackup(copy)).toBe(true);
+    expect(Object.fromEntries(progress.snapshot().words)).toEqual({ talib: 'known', bab: 'missed' });
+    expect(progress.snapshot().hints.has('choice')).toBe(true);
+    expect(progress.snapshot().lessons.get('fil-fail')?.best).toBe(0.9);
   });
   it('keeps answers to questions no longer asked, but does not call them due', async () => {
+    const progress = await fresh();
     const record = (key: string) => ({ key, box: 1, due: 0, seen: 1, right: 1 });
     const keys = ['fil-fail/q1', 'hal/q1', 'hal/q4', 'hal/q12', 'fail/q3', 'fail/e1-1-irab'];
-    await importProgress(JSON.stringify({ app: 'nahw', version: 1, questions: keys.map(record), lessons: [] }));
-    expect(dueCount()).toBe(4);
-    expect(JSON.parse(exportProgress()).questions.length).toBe(keys.length);
+    await progress.importBackup(JSON.stringify({ app: 'nahw', version: 1, questions: keys.map(record), lessons: [] }));
+    expect(progress.snapshot().dueKeys).toHaveLength(4);
+    expect(JSON.parse(progress.exportBackup()).questions.length).toBe(keys.length);
   });
   it('still loads when it was made before the warm-up, or has damaged words', async () => {
+    const progress = await fresh();
     const old = { app: 'nahw', version: 1, questions: [{ key: 'fil-fail/q3', box: 3, due: 0, seen: 3, right: 3 }], lessons: [{ key: 'fil-fail', best: 1, step: 0, updated: 1 }] };
-    expect(await importProgress(JSON.stringify(old))).toBe(true);
-    expect(recordOf('fil-fail')?.best).toBe(1);
-    expect(savedWords()).toEqual({});
-    expect(await importProgress(JSON.stringify({ ...old, words: { talib: 'x', bab: 'known' } }))).toBe(true);
-    expect(savedWords()).toEqual({ bab: 'known' });
+    expect(await progress.importBackup(JSON.stringify(old))).toBe(true);
+    expect(progress.snapshot().lessons.get('fil-fail')?.best).toBe(1);
+    expect(progress.snapshot().words.size).toBe(0);
+    expect(await progress.importBackup(JSON.stringify({ ...old, words: { talib: 'x', bab: 'known' } }))).toBe(true);
+    expect(Object.fromEntries(progress.snapshot().words)).toEqual({ bab: 'known' });
   });
 });

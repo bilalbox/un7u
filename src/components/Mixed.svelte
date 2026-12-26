@@ -3,7 +3,7 @@
    * Text that may mix Arabic with another language. Every Arabic run is set apart
    * so that it reads right to left without disturbing the words around it.
    */
-  import { term } from '../lib/terms';
+  import { term } from '../lib/display.svelte';
   import { dirOf, mixed } from '../lib/text';
   let { text, dir = dirOf(text), raw = false }: {
     text: string;

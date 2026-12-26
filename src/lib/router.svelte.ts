@@ -1,46 +1,83 @@
 import type { Collection } from '../content/types';
-import { backToArabic } from './settings.svelte';
+import { backToArabic } from './display.svelte';
 
-/** Hash routes (`#lesson-kalam`), so the app works from any folder and offline. */
+/** Hash routes (`#lesson-kalam`, `#practice?q=...`), so the app works from any folder and offline. */
 
 export type Route =
-  | { name: 'home' }
-  | { name: 'lesson'; id: string }
-  | { name: 'quiz'; id: string }
-  | { name: 'try'; from: Collection | 'found' }
-  | { name: 'review' }
-  | { name: 'drills' }
-  | { name: 'examples' }
-  | { name: 'practice' }
-  | { name: 'drill'; collection: Collection }
-  | { name: 'options' };
+  | { readonly name: 'home' }
+  | { readonly name: 'lesson'; readonly id: string }
+  | { readonly name: 'quiz'; readonly id: string }
+  | { readonly name: 'try'; readonly from: Collection | 'found'; readonly query: string }
+  | { readonly name: 'review' }
+  | { readonly name: 'drills' }
+  | { readonly name: 'examples'; readonly query: string }
+  | { readonly name: 'practice'; readonly query: string }
+  | { readonly name: 'drill'; readonly collection: Collection }
+  | { readonly name: 'options' };
 
-export type Path = '' | 'drills' | 'examples' | 'practice' | `drill-${Collection}` | `try-${Collection | 'found'}` | 'review' | 'options' | `lesson-${string}` | `quiz-${string}`;
+export type Path =
+  | ''
+  | 'drills'
+  | 'examples'
+  | `examples?q=${string}`
+  | 'practice'
+  | `practice?q=${string}`
+  | `drill-${Collection}`
+  | `try-${Collection | 'found'}`
+  | `try-found?q=${string}`
+  | 'review'
+  | 'options'
+  | `lesson-${string}`
+  | `quiz-${string}`;
+
+const withQuery = (base: 'examples' | 'practice' | 'try-found', query: string): Path => {
+  const trimmed = query.trim();
+  return (trimmed ? `${base}?q=${encodeURIComponent(trimmed)}` : base) as Path;
+};
+
+export const examplesPath = (query = ''): Path => withQuery('examples', query);
+export const practicePath = (query = ''): Path => withQuery('practice', query);
+export const tryFoundPath = (query = ''): Path => withQuery('try-found', query);
+
+export function parseHash(raw: string): Route {
+  const hash = raw.startsWith('#') ? raw.slice(1) : raw;
+  const qIndex = hash.indexOf('?');
+  const path = qIndex >= 0 ? hash.slice(0, qIndex) : hash;
+  const query = qIndex >= 0 ? new URLSearchParams(hash.slice(qIndex + 1)).get('q') ?? '' : '';
+
+  const [, name, id] = /^(lesson|quiz)-(.+)$/.exec(path) ?? [];
+  if (name && id) return { name: name as 'lesson' | 'quiz', id };
+  if (path === 'review') return { name: 'review' };
+  if (path === 'drills') return { name: 'drills' };
+  if (path === 'examples') return { name: 'examples', query };
+  if (path === 'practice') return { name: 'practice', query };
+  const drill = /^drill-(quran|hadith|hikam)$/.exec(path);
+  if (drill) return { name: 'drill', collection: drill[1] as Collection };
+  const free = /^try-(quran|hadith|hikam|found)$/.exec(path);
+  if (free) return { name: 'try', from: free[1] as Collection | 'found', query: free[1] === 'found' ? query : '' };
+  if (path === 'options') return { name: 'options' };
+  return { name: 'home' };
+}
 
 export function go(path: Path): void {
   location.hash = path;
 }
 
-function parse(hash: string): Route {
-  const [, name, id] = /^#?(lesson|quiz)-(.+)$/.exec(hash) ?? [];
-  if (name && id) return { name: name as 'lesson' | 'quiz', id };
-  if (hash === '#review') return { name: 'review' };
-  if (hash === '#drills') return { name: 'drills' };
-  if (hash === '#examples') return { name: 'examples' };
-  if (hash === '#practice') return { name: 'practice' };
-  const drill = /^#drill-(quran|hadith|hikam)$/.exec(hash);
-  if (drill) return { name: 'drill', collection: drill[1] as Collection };
-  const free = /^#try-(quran|hadith|hikam|found)$/.exec(hash);
-  if (free) return { name: 'try', from: free[1] as Collection | 'found' };
-  if (hash === '#options') return { name: 'options' };
-  return { name: 'home' };
+/** Updates the URL hash query in place without triggering a full screen remount. */
+export function replaceHash(path: Path): void {
+  if (typeof history !== 'undefined' && typeof location !== 'undefined') {
+    const next = path ? `#${path}` : '#home';
+    if (location.hash !== next) history.replaceState(null, '', next);
+  }
 }
 
-let current = $state.raw<Route>(parse(location.hash));
-window.addEventListener('hashchange', () => {
-  backToArabic();
-  current = parse(location.hash);
-  window.scrollTo(0, 0);
-});
+let current = $state.raw<Route>(parseHash(typeof location !== 'undefined' ? location.hash : ''));
+if (typeof window !== 'undefined') {
+  window.addEventListener('hashchange', () => {
+    backToArabic();
+    current = parseHash(location.hash);
+    window.scrollTo(0, 0);
+  });
+}
 
 export const route = (): Route => current;

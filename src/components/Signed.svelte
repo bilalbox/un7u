@@ -4,58 +4,25 @@
    * that is there; hollow is a built word or pronoun that has none and only holds
    * the place. Until the outlines are loaded the word is plain.
    */
-  import type { Word } from '../content/types';
-  import type { State } from '../lib/irab';
-  import { drawingOf, shapes, type Glyph } from '../lib/shapes.svelte';
-  import { partsOf } from '../lib/signs';
+  import type { WordInput } from '../lib/irab';
+  import { shapes } from '../lib/shapes.svelte';
+  import { layoutSignedWord, type Glyph } from '../lib/signed';
 
-  let { word, shown = true }: { word: Pick<Word, 'text' | 'irab' | 'guide'>; shown?: boolean } = $props();
-
-  /** Units of the font to one em, and how far its baseline is below the middle of a line. */
-  const EM = 2048;
-  const BASELINE = 662;
-  const RING = 140;
-  const GAP = 250;
-
-  const drawing = $derived(drawingOf(word.text, shapes()));
-  const parts = $derived(shown ? partsOf(word) : []);
-  const inside = (g: Glyph, p: (typeof parts)[number]) => 'from' in p && g.at >= p.from && g.at < p.to;
-
-  const layers = $derived.by(() => {
-    if (!drawing) return undefined;
-    const { glyphs } = drawing;
-    const coloured = parts.filter((p) => p.kind === 'sign' || p.kind === 'place');
-    const rings = parts.flatMap((p): { kind: string; state: State; x: number; y: number }[] => {
-      if (p.kind === 'dropped') return [{ ...p, x: Math.min(...glyphs.map((g) => g.box[0])) - RING - 90, y: 260 }];
-      if (p.kind !== 'implied') return [];
-      const letter = glyphs.filter((g) => inside(g, p));
-      const base = letter.find((g) => g.at === p.from) ?? letter[0]!;
-      const y = p.state === 'khafd' ? Math.min(...letter.map((g) => g.box[1])) - GAP : Math.max(...letter.map((g) => g.box[3])) + GAP;
-      return [{ ...p, x: (base.box[0] + base.box[2]) / 2, y }];
-    });
-    return {
-      plain: glyphs.filter((g) => !coloured.some((p) => inside(g, p))),
-      coloured: coloured.map((p) => ({ ...p, glyphs: glyphs.filter((g) => inside(g, p)) })),
-      rings,
-    };
-  });
+  let { word, shown = true }: { word: WordInput; shown?: boolean } = $props();
+  const layout = $derived(layoutSignedWord(word, shapes(), shown));
 </script>
 
-{#snippet outlines(list: Glyph[])}
+{#snippet outlines(list: readonly Glyph[])}
   {#each list as g}<path d={g.path} transform="translate({g.x} {-g.y}) scale(1 -1)" />{/each}
 {/snippet}
 
-{#if drawing && layers}
+{#if layout}
   <span class="signed" lang="ar" dir="rtl">
     <!-- The text keeps its place, and is what screen readers read. -->
     <span class="text">{word.text}</span>
-    <svg
-      viewBox="0 {-EM - BASELINE} {drawing.width} {2 * EM}"
-      style:width="{drawing.width / EM}em"
-      aria-hidden="true"
-    >
-      {@render outlines(layers.plain)}
-      {#each layers.coloured as part}
+    <svg viewBox={layout.viewBox} style:width="{layout.widthEm}em" aria-hidden="true">
+      {@render outlines(layout.plain)}
+      {#each layout.coloured as part}
         {#if part.kind === 'place'}
           <g class="edge {part.state}">{@render outlines(part.glyphs)}</g>
           <g class="hollow">{@render outlines(part.glyphs)}</g>
@@ -63,8 +30,8 @@
           <g class="sign {part.state}">{@render outlines(part.glyphs)}</g>
         {/if}
       {/each}
-      {#each layers.rings as ring}
-        <circle class={[ring.kind, ring.state]} cx={ring.x} cy={-ring.y} r={RING} />
+      {#each layout.rings as ring}
+        <circle class={[ring.kind, ring.state]} cx={ring.x} cy={-ring.y} r={layout.ringRadius} />
       {/each}
     </svg>
   </span>

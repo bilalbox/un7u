@@ -2,15 +2,12 @@
   import { locales } from '../content';
   import samples from '../content/samples.json';
   import Mixed from '../components/Mixed.svelte';
-  import HelpToggle from '../components/HelpToggle.svelte';
-  import Icon from '../components/Icon.svelte';
+  import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
-  import { storageWorks } from '../lib/db';
+  import { chooseHelp, chooseLocale, settings, term, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
-  import { exportProgress, importProgress, resetProgress } from '../lib/progress.svelte';
+  import { progress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
-  import { chooseHelp, chooseLocale, helpLocale, settings, type Help } from '../lib/settings.svelte';
-  import { term } from '../lib/terms';
   import { LANGUAGE_NAMES, ui } from '../ui';
 
   const states: State[] = ['raf', 'nasb', 'khafd', 'jazm'];
@@ -25,7 +22,7 @@
   let picker = $state<HTMLInputElement>();
 
   function save() {
-    const url = URL.createObjectURL(new Blob([exportProgress()], { type: 'application/json' }));
+    const url = URL.createObjectURL(new Blob([progress.exportBackup()], { type: 'application/json' }));
     const a = Object.assign(document.createElement('a'), { href: url, download: 'nahw-progress.json' });
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
@@ -34,12 +31,12 @@
   async function restore() {
     const file = picker?.files?.[0];
     if (!file) return;
-    message = (await importProgress(await file.text())) ? 'imported' : 'importFailed';
+    message = (await progress.importBackup(await file.text())) ? 'imported' : 'importFailed';
     picker!.value = '';
   }
 
   async function reset() {
-    await resetProgress();
+    await progress.reset();
     confirming = false;
   }
 </script>
@@ -56,11 +53,9 @@
 {/snippet}
 
 <main class="page">
-  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
-    <a href="#home" aria-label={ui.home}><Icon name="close" /></a>
-    <h1><bdi>{ui.settings}</bdi></h1>
-    <HelpToggle />
-  </header>
+  <ScreenHeader>
+    {#snippet title()}<bdi>{ui.settings}</bdi>{/snippet}
+  </ScreenHeader>
 
   {#if locales.length > 1}
     {@render choice(ui.language, locales.map((l) => [l, LANGUAGE_NAMES[l]]), settings.locale, (v) => chooseLocale(v as typeof settings.locale))}
@@ -107,7 +102,7 @@
 
   <section>
     <h2>{ui.progress}</h2>
-    {#if !storageWorks}<p>{ui.progressMemory}</p>{:else if canExport}<p>{ui.progressNote}</p>{/if}
+    {#if !progress.durable}<p>{ui.progressMemory}</p>{:else if canExport}<p>{ui.progressNote}</p>{/if}
     <div class="stack">
       {#if canExport}
         <button class="button quiet" onclick={save}>{ui.export}</button>
@@ -129,24 +124,6 @@
 </main>
 
 <style>
-  header {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin-bottom: 1.25rem;
-  }
-  header a {
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    margin-inline-start: -0.6rem;
-  }
-  h1 {
-    flex: 1;
-    font-size: 1.375rem;
-    font-weight: 600;
-  }
   h2,
   legend {
     padding: 0;

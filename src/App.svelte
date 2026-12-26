@@ -2,7 +2,7 @@
   import { getLesson } from './content';
   import { applyUpdate, pwa } from './lib/pwa.svelte';
   import { route } from './lib/router.svelte';
-  import { announcedLocale, applySettings, helpLocale, switchLocale } from './lib/settings.svelte';
+  import { announcedLocale, helpLocale, persistSettings, settings, shownLocale, switchLocale } from './lib/display.svelte';
   import Drills from './screens/Drills.svelte';
   import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
@@ -11,7 +11,22 @@
   import Settings from './screens/Settings.svelte';
   import { LANGUAGE_NAMES, ui } from './ui';
 
-  $effect.pre(applySettings);
+  /** A theme chosen by a page that embeds the app; followed while ours is "auto". */
+  const outerTheme = document.documentElement.dataset['theme'];
+
+  $effect.pre(() => {
+    const root = document.documentElement;
+    const theme = settings.theme === 'auto' ? outerTheme : settings.theme;
+    if (theme) root.dataset['theme'] = theme;
+    else delete root.dataset['theme'];
+    const lang = shownLocale();
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    root.dataset['size'] = String(settings.size);
+    // Track all persisted setting fields and save through the Storage seam.
+    void [settings.locale, settings.localeChosen, settings.help, settings.harakat, settings.terms];
+    persistSettings();
+  });
 
   const at = $derived(route());
   /** Alt+L, by the key's place, so that it works on an Arabic keyboard and while typing an answer. */
@@ -44,15 +59,15 @@
   {:else if at.name === 'drills'}
     <Drills />
   {:else if at.name === 'drill'}
-    <Quiz drill={at.collection} />
+    <Quiz mode={{ kind: 'drill', collection: at.collection }} />
   {:else if at.name === 'try'}
-    <Quiz free={at.from} />
+    <Quiz mode={{ kind: 'free', from: at.from, query: at.query }} />
   {:else if at.name === 'examples'}
-    <Examples />
+    <Examples initialQuery={at.query} />
   {:else if at.name === 'practice'}
-    <Quiz practice />
+    <Quiz mode={{ kind: 'practice', query: at.query }} />
   {:else if at.name === 'review'}
-    <Quiz />
+    <Quiz mode={{ kind: 'review' }} />
   {:else if !lesson}
     <main class="page">
       <p>{ui.notFound}</p>
@@ -61,7 +76,7 @@
   {:else if at.name === 'lesson'}
     <Lesson {lesson} />
   {:else}
-    <Quiz {lesson} />
+    <Quiz mode={{ kind: 'lesson', lesson }} />
   {/if}
 {/key}
 

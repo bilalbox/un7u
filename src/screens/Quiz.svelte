@@ -1,7 +1,6 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import { lessons, loadExplanations, nextLesson, type Explanations } from '../content';
-  import type { Collection, Lesson, Passage } from '../content/types';
+  import { loadExplanations, nextLesson, type Explanations } from '../content';
   import Bar from '../components/Bar.svelte';
   import Caveat from '../components/Caveat.svelte';
   import Example from '../components/Example.svelte';
@@ -10,178 +9,179 @@
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { PASS, answer, drillQuiz, freeDrill, masteries, missingFor, practiceQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
-  import { search } from '../lib/examples.svelte';
-  import { localize, type Item } from '../lib/questions';
+  import { progress } from '../lib/progress.svelte';
+  import type { QuestionAttempt } from '../lib/question';
+  import { openPracticeSession, type PracticeSession, type SessionMode } from '../lib/session';
+  import { backToArabic, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { dirOf } from '../lib/text';
-  import { backToArabic, pageLocales, shownLocale } from '../lib/settings.svelte';
-  import { term } from '../lib/terms';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
-  /** Quiz of one lesson, an i'rab drill, any passages (`free`), practice on examples, or (with none) a review of due questions. */
-  let { lesson, drill, free, practice = false }: {
-    lesson?: Lesson;
-    drill?: Collection;
-    free?: Collection | 'found';
-    practice?: boolean;
-  } = $props();
+  let { mode }: { mode: SessionMode } = $props();
 
-  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : free ? freeDrill(free, search.passages) : practice ? practiceQuiz(search.practise) : reviewQuiz());
-  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : free ? (free === 'found' ? ui.examples : ui.collections[free]) : practice ? ui.examples : ui.reviewTitle));
-
-  const back = $derived(practice || free === 'found' ? 'examples' : free ? 'drills' : '');
-
-  const opening = untrack(make);
-  let queue = $state.raw<Item[]>(opening);
-  let total = $state(opening.length);
-  let at = $state(0);
-  let firstTry = $state(0);
-  let result = $state<{ correct: boolean; solution: () => string } | null>(null);
-  let nextButton = $state<HTMLButtonElement>();
-
-  /** Mastery when the session began, to show what it added. */
-  let before = $state.raw(untrack(masteries));
-  const GROWN = 4;
-  const grown = $derived.by(() => {
-    const now = masteries();
-    return lessons
-      .map((l) => ({ lesson: l, from: before.get(l.id)!, to: now.get(l.id)! }))
-      .filter(({ from, to }) => wholePercent(to) > wholePercent(from))
-      .sort((a, b) => b.to - b.from - (a.to - a.from))
-      .slice(0, GROWN);
+  const deps = () => ({
+    progress,
+    harakat: settings.harakat,
+    locales: pageLocales(),
+    onStep: backToArabic,
   });
 
-  const item = $derived(queue[at]);
-  /** Missed questions come back at the end until they are answered right. */
-  const retry = $derived(at >= total);
-  const solved = $derived(at - (queue.length - total) + (result ? 1 : 0));
+  let session = $state.raw<PracticeSession | null>(null);
+  let answered = $state.raw<QuestionAttempt | null>(null);
+  let nextButton = $state<HTMLButtonElement>();
 
-  async function onanswer(correct: boolean, solution: () => string) {
-    if (!item) return;
-    result = { correct, solution };
-    if (retry) {
-      if (!correct) queue = [...queue, item];
-    } else {
-      answer(item, correct);
-      if (correct) firstTry++;
-      else queue = [...queue, item];
+  const opening = untrack(() => openPracticeSession(mode, deps()));
+  opening.then((s) => (session = s));
+
+  const title = $derived.by(() => {
+    switch (mode.kind) {
+      case 'lesson':
+        return term(mode.lesson.title);
+      case 'drill':
+        return ui.collections[mode.collection];
+      case 'free':
+        return mode.from === 'found' ? ui.examples : ui.collections[mode.from];
+      case 'practice':
+        return ui.examples;
+      case 'review':
+        return ui.reviewTitle;
     }
+  });
+
+  const emptyNote = $derived(
+    mode.kind === 'drill' ? ui.drillsLocked : mode.kind === 'practice' ? ui.practiseNone : ui.reviewEmpty,
+  );
+
+  const doneNote = $derived.by(() => {
+    if (!session) return '';
+    switch (mode.kind) {
+      case 'drill':
+        return ui.drillDone;
+      case 'free':
+        return ui.tryDone;
+      case 'practice':
+        return ui.practiceDone;
+      case 'review':
+        return ui.reviewDone;
+      case 'lesson':
+        return session.passed ? ui.passed : ui.notPassed;
+    }
+  });
+
+  const queue = $derived(session?.queue);
+  const item = $derived(queue?.current);
+  const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
+  const following = $derived(mode.kind === 'lesson' ? nextLesson(mode.lesson.id) : undefined);
+
+  async function onanswer(attempt: QuestionAttempt) {
+    if (!session || !attempt.result) return;
+    answered = attempt;
+    session = session.answer(attempt.result.correct);
     await tick();
     nextButton?.focus({ preventScroll: true });
   }
 
   function next() {
-    backToArabic();
-    result = null;
-    at++;
+    if (!session) return;
+    answered = null;
+    session = session.advance();
     window.scrollTo(0, 0);
-    if (at >= queue.length && lesson) saveQuiz(lesson.id, firstTry / total);
   }
 
-  function restart() {
-    backToArabic();
-    before = masteries();
-    queue = make();
-    total = queue.length;
-    at = 0;
-    firstTry = 0;
-    result = null;
+  async function restart() {
+    if (!session) return;
+    answered = null;
+    session = await session.restart();
   }
 
   /** The wording of the question and why its answer is right, in each language of the page. */
-  const texts = $derived(item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({}));
-
-  /** Passages met in this session, to read their full i'rab at the end. */
-  const passages = $derived([...new Set(queue.map((i) => i.passage).filter((p): p is Passage => p !== undefined))]);
+  const texts = $derived(
+    item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({}),
+  );
 </script>
 
-<main class={['page', result && 'answered']}>
-  {#if total === 0}
-    <TopBar label={title} done={0} total={1} {back} />
-    <h1>{title}</h1>
-    <p class="note">{drill ? ui.drillsLocked : practice ? ui.practiseNone : ui.reviewEmpty}</p>
-    <a class="button" href="#home">{ui.home}</a>
-  {:else if item}
-    <TopBar label={title} done={solved} {total} {back} />
-    {#if retry}<p class="retry">{ui.retryNote}</p>{/if}
-    {#if item.early?.length && !result}<p class="early">{ui.notCoveredTag}</p>{/if}
-    {#key at}
-      <!-- A switch of language changes the question in place: what was picked or typed stays. -->
+{#if session && queue}
+  <main class={['page', answered && 'answered']}>
+    {#if queue.total === 0}
+      <TopBar label={title} done={0} total={1} back={session.backPath} />
+      <h1>{title}</h1>
+      <p class="note">{emptyNote}</p>
+      <a class="button" href={session.backPath ? `#${session.backPath}` : '#home'}>
+        {session.backPath.startsWith('examples') ? ui.backToExamples : ui.home}
+      </a>
+    {:else if item}
+      <TopBar label={title} done={queue.solved} total={queue.total} back={session.backPath} />
+      {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
+      {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
       {#await texts then all}
-        {const content = $derived(all[shownLocale()]?.content)}
-        <Question item={content ? localize(item, content) : item} {onanswer} />
-      {/await}
-    {/key}
+        {const active = $derived(all[shownLocale()])}
+        {#key queue.at}
+          <!-- A switch of language changes the question in place: what was picked or typed stays. -->
+          <Question {item} wording={active?.content} {onanswer} />
+        {/key}
 
-    {#if result}
-      <section class={['result', result.correct ? 'right' : 'wrong']} aria-live="polite">
-        <div class="inner">
-          <p class="verdict">
-            <Icon name={result.correct ? 'check' : 'close'} />
-            {result.correct ? ui.right : ui.wrong}
-          </p>
-          {const solution = $derived(result?.solution() ?? '')}
-          {#if !result.correct && !item.note?.endsWith(solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(solution)}><Mixed text={solution} /></bdi></p>{/if}
-          {#if item.note}<Rich text={item.note} />{/if}
-          {#if item.early?.length}<Caveat lessons={item.early} />{/if}
-          {#if !item.note}
-            {#await texts then all}
-              {const why = $derived(all[shownLocale()])}
-              {const text = $derived(why?.content.why[item.question.id])}
-              {#if text}<div lang={why?.locale}><Rich {text} /></div>{/if}
-            {/await}
+        {#if answered}
+          {const res = $derived(answered.localize(active?.content).result!)}
+          <section class={['result', res.correct ? 'right' : 'wrong']} aria-live="polite">
+            <div class="inner">
+              <p class="verdict">
+                <Icon name={res.correct ? 'check' : 'close'} />
+                {res.correct ? ui.right : ui.wrong}
+              </p>
+              {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
+              {#if res.note}<Rich text={res.note} />{/if}
+              {#if res.early.length}<Caveat lessons={res.early} />{/if}
+              {#if res.why}<div lang={active?.locale}><Rich text={res.why} /></div>{/if}
+              <button class="button" bind:this={nextButton} onclick={next}>
+                {queue.isLast ? ui.finish : ui.next}
+              </button>
+            </div>
+          </section>
+        {/if}
+      {/await}
+    {:else}
+      <div class="end">
+        <p class="score">{ui.score(digits(queue.firstTry), digits(queue.total))}</p>
+        <p>{ui.scoreLabel}</p>
+        <p class="note"><Mixed text={doneNote} /></p>
+        {#if grown.length}
+          <section class="grown" aria-labelledby="grown-title">
+            <h2 id="grown-title">{ui.masteryGrew}</h2>
+            <ul>
+              {#each grown as { lesson: l, from, to } (l.id)}
+                <li>
+                  <span class="line"><span class="title" lang="ar" dir="rtl">{term(l.title)}</span> <span><b>{gain(from, to)}</b> {percent(to)}</span></span>
+                  <Bar value={to} {from} />
+                </li>
+              {/each}
+            </ul>
+          </section>
+        {/if}
+        {#if mode.kind === 'lesson'}
+          {#if session.passed && following}
+            <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
           {/if}
-          <button class="button" bind:this={nextButton} onclick={next}>
-            {at + 1 >= queue.length ? ui.finish : ui.next}
-          </button>
-        </div>
-      </section>
+          <button class={['button', session.passed && following && 'quiet']} onclick={restart}>{ui.again}</button>
+          {#if !session.passed}<a class="button quiet" href="#lesson-{mode.lesson.id}">{ui.lessonAgain}</a>{/if}
+        {:else if mode.kind === 'practice' || mode.kind === 'free'}
+          <button class="button" onclick={restart}>{ui.drillAgain}</button>
+          {#if session.backPath.startsWith('examples')}<a class="button quiet" href="#{session.backPath}">{ui.backToExamples}</a>{/if}
+        {:else if mode.kind === 'drill'}
+          <button class="button" onclick={restart}>{ui.drillAgain}</button>
+        {/if}
+        <a class={['button', mode.kind !== 'review' && 'quiet']} href="#home">{ui.home}</a>
+        {#if session.passages.length}
+          <h2><Mixed text={ui.readParsing} /></h2>
+          {#each session.passages as passage}
+            <details>
+              <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
+              <Example example={passage} missing={passage.words.map((w) => progress.missingFor(w))} />
+            </details>
+          {/each}
+        {/if}
+      </div>
     {/if}
-  {:else}
-    {const share = $derived(firstTry / total)}
-    {const following = $derived(lesson && nextLesson(lesson.id))}
-    <div class="end">
-      <p class="score">{ui.score(digits(firstTry), digits(total))}</p>
-      <p>{ui.scoreLabel}</p>
-      <p class="note"><Mixed text={drill ? ui.drillDone : free ? ui.tryDone : practice ? ui.practiceDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
-      {#if grown.length}
-        <section class="grown" aria-labelledby="grown-title">
-          <h2 id="grown-title">{ui.masteryGrew}</h2>
-          <ul>
-            {#each grown as { lesson: l, from, to } (l.id)}
-              <li>
-                <span class="line"><span class="title" lang="ar" dir="rtl">{term(l.title)}</span> <span><b>{gain(from, to)}</b> {percent(to)}</span></span>
-                <Bar value={to} {from} />
-              </li>
-            {/each}
-          </ul>
-        </section>
-      {/if}
-      {#if lesson && share >= PASS && following}
-        <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
-      {/if}
-      {#if lesson}
-        <button class={['button', share >= PASS && following && 'quiet']} onclick={restart}>{ui.again}</button>
-        {#if share < PASS}<a class="button quiet" href="#lesson-{lesson.id}">{ui.lessonAgain}</a>{/if}
-      {/if}
-      {#if practice || free}
-        <button class="button" onclick={restart}>{ui.drillAgain}</button>
-        {#if back === 'examples'}<a class="button quiet" href="#examples">{ui.backToExamples}</a>{/if}
-      {/if}
-      {#if drill}<button class="button" onclick={restart}>{ui.drillAgain}</button>{/if}
-      <a class={['button', (lesson || drill || free || practice) && 'quiet']} href="#home">{ui.home}</a>
-      {#if passages.length}
-        <h2><Mixed text={ui.readParsing} /></h2>
-        {#each passages as passage}
-          <details>
-            <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
-            <Example example={passage} missing={passage.words.map(missingFor)} />
-          </details>
-        {/each}
-      {/if}
-    </div>
-  {/if}
-</main>
+  </main>
+{/if}
 
 <style>
   .page {

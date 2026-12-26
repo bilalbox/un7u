@@ -6,11 +6,12 @@
    * which is also what is shown where motion is reduced.
    */
   import { untrack } from 'svelte';
-  import { isLearned, type Way } from '../lib/hints.svelte';
+  import type { Way } from '../lib/progress';
+  import { progress } from '../lib/progress.svelte';
   import { ui } from '../ui';
 
   let { way }: { way: Way } = $props();
-  let open = $state(untrack(() => !isLearned(way)));
+  let open = $state(untrack(() => !progress.snapshot().hints.has(way)));
   let run = $state(0);
 </script>
 

@@ -2,45 +2,51 @@
   import { onMount } from 'svelte';
   import { UNITS, lessonNumber, lessons } from '../content';
   import Bar from '../components/Bar.svelte';
-  import HelpToggle from '../components/HelpToggle.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
+  import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
-  import { isLearned, learn } from '../lib/hints.svelte';
-  import { currentLesson, dueCount, masteryOf, meanMastery, recordOf, statusOf } from '../lib/progress.svelte';
-  import { helpLocale, settings } from '../lib/settings.svelte';
-  import { term } from '../lib/terms';
+  import { helpLocale, settings, term } from '../lib/display.svelte';
+  import { progress } from '../lib/progress.svelte';
   import { digits, percent, ui } from '../ui';
+
+  const snap = $derived(progress.snapshot());
 
   /** Said on one visit only, to learners in Arabic who began before they could know of it. */
   let tellHelp = $state(
-    settings.locale === 'ar' && settings.help === 'none' && !isLearned('help-exists') && lessons.some((l) => statusOf(l) !== 'new' || masteryOf(l) > 0),
+    settings.locale === 'ar' &&
+      settings.help === 'none' &&
+      !progress.snapshot().hints.has('help-exists') &&
+      lessons.some((l) => {
+        const lp = progress.snapshot().lessons.get(l.id)!;
+        return lp.status !== 'new' || lp.mastery > 0;
+      }),
   );
   onMount(() => {
-    if (tellHelp || helpLocale()) learn('help-exists');
+    if (tellHelp || helpLocale()) progress.record({ type: 'hint', hint: 'help-exists' });
   });
 
-  const current = currentLesson();
-  const example = current.examples[0]!;
-  const due = $derived(dueCount());
+  const current = $derived(snap.currentLesson);
+  const example = $derived(current.examples[0]!);
+  const due = $derived(snap.dueKeys.length);
   const units = Object.entries(UNITS).map(([n, name]) => ({
     n: Number(n),
     name,
     lessons: lessons.filter((l) => l.unit === Number(n)),
   }));
-  const doneIn = (list: typeof lessons) =>
-    list.filter((l) => ['done', 'mastered'].includes(statusOf(l))).length;
+  const doneIn = (list: typeof lessons) => list.filter((l) => snap.lessons.get(l.id)!.done).length;
 </script>
 
 <main class="page">
-  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
+  <ScreenHeader gap="none" align="start">
     <div>
       <h1 lang="ar" dir="rtl">{ui.appName}</h1>
-      {#if !helpLocale()}<p><Mixed text={ui.appLine} /></p>{/if}
+      {#if !helpLocale()}<p class="tagline"><Mixed text={ui.appLine} /></p>{/if}
     </div>
-    <HelpToggle />
-    <a class="settings" href="#options" aria-label={ui.settings}><Icon name="settings" /></a>
-  </header>
+    {#snippet trailing()}
+      <a class="settings" href="#options" aria-label={ui.settings}><Icon name="settings" /></a>
+    {/snippet}
+  </ScreenHeader>
   <!-- Below the header, not in it, where the header stays in view: it would take too much of the screen. -->
   {#if helpLocale()}<p class="line-below"><Mixed text={ui.appLine} /></p>{/if}
 
@@ -58,7 +64,7 @@
     </p>
     <p class="count">{ui.lessonOf(digits(lessonNumber(current.id)), digits(lessons.length))}</p>
     <h2 id="now-title" lang="ar" dir="rtl">{term(current.title)}</h2>
-    <a class="button" href="#lesson-{current.id}">{recordOf(current.id)?.step ? ui.resume : ui.start}</a>
+    <a class="button" href="#lesson-{current.id}">{snap.lessons.get(current.id)?.step ? ui.resume : ui.start}</a>
     {#if due > 0}
       <a class="button quiet" href="#review">{ui.reviewDue(digits(due))}</a>
     {/if}
@@ -80,7 +86,7 @@
     <Icon name="search" />
   </a>
 
-  {const overall = $derived(meanMastery(lessons))}
+  {const overall = $derived(snap.overallMastery)}
   <section class="mastery" aria-labelledby="mastery-title">
     <div class="line">
       <h2 id="mastery-title">{ui.mastery}</h2>
@@ -91,7 +97,7 @@
   </section>
 
   {#each units as unit}
-    {const share = $derived(meanMastery(unit.lessons))}
+    {const share = $derived(snap.unitMastery.get(unit.n) ?? 0)}
     <details open={unit.n === current.unit}>
       <summary>
         <div class="line">
@@ -102,8 +108,9 @@
       </summary>
       <ol>
         {#each unit.lessons as lesson}
-          {const status = $derived(statusOf(lesson))}
-          {const mastery = $derived(masteryOf(lesson))}
+          {const lp = $derived(snap.lessons.get(lesson.id)!)}
+          {const status = $derived(lp.status)}
+          {const mastery = $derived(lp.mastery)}
           <li>
             <a href="#lesson-{lesson.id}">
               <span class="n">{digits(lessonNumber(lesson.id))}</span>
@@ -124,20 +131,15 @@
 </main>
 
 <style>
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: start;
-  }
   h1 {
     font: 700 2.25rem/1.5 var(--naskh);
     margin-bottom: 0.375rem;
   }
-  header :global(button) {
+  :global(header.none button) {
     margin-inline-start: auto;
     margin-top: 0.4rem;
   }
-  header p,
+  .tagline,
   .line-below {
     color: var(--muted);
     font-size: 0.9375rem;

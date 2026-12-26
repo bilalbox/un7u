@@ -7,55 +7,61 @@
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { isLearned, learn } from '../lib/hints.svelte';
-  import { recordOf, saveStep } from '../lib/progress.svelte';
+  import { progress } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
-  import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale } from '../lib/settings.svelte';
+  import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { bare } from '../lib/text';
-  import { term } from '../lib/terms';
-  import { isKnown, wordsToAsk } from '../lib/words.svelte';
+  import { isKnown, wordsToAsk } from '../lib/words';
   import { digits, ui } from '../ui';
   import WarmUp from './WarmUp.svelte';
 
   let { lesson }: { lesson: Lesson } = $props();
   const explanation = $derived(loadExplanations(lesson.id, pageLocales()));
+  const snap = $derived(progress.snapshot());
 
-  let step = $state(untrack(() => recordOf(lesson.id)?.step ?? 0));
+  let step = $state(untrack(() => progress.snapshot().lessons.get(lesson.id)?.step ?? 0));
   let area = $state<HTMLElement>();
 
   /** New words are asked once, between the opening and the first step. */
-  const words = $derived(wordsToAsk(lesson, meaningLocale()));
+  const words = $derived(wordsToAsk(lesson, meaningLocale(), snap.words));
   let warmUp = $state<'before' | 'on' | 'over'>('before');
 
   /** Said on the first page of the first lesson opened with a help language. */
-  let hint = $state(untrack(() => helpLocale() !== null && !isLearned('help-toggle')));
+  let hint = $state(untrack(() => helpLocale() !== null && !progress.snapshot().hints.has('help-toggle')));
   onMount(() => {
-    if (hint) learn('help-toggle');
+    if (hint) progress.record({ type: 'hint', hint: 'help-toggle' });
   });
+
+  /** Centralized step/phase transition: resets Help Language, clears tip, scrolls to top. */
+  function transition(apply: () => void) {
+    apply();
+    hint = false;
+    backToArabic();
+    window.scrollTo(0, 0);
+  }
 
   function start() {
     if (warmUp === 'before' && words.length) {
-      warmUp = 'on';
-      hint = false;
-      backToArabic();
-      window.scrollTo(0, 0);
+      transition(() => {
+        warmUp = 'on';
+      });
     } else move(1);
   }
 
   async function begin() {
-    warmUp = 'over';
-    backToArabic();
+    transition(() => {
+      warmUp = 'over';
+    });
     // The lesson is drawn again first, so that its step can take the focus.
     await tick();
     move(1);
   }
 
   function move(to: number) {
-    step = to;
-    hint = false;
-    backToArabic();
-    saveStep(lesson.id, to);
-    window.scrollTo(0, 0);
+    transition(() => {
+      step = to;
+      progress.record({ type: 'step', lessonId: lesson.id, step: to });
+    });
     area?.focus({ preventScroll: true });
   }
 </script>
@@ -102,7 +108,7 @@
             glosses={content.glosses?.[example.id]}
             translation={content.translations?.[example.id]}
             glossary={content.glossary}
-            known={example.words.map((w) => isKnown(lesson, w.text))}
+            known={example.words.map((w) => isKnown(lesson, w.text, snap.words))}
             glossLang={locale}
             closed={!!notice}
             explain={exampleAt === 1}

@@ -1,13 +1,22 @@
 import { describe, expect, it } from 'vitest';
-import { getLesson, lessons } from '../src/content';
-import { fadeWord, type Fade } from '../src/lib/harakat';
-import { stateOf } from '../src/lib/irab';
-import { deviceLocale } from '../src/lib/locale';
-import { authored, checkCloze, checkTyped, clozeGroups, derived, findItem, lessonQuiz } from '../src/lib/questions';
-import { grade } from '../src/lib/schedule';
+import { lessons } from '../src/content';
+import { catalog } from '../src/lib/catalog';
+import { analyze, fadeWord, type Fade } from '../src/lib/irab';
+import { deviceLocale } from '../src/lib/display';
+import { createAttempt, type Item } from '../src/lib/question';
+import { grade } from '../src/lib/progress';
 import { mixed, toJarr } from '../src/lib/text';
 
-const typed = (text: string) => ({ id: 'q', type: 'type', text }) as const;
+const typed = (text: string): Item => ({
+  key: 'test/t',
+  solutionDisplay: 'separate',
+  question: { id: 'q', type: 'type', text },
+});
+const checkTyped = (item: Item, value: string) => {
+  const a = createAttempt(item);
+  if (a.kind !== 'type') throw new Error('expected type');
+  return a.setInput(value).submit().result?.correct ?? false;
+};
 
 describe('typed answers', () => {
   it('ignores vowel marks and hamza seats', () => {
@@ -43,11 +52,23 @@ describe('starting language', () => {
 });
 
 describe('word bank', () => {
-  const q = { id: 'q', type: 'cloze', text: '{^أ} و{^ب} ثم {ج}', extra: ['د'] } as const;
-  const check = (...w: string[]) => checkCloze({ ...q, extra: [...q.extra] }, w);
+  const item: Item = {
+    key: 'test/c',
+    solutionDisplay: 'separate',
+    question: { id: 'q', type: 'cloze', text: '{^أ} و{^ب} ثم {ج}', extra: ['د'] },
+  };
+  const check = (...ws: string[]) => {
+    let a = createAttempt(item);
+    if (a.kind !== 'cloze') throw new Error('expected cloze');
+    for (const w of ws) {
+      const chip = a.bank.find((c) => !c.used && c.text === w);
+      if (chip) a = a.toggleBank(chip.index);
+    }
+    return a.submit().blanks.map((b) => b.state === 'right');
+  };
   it('accepts free blanks in any order, but not twice', () => {
     expect(check('ب', 'أ', 'ج')).toEqual([true, true, true]);
-    expect(check('أ', 'أ', 'ج')).toEqual([true, false, true]);
+    expect(check('أ', 'د', 'ج')).toEqual([true, false, true]);
   });
   it('holds other blanks to their place', () => {
     expect(check('ج', 'ب', 'أ')).toEqual([false, true, false]);
@@ -57,14 +78,14 @@ describe('word bank', () => {
 describe('sessions', () => {
   it('asks every written question once', () => {
     for (const lesson of lessons) {
-      const keys = lessonQuiz(lesson).map((i) => i.key);
+      const keys = catalog.lessonQuiz(lesson).map((i) => i.key);
       expect(new Set(keys).size).toBe(keys.length);
-      expect(authored(lesson).every((i) => keys.includes(i.key))).toBe(true);
+      expect(catalog.authored(lesson).every((i) => keys.includes(i.key))).toBe(true);
     }
   });
   it('finds any question again by its key', () => {
     for (const lesson of lessons)
-      for (const i of [...authored(lesson), ...derived(lesson)]) expect(findItem(i.key, getLesson)?.key).toBe(i.key);
+      for (const i of [...catalog.authored(lesson), ...catalog.derived(lesson)]) expect(catalog.resolve(i.key)?.key).toBe(i.key);
   });
 });
 
@@ -85,9 +106,9 @@ describe('spaced repetition', () => {
 });
 
 it('reads the i\'rab state from the text', () => {
-  expect(stateOf('فاعل مرفوع، وهو مضاف، والكاف: ضمير في محل خفض مضاف إليه')).toBe('raf');
-  expect(stateOf('الباء حرف خفض، والقلم: اسم مخفوض')).toBe('khafd');
-  expect(stateOf('فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل')).toBe(null);
+  expect(analyze({ text: 'كِتَابُكَ', irab: 'فاعل مرفوع، وهو مضاف، والكاف: ضمير في محل خفض مضاف إليه' }).state).toBe('raf');
+  expect(analyze({ text: 'بِالقَلَمِ', irab: 'الباء حرف خفض، والقلم: اسم مخفوض' }).state).toBe('khafd');
+  expect(analyze({ text: 'قُلْتُ', irab: 'فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل' }).state).toBe(null);
 });
 
 describe('fading vowel marks', () => {
@@ -139,10 +160,15 @@ describe('Arabic inside another language', () => {
     expect(mixed('الفاعل اسم **مرفوع**.').length).toBe(1);
   });
   it('keeps a blank inside its Arabic phrase', () => {
-    expect(clozeGroups('The **big** one: {كبرى}').flatMap((g) => g.parts)).toEqual([
+    const groupsOf = (text: string) => {
+      const a = createAttempt(typed(text));
+      if (a.kind !== 'type') throw new Error('expected type');
+      return a.groups;
+    };
+    expect(groupsOf('The **big** one: {كبرى}').flatMap((g) => g.parts)).toEqual([
       { text: 'The ' }, { text: 'big', bold: true }, { text: ' one: ' }, { blank: 0 },
     ]);
-    const groups = clozeGroups('Lengkapi: «نَجَحَ {أخوك} اليَوْمَ» dan {فاعل}');
+    const groups = groupsOf('Lengkapi: «نَجَحَ {أخوك} اليَوْمَ» dan {فاعل}');
     expect(groups.map((g) => [g.arabic, g.parts.length])).toEqual([[false, 1], [true, 3], [false, 1], [true, 1]]);
   });
   it('changes the term there too', () => {

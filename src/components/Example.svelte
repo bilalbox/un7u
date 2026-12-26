@@ -1,9 +1,8 @@
 <script lang="ts">
   import { untrack } from 'svelte';
   import type { Example, Lesson, Locale } from '../content/types';
-  import { stateOf } from '../lib/irab';
-  import { partsOf } from '../lib/signs';
-  import { term } from '../lib/terms';
+  import { analyze } from '../lib/irab';
+  import { term } from '../lib/display.svelte';
   import { ui } from '../ui';
   import Signed from './Signed.svelte';
   import Caveat from './Caveat.svelte';
@@ -24,15 +23,14 @@
     /** The first example of a lesson: says how to use it and how to read the tree. */
     explain?: boolean;
     /** Lessons to complete before each word's i'rab can be understood. */
-    missing?: Lesson[][];
+    missing?: readonly (readonly Lesson[])[];
   } = $props();
   // Start on the word the lesson is about, or on none if the learner is to look first.
   let selected = $state(untrack(() => (closed ? -1 : Math.max(0, example.words.findIndex((w) => w.focus)))));
   let tapped = $state<number[]>([]);
   const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
-  /** A word whose phrase holds the place, not the word itself, stays plain. */
-  const caseState = $derived(word && partsOf(word).length > 0 ? stateOf(word.irab) : null);
+  const caseState = $derived(word ? analyze(word).state : null);
   const guide = $derived(glossary && word?.guide);
 
   function pick(i: number) {
@@ -43,7 +41,7 @@
 
 <div class="sentence" lang="ar" dir="rtl" role="group" aria-label={example.words.map((w) => w.text).join(' ')}>
   {#each example.words as w, i (i)}
-    <button aria-pressed={i === selected} class={selected < 0 ? null : stateOf(w.irab)} onclick={() => pick(i)}>
+    <button aria-pressed={i === selected} onclick={() => pick(i)}>
       <Signed word={w} shown={selected >= 0} />
       {#if glosses?.[i]}<span class={['gloss', known?.[i] && !tapped.includes(i) && 'hidden']} lang={glossLang} dir="ltr">{glosses[i]}</span>{/if}
     </button>

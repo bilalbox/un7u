@@ -3,8 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { drills, lessons } from '../src/content';
 import samples from '../src/content/samples.json';
 import type { Word } from '../src/content/types';
-import { drawingOf } from '../src/lib/shapes.svelte';
-import { partsOf } from '../src/lib/signs';
+import { drawingOf, layoutSignedWord } from '../src/lib/signed';
+import { analyze, fadeWord, type Fade } from '../src/lib/irab';
 
 const words: Word[] = [
   ...lessons.flatMap((l) => l.examples.flatMap((e) => e.words)),
@@ -12,7 +12,7 @@ const words: Word[] = [
 ];
 /** "sign raf ُ", in the order of the word. */
 const read = (text: string, irab: string) =>
-  partsOf({ text, irab }).map((p) => [p.kind, p.state, 'from' in p ? text.slice(p.from, p.to) : ''].join(' ').trim());
+  analyze({ text, irab }).parts.map((p) => [p.kind, p.state, 'from' in p ? text.slice(p.from, p.to) : ''].join(' ').trim());
 
 describe('signs of i\'rab', () => {
   it('finds everything the written i\'rab names, in every word', () => {
@@ -22,7 +22,7 @@ describe('signs of i\'rab', () => {
       const own = w.irab.replace(/،\s*و(الجار|الجملة|جملة|شبه|المصدر)[^،]*/g, '');
       const places = own.match(/في محل/g)?.length ?? 0;
       const signed = /علامة (رفعه|نصبه|خفضه|جزمه)|مرفوع|منصوب|مخفوض|مجزوم/.test(w.irab);
-      const parts = partsOf(w);
+      const parts = analyze(w).parts;
       const found = parts.filter((p) => p.kind === 'place').length;
       if (found !== places || parts.length - found !== (signed ? 1 : 0)) off.push(`${w.text}: ${w.irab}`);
     }
@@ -30,7 +30,7 @@ describe('signs of i\'rab', () => {
   });
   it('never marks the same letter twice', () => {
     for (const w of words) {
-      const at = partsOf(w).flatMap((p) => ('from' in p ? [[p.from, p.to] as const] : []));
+      const at = analyze(w).parts.flatMap((p) => ('from' in p ? [[p.from, p.to] as const] : []));
       for (const [i, [from]] of at.entries()) if (i) expect(from, w.text).toBeGreaterThanOrEqual(at[i - 1]![1]);
     }
   });
@@ -50,7 +50,37 @@ describe('signs of i\'rab', () => {
     expect(read('كِتَابِي', 'خبر مرفوع، وعلامة رفعه الضمة المقدرة، وهو مضاف، والياء: ضمير في محل خفض مضاف إليه')).toEqual(['implied raf بِ', 'place khafd ي']);
   });
   it('leaves a phrase that holds a place to the syntax tree', () => {
-    expect(read('فِي', 'حرف خفض، والجار والمجرور في محل رفع خبر')).toEqual([]);
+    const a = analyze({ text: 'فِي', irab: 'حرف خفض، والجار والمجرور في محل رفع خبر' });
+    expect(a.parts).toEqual([]);
+    expect(a.state).toBeNull();
+  });
+  it('keeps own-word state consistent with parts across the whole corpus', () => {
+    for (const w of words) {
+      const a = analyze(w);
+      if (a.state !== null) expect(a.parts.length, `${w.text}: ${w.irab}`).toBeGreaterThan(0);
+    }
+  });
+  it('fades only the parsed vowel sign at level 1 and preserves passive verbs at level 2', () => {
+    // Vowel-signed word
+    const w = { text: 'المُعَلِّمُ', irab: 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة' };
+    expect(([0, 1, 2] as Fade[]).map((l) => fadeWord(w, l))).toEqual(['المُعَلِّمُ', 'المُعَلِّم', 'المعلّم']);
+    // Attached pronoun before stem vowel & attached ـه harmony vowel
+    expect(fadeWord({ text: 'صَدْرَكَ', irab: 'مفعول به منصوب، وعلامة نصبه الفتحة الظاهرة، وهو مضاف، والكاف: ضمير في محل خفض مضاف إليه' }, 1)).toBe('صَدْركَ');
+    expect(fadeWord({ text: 'كِتَابُهُ', irab: 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة، وهو مضاف، والهاء: ضمير في محل خفض مضاف إليه' }, 1)).toBe('كِتَابه');
+    expect(fadeWord({ text: 'كِتَابُهَا', irab: 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة، وهو مضاف، والهاء: ضمير في محل خفض مضاف إليه' }, 1)).toBe('كِتَابها'.replace('ها', 'هَا'));
+    // Letter-signed and implied-sign words stay intact at level 1
+    expect(fadeWord({ text: 'المُسْلِمُونَ', irab: 'فاعل مرفوع، وعلامة رفعه الواو لأنه جمع مذكر سالم' }, 1)).toBe('المُسْلِمُونَ');
+    expect(fadeWord({ text: 'كِتَابِي', irab: 'خبر مرفوع، وعلامة رفعه الضمة المقدرة، وهو مضاف، والياء: ضمير في محل خفض مضاف إليه' }, 1)).toBe('كِتَابِي');
+    // Built words and passive verbs
+    expect(fadeWord({ text: 'قُلْتُ', irab: 'فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل' }, 1)).toBe('قُلْتُ');
+    expect(fadeWord({ text: 'قُرِئَ', irab: 'فعل ماضٍ مبني للمجهول، مبني على الفتح' }, 2)).toBe('قُرِئَ');
+    expect(fadeWord({ text: 'يُكْتَبُ', irab: 'فعل مضارع مبني للمجهول مرفوع، وعلامة رفعه الضمة الظاهرة' }, 2)).toBe('يُكْتَب');
+    // Corpus-wide sanity: level 0 is identity, fading never lengthens text, never throws
+    for (const item of words) {
+      expect(fadeWord(item, 0)).toBe(item.text);
+      expect(fadeWord(item, 1).length).toBeLessThanOrEqual(item.text.length);
+      expect(fadeWord(item, 2).length).toBeLessThanOrEqual(item.text.length);
+    }
   });
 });
 
@@ -59,7 +89,7 @@ it('has every word drawn, with each part to colour apart from the rest', () => {
   const off = new Set<string>();
   for (const w of [...words, ...cases, ...Object.values(others)] as Word[]) {
     const drawing = drawingOf(w.text, shapes);
-    for (const p of partsOf(w)) {
+    for (const p of analyze(w).parts) {
       if (!('from' in p)) continue;
       const drawn = (i: number) => drawing?.glyphs.some((g) => g.at === i);
       for (let i = p.from; i < p.to; i++) {
@@ -72,4 +102,23 @@ it('has every word drawn, with each part to colour apart from the rest', () => {
     if (!drawing) off.add(w.text);
   }
   expect([...off]).toEqual([]);
+});
+
+it('emits font metrics and lays out every Signed Word across the corpus', () => {
+  expect(shapes.em).toBe(2048);
+  expect(shapes.baseline).toBe(662);
+  const { cases, ...others } = samples;
+  for (const w of [...words, ...cases, ...Object.values(others)] as Word[]) {
+    const layout = layoutSignedWord(w, shapes, true);
+    expect(layout, w.text).toBeDefined();
+    expect(Number.isFinite(layout!.widthEm) && layout!.widthEm > 0, w.text).toBe(true);
+    for (const group of layout!.coloured) expect(group.glyphs.length, w.text).toBeGreaterThan(0);
+    for (const ring of layout!.rings) {
+      expect(Number.isFinite(ring.x) && Number.isFinite(ring.y), w.text).toBe(true);
+      if (ring.kind === 'implied' && ring.state === 'khafd') expect(ring.y, w.text).toBeLessThan(2000);
+    }
+    const plainLayout = layoutSignedWord(w, shapes, false)!;
+    expect(plainLayout.coloured).toEqual([]);
+    expect(plainLayout.rings).toEqual([]);
+  }
 });

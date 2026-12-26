@@ -1,11 +1,11 @@
 <script lang="ts">
   /** Says that a word needs lessons the learner has not completed, and links to them. */
   import type { Lesson } from '../content/types';
-  import { term } from '../lib/terms';
+  import { term } from '../lib/display.svelte';
   import { ui } from '../ui';
   import Mixed from './Mixed.svelte';
 
-  let { lessons }: { lessons: Lesson[] } = $props();
+  let { lessons }: { lessons: readonly Lesson[] } = $props();
 </script>
 
 <p>

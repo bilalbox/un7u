@@ -1,4 +1,4 @@
 declare module 'virtual:shapes' {
-  const shapes: import('./lib/shapes.svelte').Shapes;
+  const shapes: import('./lib/signed').Shapes;
   export default shapes;
 }

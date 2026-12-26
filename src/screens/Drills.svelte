@@ -1,26 +1,23 @@
 <script lang="ts">
   import Mixed from '../components/Mixed.svelte';
-  import HelpToggle from '../components/HelpToggle.svelte';
-  import Icon from '../components/Icon.svelte';
+  import ScreenHeader from '../components/ScreenHeader.svelte';
   import type { Collection } from '../content/types';
-  import { drillStatus, nextUnlock } from '../lib/progress.svelte';
-  import { helpLocale } from '../lib/settings.svelte';
-  import { term } from '../lib/terms';
+  import { term } from '../lib/display.svelte';
+  import { progress } from '../lib/progress.svelte';
   import { dirOf } from '../lib/text';
   import { digits, ui } from '../ui';
 
+  const snap = $derived(progress.snapshot());
   const rows = $derived(
-    (['quran', 'hadith', 'hikam'] satisfies Collection[]).map((id) => ({ id, ...drillStatus(id) })),
+    (['quran', 'hadith', 'hikam'] satisfies Collection[]).map((id) => ({ id, ...snap.drills[id] })),
   );
-  const unlock = $derived(nextUnlock());
+  const unlock = $derived(snap.nextUnlock);
 </script>
 
 <main class="page">
-  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
-    <a href="#home" aria-label={ui.home}><Icon name="close" /></a>
-    <h1><bdi dir={dirOf(ui.drills)}><Mixed text={ui.drills} /></bdi></h1>
-    <HelpToggle />
-  </header>
+  <ScreenHeader>
+    {#snippet title()}<bdi dir={dirOf(ui.drills)}><Mixed text={ui.drills} /></bdi>{/snippet}
+  </ScreenHeader>
   <p class="note"><Mixed text={ui.drillsNote} /></p>
 
   {#if unlock}
@@ -47,24 +44,6 @@
 </main>
 
 <style>
-  header {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin-bottom: 0.5rem;
-  }
-  header a {
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    margin-inline-start: -0.6rem;
-  }
-  h1 {
-    flex: 1;
-    font-size: 1.375rem;
-    font-weight: 600;
-  }
   .note {
     color: var(--muted);
   }

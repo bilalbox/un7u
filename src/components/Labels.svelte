@@ -1,78 +1,49 @@
 <script lang="ts">
   /**
-   * A sentence whose words are each given an option: their role or their ending.
-   * One word is asked at a time (outlined); an option goes on it, and the next
-   * word is asked. Any word can be tapped to change it.
+   * Stateless view for a whole-sentence LabelAttempt (roles or endings).
+   * All cursor advancement, vocalized form selection, and grading live inside
+   * `src/lib/question/attempt.ts`.
    */
-  import { untrack } from 'svelte';
-  import type { AskedLabel } from '../lib/questions';
-  import { MARKS, checkLabels } from '../lib/labels';
-  import { term } from '../lib/terms';
+  import type { LabelAttempt, QuestionAttempt } from '../lib/question';
+  import { term } from '../lib/display.svelte';
   import { ui } from '../ui';
 
-  let { question, onanswer }: { question: AskedLabel; onanswer: (correct: boolean) => void } = $props();
-  const q = untrack(() => question);
-  const asked = q.words.flatMap((w, i) => (w.answer === undefined ? [] : [i]));
-
-  let given = $state<(string | null)[]>(q.words.map(() => null));
-  let at = $state(asked[0]!);
-  let marks = $state<boolean[]>();
-
-  const full = $derived(asked.every((i) => given[i] !== null));
-
-  function put(option: string) {
-    if (marks) return;
-    given[at] = option;
-    // On to the next word that has none, after this one and then from the start.
-    at = [...asked.filter((i) => i > at), ...asked].find((i) => given[i] === null) ?? at;
-  }
-
-  function check() {
-    marks = checkLabels(q, given);
-    onanswer(marks.every(Boolean));
-  }
-
-  const shown = (i: number): string => {
-    const w = q.words[i]!;
-    return w.forms?.[(marks ? w.answer : given[i]) ?? ''] ?? w.text;
-  };
+  let { attempt, oncommit }: { attempt: LabelAttempt; oncommit: (next: QuestionAttempt) => void } = $props();
   const name = (option: string | null | undefined): string => (option ? term(option) : ui.emptyBlank);
-  const mark = (option: string): string => `ـ${MARKS[option as keyof typeof MARKS][0]}`;
 </script>
 
-<div class={['sentence', q.kind]} lang="ar" dir="rtl">
-  {#each q.words as w, i}
-    {#if w.answer === undefined}
+<div class={['sentence', attempt.labelKind]} lang="ar" dir="rtl">
+  {#each attempt.words as w}
+    {#if !w.asked}
       <span class="plain"><span class="word">{w.text}</span>{#if w.role}<span class="role">{term(w.role)}</span>{/if}</span>
     {:else}
-      {const wrong = $derived(marks && !marks[i])}
       <button
-        class={[marks ? (wrong ? 'wrong' : 'right') : i === at && 'at']}
-        disabled={!!marks}
-        aria-pressed={!marks && i === at}
-        aria-label="{shown(i)}{w.role ? ` (${term(w.role)})` : ''}: {name(given[i])}{wrong ? `. ${ui.answerIs} ${name(w.answer)}` : ''}"
-        onclick={() => (at = i)}
+        class={[w.state !== 'pending' ? w.state : w.active && 'at']}
+        disabled={attempt.answered}
+        aria-pressed={w.active}
+        aria-label="{w.shownText}{w.role ? ` (${term(w.role)})` : ''}: {name(w.given)}{w.state === 'wrong' ? `. ${ui.answerIs} ${name(w.answer)}` : ''}"
+        onclick={() => oncommit(attempt.selectWord(w.index))}
       >
-        <span class="word">{shown(i)}</span>
+        <span class="word">{w.shownText}</span>
         {#if w.role}<span class="role">{term(w.role)}</span>{/if}
-        {#if q.kind === 'roles' || wrong}
-          <span class={['given', wrong && 'missed']}>{given[i] ? term(given[i]) : '\u00a0'}</span>
+        {#if attempt.labelKind === 'roles' || w.state === 'wrong'}
+          <span class={['given', w.state === 'wrong' && 'missed']}>{w.given ? term(w.given) : '\u00a0'}</span>
         {/if}
-        {#if wrong}<span class="answer">{name(w.answer)}</span>{/if}
+        {#if w.state === 'wrong'}<span class="answer">{name(w.answer)}</span>{/if}
       </button>
     {/if}
   {/each}
 </div>
 
-{#if !marks}
-  <div class={['options', q.kind]} lang="ar" dir="rtl">
-    {#each q.options as option}
-      <button class="chip" aria-pressed={given[at] === option} onclick={() => put(option)}>
-        {#if q.kind === 'endings'}<span class="mark" aria-hidden="true">{mark(option)}</span>{/if}{term(option)}
+{#if !attempt.answered}
+  <div class={['options', attempt.labelKind]} lang="ar" dir="rtl">
+    {#each attempt.options as o}
+      <button class="chip" aria-pressed={o.selected} onclick={() => oncommit(attempt.assign(o.value))}>
+        {#if o.mark}<span class="mark" aria-hidden="true">{o.mark}</span>{/if}{term(o.value)}
       </button>
     {/each}
   </div>
-  <button class="button" disabled={!full} onclick={check}>{ui.check}</button>
+  <button class="button" disabled={!attempt.canSubmit} onclick={() => oncommit(attempt.submit())}>{ui.check}</button>
 {/if}
 
 <style>

@@ -17,20 +17,25 @@ const FONT = '@fontsource/scheherazade-new/files/scheherazade-new-arabic-400-nor
 const MARK = /[\u064b-\u0652\u0670]/;
 
 /** HarfBuzz reads plain font tables, and a WOFF file holds the same ones compressed. */
-function unpack(woff: Buffer): ArrayBuffer {
+function unpack(woff: Buffer): { buffer: ArrayBuffer; em: number; baseline: number } {
   const count = woff.readUInt16BE(12);
   const head = Buffer.alloc(12 + 16 * count);
   woff.copy(head, 0, 4, 8);
   head.writeUInt16BE(count, 4);
   const parts: Buffer[] = [head];
   let at = head.length;
+  let em = 0;
+  let baseline = 0;
   for (let i = 0; i < count; i++) {
     const entry = 44 + i * 20;
+    const tag = woff.toString('ascii', entry, entry + 4);
     const from = woff.readUInt32BE(entry + 4);
     const packed = woff.readUInt32BE(entry + 8);
     const size = woff.readUInt32BE(entry + 12);
     const raw = woff.subarray(from, from + packed);
     const table = packed < size ? inflateSync(raw) : raw;
+    if (tag === 'head') em = table.readUInt16BE(18);
+    if (tag === 'hhea') baseline = Math.round((table.readInt16BE(4) + table.readInt16BE(6)) / 2);
     woff.copy(head, 12 + i * 16, entry, entry + 4);
     head.writeUInt32BE(woff.readUInt32BE(entry + 16), 12 + i * 16 + 4);
     head.writeUInt32BE(at, 12 + i * 16 + 8);
@@ -39,7 +44,7 @@ function unpack(woff: Buffer): ArrayBuffer {
     parts.push(table, padding);
     at += size + padding.length;
   }
-  return new Uint8Array(Buffer.concat(parts)).buffer;
+  return { buffer: new Uint8Array(Buffer.concat(parts)).buffer, em, baseline };
 }
 
 interface Glyph {
@@ -63,7 +68,8 @@ function boxOf(path: string): Box {
 const contours = (path: string): string[] => path.split(/(?<=Z)/).filter(Boolean);
 
 function shaper() {
-  const font = new hb.Font(new hb.Face(new hb.Blob(unpack(readFileSync(createRequire(import.meta.url).resolve(FONT))))));
+  const { buffer, em, baseline } = unpack(readFileSync(createRequire(import.meta.url).resolve(FONT)));
+  const font = new hb.Font(new hb.Face(new hb.Blob(buffer)));
 
   function raw(text: string): { glyphs: Glyph[]; width: number } {
     const buffer = new hb.Buffer();
@@ -95,7 +101,7 @@ function shaper() {
   const size = ([left, bottom, right, top]: Box): [number, number] => [right - left, top - bottom];
 
   /** Shapes a word, and takes apart the marks that the font joins, such as shadda with a vowel. */
-  return function shape(text: string) {
+  function shape(text: string) {
     const { glyphs, width } = raw(text);
     for (let i = 0; i < text.length; i++) {
       if (!MARK.test(text[i]!) || glyphs.some((g) => g.at === i)) continue;
@@ -118,7 +124,8 @@ function shaper() {
       );
     }
     return { glyphs, width };
-  };
+  }
+  return { shape, em, baseline };
 }
 
 /** Every word that is drawn with its i'rab: the examples, the passages and the samples of the settings. */
@@ -148,7 +155,7 @@ export function shapes(): Plugin {
       if (id !== `\0${NAME}`) return undefined;
       const { texts, files } = wordsOf(resolve('src/content'));
       for (const file of files) this.addWatchFile(file);
-      const shape = shaper();
+      const { shape, em, baseline } = shaper();
       const glyphs: Record<string, [string, ...Box]> = {};
       const words: Record<string, (string | number)[]> = {};
       for (const text of texts) {
@@ -159,7 +166,7 @@ export function shapes(): Plugin {
           words[text].push(g.id, g.at, g.x, g.y);
         }
       }
-      return `export default JSON.parse(${JSON.stringify(JSON.stringify({ glyphs, words }))})`;
+      return `export default JSON.parse(${JSON.stringify(JSON.stringify({ em, baseline, glyphs, words }))})`;
     },
   };
 }

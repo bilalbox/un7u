@@ -1,10 +1,11 @@
 <script lang="ts">
   import { untrack, type Snippet } from 'svelte';
-  import { learn } from '../lib/hints.svelte';
-  import { bank, checkCloze, checkTyped, choices, clozeGroups, findWords, parseBlanks, say, shuffle, type Choice, type Item } from '../lib/questions';
-  import { term } from '../lib/terms';
+  import type { Explanation } from '../content/types';
+  import { progress } from '../lib/progress.svelte';
+  import { createAttempt, type ClozeGroup, type Item, type QuestionAttempt } from '../lib/question';
+  import { term } from '../lib/display.svelte';
   import { dirOf } from '../lib/text';
-  import { ui } from '../ui';
+  import { resolvePrompt, ui } from '../ui';
   import HowTo from './HowTo.svelte';
   import Icon from './Icon.svelte';
   import Labels from './Labels.svelte';
@@ -12,104 +13,43 @@
   import Mixed from './Mixed.svelte';
 
   /**
-   * Mounted fresh for every question (keyed by the parent). The wording may change while it is
-   * shown, when the page switches language; the order and what the learner did stay.
+   * Mounted fresh for every question (keyed by the parent). Switching Help Language
+   * projects `wording` onto the active QuestionAttempt while keeping shuffle order
+   * and everything the learner picked, placed, or typed.
    */
-  let { item, onanswer, unsure = false }: {
+  let { item, wording, onanswer, unsure = false }: {
     item: Item;
-    onanswer: (correct: boolean, solution: () => string) => void;
+    wording?: Explanation;
+    onanswer: (attempt: QuestionAttempt) => void;
     /** Offers "I don't know" below the choices too. */
     unsure?: boolean;
   } = $props();
-  const q = $derived(item.question);
-  const prompt = $derived('prompt' in q ? say(q.prompt) : '');
-  const way = $derived(q.type === 'label' ? q.kind : q.type);
-  /** A fixed shuffle of the places in a list. */
-  const orderOf = (list: unknown[]): number[] => shuffle([...list.keys()]);
+
   const inputId = $props.id();
+  let base = $state.raw<QuestionAttempt>(untrack(() => createAttempt(item, { allowSkip: unsure })));
+  const attempt = $derived(base.localize(wording));
+  const prompt = $derived(resolvePrompt(attempt.prompt));
 
-  let answered = $state(false);
-
-  function finish(correct: boolean, solution: () => string) {
-    answered = true;
-    learn(way);
-    onanswer(correct, solution);
-  }
-
-  /** The sentence, with all its marks once the question is answered. */
-  const sentence = $derived((answered && item.reveal) || q.sentence);
-  const quran = $derived(item.collection === 'quran');
-
-  // Multiple choice and "tap the word"
-  const choiceOrder = untrack(() => (q.type === 'choice' ? orderOf(choices(q)) : []));
-  const options = $derived.by((): Choice[] => {
-    if (q.type === 'find') return findWords(q);
-    if (q.type !== 'choice') return [];
-    const all = choices(q);
-    return choiceOrder.map((i) => all[i]!);
-  });
-  const shown = $derived(q.type === 'find' && answered && item.reveal ? findWords({ ...q, sentence: item.reveal }) : options);
-  let picked = $state<number | null>(null);
-
-  function pick(i: number) {
-    if (answered) return;
-    picked = i;
-    finish(options[i]!.correct, () => shown.find((o) => o.correct)!.text);
-  }
-
-  // Blanks
-  const text = $derived(q.type === 'cloze' || q.type === 'type' ? q.text : '');
-  const blanks = $derived(parseBlanks(text).blanks);
-  const groups = $derived(clozeGroups(text));
-
-  // Word bank: `placed[blank]` is the index of a bank word
-  const bankOrder = untrack(() => (q.type === 'cloze' ? orderOf(bank(q)) : []));
-  const words = $derived.by(() => {
-    const all = q.type === 'cloze' ? bank(q) : [];
-    return bankOrder.map((i) => all[i]!);
-  });
-  let placed = $state<(number | null)[]>(untrack(() => blanks.map(() => null)));
-  let marks = $state<boolean[]>([]);
-  /** The blank that the next word goes into. */
-  const next = $derived(answered ? -1 : placed.indexOf(null));
-
-  function place(w: number) {
-    if (answered) return;
-    const at = placed.indexOf(w);
-    if (at >= 0) placed[at] = null;
-    else {
-      const free = placed.indexOf(null);
-      if (free >= 0) placed[free] = w;
+  function commit(next: QuestionAttempt) {
+    if (next === attempt) return;
+    const justAnswered = !base.answered && next.answered;
+    base = next;
+    if (justAnswered) {
+      progress.record({ type: 'hint', hint: attempt.way });
+      onanswer(next);
     }
-  }
-
-  function checkBank() {
-    if (q.type !== 'cloze') return;
-    marks = checkCloze(q, placed.map((w) => (w === null ? null : words[w]!)));
-    finish(marks.every(Boolean), () => blanks.map((b) => b.accepted[0]).join('، '));
-  }
-
-  // Typed answer
-  let typed = $state('');
-  let typedRight = $state(false);
-
-  function checkInput(event: SubmitEvent) {
-    event.preventDefault();
-    if (q.type !== 'type' || answered || !typed.trim()) return;
-    typedRight = checkTyped(q, typed);
-    finish(typedRight, () => blanks[0]!.accepted[0]!);
   }
 </script>
 
 {#snippet how()}
-  {#if !answered}<HowTo {way} />{/if}
+  {#if !attempt.answered}<HowTo way={attempt.way} />{/if}
 {/snippet}
 
 {#snippet source()}
-  {#if item.passage}<p class="source" lang="ar" dir="rtl">{item.passage.source}</p>{/if}
+  {#if attempt.source}<p class="source" lang="ar" dir="rtl">{attempt.source}</p>{/if}
 {/snippet}
 
-{#snippet blanksIn(slot: Snippet<[number]>)}
+{#snippet blanksIn(text: string, groups: readonly ClozeGroup[], slot: Snippet<[number]>)}
   <p class="blanks" dir={dirOf(text)}>
     {#each groups as g}<bdi dir={g.arabic ? 'rtl' : 'ltr'}
         >{#each g.parts as part}{#if 'text' in part}{#if part.bold}<b>{term(part.text)}</b>{:else}{term(part.text)}{/if}{:else}{@render slot(part.blank)}{/if}{/each}</bdi
@@ -117,86 +57,91 @@
   </p>
 {/snippet}
 
-{#snippet bankBlank(n: number)}{const w = $derived(placed[n])}<button
-    class={['blank', w !== null && 'full', n === next && 'next', answered && (marks[n] ? 'right' : 'wrong')]}
-    dir="auto"
-    disabled={answered || w === null}
-    aria-label={w === null || w === undefined ? ui.emptyBlank : term(words[w]!)}
-    onclick={() => (placed[n] = null)}>{w === null || w === undefined ? '' : term(words[w]!)}</button
-  >{/snippet}
-
-{#snippet typedBlank()}<label
-    for={inputId}
-    class={['blank', typed && 'full', answered && (typedRight ? 'right' : 'wrong')]}
-    dir="auto">{typed}</label
-  >{/snippet}
-
-{#if q.type === 'label'}
+{#if attempt.kind === 'label'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
-  <Labels question={q} onanswer={(correct) => finish(correct, () => '')} />
-{:else if q.type === 'choice'}
+  <Labels {attempt} oncommit={commit} />
+{:else if attempt.kind === 'choice'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
-  {#if sentence}<Marked text={sentence} {quran} />{/if}
+  {#if attempt.sentence}<Marked text={attempt.sentence} quran={attempt.quran} />{/if}
   {@render source()}
   <div class="gap">{@render how()}</div>
   <ul class="options">
-    {#each options as o, i}
+    {#each attempt.options as o}
       <li>
         <button
-          class={['option', answered && o.correct && 'right', answered && picked === i && !o.correct && 'wrong']}
-          disabled={answered}
-          onclick={() => pick(i)}
+          class={['option', o.state !== 'idle' && o.state]}
+          disabled={attempt.answered}
+          onclick={() => commit(attempt.pick(o.index))}
         >
           <span dir={dirOf(o.text)}><Mixed text={o.text} /></span>
-          {#if answered && o.correct}<Icon name="check" />{:else if answered && picked === i}<Icon name="close" />{/if}
+          {#if attempt.answered && o.correct}<Icon name="check" />{:else if attempt.answered && o.picked}<Icon name="close" />{/if}
         </button>
       </li>
     {/each}
   </ul>
-  {#if unsure && !answered}
-    <button class="skip" onclick={() => finish(false, () => (q.type === 'choice' ? q.correct : ''))}>{ui.dontKnow}</button>
+  {#if attempt.canSkip}
+    <button class="skip" onclick={() => commit(attempt.skip())}>{ui.dontKnow}</button>
   {/if}
-{:else if q.type === 'find'}
+{:else if attempt.kind === 'find'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
   <div class="find" lang="ar" dir="rtl">
-    {#each shown as o, i}
-      {#if o.about}
-        <span class="about">{o.text}</span>
+    {#each attempt.words as w}
+      {#if w.about}
+        <span class="about">{w.text}</span>
       {:else}
         <button
-          class={[answered && o.correct && 'right', answered && picked === i && !o.correct && 'wrong']}
-          disabled={answered}
-          onclick={() => pick(i)}>{o.text}</button
+          class={[w.state !== 'idle' && w.state]}
+          disabled={attempt.answered}
+          onclick={() => commit(attempt.pick(w.index))}>{w.text}</button
         >
       {/if}
     {/each}
   </div>
   {@render source()}
-{:else if q.type === 'cloze'}
+{:else if attempt.kind === 'cloze'}
   {@render how()}
-  {#if sentence}
-    <Marked text={sentence} {quran} />
+  {#if attempt.sentence}
+    <Marked text={attempt.sentence} quran={attempt.quran} />
     {@render source()}
   {/if}
-  {@render blanksIn(bankBlank)}
-  <div class="bank" dir={dirOf(text)}>
-    {#each words as w, i}
-      <button class="chip" disabled={answered} aria-pressed={placed.includes(i)} dir="auto" onclick={() => place(i)}>{term(w)}</button>
+  {#snippet bankBlank(n: number)}{const b = $derived(attempt.blanks[n]!)}<button
+      class={['blank', b.text !== null && 'full', b.active && 'next', attempt.answered && (b.state === 'right' ? 'right' : 'wrong')]}
+      dir="auto"
+      disabled={attempt.answered || b.text === null}
+      aria-label={b.text === null ? ui.emptyBlank : term(b.text)}
+      onclick={() => commit(attempt.clearBlank(n))}>{b.text === null ? '' : term(b.text)}</button
+    >{/snippet}
+  {@render blanksIn(attempt.text, attempt.groups, bankBlank)}
+  <div class="bank" dir={dirOf(attempt.text)}>
+    {#each attempt.bank as chip}
+      <button
+        class="chip"
+        disabled={attempt.answered}
+        aria-pressed={chip.used}
+        dir="auto"
+        onclick={() => commit(attempt.toggleBank(chip.index))}>{term(chip.text)}</button
+      >
     {/each}
   </div>
-  {#if !answered}
-    <button class="button" disabled={placed.includes(null)} onclick={checkBank}>{ui.check}</button>
+  {#if !attempt.answered}
+    <button class="button" disabled={!attempt.canSubmit} onclick={() => commit(attempt.submit())}>{ui.check}</button>
   {/if}
 {:else}
   {@render how()}
-  <form onsubmit={checkInput}>
-    {@render blanksIn(typedBlank)}
+  {#snippet typedBlank()}<label
+      for={inputId}
+      class={['blank', attempt.typed && 'full', attempt.answered && (attempt.blankState === 'right' ? 'right' : 'wrong')]}
+      dir="auto">{attempt.typed}</label
+    >{/snippet}
+  <form onsubmit={(e) => { e.preventDefault(); commit(attempt.submit()); }}>
+    {@render blanksIn(attempt.text, attempt.groups, typedBlank)}
     <input
       id={inputId}
-      bind:value={typed}
-      readonly={answered}
+      value={attempt.typed}
+      oninput={(e) => commit(attempt.setInput(e.currentTarget.value))}
+      readonly={attempt.answered}
       dir="rtl"
       lang="ar"
       autocomplete="off"
@@ -206,9 +151,9 @@
       placeholder={ui.typeHere}
       aria-label={ui.typeHere}
     />
-    {#if !answered}
-      <button class="button" type="submit" disabled={!typed.trim()}>{ui.check}</button>
-      <button class="skip" type="button" onclick={() => finish(false, () => blanks[0]!.accepted[0]!)}>{ui.dontKnow}</button>
+    {#if !attempt.answered}
+      <button class="button" type="submit" disabled={!attempt.canSubmit}>{ui.check}</button>
+      <button class="skip" type="button" onclick={() => commit(attempt.skip())}>{ui.dontKnow}</button>
     {/if}
   </form>
 {/if}

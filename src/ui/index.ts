@@ -1,5 +1,6 @@
 import type { Locale } from '../content/types';
-import { shownLocale } from '../lib/settings.svelte';
+import type { QuestionPrompt } from '../lib/question';
+import { shownLocale } from '../lib/display.svelte';
 import { ar } from './ar';
 import { en } from './en';
 import { id } from './id';
@@ -18,6 +19,14 @@ export const LANGUAGE_NAMES: Record<Locale, string> = {
 export const ui = new Proxy({} as Strings, {
   get: (_, key) => (dictionaries[shownLocale()] ?? ar)[key as keyof Strings],
 });
+
+/** Resolves a typed QuestionPrompt against the active Display Context language. */
+export function resolvePrompt(prompt: QuestionPrompt | null, strings: Strings = ui): string {
+  if (!prompt) return '';
+  if (prompt.kind === 'literal') return prompt.text;
+  if (prompt.kind === 'findIrab') return strings.prompts.findIrab(prompt.irab);
+  return prompt.key === 'wordMeaning' ? strings.wordMeaning : strings.prompts[prompt.key];
+}
 
 /** A number in the digits of the language shown now. */
 export const digits = (n: number): string =>

@@ -1,8 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import type { SyntaxTree } from '../content/types';
-  import { settings } from '../lib/settings.svelte';
-  import { term } from '../lib/terms';
+  import { settings, term } from '../lib/display.svelte';
   import { layoutTree, type TreeLayout } from '../lib/tree';
   import { ui } from '../ui';
 
