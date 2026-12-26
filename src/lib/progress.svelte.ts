@@ -114,6 +114,8 @@ export function currentLesson(): Lesson {
 // ------------------------------------------------------------- questions
 
 export function answer(item: Item, correct: boolean): void {
+  // What was not taught yet neither comes back in review nor counts towards mastery.
+  if (item.early?.length) return;
   const next = grade(questions.get(item.key), item.key, correct, Date.now());
   questions.set(item.key, next);
   void save('questions', next);
@@ -197,14 +199,17 @@ const isDone = (id: string): boolean => (visited.get(id)?.best ?? 0) >= PASS;
 /** A word is asked once the lessons behind its i'rab are complete. */
 const isOpen = (w: DrillWord): boolean => w.role !== undefined && w.needs!.every(isDone);
 
+/** The lessons still to complete before a word's i'rab can be understood. */
+export const missingFor = (w: DrillWord): Lesson[] => (w.needs ?? []).filter((id) => !isDone(id)).map((id) => getLesson(id)!);
+
 const DRILL_SIZE = 10;
 /** Words asked in a row about one passage. */
 const PER_PASSAGE = 4;
 
-function makeDrill(collection: Collection, passage: Passage, n: number): Item {
+function makeDrill(collection: Collection, passage: Passage, n: number, seen?: number): Item {
   const key = drillKey(passage, n);
   return drillItem(collection, passage, n, {
-    seen: questions.get(key)?.seen ?? 0,
+    seen: seen ?? questions.get(key)?.seen ?? 0,
     level: levelOf(key),
     known: knownRoles(),
   });
@@ -253,6 +258,30 @@ export function drillQuiz(collection: Collection): Item[] {
     if (items.length && items.length + words.length > DRILL_SIZE) continue;
     items.push(...words.map((n) => makeDrill(collection, passage, n)));
     if (items.length >= DRILL_SIZE) break;
+  }
+  return items;
+}
+
+/**
+ * About ten words of any passages, covered by the lessons so far or not: from one
+ * collection, or from the passages found by a search (all of them without `ids`).
+ */
+export function freeDrill(from: Collection | 'found', ids: string[] | null = null): Item[] {
+  const wanted = from === 'found' && ids ? new Set(ids) : null;
+  const pool = (Object.entries(drills) as [Collection, Passage[]][])
+    .filter(([collection]) => from === 'found' || from === collection)
+    .flatMap(([collection, list]) => list.map((passage) => ({ collection, passage })))
+    .filter(({ passage }) => !wanted || wanted.has(passage.id));
+  const items: Item[] = [];
+  for (const { collection, passage } of shuffle(pool)) {
+    if (items.length >= DRILL_SIZE) break;
+    const asked = passage.words.flatMap((w, n) => (w.role ? [n] : []));
+    const some = shuffle(asked).slice(0, Math.min(PER_PASSAGE, DRILL_SIZE - items.length)).sort((a, b) => a - b);
+    for (const n of some) {
+      const early = missingFor(passage.words[n]!);
+      // Nothing is saved for these, so the kind of question changes by chance.
+      items.push(early.length ? { ...makeDrill(collection, passage, n, Math.floor(Math.random() * 4)), early } : makeDrill(collection, passage, n));
+    }
   }
   return items;
 }

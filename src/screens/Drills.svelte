@@ -20,6 +20,7 @@
   <p class="note"><Mixed text={ui.drillsNote} /></p>
 
   {#if unlock}
+    <p class="note"><Mixed text={ui.tryNote} /></p>
     <p class="unlock">
       {ui.unlock(digits(unlock.words))}
       {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a lang="ar" dir="rtl" href="#lesson-{lesson.id}">{term(lesson.title)}</a>{/each}
@@ -36,6 +37,7 @@
       {:else}
         <p>{ui.drillsLocked}</p>
       {/if}
+      {#if row.open < row.total}<a class="button quiet" href="#try-{row.id}">{ui.tryAny}</a>{/if}
     </section>
   {/each}
 </main>
@@ -60,6 +62,12 @@
   }
   .note {
     color: var(--muted);
+  }
+  .note + .note {
+    margin-top: 0.5rem;
+  }
+  .button + .button {
+    margin-top: 0.625rem;
   }
   .unlock {
     margin-top: 1rem;

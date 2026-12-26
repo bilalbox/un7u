@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { getLesson, lessons } from '../src/content';
+import { drills, getLesson, lessons } from '../src/content';
 import type { LabelQuestion } from '../src/content/types';
-import { askedIn, loadIndex, searchExamples } from '../src/lib/examples.svelte';
+import { askedIn, loadIndex, passageIndex, searchExamples } from '../src/lib/examples.svelte';
 import { checkLabels, endingsOf } from '../src/lib/labels';
-import { canPractise, closedBy, practiceQuiz, resetProgress, saveQuiz, saveStep } from '../src/lib/progress.svelte';
+import { answer, canPractise, closedBy, dueCount, freeDrill, masteries, missingFor, practiceQuiz, resetProgress, saveQuiz, saveStep } from '../src/lib/progress.svelte';
 import { labels, lessonQuiz } from '../src/lib/questions';
 import { readSettings } from '../src/lib/settings.svelte';
 
@@ -106,6 +106,45 @@ describe('what the search gives away', () => {
     expect(items).toHaveLength(hal.examples.filter((e) => canPractise(hal, e)).length);
     expect(items.every((i) => i.question.type === 'label')).toBe(true);
     expect(practiceQuiz(['hal/e2', 'fail/e1'])).toHaveLength(1);
+  });
+});
+
+describe('passages before their lessons', () => {
+  beforeEach(resetProgress);
+  it('are found by a word, a term and their source', () => {
+    const find = (q: string) => searchExamples(passageIndex, q);
+    expect(find('الله').length).toBeGreaterThan(5);
+    expect(find('حال').length).toBeGreaterThan(0);
+    const { source } = drills.quran[0]!;
+    expect(find(source).map((p) => p.passage.source)).toContain(source);
+  });
+  it('can be tried from the start, each word naming the lessons it needs', () => {
+    for (const from of ['quran', 'hadith', 'hikam', 'found'] as const) {
+      const items = freeDrill(from);
+      expect(items).toHaveLength(10);
+      expect(new Set(items.map((i) => i.key)).size).toBe(10);
+      expect(items.every((i) => i.early!.length > 0 && (from === 'found' || i.collection === from))).toBe(true);
+    }
+    const { id } = drills.hadith[0]!;
+    expect(freeDrill('found', [id]).every((i) => i.passage!.id === id)).toBe(true);
+  });
+  it('record nothing until the lessons are complete', () => {
+    const before = masteries();
+    for (const i of freeDrill('quran')) answer(i, false);
+    for (const i of freeDrill('quran')) answer(i, true);
+    expect(dueCount()).toBe(0);
+    expect(masteries()).toEqual(before);
+    for (const l of lessons) saveQuiz(l.id, 1);
+    const items = freeDrill('quran');
+    expect(items.every((i) => !i.early)).toBe(true);
+    for (const i of items) answer(i, false);
+    expect(dueCount()).toBe(10);
+  });
+  it('name only the lessons that are left', () => {
+    const word = Object.values(drills).flat().flatMap((p) => p.words).find((w) => w.needs?.length === 2)!;
+    expect(missingFor(word).map((l) => l.id)).toEqual(word.needs);
+    saveQuiz(word.needs![0]!, 1);
+    expect(missingFor(word).map((l) => l.id)).toEqual([word.needs![1]]);
   });
 });
 

@@ -146,8 +146,10 @@ practice on the ones it found (`practiceQuiz`). It is made not to answer the qui
 
 - a result shows only the sentence and its lesson, never why it was found, and its i'rab appears word by word when tapped;
 - a sentence that a written question asks about stays closed until that lesson is complete (`askedIn`);
-- the passages of the i'rab drills are not searched;
 - only sentences of lessons that were opened are practised.
+
+The passages of the i'rab drills are listed after the sentences, and have no translation to search. Their i'rab, too, appears
+only for a word that is tapped.
 
 ## I'rab drills
 
@@ -165,6 +167,10 @@ give it a new id, and run `npm test`.
 Qur'an passages were checked letter by letter and vowel by vowel against the Tanzil text, and their
 cases, moods and passives against the Quranic Arabic Corpus. Hadith wording was checked against the
 named collections. The full i'rab of each word was written for this app and is worth a teacher's review.
+
+Any passage can be tried before its lessons, from the drills page or from a search (`freeDrill`). A word whose `needs`
+are not complete is marked "Not covered yet", and the lessons it needs are named with its answer
+(`src/components/Caveat.svelte`), not before, because their titles would give it away. Such answers are not recorded.
 
 As a question becomes known its sentence loses vowel marks (`src/lib/harakat.ts`): first the word
 endings, then everything but shadda. All marks come back after the answer. Learners can turn this off

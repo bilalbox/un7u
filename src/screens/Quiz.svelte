@@ -3,13 +3,14 @@
   import { lessons, loadExplanation, nextLesson } from '../content';
   import type { Collection, Lesson, Passage } from '../content/types';
   import Bar from '../components/Bar.svelte';
+  import Caveat from '../components/Caveat.svelte';
   import Example from '../components/Example.svelte';
   import Icon from '../components/Icon.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { PASS, answer, drillQuiz, masteries, practiceQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
+  import { PASS, answer, drillQuiz, freeDrill, masteries, missingFor, practiceQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
   import { search } from '../lib/examples.svelte';
   import { localize, type Item } from '../lib/questions';
   import { dirOf } from '../lib/text';
@@ -17,13 +18,18 @@
   import { term } from '../lib/terms';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
-  /** Quiz of one lesson, an i'rab drill, practice on examples, or (with none) a review of due questions. */
-  let { lesson, drill, practice = false }: { lesson?: Lesson; drill?: Collection; practice?: boolean } = $props();
+  /** Quiz of one lesson, an i'rab drill, any passages (`free`), practice on examples, or (with none) a review of due questions. */
+  let { lesson, drill, free, practice = false }: {
+    lesson?: Lesson;
+    drill?: Collection;
+    free?: Collection | 'found';
+    practice?: boolean;
+  } = $props();
 
-  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : practice ? practiceQuiz(search.practise) : reviewQuiz());
-  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : practice ? ui.examples : ui.reviewTitle));
+  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : free ? freeDrill(free, search.passages) : practice ? practiceQuiz(search.practise) : reviewQuiz());
+  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : free ? (free === 'found' ? ui.examples : ui.collections[free]) : practice ? ui.examples : ui.reviewTitle));
 
-  const back = $derived(practice ? 'examples' : '');
+  const back = $derived(practice || free === 'found' ? 'examples' : free ? 'drills' : '');
 
   const opening = untrack(make);
   let queue = $state.raw<Item[]>(opening);
@@ -108,6 +114,7 @@
   {:else if item}
     <TopBar label={title} done={solved} {total} {back} />
     {#if retry}<p class="retry">{ui.retryNote}</p>{/if}
+    {#if item.early?.length && !result}<p class="early">{ui.notCoveredTag}</p>{/if}
     {#key at}
       {#await shown then q}{#if q}<Question item={q} {onanswer} />{/if}{/await}
     {/key}
@@ -121,6 +128,7 @@
           </p>
           {#if !result.correct && !item.note?.endsWith(result.solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(result.solution)}><Mixed text={result.solution} /></bdi></p>{/if}
           {#if item.note}<Rich text={item.note} />{/if}
+          {#if item.early?.length}<Caveat lessons={item.early} />{/if}
           {#await why then w}
             {#if w?.text}<div lang={w.locale}><Rich text={w.text} /></div>{/if}
           {/await}
@@ -136,7 +144,7 @@
     <div class="end">
       <p class="score">{ui.score(digits(firstTry), digits(total))}</p>
       <p>{ui.scoreLabel}</p>
-      <p class="note"><Mixed text={drill ? ui.drillDone : practice ? ui.practiceDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
+      <p class="note"><Mixed text={drill ? ui.drillDone : free ? ui.tryDone : practice ? ui.practiceDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
       {#if grown.length}
         <section class="grown" aria-labelledby="grown-title">
           <h2 id="grown-title">{ui.masteryGrew}</h2>
@@ -157,18 +165,18 @@
         <button class={['button', share >= PASS && following && 'quiet']} onclick={restart}>{ui.again}</button>
         {#if share < PASS}<a class="button quiet" href="#lesson-{lesson.id}">{ui.lessonAgain}</a>{/if}
       {/if}
-      {#if practice}
+      {#if practice || free}
         <button class="button" onclick={restart}>{ui.drillAgain}</button>
-        <a class="button quiet" href="#examples">{ui.backToExamples}</a>
+        {#if back === 'examples'}<a class="button quiet" href="#examples">{ui.backToExamples}</a>{/if}
       {/if}
       {#if drill}<button class="button" onclick={restart}>{ui.drillAgain}</button>{/if}
-      <a class={['button', (lesson || drill || practice) && 'quiet']} href="#home">{ui.home}</a>
+      <a class={['button', (lesson || drill || free || practice) && 'quiet']} href="#home">{ui.home}</a>
       {#if passages.length}
         <h2><Mixed text={ui.readParsing} /></h2>
         {#each passages as passage}
           <details>
             <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
-            <Example example={passage} />
+            <Example example={passage} missing={passage.words.map(missingFor)} />
           </details>
         {/each}
       {/if}
@@ -193,6 +201,15 @@
   }
   .retry {
     color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  .early {
+    width: fit-content;
+    margin-bottom: 0.75rem;
+    padding: 0.1rem 0.8rem;
+    border-radius: 1rem;
+    background: var(--tint);
     font-size: 0.9375rem;
   }
 

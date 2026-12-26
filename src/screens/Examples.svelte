@@ -2,8 +2,8 @@
   import Example from '../components/Example.svelte';
   import Icon from '../components/Icon.svelte';
   import Mixed from '../components/Mixed.svelte';
-  import { loadIndex, search, searchExamples } from '../lib/examples.svelte';
-  import { canPractise, closedBy } from '../lib/progress.svelte';
+  import { loadIndex, passageIndex, search, searchExamples } from '../lib/examples.svelte';
+  import { canPractise, closedBy, missingFor } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
   import { settings } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
@@ -16,9 +16,22 @@
 
   const index = $derived(loadIndex(settings.locale));
   let limit = $state(PAGE);
+  let passageLimit = $state(PAGE);
   /** Results that are open; the rest draw nothing. */
   let open = $state<Record<string, boolean>>({});
   const asked = $derived(search.query.trim());
+
+  const passages = $derived(asked ? searchExamples(passageIndex, asked) : []);
+
+  function look(query: string) {
+    search.query = query;
+    limit = passageLimit = PAGE;
+  }
+
+  function tryPassages() {
+    search.passages = passages.filter((p) => !closedBy(p.key)).map((p) => p.passage.id);
+    go('try-found');
+  }
 
   function practise(keys: string[] | null) {
     search.practise = keys;
@@ -42,11 +55,11 @@
       autocapitalize="off"
       spellcheck="false"
       enterkeyhint="search"
-      bind:value={() => search.query, (v) => ((search.query = v), (limit = PAGE))}
+      bind:value={() => search.query, look}
     />
     <div class="terms" lang="ar">
       {#each TERMS as t}
-        <button aria-pressed={asked === term(t)} onclick={() => ((search.query = asked === term(t) ? '' : term(t)), (limit = PAGE))}>{term(t)}</button>
+        <button aria-pressed={asked === term(t)} onclick={() => look(asked === term(t) ? '' : term(t))}>{term(t)}</button>
       {/each}
     </div>
   </search>
@@ -54,7 +67,7 @@
   {#await index then all}
     {const found = $derived(asked ? searchExamples(all, asked) : [])}
     {const pool = $derived((asked ? found : all).filter((e) => canPractise(e.lesson, e.example)))}
-    <p class="count" role="status">{asked ? (found.length ? ui.found(digits(found.length)) : ui.foundNone) : ''}</p>
+    <p class="count" role="status">{asked ? (found.length + passages.length ? ui.found(digits(found.length + passages.length)) : ui.foundNone) : ''}</p>
 
     {#if pool.length}
       <button class="button" onclick={() => practise(asked ? pool.map((e) => e.key) : null)}>{asked ? ui.practiseFound : ui.practiseAll}</button>
@@ -94,6 +107,36 @@
       {/each}
     </ul>
     {#if found.length > limit}<button class="button quiet" onclick={() => (limit += PAGE)}>{ui.showMore}</button>{/if}
+
+    {#if passages.length}
+      <h2>{ui.passagesFound(digits(passages.length))}</h2>
+      {#if passages.some((p) => !closedBy(p.key))}<button class="button quiet" onclick={tryPassages}>{ui.tryFound}</button>{/if}
+      <ul>
+        {#each passages.slice(0, passageLimit) as { key, collection, passage } (key)}
+          {const closed = $derived(closedBy(key))}
+          {const said = $derived(passage.words.map((w) => w.text).join(' '))}
+          <li>
+            <details bind:open={() => open[key] ?? false, (v) => (open[key] = v)}>
+              <summary>
+                <span class="sentence" lang="ar" dir="rtl">{collection === 'quran' ? `﴿${said}﴾` : said}</span>
+                <span class="from"><bdi lang="ar" dir="rtl">{passage.source}</bdi></span>
+              </summary>
+              {#if open[key]}
+                <div class="inside">
+                  {#if closed}
+                    <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href="#lesson-{closed.id}">{term(closed.title)}</a></p>
+                  {:else}
+                    <p class="try">{ui.tryFirst}</p>
+                    <Example example={{ words: passage.words }} missing={passage.words.map(missingFor)} closed />
+                  {/if}
+                </div>
+              {/if}
+            </details>
+          </li>
+        {/each}
+      </ul>
+      {#if passages.length > passageLimit}<button class="button quiet" onclick={() => (passageLimit += PAGE)}>{ui.showMore}</button>{/if}
+    {/if}
   {/await}
 </main>
 
@@ -113,6 +156,11 @@
   }
   h1 {
     font-size: 1.375rem;
+    font-weight: 600;
+  }
+  h2 {
+    margin: 2rem 0 0.75rem;
+    font-size: 1.125rem;
     font-weight: 600;
   }
   label {

@@ -1,11 +1,10 @@
-import { lessons, loadExplanation } from '../content';
-import type { Example, Explanation, Lesson, Locale } from '../content/types';
+import { drills, lessons, loadExplanation } from '../content';
+import type { Collection, Example, Explanation, Lesson, Locale, Passage } from '../content/types';
 import { bare, normalize, toJarr } from './text';
 
 /**
  * Search in the examples of all lessons: by a word, by its translation, or by a
- * grammar term. The passages of the i'rab drills are left out, because their
- * i'rab is what the drills ask.
+ * grammar term; and in the passages of the i'rab drills, which have no translation.
  */
 export interface Found {
   key: string;
@@ -16,12 +15,19 @@ export interface Found {
   locale: Locale;
 }
 
-interface Entry extends Found {
+interface Searchable {
   words: string[];
   /** What the lesson is about: its title, its id and the i'rab of the words it marks. */
   topic: string;
   irab: string;
   translation: string;
+}
+type Entry = Found & Searchable;
+
+export interface FoundPassage extends Searchable {
+  key: string;
+  collection: Collection;
+  passage: Passage;
 }
 
 /** Either term for the genitive finds both. */
@@ -50,13 +56,26 @@ export async function loadIndex(locale: Locale): Promise<Entry[]> {
   return all.flat();
 }
 
+/** The passages, found by where they are from too. */
+export const passageIndex: FoundPassage[] = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(([collection, list]) =>
+  list.map((passage) => ({
+    key: `drill/${passage.id}`,
+    collection,
+    passage,
+    words: passage.words.map((w) => arabic(w.text)),
+    topic: arabic(passage.source),
+    irab: arabic(passage.words.map((w) => w.irab).join(' ')),
+    translation: '',
+  })),
+);
+
 /** What may stand before a word without being part of it. */
 const PREFIX = /^(?:[وف]?(?:[بك]?ال|لل)|[وفبلك])(?=..)/;
 /** Short words are looked for whole: «من» is not the start of «منصوب». */
 const startsWord = (text: string, part: string): boolean => ` ${text} `.includes(` ${part}${part.length < 4 ? ' ' : ''}`);
 
 /** How well a sentence fits: 0 for its words, 1 for the lesson's topic, 2 for any other word's i'rab. */
-function rank(e: Entry, query: string): number | null {
+function rank(e: Searchable, query: string): number | null {
   if (/[\u0600-\u06ff]/.test(query)) {
     const asked = arabic(query);
     if (!asked) return null;
@@ -76,8 +95,8 @@ function rank(e: Entry, query: string): number | null {
   return parts.every((p) => startsWord(e.translation, p)) ? 0 : null;
 }
 
-/** The examples that fit, best first and then in the order of the lessons. */
-export function searchExamples<T extends Entry>(index: T[], query: string): T[] {
+/** The sentences that fit, best first and then in the order they were in. */
+export function searchExamples<T extends Searchable>(index: T[], query: string): T[] {
   return index
     .flatMap((e) => {
       const r = rank(e, query);
@@ -90,7 +109,7 @@ export function searchExamples<T extends Entry>(index: T[], query: string): T[] 
 const letters = (s: string): string => bare(s).replace(/[{}*[\]^]/g, '').split(/[^\u0621-\u064a]+/).filter(Boolean).join(' ');
 
 /**
- * Examples whose very sentence a written question asks about, by the lessons that
+ * Examples and passages whose very sentence a written question asks about, by the lessons that
  * ask. Their i'rab is not shown in the search before those lessons are complete.
  */
 export const askedIn: Map<string, Lesson[]> = (() => {
@@ -101,14 +120,15 @@ export const askedIn: Map<string, Lesson[]> = (() => {
     ).map((t) => ` ${letters(t)} `),
   }));
   const map = new Map<string, Lesson[]>();
-  for (const lesson of lessons)
-    for (const example of lesson.examples) {
-      const sentence = ` ${letters(example.words.map((w) => w.text).join(' '))} `;
-      const found = asked.filter((a) => a.texts.some((t) => t.includes(sentence))).map((a) => a.lesson);
-      if (found.length) map.set(`${lesson.id}/${example.id}`, found);
-    }
+  const look = (key: string, words: { text: string }[]) => {
+    const sentence = ` ${letters(words.map((w) => w.text).join(' '))} `;
+    const found = asked.filter((a) => a.texts.some((t) => t.includes(sentence))).map((a) => a.lesson);
+    if (found.length) map.set(key, found);
+  };
+  for (const lesson of lessons) for (const example of lesson.examples) look(`${lesson.id}/${example.id}`, example.words);
+  for (const { key, passage } of passageIndex) look(key, passage.words);
   return map;
 })();
 
 /** Kept while the app is open, so that the learner comes back to the same search. */
-export const search = $state<{ query: string; practise: string[] | null }>({ query: '', practise: null });
+export const search = $state<{ query: string; practise: string[] | null; passages: string[] | null }>({ query: '', practise: null, passages: null });

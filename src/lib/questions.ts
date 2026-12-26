@@ -25,6 +25,8 @@ export interface Item {
   collection?: Collection;
   /** The sentence with all its marks, shown once the question is answered. */
   reveal?: string;
+  /** Lessons to complete before this is asked in earnest: the answer is not recorded. */
+  early?: Lesson[];
   /** Shown with the result: the full i'rab of the word asked about. */
   note?: string;
 }

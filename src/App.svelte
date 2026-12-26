@@ -33,6 +33,8 @@
     <Drills />
   {:else if at.name === 'drill'}
     <Quiz drill={at.collection} />
+  {:else if at.name === 'try'}
+    <Quiz free={at.from} />
   {:else if at.name === 'examples'}
     <Examples />
   {:else if at.name === 'practice'}

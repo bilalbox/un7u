@@ -79,8 +79,18 @@ export const en: Strings = {
   showHow: 'Show me',
   hideHow: 'Hide',
   playAgain: 'Play again',
+  notCoveredTag: 'Not covered yet',
+  notCovered: (n) =>
+    n === 1
+      ? "You haven't done the lesson for this yet. To understand its إعراب, complete:"
+      : "You haven't done the lessons for this yet. To understand its إعراب, complete:",
+  tryAny: 'Try any passage',
+  tryNote: 'You can also try any passage before its lessons. Answers on words you have not covered do not change your review or your mastery.',
+  tryDone: 'Words from lessons you have completed will come back in review. The others were only for trying out.',
+  passagesFound: (n) => `Passages found: ${n}`,
+  tryFound: 'Try these passages',
   examples: 'Examples',
-  examplesLine: 'Search the sentences of the lessons and practise on them',
+  examplesLine: 'Search the lessons and passages, and practise on what you find',
   searchLabel: 'Search for a word, its meaning, or a grammar term',
   found: (n) => `Sentences found: ${n}`,
   foundNone: 'No sentence found. Try a shorter word or one of the terms above.',

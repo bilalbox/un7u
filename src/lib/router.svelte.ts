@@ -6,6 +6,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'lesson'; id: string }
   | { name: 'quiz'; id: string }
+  | { name: 'try'; from: Collection | 'found' }
   | { name: 'review' }
   | { name: 'drills' }
   | { name: 'examples' }
@@ -13,7 +14,7 @@ export type Route =
   | { name: 'drill'; collection: Collection }
   | { name: 'options' };
 
-export type Path = '' | 'drills' | 'examples' | 'practice' | `drill-${Collection}` | 'review' | 'options' | `lesson-${string}` | `quiz-${string}`;
+export type Path = '' | 'drills' | 'examples' | 'practice' | `drill-${Collection}` | `try-${Collection | 'found'}` | 'review' | 'options' | `lesson-${string}` | `quiz-${string}`;
 
 export function go(path: Path): void {
   location.hash = path;
@@ -28,6 +29,8 @@ function parse(hash: string): Route {
   if (hash === '#practice') return { name: 'practice' };
   const drill = /^#drill-(quran|hadith|hikam)$/.exec(hash);
   if (drill) return { name: 'drill', collection: drill[1] as Collection };
+  const free = /^#try-(quran|hadith|hikam|found)$/.exec(hash);
+  if (free) return { name: 'try', from: free[1] as Collection | 'found' };
   if (hash === '#options') return { name: 'options' };
   return { name: 'home' };
 }

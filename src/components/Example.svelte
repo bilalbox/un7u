@@ -1,16 +1,17 @@
 <script lang="ts">
   import { untrack } from 'svelte';
-  import type { Example, Locale } from '../content/types';
+  import type { Example, Lesson, Locale } from '../content/types';
   import { stateOf } from '../lib/irab';
   import { partsOf } from '../lib/signs';
   import { term } from '../lib/terms';
   import { ui } from '../ui';
   import Signed from './Signed.svelte';
+  import Caveat from './Caveat.svelte';
   import Mixed from './Mixed.svelte';
   import Tree from './Tree.svelte';
 
   /** Mounted fresh for every example. */
-  let { example, glosses, translation, glossary, known, glossLang, closed = false, explain = false }: {
+  let { example, glosses, translation, glossary, known, glossLang, closed = false, explain = false, missing }: {
     example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
     /** The meaning of each word, shown below it. */
     glosses?: string[];
@@ -22,6 +23,8 @@
     closed?: boolean;
     /** The first example of a lesson: says how to use it and how to read the tree. */
     explain?: boolean;
+    /** Lessons to complete before each word's i'rab can be understood. */
+    missing?: Lesson[][];
   } = $props();
   // Start on the word the lesson is about, or on none if the learner is to look first.
   let selected = $state(untrack(() => (closed ? -1 : Math.max(0, example.words.findIndex((w) => w.focus)))));
@@ -69,6 +72,7 @@
     <p>{term(word.irab)}</p>
   {/if}
 </div>
+{#if word && missing?.[selected]?.length}<div class="caveat"><Caveat lessons={missing[selected]!} /></div>{/if}
 {#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={translation ? ui.tapSentence : hides ? ui.tapGloss : ui.tapWord} /></p>{/if}
 <!-- The tree gives the answer away, so it waits until the learner has tried a word. -->
 {#if example.tree && selected >= 0}
@@ -146,6 +150,9 @@
   }
   bdi {
     font: 700 1.25rem/1.5 var(--naskh);
+  }
+  .caveat {
+    margin-bottom: 0.75rem;
   }
   .source {
     margin-bottom: 0.75rem;
