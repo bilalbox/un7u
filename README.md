@@ -103,7 +103,7 @@ thirds of them among the 5,000 most frequent in the Arabic list of
 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (film subtitles), so that a learner meets new grammar
 in words already known. A lesson asks for the meaning
 of its new words (about five) before its first step (`src/screens/WarmUp.svelte`). The learner can skip it at any time, and it never locks the lesson or counts
-towards completing it. Arabic has no translations, so it has no warm-up.
+towards completing it. Arabic has no translations, so it has no warm-up unless a help language is chosen.
 
 `src/content/words.json` lists the words, each under the lesson that uses it first: `text` as it is shown
 (no `ال`, no case ending), `forms` for the other forms the lessons use, and a `meaning` per language.
@@ -182,6 +182,24 @@ The app opens in the device's first language if it is translated into it, and ot
 (`src/lib/locale.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
 matn and i'rab stay in Arabic, and so do lesson and unit titles.
 
+### Arabic with a help language
+
+A learner in Arabic can choose English or Indonesian as a help language. A button in the header of every screen
+(`src/components/HelpToggle.svelte`, or Alt+L) then shows the whole page in it, until the next step, question or screen.
+Without a help language Arabic is as it always was, and the header scrolls away; with one it stays in view.
+
+`src/lib/settings.svelte.ts` keeps apart what is chosen and what is shown:
+
+- `settings.locale` and `settings.help` are the choices, and are saved. Use them only to change them.
+- `shownLocale()` is the language of the page now. Text, digits and direction follow it; it is never saved.
+- `pageLocales()` are the languages to load (`loadExplanations`), so that a switch loads nothing.
+- `meaningLocale()` is the language of the warm-up. The search looks in all of `pageLocales()`.
+
+A switch must not draw a question again, or what was picked, placed or typed would be lost. So `Question.svelte` shuffles
+places, not texts: the choices, blanks and bank words of a question stand in the same order in every language file.
+Questions built by the app give their `prompt` as a function, so that it follows the page.
+`npm test` checks the order as far as it can: the number of choices, the blanks, and any choice left in Arabic.
+
 To add another language, such as French (`fr`):
 
 1. Copy `en.json` to `fr.json` in each lesson folder and translate the values. Add the `meaning` of each word in
@@ -191,7 +209,8 @@ To add another language, such as French (`fr`):
 2. Copy `src/ui/en.ts` to `fr.ts` and register it in `src/ui/index.ts`, with the language's name.
 3. Add it to `Locale` in `src/content/types.ts` and to the languages expected in `tests/content.test.ts`.
 
-The language joins the choice in the settings, and devices in that language start in it, as soon as one
+The language joins the choices in the settings, also as a help language: add its `helpShow` name to every file in `src/ui/`.
+Keep the choices of a question in the order of `core.json`. Devices in that language start in it, as soon as one
 file exists: add the lessons and the interface text together. Lessons without a file fall back to Arabic.
 `npm test` checks that every lesson is complete and that blanks still accept the same answers.
 
@@ -205,9 +224,9 @@ never refer to them as "the first" or "the second" in `why`.
 ## Storage
 
 - IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
-- localStorage (`nahw-settings`): theme, text size, term, explanation language and whether it was chosen. Raise `version`
+- localStorage (`nahw-settings`): theme, text size, term, explanation language and whether it was chosen, help language. Raise `version`
   when a default changes, because the defaults are saved too.
-- localStorage (`nahw-hints`): the kinds of question whose animation no longer opens by itself.
+- localStorage (`nahw-hints`): the kinds of question whose animation no longer opens by itself, and the tips already given.
 - localStorage (`nahw-words`): which words of the warm-ups are known or missed. It is apart from IndexedDB so that
   an earlier version of the app can still open the progress.
 - Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a

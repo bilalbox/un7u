@@ -1,7 +1,7 @@
 import { SvelteMap } from 'svelte/reactivity';
 import list from '../content/words.json';
 import type { Lesson, Locale, VocabWord } from '../content/types';
-import { shuffle, type Item } from './questions';
+import { shuffle, type Item, type Prompt } from './questions';
 import { bare } from './text';
 
 /** The words of the warm-ups, each under the first lesson that uses it. */
@@ -91,8 +91,8 @@ export function isKnown(lesson: Lesson, text: string): boolean {
 
 /**
  * What the warm-up of a lesson asks: its new words, and words missed in an
- * earlier lesson that come back in this one. Nothing in Arabic, which has no
- * translations.
+ * earlier lesson that come back in this one, with meanings in `locale`. Nothing in
+ * Arabic, which has no translations.
  */
 export function wordsToAsk(lesson: Lesson, locale: Locale): VocabWord[] {
   if (locale === 'ar' || !hasWarmUp(lesson)) return [];
@@ -103,7 +103,7 @@ export function wordsToAsk(lesson: Lesson, locale: Locale): VocabWord[] {
 }
 
 /** "What does this word mean?", with the meanings of three words of its kind. */
-export function wordQuestion(word: VocabWord, locale: Exclude<Locale, 'ar'>, prompt: string): Item {
+export function wordQuestion(word: VocabWord, locale: Exclude<Locale, 'ar'>, prompt: Prompt): Item {
   const correct = word.meaning[locale];
   const others = vocabulary.filter((w) => w.kind === word.kind && w.meaning[locale] !== correct);
   const wrong = [...new Set(shuffle(others).map((w) => w.meaning[locale]))].slice(0, 3);

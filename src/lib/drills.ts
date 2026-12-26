@@ -1,7 +1,7 @@
-import type { ChoiceQuestion, ClozeQuestion, Collection, DrillWord, Passage } from '../content/types';
+import type { ClozeQuestion, Collection, DrillWord, Passage } from '../content/types';
 import { ui } from '../ui';
 import { fadeWord, type Fade } from './harakat';
-import { STAR, governor, noteOf, sentences, shuffle, type Item } from './questions';
+import { STAR, governor, noteOf, sentences, shuffle, type AskedChoice, type Item } from './questions';
 
 /** Drill questions are made from the written i'rab of each word. */
 
@@ -81,27 +81,27 @@ export function parseQuestion(word: DrillWord, level: Fade = 0): ClozeQuestion |
   return { id: 'parse', type: 'cloze', text: `«${fadeWord(word, level)}»: ${text}`, extra };
 }
 
-function roleQuestion(word: DrillWord, known: Set<string>): Omit<ChoiceQuestion, 'sentence'> {
+function roleQuestion(word: DrillWord, known: Set<string>): Omit<AskedChoice, 'sentence'> {
   if (word.role === 'verb') {
     const correct = /مبني على (الفتح المقدر|الفتح|السكون|الضم|حذف حرف العلة|حذف النون)/.exec(word.irab)![1]!;
     return {
       id: 'role',
       type: 'choice',
-      prompt: ui.prompts.builtOn,
+      prompt: () => ui.prompts.builtOn,
       correct,
       wrong: pickOther(BUILT_ON, [correct, ...(correct === 'الفتح المقدر' ? ['الفتح'] : [])], 3),
     };
   }
   const role = word.role!;
   if (role.startsWith('فعل')) {
-    return { id: 'role', type: 'choice', prompt: ui.prompts.verb, correct: role, wrong: VERB_ROLES.filter((r) => r !== role) };
+    return { id: 'role', type: 'choice', prompt: () => ui.prompts.verb, correct: role, wrong: VERB_ROLES.filter((r) => r !== role) };
   }
   const avoid = [role, ...(GROUPS.find((g) => g.includes(role)) ?? [])];
   const candidates = NOUN_ROLES.filter((r) => !avoid.includes(r));
   // Prefer places the learner has met; fill up with the most basic ones.
   const met = shuffle(candidates.filter((r) => known.has(r)));
   const wrong = [...met, ...candidates.filter((r) => !known.has(r))].slice(0, 3);
-  return { id: 'role', type: 'choice', prompt: ui.prompts.role, correct: role, wrong };
+  return { id: 'role', type: 'choice', prompt: () => ui.prompts.role, correct: role, wrong };
 }
 
 /**
@@ -130,7 +130,7 @@ export function drillItem(
       question: {
         id: 'sign',
         type: 'choice',
-        prompt: ui.prompts.sign,
+        prompt: () => ui.prompts.sign,
         sentence,
         correct: sign,
         wrong: pickOther(SIGNS, [sign], 3),

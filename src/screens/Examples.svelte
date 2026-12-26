@@ -1,11 +1,12 @@
 <script lang="ts">
   import Example from '../components/Example.svelte';
+  import HelpToggle from '../components/HelpToggle.svelte';
   import Icon from '../components/Icon.svelte';
   import Mixed from '../components/Mixed.svelte';
   import { loadIndex, passageIndex, search, searchExamples } from '../lib/examples.svelte';
   import { canPractise, closedBy, missingFor } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
-  import { settings } from '../lib/settings.svelte';
+  import { helpLocale, pageLocales, shownLocale } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { isKnown } from '../lib/words.svelte';
   import { digits, ui } from '../ui';
@@ -14,7 +15,7 @@
   const TERMS = ['فاعل', 'مفعول به', 'مبتدأ', 'مضاف إليه', 'نعت', 'حال', 'مخفوض', 'مجزوم'];
   const PAGE = 20;
 
-  const index = $derived(loadIndex(settings.locale));
+  const index = $derived(loadIndex(...pageLocales()));
   let limit = $state(PAGE);
   let passageLimit = $state(PAGE);
   /** Results that are open; the rest draw nothing. */
@@ -40,13 +41,14 @@
 </script>
 
 <main class="page">
-  <header>
+  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
     <a href="#home" aria-label={ui.home}><Icon name="close" /></a>
-    <h1>{ui.examples}</h1>
+    <h1><bdi>{ui.examples}</bdi></h1>
+    <HelpToggle />
   </header>
 
   <search>
-    <label for="query"><Mixed text={ui.searchLabel} /></label>
+    <label for="query"><Mixed text={ui.searchLabel(!!helpLocale())} /></label>
     <input
       id="query"
       type="search"
@@ -75,7 +77,8 @@
     {#if asked && pool.length < found.length}<p class="note">{pool.length ? ui.practiseSome : ui.practiseNone}</p>{/if}
 
     <ul>
-      {#each found.slice(0, limit) as { key, lesson, example, content, locale } (key)}
+      {#each found.slice(0, limit) as { key, lesson, example, texts } (key)}
+        {const { content, locale } = $derived(texts[shownLocale()]!)}
         {const closed = $derived(closedBy(key))}
         <li>
           <details bind:open={() => open[key] ?? false, (v) => (open[key] = v)}>
@@ -155,6 +158,7 @@
     margin-inline-start: -0.6rem;
   }
   h1 {
+    flex: 1;
     font-size: 1.375rem;
     font-weight: 600;
   }

@@ -1,12 +1,24 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import { UNITS, lessonNumber, lessons } from '../content';
   import Bar from '../components/Bar.svelte';
+  import HelpToggle from '../components/HelpToggle.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
   import Signed from '../components/Signed.svelte';
+  import { isLearned, learn } from '../lib/hints.svelte';
   import { currentLesson, dueCount, masteryOf, meanMastery, recordOf, statusOf } from '../lib/progress.svelte';
+  import { helpLocale, settings } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { digits, percent, ui } from '../ui';
+
+  /** Said on one visit only, to learners in Arabic who began before they could know of it. */
+  let tellHelp = $state(
+    settings.locale === 'ar' && settings.help === 'none' && !isLearned('help-exists') && lessons.some((l) => statusOf(l) !== 'new' || masteryOf(l) > 0),
+  );
+  onMount(() => {
+    if (tellHelp || helpLocale()) learn('help-exists');
+  });
 
   const current = currentLesson();
   const example = current.examples[0]!;
@@ -21,13 +33,24 @@
 </script>
 
 <main class="page">
-  <header>
+  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
     <div>
       <h1 lang="ar" dir="rtl">{ui.appName}</h1>
-      <p><Mixed text={ui.appLine} /></p>
+      {#if !helpLocale()}<p><Mixed text={ui.appLine} /></p>{/if}
     </div>
+    <HelpToggle />
     <a class="settings" href="#options" aria-label={ui.settings}><Icon name="settings" /></a>
   </header>
+  <!-- Below the header, not in it, where the header stays in view: it would take too much of the screen. -->
+  {#if helpLocale()}<p class="line-below"><Mixed text={ui.appLine} /></p>{/if}
+
+  {#if tellHelp}
+    <aside class="tip">
+      <p>{ui.helpExists}</p>
+      <a class="button quiet" href="#options">{ui.helpChoose}</a>
+      <button class="dismiss" onclick={() => (tellHelp = false)}>{ui.dismiss}</button>
+    </aside>
+  {/if}
 
   <section class="now" aria-labelledby="now-title">
     <p class="sample" lang="ar" dir="rtl" aria-hidden="true">
@@ -110,7 +133,12 @@
     font: 700 2.25rem/1.5 var(--naskh);
     margin-bottom: 0.375rem;
   }
-  header p {
+  header :global(button) {
+    margin-inline-start: auto;
+    margin-top: 0.4rem;
+  }
+  header p,
+  .line-below {
     color: var(--muted);
     font-size: 0.9375rem;
   }

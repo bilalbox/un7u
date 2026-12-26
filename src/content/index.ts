@@ -53,3 +53,11 @@ export async function loadExplanation(
   const used = explanations[path(locale)] ? locale : 'ar';
   return { locale: used, content: await explanations[path(used)]!() };
 }
+
+export type Explained = Awaited<ReturnType<typeof loadExplanation>>;
+/** One lesson's explanations, by the language asked for. */
+export type Explanations = Partial<Record<Locale, Explained>>;
+
+/** Explanations in several languages at once, so that a page can switch without loading. */
+export const loadExplanations = async (id: string, wanted: Locale[]): Promise<Explanations> =>
+  Object.fromEntries(await Promise.all(wanted.map(async (l) => [l, await loadExplanation(id, l)] as const)));

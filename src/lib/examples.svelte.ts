@@ -1,5 +1,5 @@
-import { drills, lessons, loadExplanation } from '../content';
-import type { Collection, Example, Explanation, Lesson, Locale, Passage } from '../content/types';
+import { drills, lessons, loadExplanations, type Explanations } from '../content';
+import type { Collection, Example, Lesson, Locale, Passage } from '../content/types';
 import { bare, normalize, toJarr } from './text';
 
 /**
@@ -10,9 +10,8 @@ export interface Found {
   key: string;
   lesson: Lesson;
   example: Example;
-  content: Explanation;
-  /** Language of the translation. */
-  locale: Locale;
+  /** The lesson's explanations, by language. */
+  texts: Explanations;
 }
 
 interface Searchable {
@@ -36,20 +35,24 @@ const arabic = (s: string): string => normalize(toJarr(s));
 const latin = (s: string): string =>
   s.normalize('NFD').replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-export async function loadIndex(locale: Locale): Promise<Entry[]> {
+/** Finds translations in any of `wanted`. */
+export async function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
   const all = await Promise.all(
     lessons.map(async (lesson) => {
-      const { content, locale: used } = await loadExplanation(lesson.id, locale);
+      const texts = await loadExplanations(lesson.id, wanted);
       return lesson.examples.map((example): Entry => ({
         key: `${lesson.id}/${example.id}`,
         lesson,
         example,
-        content,
-        locale: used,
+        texts,
         words: example.words.map((w) => arabic(w.text)),
         topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
         irab: arabic(example.words.map((w) => w.irab).join(' ')),
-        translation: latin([content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])].join(' ')),
+        translation: latin(
+          Object.values(texts)
+            .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
+            .join(' '),
+        ),
       }));
     }),
   );

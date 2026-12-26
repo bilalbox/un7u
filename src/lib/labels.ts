@@ -1,7 +1,7 @@
 import { lessons } from '../content';
 import type { Example, LabelQuestion, LabelWord, Lesson, Word } from '../content/types';
 import { ui } from '../ui';
-import { shuffle } from './questions';
+import { shuffle, type AskedLabel } from './questions';
 import { partsOf } from './signs';
 
 /**
@@ -48,7 +48,7 @@ const metBy = new Map<string, Set<string>>();
   }
 }
 
-export function rolesQuestion(lesson: Lesson, { words }: Example): LabelQuestion | null {
+export function rolesQuestion(lesson: Lesson, { words }: Example): AskedLabel | null {
   const roles = words.map(roleOf);
   if (words.length < 2 || !roles.every((r): r is string => r !== undefined && !NOT_ROLES.includes(r))) return null;
   if (lesson.early && !roles.every((r) => BASIC.includes(r))) return null;
@@ -60,7 +60,7 @@ export function rolesQuestion(lesson: Lesson, { words }: Example): LabelQuestion
     id: '',
     type: 'label',
     kind: 'roles',
-    prompt: ui.prompts.roles,
+    prompt: () => ui.prompts.roles,
     words: words.map((w, i) => ({ text: w.text, answer: roles[i]! })),
     options: shuffle([...right, ...shuffle(extra).slice(0, EXTRA)]),
   };
@@ -108,15 +108,15 @@ function open(words: Word[], n: number): boolean {
   return irab.includes('مجزوم') && !words.slice(0, n).some((w) => roleOf(w)?.startsWith('حرف')) && !/^ل/.test(text);
 }
 
-export function endingsQuestion(lesson: Lesson, { words }: Example): LabelQuestion | null {
+export function endingsQuestion(lesson: Lesson, { words }: Example): AskedLabel | null {
   if (lesson.early) return null;
   // The role decides the ending: without it «سأل المعلم الطالب» could be read in two ways, and so could «لا تترك».
   if (!words.every(roleOf)) return null;
   const list = words.map((w, n): LabelWord => ({ ...((!open(words, n) && endingsOf(w)) || { text: w.text }), role: roleOf(w)! }));
   if (list.filter((w) => w.answer).length < 2) return null;
-  return { id: '', type: 'label', kind: 'endings', prompt: ui.prompts.endings, words: list, options: [...ENDINGS] };
+  return { id: '', type: 'label', kind: 'endings', prompt: () => ui.prompts.endings, words: list, options: [...ENDINGS] };
 }
 
 /** Which words are right, given the option put on each; words not asked are. */
-export const checkLabels = (q: LabelQuestion, given: (string | null)[]): boolean[] =>
+export const checkLabels = (q: Pick<LabelQuestion, 'words'>, given: (string | null)[]): boolean[] =>
   q.words.map((w, i) => w.answer === undefined || given[i] === w.answer);

@@ -2,20 +2,32 @@
   import { getLesson } from './content';
   import { applyUpdate, pwa } from './lib/pwa.svelte';
   import { route } from './lib/router.svelte';
-  import { applySettings } from './lib/settings.svelte';
+  import { announcedLocale, applySettings, helpLocale, switchLocale } from './lib/settings.svelte';
   import Drills from './screens/Drills.svelte';
   import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
   import Lesson from './screens/Lesson.svelte';
   import Quiz from './screens/Quiz.svelte';
   import Settings from './screens/Settings.svelte';
-  import { ui } from './ui';
+  import { LANGUAGE_NAMES, ui } from './ui';
 
   $effect.pre(applySettings);
 
   const at = $derived(route());
+  /** Alt+L, by the key's place, so that it works on an Arabic keyboard and while typing an answer. */
+  function onkeydown(event: KeyboardEvent) {
+    if (event.code !== 'KeyL' || !event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !helpLocale()) return;
+    event.preventDefault();
+    if (!event.repeat) switchLocale();
+  }
+
   const lesson = $derived('id' in at ? getLesson(at.id) : undefined);
 </script>
+
+<svelte:window {onkeydown} />
+
+{const announced = $derived(announcedLocale())}
+<p class="visually-hidden" role="status" lang={announced}>{announced ? LANGUAGE_NAMES[announced] : ''}</p>
 
 {#if pwa.updateReady && at.name === 'home'}
   <div class="update" role="status">

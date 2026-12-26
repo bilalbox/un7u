@@ -207,6 +207,44 @@ a {
   padding: max(1rem, env(safe-area-inset-top)) var(--gutter) calc(2rem + env(safe-area-inset-bottom));
 }
 
+/* Something said once. */
+.tip {
+  margin-block: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: var(--tint);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.tip .button {
+  margin-top: 0.75rem;
+}
+.tip .dismiss {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: 0.25rem;
+  text-align: center;
+}
+
+/*
+ * With a help language the header stays in view, and on the same side when the page
+ * changes direction, so that the button does not move under the finger.
+ */
+.pinned {
+  --above: max(0.25rem, env(safe-area-inset-top));
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin-top: calc(-1 * var(--above));
+  margin-inline: calc(-1 * var(--gutter));
+  padding: var(--above) var(--gutter) 0.25rem;
+  background: var(--ground);
+}
+/* What takes the focus is not left behind it. */
+:root:has(.pinned) {
+  scroll-padding-top: calc(4rem + env(safe-area-inset-top));
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

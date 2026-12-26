@@ -1,4 +1,5 @@
 import type {
+  ChoiceQuestion,
   ClozeQuestion,
   Collection,
   Explanation,
@@ -6,7 +7,6 @@ import type {
   LabelQuestion,
   Lesson,
   Passage,
-  Question,
   TypeQuestion,
   Word,
 } from '../content/types';
@@ -15,10 +15,23 @@ import { endingsQuestion, rolesQuestion } from './labels';
 import { fadeWord, type Fade } from './harakat';
 import { bare, normalize, mixed, toJarr } from './text';
 
+/**
+ * What is asked. Questions built by the app give a function, so that their wording
+ * follows the language of the page after they are made.
+ */
+export type Prompt = string | (() => string);
+export const say = (prompt: Prompt): string => (typeof prompt === 'string' ? prompt : prompt());
+
+type Asked<T> = Omit<T, 'prompt'> & { prompt: Prompt };
+export type AskedChoice = Asked<ChoiceQuestion>;
+export type AskedFind = Asked<FindQuestion>;
+export type AskedLabel = Asked<LabelQuestion>;
+export type AskedQuestion = AskedChoice | AskedFind | AskedLabel | ClozeQuestion | TypeQuestion;
+
 /** A question as it is asked: tied to its lesson, with a key for progress. */
 export interface Item {
   key: string;
-  question: Question | LabelQuestion;
+  question: AskedQuestion;
   lesson?: Lesson;
   /** Drill passage the question is about. */
   passage?: Passage;
@@ -90,12 +103,17 @@ export function clozeGroups(text: string): { arabic: boolean; parts: Part[] }[] 
 /** The question in the learner's language, where that language rewords it. */
 export function localize(item: Item, content: Explanation): Item {
   const words = content.questions?.[item.question.id];
-  return words ? { ...item, question: { ...item.question, ...words } as Question } : item;
+  return words ? { ...item, question: { ...item.question, ...words } as AskedQuestion } : item;
 }
 
+/** The words of the bank, in the same order in every language: right ones first. Shuffle before showing. */
 export function bank(q: ClozeQuestion): string[] {
-  return shuffle([...parseBlanks(q.text).blanks.map((b) => b.accepted[0]!), ...q.extra]);
+  return [...parseBlanks(q.text).blanks.map((b) => b.accepted[0]!), ...q.extra];
 }
+
+/** The choices, in the same order in every language: the right one first. Shuffle before showing. */
+export const choices = (q: AskedChoice): Choice[] =>
+  [q.correct, ...q.wrong].map((text, i) => ({ text, correct: i === 0 }));
 
 /** Which blanks are right, given the word put in each. */
 export function checkCloze(q: ClozeQuestion, filled: (string | null)[]): boolean[] {
@@ -126,7 +144,7 @@ export interface Choice {
 }
 
 /** The words of a "tap the word" sentence; exactly one is correct. */
-export function findWords(q: FindQuestion): Choice[] {
+export function findWords(q: Pick<FindQuestion, 'sentence'>): Choice[] {
   return q.sentence
     .split(/(\*[^*]+\*)|\s+/)
     .filter((w): w is string => Boolean(w))
@@ -159,13 +177,13 @@ export function sentences(words: Word[], level: Fade, marks: Record<number, [str
 export const noteOf = (word: Word): string => `**${word.text}**: ${word.irab}`;
 
 /** "Which word governs this one?", if exactly one word of the sentence does. */
-export function governor(words: Word[], n: number, level: Fade): { question: FindQuestion; reveal: string } | null {
+export function governor(words: Word[], n: number, level: Fade): { question: AskedFind; reveal: string } | null {
   const by = words[n]!.by;
   if (by === undefined) return null;
   // Tapping one of two identical words would be a guess.
   if (words.filter((w) => bare(w.text) === bare(words[by]!.text)).length > 1) return null;
   const { sentence, reveal } = sentences(words, level, { [n]: ABOUT, [by]: STAR });
-  return { question: { id: 'by', type: 'find', prompt: ui.prompts.governor, sentence }, reveal };
+  return { question: { id: 'by', type: 'find', prompt: () => ui.prompts.governor, sentence }, reveal };
 }
 
 type LevelOf = (key: string) => Fade;
@@ -180,7 +198,7 @@ const plain: LevelOf = () => 0;
 export function derived(lesson: Lesson, levelOf: LevelOf = plain): Item[] {
   const items: Item[] = labels(lesson);
   if (lesson.early) return items;
-  const add = (key: string, word: Word, reveal: string, question: Question) =>
+  const add = (key: string, word: Word, reveal: string, question: AskedChoice | AskedFind) =>
     items.push({ key: `${lesson.id}/${key}`, lesson, note: noteOf(word), reveal, question: { ...question, id: key } });
 
   for (const example of lesson.examples) {
@@ -199,7 +217,7 @@ export function derived(lesson: Lesson, levelOf: LevelOf = plain): Item[] {
         add(`${id}-irab`, word, a.reveal, {
           id: '',
           type: 'choice',
-          prompt: ui.prompts.irab,
+          prompt: () => ui.prompts.irab,
           sentence: a.sentence,
           correct: word.irab,
           wrong: usable.filter((w) => w !== word).map((w) => w.irab).slice(0, 3),
@@ -208,7 +226,7 @@ export function derived(lesson: Lesson, levelOf: LevelOf = plain): Item[] {
         add(`${id}-word`, word, b.reveal, {
           id: '',
           type: 'find',
-          prompt: ui.prompts.findIrab(word.irab),
+          prompt: () => ui.prompts.findIrab(word.irab),
           sentence: b.sentence,
         });
       }

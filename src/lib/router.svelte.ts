@@ -1,4 +1,5 @@
 import type { Collection } from '../content/types';
+import { backToArabic } from './settings.svelte';
 
 /** Hash routes (`#lesson-kalam`), so the app works from any folder and offline. */
 
@@ -37,6 +38,7 @@ function parse(hash: string): Route {
 
 let current = $state.raw<Route>(parse(location.hash));
 window.addEventListener('hashchange', () => {
+  backToArabic();
   current = parse(location.hash);
   window.scrollTo(0, 0);
 });

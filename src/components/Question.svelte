@@ -1,8 +1,7 @@
 <script lang="ts">
   import { untrack, type Snippet } from 'svelte';
-  import type { ChoiceQuestion } from '../content/types';
   import { learn } from '../lib/hints.svelte';
-  import { bank, checkCloze, checkTyped, clozeGroups, findWords, parseBlanks, shuffle, type Choice, type Item } from '../lib/questions';
+  import { bank, checkCloze, checkTyped, choices, clozeGroups, findWords, parseBlanks, say, shuffle, type Choice, type Item } from '../lib/questions';
   import { term } from '../lib/terms';
   import { dirOf } from '../lib/text';
   import { ui } from '../ui';
@@ -12,21 +11,26 @@
   import Marked from './Marked.svelte';
   import Mixed from './Mixed.svelte';
 
-  /** Mounted fresh for every question (keyed by the parent). */
+  /**
+   * Mounted fresh for every question (keyed by the parent). The wording may change while it is
+   * shown, when the page switches language; the order and what the learner did stay.
+   */
   let { item, onanswer, unsure = false }: {
     item: Item;
-    onanswer: (correct: boolean, solution: string) => void;
+    onanswer: (correct: boolean, solution: () => string) => void;
     /** Offers "I don't know" below the choices too. */
     unsure?: boolean;
   } = $props();
-  const q = untrack(() => item.question);
-
-  const way = q.type === 'label' ? q.kind : q.type;
+  const q = $derived(item.question);
+  const prompt = $derived('prompt' in q ? say(q.prompt) : '');
+  const way = $derived(q.type === 'label' ? q.kind : q.type);
+  /** A fixed shuffle of the places in a list. */
+  const orderOf = (list: unknown[]): number[] => shuffle([...list.keys()]);
   const inputId = $props.id();
 
   let answered = $state(false);
 
-  function finish(correct: boolean, solution: string) {
+  function finish(correct: boolean, solution: () => string) {
     answered = true;
     learn(way);
     onanswer(correct, solution);
@@ -37,27 +41,34 @@
   const quran = $derived(item.collection === 'quran');
 
   // Multiple choice and "tap the word"
-  const optionsOf = (c: ChoiceQuestion): Choice[] =>
-    shuffle([{ text: c.correct, correct: true }, ...c.wrong.map((text) => ({ text, correct: false }))]);
-  const options = q.type === 'choice' ? optionsOf(q) : q.type === 'find' ? findWords(q) : [];
+  const choiceOrder = untrack(() => (q.type === 'choice' ? orderOf(choices(q)) : []));
+  const options = $derived.by((): Choice[] => {
+    if (q.type === 'find') return findWords(q);
+    if (q.type !== 'choice') return [];
+    const all = choices(q);
+    return choiceOrder.map((i) => all[i]!);
+  });
   const shown = $derived(q.type === 'find' && answered && item.reveal ? findWords({ ...q, sentence: item.reveal }) : options);
   let picked = $state<number | null>(null);
 
   function pick(i: number) {
     if (answered) return;
     picked = i;
-    const full = q.type === 'find' && item.reveal ? findWords({ ...q, sentence: item.reveal }) : options;
-    finish(options[i]!.correct, full.find((o) => o.correct)!.text);
+    finish(options[i]!.correct, () => shown.find((o) => o.correct)!.text);
   }
 
   // Blanks
-  const text = q.type === 'cloze' || q.type === 'type' ? q.text : '';
-  const { blanks } = parseBlanks(text);
-  const groups = clozeGroups(text);
+  const text = $derived(q.type === 'cloze' || q.type === 'type' ? q.text : '');
+  const blanks = $derived(parseBlanks(text).blanks);
+  const groups = $derived(clozeGroups(text));
 
   // Word bank: `placed[blank]` is the index of a bank word
-  const words = q.type === 'cloze' ? bank(q) : [];
-  let placed = $state<(number | null)[]>(blanks.map(() => null));
+  const bankOrder = untrack(() => (q.type === 'cloze' ? orderOf(bank(q)) : []));
+  const words = $derived.by(() => {
+    const all = q.type === 'cloze' ? bank(q) : [];
+    return bankOrder.map((i) => all[i]!);
+  });
+  let placed = $state<(number | null)[]>(untrack(() => blanks.map(() => null)));
   let marks = $state<boolean[]>([]);
   /** The blank that the next word goes into. */
   const next = $derived(answered ? -1 : placed.indexOf(null));
@@ -75,7 +86,7 @@
   function checkBank() {
     if (q.type !== 'cloze') return;
     marks = checkCloze(q, placed.map((w) => (w === null ? null : words[w]!)));
-    finish(marks.every(Boolean), blanks.map((b) => b.accepted[0]).join('، '));
+    finish(marks.every(Boolean), () => blanks.map((b) => b.accepted[0]).join('، '));
   }
 
   // Typed answer
@@ -86,7 +97,7 @@
     event.preventDefault();
     if (q.type !== 'type' || answered || !typed.trim()) return;
     typedRight = checkTyped(q, typed);
-    finish(typedRight, blanks[0]!.accepted[0]!);
+    finish(typedRight, () => blanks[0]!.accepted[0]!);
   }
 </script>
 
@@ -121,11 +132,11 @@
   >{/snippet}
 
 {#if q.type === 'label'}
-  <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
+  <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
-  <Labels question={q} onanswer={(correct) => finish(correct, '')} />
+  <Labels question={q} onanswer={(correct) => finish(correct, () => '')} />
 {:else if q.type === 'choice'}
-  <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
+  <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {#if sentence}<Marked text={sentence} {quran} />{/if}
   {@render source()}
   <div class="gap">{@render how()}</div>
@@ -144,10 +155,10 @@
     {/each}
   </ul>
   {#if unsure && !answered}
-    <button class="skip" onclick={() => finish(false, q.correct)}>{ui.dontKnow}</button>
+    <button class="skip" onclick={() => finish(false, () => (q.type === 'choice' ? q.correct : ''))}>{ui.dontKnow}</button>
   {/if}
 {:else if q.type === 'find'}
-  <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
+  <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
   <div class="find" lang="ar" dir="rtl">
     {#each shown as o, i}
@@ -197,7 +208,7 @@
     />
     {#if !answered}
       <button class="button" type="submit" disabled={!typed.trim()}>{ui.check}</button>
-      <button class="skip" type="button" onclick={() => finish(false, blanks[0]!.accepted[0]!)}>{ui.dontKnow}</button>
+      <button class="skip" type="button" onclick={() => finish(false, () => blanks[0]!.accepted[0]!)}>{ui.dontKnow}</button>
     {/if}
   </form>
 {/if}

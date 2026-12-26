@@ -5,12 +5,12 @@
    * word is asked. Any word can be tapped to change it.
    */
   import { untrack } from 'svelte';
-  import type { LabelQuestion } from '../content/types';
+  import type { AskedLabel } from '../lib/questions';
   import { MARKS, checkLabels } from '../lib/labels';
   import { term } from '../lib/terms';
   import { ui } from '../ui';
 
-  let { question, onanswer }: { question: LabelQuestion; onanswer: (correct: boolean) => void } = $props();
+  let { question, onanswer }: { question: AskedLabel; onanswer: (correct: boolean) => void } = $props();
   const q = untrack(() => question);
   const asked = q.words.flatMap((w, i) => (w.answer === undefined ? [] : [i]));
 

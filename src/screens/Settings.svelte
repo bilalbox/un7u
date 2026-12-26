@@ -2,13 +2,14 @@
   import { locales } from '../content';
   import samples from '../content/samples.json';
   import Mixed from '../components/Mixed.svelte';
+  import HelpToggle from '../components/HelpToggle.svelte';
   import Icon from '../components/Icon.svelte';
   import Signed from '../components/Signed.svelte';
   import { storageWorks } from '../lib/db';
   import type { State } from '../lib/irab';
   import { exportProgress, importProgress, resetProgress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
-  import { chooseLocale, settings } from '../lib/settings.svelte';
+  import { chooseHelp, chooseLocale, helpLocale, settings, type Help } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { LANGUAGE_NAMES, ui } from '../ui';
 
@@ -19,7 +20,7 @@
   /** The single-file build may run in a frame that blocks downloads. */
   const canExport = import.meta.env.MODE !== 'single';
 
-  let message = $state('');
+  let message = $state<'imported' | 'importFailed'>();
   let confirming = $state(false);
   let picker = $state<HTMLInputElement>();
 
@@ -33,7 +34,7 @@
   async function restore() {
     const file = picker?.files?.[0];
     if (!file) return;
-    message = (await importProgress(await file.text())) ? ui.imported : ui.importFailed;
+    message = (await importProgress(await file.text())) ? 'imported' : 'importFailed';
     picker!.value = '';
   }
 
@@ -55,13 +56,18 @@
 {/snippet}
 
 <main class="page">
-  <header>
+  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
     <a href="#home" aria-label={ui.home}><Icon name="close" /></a>
-    <h1>{ui.settings}</h1>
+    <h1><bdi>{ui.settings}</bdi></h1>
+    <HelpToggle />
   </header>
 
   {#if locales.length > 1}
     {@render choice(ui.language, locales.map((l) => [l, LANGUAGE_NAMES[l]]), settings.locale, (v) => chooseLocale(v as typeof settings.locale))}
+    {#if settings.locale === 'ar'}
+      {@render choice(ui.help, [['none', ui.helpNone], ...locales.filter((l) => l !== 'ar').map((l): [string, string] => [l, LANGUAGE_NAMES[l]])], settings.help, (v) => chooseHelp(v as Help))}
+      <p class="under"><Mixed text={ui.helpNote} /></p>
+    {/if}
   {/if}
   {@render choice(ui.theme, Object.entries(ui.themes), settings.theme, (v) => (settings.theme = v as typeof settings.theme))}
   {@render choice(ui.textSize, ui.sizes.map((s, i) => [String(i), s]), String(settings.size), (v) => (settings.size = Number(v) as typeof settings.size))}
@@ -107,7 +113,7 @@
         <button class="button quiet" onclick={save}>{ui.export}</button>
         <button class="button quiet" onclick={() => picker?.click()}>{ui.import}</button>
         <input bind:this={picker} type="file" accept="application/json,.json" hidden onchange={restore} />
-        <p role="status">{message}</p>
+        <p role="status">{message ? ui[message] : ''}</p>
       {/if}
       {#if confirming}
         <p>{ui.resetSure}</p>
@@ -137,6 +143,7 @@
     margin-inline-start: -0.6rem;
   }
   h1 {
+    flex: 1;
     font-size: 1.375rem;
     font-weight: 600;
   }

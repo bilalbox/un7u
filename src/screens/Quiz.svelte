@@ -1,6 +1,6 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import { lessons, loadExplanation, nextLesson } from '../content';
+  import { lessons, loadExplanations, nextLesson, type Explanations } from '../content';
   import type { Collection, Lesson, Passage } from '../content/types';
   import Bar from '../components/Bar.svelte';
   import Caveat from '../components/Caveat.svelte';
@@ -14,7 +14,7 @@
   import { search } from '../lib/examples.svelte';
   import { localize, type Item } from '../lib/questions';
   import { dirOf } from '../lib/text';
-  import { settings } from '../lib/settings.svelte';
+  import { backToArabic, pageLocales, shownLocale } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
@@ -36,7 +36,7 @@
   let total = $state(opening.length);
   let at = $state(0);
   let firstTry = $state(0);
-  let result = $state<{ correct: boolean; solution: string } | null>(null);
+  let result = $state<{ correct: boolean; solution: () => string } | null>(null);
   let nextButton = $state<HTMLButtonElement>();
 
   /** Mastery when the session began, to show what it added. */
@@ -56,7 +56,7 @@
   const retry = $derived(at >= total);
   const solved = $derived(at - (queue.length - total) + (result ? 1 : 0));
 
-  async function onanswer(correct: boolean, solution: string) {
+  async function onanswer(correct: boolean, solution: () => string) {
     if (!item) return;
     result = { correct, solution };
     if (retry) {
@@ -71,6 +71,7 @@
   }
 
   function next() {
+    backToArabic();
     result = null;
     at++;
     window.scrollTo(0, 0);
@@ -78,6 +79,7 @@
   }
 
   function restart() {
+    backToArabic();
     before = masteries();
     queue = make();
     total = queue.length;
@@ -86,20 +88,8 @@
     result = null;
   }
 
-  /** The question in the learner's language. */
-  const shown = $derived(
-    item?.lesson
-      ? loadExplanation(item.lesson.id, settings.locale).then(({ content }) => localize(item, content))
-      : Promise.resolve(item),
-  );
-  const why = $derived(
-    item?.lesson && !item.note
-      ? loadExplanation(item.lesson.id, settings.locale).then(({ content, locale }) => ({
-        text: content.why[item.question.id],
-        locale,
-      }))
-      : undefined,
-  );
+  /** The wording of the question and why its answer is right, in each language of the page. */
+  const texts = $derived(item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({}));
 
   /** Passages met in this session, to read their full i'rab at the end. */
   const passages = $derived([...new Set(queue.map((i) => i.passage).filter((p): p is Passage => p !== undefined))]);
@@ -116,7 +106,11 @@
     {#if retry}<p class="retry">{ui.retryNote}</p>{/if}
     {#if item.early?.length && !result}<p class="early">{ui.notCoveredTag}</p>{/if}
     {#key at}
-      {#await shown then q}{#if q}<Question item={q} {onanswer} />{/if}{/await}
+      <!-- A switch of language changes the question in place: what was picked or typed stays. -->
+      {#await texts then all}
+        {const content = $derived(all[shownLocale()]?.content)}
+        <Question item={content ? localize(item, content) : item} {onanswer} />
+      {/await}
     {/key}
 
     {#if result}
@@ -126,12 +120,17 @@
             <Icon name={result.correct ? 'check' : 'close'} />
             {result.correct ? ui.right : ui.wrong}
           </p>
-          {#if !result.correct && !item.note?.endsWith(result.solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(result.solution)}><Mixed text={result.solution} /></bdi></p>{/if}
+          {const solution = $derived(result?.solution() ?? '')}
+          {#if !result.correct && !item.note?.endsWith(solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(solution)}><Mixed text={solution} /></bdi></p>{/if}
           {#if item.note}<Rich text={item.note} />{/if}
           {#if item.early?.length}<Caveat lessons={item.early} />{/if}
-          {#await why then w}
-            {#if w?.text}<div lang={w.locale}><Rich text={w.text} /></div>{/if}
-          {/await}
+          {#if !item.note}
+            {#await texts then all}
+              {const why = $derived(all[shownLocale()])}
+              {const text = $derived(why?.content.why[item.question.id])}
+              {#if text}<div lang={why?.locale}><Rich {text} /></div>{/if}
+            {/await}
+          {/if}
           <button class="button" bind:this={nextButton} onclick={next}>
             {at + 1 >= queue.length ? ui.finish : ui.next}
           </button>

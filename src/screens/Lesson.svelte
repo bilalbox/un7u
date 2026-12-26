@@ -1,15 +1,16 @@
 <script lang="ts">
-  import { tick, untrack } from 'svelte';
-  import { loadExplanation } from '../content';
+  import { onMount, tick, untrack } from 'svelte';
+  import { loadExplanations } from '../content';
   import type { Lesson } from '../content/types';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import TopBar from '../components/TopBar.svelte';
+  import { isLearned, learn } from '../lib/hints.svelte';
   import { recordOf, saveStep } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
-  import { settings } from '../lib/settings.svelte';
+  import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale } from '../lib/settings.svelte';
   import { bare } from '../lib/text';
   import { term } from '../lib/terms';
   import { isKnown, wordsToAsk } from '../lib/words.svelte';
@@ -17,24 +18,33 @@
   import WarmUp from './WarmUp.svelte';
 
   let { lesson }: { lesson: Lesson } = $props();
-  const explanation = $derived(loadExplanation(lesson.id, settings.locale));
+  const explanation = $derived(loadExplanations(lesson.id, pageLocales()));
 
   let step = $state(untrack(() => recordOf(lesson.id)?.step ?? 0));
   let area = $state<HTMLElement>();
 
   /** New words are asked once, between the opening and the first step. */
-  const words = $derived(wordsToAsk(lesson, settings.locale));
+  const words = $derived(wordsToAsk(lesson, meaningLocale()));
   let warmUp = $state<'before' | 'on' | 'over'>('before');
+
+  /** Said on the first page of the first lesson opened with a help language. */
+  let hint = $state(untrack(() => helpLocale() !== null && !isLearned('help-toggle')));
+  onMount(() => {
+    if (hint) learn('help-toggle');
+  });
 
   function start() {
     if (warmUp === 'before' && words.length) {
       warmUp = 'on';
+      hint = false;
+      backToArabic();
       window.scrollTo(0, 0);
     } else move(1);
   }
 
   async function begin() {
     warmUp = 'over';
+    backToArabic();
     // The lesson is drawn again first, so that its step can take the focus.
     await tick();
     move(1);
@@ -42,6 +52,8 @@
 
   function move(to: number) {
     step = to;
+    hint = false;
+    backToArabic();
     saveStep(lesson.id, to);
     window.scrollTo(0, 0);
     area?.focus({ preventScroll: true });
@@ -51,7 +63,8 @@
 {#if warmUp === 'on'}
   <WarmUp words={untrack(() => words)} ondone={begin} />
 {:else}
-{#await explanation then { content, locale }}
+{#await explanation then texts}
+  {const { content, locale } = $derived(texts[shownLocale()]!)}
   {const cards = $derived(content.cards.length)}
   {const examples = $derived(lesson.examples.length)}
   <!-- One idea per step: opening, cards and examples in either order, the matn, then the summary. -->
@@ -64,6 +77,8 @@
 
   <main class="page">
     <TopBar label={term(lesson.title)} done={at + 1} {total} />
+
+    {#if hint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
 
     <div class="step" bind:this={area} tabindex="-1">
       {#key at}

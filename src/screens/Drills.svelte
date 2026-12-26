@@ -1,9 +1,12 @@
 <script lang="ts">
   import Mixed from '../components/Mixed.svelte';
+  import HelpToggle from '../components/HelpToggle.svelte';
   import Icon from '../components/Icon.svelte';
   import type { Collection } from '../content/types';
   import { drillStatus, nextUnlock } from '../lib/progress.svelte';
+  import { helpLocale } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
+  import { dirOf } from '../lib/text';
   import { digits, ui } from '../ui';
 
   const rows = $derived(
@@ -13,9 +16,10 @@
 </script>
 
 <main class="page">
-  <header>
+  <header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
     <a href="#home" aria-label={ui.home}><Icon name="close" /></a>
-    <h1><Mixed text={ui.drills} /></h1>
+    <h1><bdi dir={dirOf(ui.drills)}><Mixed text={ui.drills} /></bdi></h1>
+    <HelpToggle />
   </header>
   <p class="note"><Mixed text={ui.drillsNote} /></p>
 
@@ -57,6 +61,7 @@
     margin-inline-start: -0.6rem;
   }
   h1 {
+    flex: 1;
     font-size: 1.375rem;
     font-weight: 600;
   }

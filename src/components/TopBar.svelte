@@ -1,11 +1,13 @@
 <script lang="ts">
   import { go, type Path } from '../lib/router.svelte';
+  import { helpLocale } from '../lib/settings.svelte';
   import { digits, ui } from '../ui';
+  import HelpToggle from './HelpToggle.svelte';
   import Icon from './Icon.svelte';
   let { label, done, total, back = '' }: { label: string; done: number; total: number; back?: Path } = $props();
 </script>
 
-<header>
+<header class={[helpLocale() && 'pinned']} dir={helpLocale() ? 'rtl' : undefined}>
   <button onclick={() => go(back)} aria-label={ui.close}><Icon name="close" /></button>
   <div
     class="track"
@@ -18,6 +20,7 @@
   >
     <div class="fill" style:width="{(done / total) * 100}%"></div>
   </div>
+  <HelpToggle />
 </header>
 
 <style>

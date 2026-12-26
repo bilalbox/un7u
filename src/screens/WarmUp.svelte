@@ -1,14 +1,14 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import type { Locale, VocabWord } from '../content/types';
+  import type { VocabWord } from '../content/types';
   import Question from '../components/Question.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { shuffle } from '../lib/questions';
-  import { settings } from '../lib/settings.svelte';
+  import { backToArabic, meaningLocale, type HelpLocale } from '../lib/settings.svelte';
   import { recordWord, wordQuestion } from '../lib/words.svelte';
   import { ui } from '../ui';
 
-  /** Asks the words of a lesson before it, in any language but Arabic. It can be skipped, and gives no score. */
+  /** Asks the words of a lesson before it, in any language but Arabic, or in the help language. It can be skipped, and gives no score. */
   let { words, ondone }: { words: VocabWord[]; ondone: () => void } = $props();
 
   const total = untrack(() => words.length);
@@ -18,8 +18,8 @@
   let nextButton = $state<HTMLButtonElement>();
 
   const word = $derived(queue[at]!);
-  const locale = $derived(settings.locale as Exclude<Locale, 'ar'>);
-  const item = $derived(wordQuestion(word, locale, ui.wordMeaning));
+  const locale = $derived(meaningLocale() as HelpLocale);
+  const item = $derived(wordQuestion(word, locale, () => ui.wordMeaning));
   /** Missed words come back at the end until they are answered right. */
   const retry = $derived(at >= total);
   const solved = $derived(at - (queue.length - total) + (result !== null ? 1 : 0));
@@ -35,6 +35,7 @@
 
   function next() {
     if (at + 1 >= queue.length) return ondone();
+    backToArabic();
     result = null;
     at++;
     window.scrollTo(0, 0);
