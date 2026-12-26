@@ -76,7 +76,7 @@
       "prompt": "أَكَلَ الوَلَدُ الطَّعَامَ — The boy ate the food. How do you say “The food was eaten”?"
     },
     "q15": {
-      "prompt": "سُئِلَ *الطَّبِيبُ* — what do we know about the doctor?",
+      "prompt": "سُئِلَ **الطَّبِيبُ** — what do we know about the doctor?",
       "correct": "Someone asked the doctor",
       "wrong": [
         "The doctor asked someone",

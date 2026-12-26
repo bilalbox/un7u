@@ -113,6 +113,24 @@ describe('Arabic inside another language', () => {
     expect(arabic('Ketuk اسم «كان» pada «أَنَا، هُوَ».')).toEqual(['اسم «كان»', '«أَنَا، هُوَ»']);
     expect(arabic('فاعل-nya مرفوع')).toEqual(['فاعل', 'مرفوع']);
   });
+  it('keeps the choices, gaps and patterns of a phrase together', () => {
+    expect(arabic('مَا وَصَلَ إِلَّا خَالِد**ًا** / خَالِد**ٌ** — Not one arrived.')).toEqual(['مَا وَصَلَ إِلَّا خَالِدًا / خَالِدٌ']);
+    expect(arabic('وَ**الجَيْشُ/الجَيْشَ** — and the army')).toEqual(['وَالجَيْشُ/الجَيْشَ']);
+    expect(arabic('**إِمَّا** … وَإِمَّا — either … or')).toEqual(['إِمَّا … وَإِمَّا']);
+    expect(arabic('Verb + doer (فعل + فاعل + مفعول به)')).toEqual(['فعل + فاعل + مفعول به']);
+  });
+  it('leaves to the sentence what belongs to it', () => {
+    expect(arabic('مَا + أَجْمَلَ + a noun')).toEqual(['مَا', 'أَجْمَلَ']);
+    expect(arabic('كِتَابٌ → كِتَابُ زَيْدٍ, a book')).toEqual(['كِتَابٌ', 'كِتَابُ زَيْدٍ']);
+    expect(arabic('رفع — ضمة: the doctor')).toEqual(['رفع', 'ضمة']);
+    expect(arabic('They are «لَيْتَ» … «إِنَّ» is')).toEqual(['«لَيْتَ»', '«إِنَّ»']);
+  });
+  it('ends an example with its own mark', () => {
+    expect(arabic('مَا أَجْمَلَ السَّمَاءَ! — How beautiful!')).toEqual(['مَا أَجْمَلَ السَّمَاءَ!']);
+    expect(arabic('وَصَلَ … — … arrived')).toEqual(['وَصَلَ …']);
+    expect(arabic('after لَنْ, أَنْ …')).toEqual(['لَنْ', 'أَنْ']);
+    expect(arabic('Is it a حال?')).toEqual(['حال']);
+  });
   it('keeps bold across the pieces', () => {
     const bold = mixed('**Yang diberi «ال»**: x').flatMap((p) => p.runs).filter((r) => r.bold);
     expect(bold.map((r) => r.text)).toEqual(['Yang diberi ', '«ال»']);

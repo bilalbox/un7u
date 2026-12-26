@@ -38,15 +38,49 @@ export const dirOf = (s: string): 'rtl' | 'ltr' => (/[a-z]/i.test(s) ? 'ltr' : '
 const WORD = '(?:«[^»]*»|[\\u0600-\\u060b\\u060d-\\u061a\\u061c-\\u06ff\\ue000-\\uf8ff]+)';
 const ARABIC = new RegExp(`${WORD}(?:،? ?${WORD})*`, 'g');
 
+/**
+ * Whether what stands between two Arabic phrases belongs to the Arabic, so that both
+ * are read right to left as one: a choice of endings (`خَالِدًا / خَالِدٌ`), a gap
+ * (`إِمَّا … وَإِمَّا`) or a pattern (`فعل + فاعل`). All else (`, : . — → •`) belongs to
+ * the sentence around them, and the phrases follow each other from left to right.
+ */
+function joins(s: string, from: number, to: number): boolean {
+  const gap = s.slice(from, to);
+  if (/^ ?\/ ?$/.test(gap)) return true;
+  // Between two quotations the dots are the author's, who leaves something out.
+  if (gap === ' … ') return !(s[from - 1] === '»' && s[to] === '«');
+  // `مَا + أَجْمَلَ + a noun` runs from left to right, like its last part.
+  if (gap === ' + ') return !/[a-z]/i.test(formula(s, from));
+  return false;
+}
+
+/** The whole `a + b + c` around a place in the text, up to the nearest punctuation. */
+function formula(s: string, at: number): string {
+  const before = s.slice(0, at).match(/[^.,:;!?()“”—→•\n]*$/)![0];
+  const after = s.slice(at).match(/^[^.,:;!?()“”—→•\n]*/)![0];
+  return before + after;
+}
+
+/** `!` or `…` that ends an Arabic example, which is known by the dash before its translation. */
+const ENDING = /^(?:!| ?…)(?= —)|^ ?…(?=\?)/;
+
 /** Cuts a text into Arabic and other pieces. In a right-to-left text all is one piece. */
 export function pieces(s: string, dir = dirOf(s)): { text: string; arabic: boolean; start: number }[] {
   if (dir === 'rtl') return [{ text: s, arabic: true, start: 0 }];
+  const spans: { from: number; to: number }[] = [];
+  for (const { index: from, 0: text } of s.matchAll(ARABIC)) {
+    const last = spans.at(-1);
+    const to = from + text.length;
+    if (last && joins(s, last.to, from)) last.to = to;
+    else spans.push({ from, to });
+  }
   const out: { text: string; arabic: boolean; start: number }[] = [];
   let at = 0;
-  for (const m of s.matchAll(ARABIC)) {
-    if (m.index > at) out.push({ text: s.slice(at, m.index), arabic: false, start: at });
-    out.push({ text: m[0], arabic: true, start: m.index });
-    at = m.index + m[0].length;
+  for (const { from, to } of spans) {
+    const end = to + (s.slice(to).match(ENDING)?.[0].length ?? 0);
+    if (from > at) out.push({ text: s.slice(at, from), arabic: false, start: at });
+    out.push({ text: s.slice(from, end), arabic: true, start: from });
+    at = end;
   }
   if (at < s.length) out.push({ text: s.slice(at), arabic: false, start: at });
   return out;

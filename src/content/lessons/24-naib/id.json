@@ -76,7 +76,7 @@
       "prompt": "أَكَلَ الوَلَدُ الطَّعَامَ — Anak itu memakan makanan. Bagaimana mengatakan “Makanan itu dimakan”?"
     },
     "q15": {
-      "prompt": "سُئِلَ *الطَّبِيبُ* — apa yang kita ketahui tentang dokter itu?",
+      "prompt": "سُئِلَ **الطَّبِيبُ** — apa yang kita ketahui tentang dokter itu?",
       "correct": "Seseorang bertanya kepadanya",
       "wrong": [
         "Dokter itu yang bertanya",

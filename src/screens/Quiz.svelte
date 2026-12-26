@@ -116,7 +116,7 @@
             <Icon name={result.correct ? 'check' : 'close'} />
             {result.correct ? ui.right : ui.wrong}
           </p>
-          {#if !result.correct && !item.note?.endsWith(result.solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(result.solution)}>{term(result.solution)}</bdi></p>{/if}
+          {#if !result.correct && !item.note?.endsWith(result.solution)}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(result.solution)}><Mixed text={result.solution} /></bdi></p>{/if}
           {#if item.note}<Rich text={item.note} />{/if}
           {#await why then w}
             {#if w?.text}<div lang={w.locale}><Rich text={w.text} /></div>{/if}

@@ -169,7 +169,10 @@ file exists: add the lessons and the interface text together. Lessons without a 
 `npm test` checks that every lesson is complete and that blanks still accept the same answers.
 
 Inside a left-to-right sentence, `mixed` and `clozeGroups` set each Arabic run apart, so write `«…»`
-around whole phrases and sentences to keep them together. Answers to choice questions are shuffled:
+around whole phrases and sentences to keep them together. Between two Arabic phrases, `/`, ` … ` and ` + ` join them
+into one that reads right to left (`خَالِدًا / خَالِدٌ`, `فعل + فاعل`); any other mark (`,` `:` `—` `→`) belongs to
+the sentence, so `كِتَابٌ → كِتَابُ` runs left to right. In a component, show such text with `Mixed` or `Rich`, never as
+a bare string. Answers to choice questions are shuffled:
 never refer to them as "the first" or "the second" in `why`.
 
 ## Storage
