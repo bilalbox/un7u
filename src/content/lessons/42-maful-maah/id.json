@@ -1,126 +1,179 @@
 {
-  "goal": "Mengenal اسم yang terletak setelah واو المعية.",
+  "goal": "Bedakan “dan” dari “bersama, menyusuri”: “aku berjalan **menyusuri** sungai”.",
   "cards": [
     {
-      "title": "المفعول معه",
-      "body": "اسم yang منصوب setelah **واو yang bermakna «مع»**: «سِرْتُ **وَالنَّهْرَ**», artinya bersama (menyusuri) sungai, karena sungai tidak berjalan."
+      "title": "Bersama atau menyusuri apa? • المفعول معه",
+      "body": "سِرْتُ **وَالنَّهْرَ** — Aku berjalan **menyusuri sungai**.\nIni bukan “aku dan sungai berjalan”: sungai tidak berjalan. Di sini وَ tidak berarti “dan”, melainkan “bersama, menyusuri, di sisi”. وَ ini disebut **واو المعية**, dan kata benda setelahnya berharakat ـَ."
     },
     {
-      "title": "Tiga ketentuan",
-      "body": "Harus **اسم**.\n**فضلة**, artinya kalimat sudah sempurna tanpanya.\n**Setelah واو** yang menunjukkan kebersamaan, dan sebelumnya ada فعل atau kata yang mengandung maknanya."
+      "title": "Tiga syarat",
+      "body": "1. Berupa **kata benda**, bukan kata kerja.\n2. Kalimat sudah lengkap **tanpanya** (فضلة): سِرْتُ, “aku berjalan”, sudah cukup.\n3. Berada setelah **وَ yang berarti “bersama”**, dan ada kata kerja sebelumnya."
     },
     {
-      "title": "معية atau عطف?",
-      "body": "**Wajib معية** jika keduanya tidak mungkin bersama-sama melakukan فعل itu: «ذَاكَرْتُ وَالمِصْبَاحَ».\n**Wajib عطف** jika فعل itu hanya terjadi antara dua pihak: «تَخَاصَمَ زَيْدٌ وَعَمْرٌو».\n**Boleh keduanya** jika kebersamaan itu mungkin: «جَاءَ الأَمِيرُ وَالجَيْشُ» atau «وَالجَيْشَ»."
+      "title": "“Bersama” atau “dan”?",
+      "body": "Tanyakan: bisakah yang kedua ikut melakukan perbuatan itu?\n**Tidak → “bersama”**: قَرَأْتُ وَالمِصْبَاح**َ** — Aku membaca **ditemani lampu**. Lampu tidak bisa membaca.\n**Harus, karena perbuatannya perlu dua orang → “dan”**: تَخَاصَمَ زَيْدٌ وَعَمْر**ٌو** — Zaid **dan** Amr bertengkar.\n**Bisa → keduanya boleh**: جَاءَ الأَمِيرُ وَالجَيْش**ُ** — Panglima **dan** pasukan datang. جَاءَ الأَمِيرُ وَالجَيْش**َ** — Panglima datang **bersama** pasukan."
     },
     {
-      "title": "Penutup المنصوبات",
-      "body": "Yang tersisa adalah خبر «كان», اسم «إنّ», dan التوابع. Semuanya sudah dibahas dalam المرفوعات."
+      "title": "Penutup kata-kata benda yang منصوب",
+      "body": "Matn menutup daftarnya dengan tiga jenis yang sudah kamu kenal dari unit sebelumnya: خبر bagi كَانَ (dahulu), اسم bagi إِنَّ (sesungguhnya), dan pengikut kata benda yang منصوب."
     }
   ],
   "matn": "Ia adalah اسم yang منصوب dan disebutkan untuk menjelaskan bersama siapa perbuatan itu dilakukan, seperti ucapanmu «جَاءَ الأَمِيرُ وَالجَيْشَ» (panglima itu datang bersama pasukan) dan «اسْتَوَى المَاءُ وَالخَشَبَةَ» (air itu menjadi rata dengan kayu).",
   "glosses": {
     "e1": [
       "aku berjalan",
-      "menyusuri pantai"
+      "menyusuri sungai"
     ],
     "e2": [
-      "hadir",
+      "datang",
       "panglima itu",
-      "bersama para tentara"
+      "bersama pasukan"
     ],
     "e3": [
-      "aku bangun",
+      "aku tiba",
       "bersamaan dengan azan",
       "subuh"
     ],
     "e4": [
-      "begadang",
+      "membaca",
       "siswa itu",
-      "bersama lampu"
+      "ditemani lampu"
     ],
     "e5": [
-      "saling membantu",
+      "bertengkar",
       "Zaid",
       "dan Amr"
     ]
   },
   "why": {
-    "q1": "Gunung tidak berjalan, maka واو itu untuk معية.",
-    "q2": "اشتراك hanya terjadi antara dua pihak, maka wajib عطف.",
-    "q3": "Jalan tidak berjalan, maka ia مفعول معه yang منصوب.",
-    "q4": "Ia men-خفض-kan لفظ الجلالة.",
-    "q5": "Anak-anak bisa datang sebagaimana ayah datang.",
-    "q6": "Berjabat tangan terjadi antara dua pihak, maka wajib عطف pada yang مرفوع.",
-    "q7": "Maknanya: «ذاكرت مع القمر».",
-    "q8": "Ia menjelaskan bersama siapa فعل itu dilakukan.",
-    "q9": "Disebutkan oleh penulis matan, maksudnya «استوى الماء مع الخشبة».",
-    "q10": "Ia مفعول معه yang منصوب dan menjadi مضاف.",
-    "q11": "اسم setelahnya منصوب."
+    "q12": "Musafir itu berjalan menyusuri laut. Laut tidak berjalan, jadi وَ berarti “menyusuri”, dan البَحْرَ berharakat ـَ.",
+    "q13": "Muhammad dan Khalid bekerja sama dalam pekerjaan itu. Bekerja sama perlu dua orang, jadi keduanya pelaku: خَالِدٌ juga berharakat ـٌ.",
+    "q14": "Zaid berjalan menyusuri gunung. Gunung tidak berjalan, dan الجَبَلَ berharakat ـَ.",
+    "q15": "Dengan ـَ, وَ berarti “bersama”: ayahlah yang diceritakan. Dengan ـُ, وَالأَوْلَادُ, artinya “dan”: keduanya datang.",
+    "q16": "Demi Allah, aku pasti akan bersabar! اللهِ berharakat ـِ. وَ ini termasuk huruf yang menyebabkan خفض.",
+    "q5": "Anak-anak bisa datang seperti halnya ayah, jadi keduanya boleh. Bertengkar perlu dua pihak: hanya “dan”. Sungai tidak berjalan dan bulan tidak tidur: hanya “bersama”.",
+    "q6": "Berjabat tangan perlu dua orang, jadi keduanya pelaku dan keduanya berharakat ـُ.",
+    "q17": "Bulan menemaniku, bukan ikut berjalan kaki. Jadi وَ berarti “bersama”, bukan “dan”.",
+    "q8": "فضلة berarti “tambahan”: “aku berjalan” sudah menjadi kalimat.",
+    "q9": "Air naik sampai sejajar **dengan** kayu, الخَشَبَةَ. Kayunya sendiri tidak naik.",
+    "q18": "Azan tidak masuk ke masjid, jadi وَ berarti “bersamaan dengan”: أَذَانَ. Kata ini مضاف, jadi tanpa تنوين.",
+    "q11": "المعيّة berasal dari مَعَ, “bersama”. Kata benda setelahnya منصوب."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk المفعول معه-nya"
+    "q12": {
+      "prompt": "Menyusuri apa? Ketuk المفعول معه"
     },
-    "q2": {
-      "prompt": "Apa jenis واو-nya?"
+    "q13": {
+      "prompt": "Apa arti وَ di sini?",
+      "correct": "“dan” (واو العطف)",
+      "wrong": [
+        "“bersama, menyusuri” (واو المعية)",
+        "“demi” untuk bersumpah (واو القسم)",
+        "“mereka”, pada kata kerja (واو الجماعة)"
+      ]
     },
-    "q3": {
-      "prompt": "Apa jenis واو-nya?"
+    "q14": {
+      "prompt": "Apa arti وَ di sini?",
+      "correct": "“menyusuri” (واو المعية)",
+      "wrong": [
+        "“dan” (واو العطف)",
+        "“demi” untuk bersumpah (واو القسم)",
+        "“mereka”, pada kata kerja (واو الجماعة)"
+      ]
     },
-    "q4": {
-      "prompt": "Apa jenis واو-nya?"
+    "q15": {
+      "prompt": "Dua kalimat, satu harakat kecil. Apa arti جَاءَ الأَبُ وَالأَوْلَاد**َ**, dengan ـَ?",
+      "correct": "Ayah itu datang **bersama** anak-anak",
+      "wrong": [
+        "Ayah itu datang **dan** anak-anak datang: وَ berarti “dan”",
+        "Anak-anak datang kepada ayah itu",
+        "Ayah itu datang tanpa anak-anak"
+      ]
+    },
+    "q16": {
+      "prompt": "Apa arti وَ di sini?",
+      "correct": "“demi” untuk bersumpah (واو القسم)",
+      "wrong": [
+        "“bersama, menyusuri” (واو المعية)",
+        "“dan” (واو العطف)",
+        "“mereka”, pada kata kerja (واو الجماعة)"
+      ]
     },
     "q5": {
-      "prompt": "Kalimat mana yang boleh نصب dan boleh رفع setelah واو?"
+      "prompt": "Pada kalimat mana “dan” maupun “bersama” sama-sama mungkin?"
     },
     "q6": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "“Lelaki itu dan tetangganya berjabat tangan.” Mana yang benar?"
+    },
+    "q17": {
+      "text": "سِرْتُ وَالقَمَرَ — Aku berjalan ditemani bulan. وَ ini adalah واو {المعية}, dan القَمَرَ adalah مفعول {معه}, {منصوب}."
     },
     "q8": {
-      "text": "المفعول معه adalah {^اسم} yang {^فضلة} dan منصوب, terletak setelah واو yang bermakna «{مع}»"
+      "text": "المفعول معه adalah kata benda, dan kalimat sudah lengkap tanpanya: {^اسم} {^فضلة}. Statusnya منصوب, setelah وَ yang berarti «{مع}» (bersama). Kata ini menunjukkan siapa atau apa yang menyertai perbuatan itu."
     },
     "q9": {
-      "text": "Contoh yang terkenal: «اسْتَوَى المَاءُ وَ{الخشبة}»"
+      "text": "Contoh terkenal dalam matn: Air itu sejajar dengan **kayu itu**. Ketik katanya:\nاسْتَوَى المَاءُ وَ{الخشبة}"
     },
-    "q10": {
-      "text": "Lengkapi dari «شُرُوق»: «سَافَرْتُ وَ{شروق} الشَّمْسِ»"
+    "q18": {
+      "text": "Aku masuk masjid bersamaan dengan **azan** zuhur. Tambahkan أَذَان:\nدَخَلْتُ المَسْجِدَ وَ{أذان} الظُّهْرِ"
     },
     "q11": {
-      "text": "واو yang bermakna «مع» disebut واو {المعية/معية}"
+      "text": "وَ yang berarti “bersama” punya nama sendiri: واو {المعية/معية}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Makna",
-          "Hukum",
+          "Bisakah yang kedua ikut?",
+          "Arti وَ",
           "Contoh"
         ],
         "rows": [
           [
-            "tidak bersama-sama melakukan فعل",
-            "معية, نصب",
-            "سِرْتُ وَ**النَّهْرَ**"
+            "Tidak",
+            "“bersama, menyusuri” + نصب",
+            "سِرْتُ وَ**النَّهْرَ** — Aku berjalan menyusuri sungai."
           ],
           [
-            "hanya terjadi antara dua pihak",
-            "عطف",
-            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو**"
+            "Harus: perbuatannya perlu dua orang",
+            "“dan”",
+            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو** — Zaid dan Amr bertengkar."
           ],
           [
-            "keduanya mungkin",
-            "boleh keduanya",
-            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ**"
+            "Bisa",
+            "“dan” atau “bersama”",
+            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ** — Panglima datang dan/bersama pasukan."
           ]
         ]
       }
     },
     {
       "points": [
-        "اسم yang منصوب setelah واو bermakna «**مع**», dan kalimatnya sempurna tanpanya."
+        "Kata benda منصوب setelah وَ yang berarti “**bersama**”. Kalimat sudah lengkap tanpanya."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku berjalan **menyusuri sungai**.",
+    "e2": "Panglima itu datang **bersama pasukan**.",
+    "e3": "Aku tiba **bersamaan dengan azan subuh**.",
+    "e4": "Siswa itu membaca **ditemani lampu**.",
+    "e5": "Zaid **dan Amr** bertengkar."
+  },
+  "glossary": {
+    "مفعول معه": "sesuatu yang menyertai: “menyusuri sungai”",
+    "واو المعية": "huruf وَ yang berarti “bersama, menyusuri”",
+    "حرف عطف": "kata sambung, seperti “dan”",
+    "معطوف": "kata setelah “dan, atau, kemudian …”",
+    "منصوب": "berstatus نصب",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فتحة": "harakat a (ـَ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

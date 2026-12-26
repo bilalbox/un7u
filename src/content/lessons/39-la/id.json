@@ -1,142 +1,178 @@
 {
-  "goal": "Mengetahui kapan «لا» berpengaruh seperti «إنّ» dan kapan pengaruhnya batal.",
+  "goal": "Katakan “**tidak ada satu pun** lelaki di rumah itu”, dan ketahui kapan لَا bekerja seperti إِنَّ.",
   "cards": [
     {
-      "title": "Makna dan pengaruhnya",
-      "body": "Menafikan hukum dari **seluruh jenis**: «لَا رَجُلَ فِي الدَّارِ», artinya tidak ada seorang laki-laki pun. Ia berpengaruh seperti **إنّ**: me-نصب-kan اسم dan me-رفع-kan خبر."
+      "title": "Tidak ada satu pun",
+      "body": "**لَا رَجُلَ** فِي البَيْتِ — **Tidak ada satu pun lelaki** di rumah itu.\nلَا ini meniadakan seluruh jenisnya: tidak ada lelaki sama sekali. Ia bekerja seperti إِنَّ: kata benda setelahnya menjadi **اسم** (نصب), dan keterangan tentangnya menjadi **خبر** (رفع).\nلَا كَاذِب**َ** مَحْبُوب**ٌ** — Tidak ada pembohong yang disukai."
     },
     {
-      "title": "Syarat pengaruhnya",
-      "body": "اسم-nya harus **نكرة**.\nاسم-nya harus **bersambung** dengannya.\nIa tidak diulang. Jika diulang, ia boleh berpengaruh dan boleh juga tidak."
+      "title": "Kapan لَا bekerja?",
+      "body": "Kata bendanya harus **نكرة**: “tidak ada lelaki”, bukan “tidak ada Zaid”.\nKata itu harus **tepat setelah** لَا.\nJika keduanya terpenuhi dan لَا disebut sekali, لَا **wajib** bekerja: لَا رَجُلَ فِي البَيْتِ.\nJika keduanya terpenuhi dan لَا **diulang**, لَا **boleh** bekerja, boleh tidak. Kamu bebas memilih:\nلَا رَجُل**َ** فِي البَيْتِ وَلَا امْرَأَة**َ** / لَا رَجُل**ٌ** فِي البَيْتِ وَلَا امْرَأَة**ٌ** — Tidak ada lelaki di rumah itu, dan tidak ada perempuan."
     },
     {
-      "title": "اسم-nya yang مفرد",
-      "body": "Yang bukan مضاف dan bukan شبيه بالمضاف. Ia **مبني dengan tanda نصب-nya**:\n«لَا رَجُلَ»: dengan فتحة\n«لَا رَجُلَيْنِ»: dengan ياء\n«لَا مُسْلِمَاتِ»: dengan كسرة"
+      "title": "مفرد di sini berarti “satu kata saja”",
+      "body": "Selama ini مفرد berarti “tunggal”. Dalam bab ini artinya: **tidak dilengkapi kata lain**. Jadi “dua lelaki” dan “kaum muslimin” juga termasuk مفرد.\nKata seperti ini **akhirannya tetap** (مبني), yaitu akhiran yang dipakainya saat نصب, tanpa تنوين:\nلَا رَجُل**َ** — tidak ada lelaki, لَا رَجُل**َيْنِ** — tidak ada dua lelaki, لَا مُسْلِمَات**ِ** — tidak ada muslimah.\nAkhirannya tetap, tetapi kata itu menempati **posisi** نصب: في محل نصب."
     },
     {
-      "title": "اسم-nya yang مضاف",
-      "body": "**المضاف** dan الشبيه بالمضاف itu منصوب: «لَا **طَالِبَ عِلْمٍ** مَذْمُومٌ», «لَا **طَالِعًا جَبَلًا** حَاضِرٌ»."
+      "title": "Jika dilengkapi kata lain",
+      "body": "لَا **طَالِبَ عِلْمٍ** كَسُولٌ — Tidak ada **penuntut ilmu** yang malas. طَالِبَ adalah مضاف.\nلَا **طَالِعًا جَبَلًا** حَاضِرٌ — Tidak ada **orang yang mendaki gunung** di sini. جَبَلًا melengkapi maknanya tanpa إضافة: ini disebut **شبيه بالمضاف**, “mirip مضاف”.\nKeduanya tidak berakhiran tetap, tetapi benar-benar **منصوب**."
     },
     {
       "title": "Jika satu syarat tidak terpenuhi",
-      "body": "Jika keduanya terpisah atau اسم-nya معرفة, wajib رفع dan diulang: «لَا زَيْدٌ حَاضِرٌ وَلَا عَمْرٌو»."
+      "body": "لَا **زَيْدٌ** حَاضِرٌ وَلَا عَمْرٌو — Zaid **tidak** hadir, Amr **pun tidak**. Zaid adalah معرفة.\nلَا فِي البَيْتِ **رَجُلٌ** وَلَا امْرَأَةٌ — Di rumah itu **tidak ada** lelaki **maupun** perempuan. فِي البَيْتِ berada di antaranya.\nDi sini لَا tidak bekerja: kata bendanya مرفوع, dan لَا **wajib** diulang."
     }
   ],
-  "matn": "Ketahuilah bahwa «لَا» me-نصب-kan نكرة tanpa تنوين jika langsung bertemu dengan نكرة itu dan «لَا» tidak diulang, seperti «لَا رَجُلَ فِي الدَّارِ» (tidak ada laki-laki di rumah itu).\nJika tidak langsung bertemu dengannya, wajib رفع dan «لَا» wajib diulang, seperti «لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ» (di rumah itu tidak ada laki-laki dan tidak ada perempuan).\nJika diulang, pengaruhnya boleh diberlakukan dan boleh tidak. Maka kamu boleh berkata «لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ», dan boleh berkata «لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ» (tidak ada laki-laki di rumah itu, dan tidak ada perempuan).",
-  "matnNote": "Yang disebut penulis نصب tanpa تنوين, dalam pelajaran ini disebut مبني dengan tanda نصب-nya, jika اسم dari «لا» itu مفرد.",
+  "matn": "Ketahuilah bahwa «لَا» memberi نصب pada نكرة tanpa تنوين jika langsung bertemu dengan نكرة itu dan «لَا» tidak diulang, seperti «لَا رَجُلَ فِي الدَّارِ» (tidak ada laki-laki di rumah itu).\nJika tidak langsung bertemu dengannya, wajib رفع dan «لَا» wajib diulang, seperti «لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ» (di rumah itu tidak ada laki-laki dan tidak ada perempuan).\nJika diulang, pengaruhnya boleh diberlakukan dan boleh tidak. Maka kamu boleh berkata «لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ», dan boleh berkata «لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ» (tidak ada laki-laki di rumah itu, dan tidak ada perempuan).",
+  "matnNote": "Yang disebut penulis نصب tanpa تنوين, dalam pelajaran ini disebut مبني dengan tanda نصب, jika اسم dari «لا» itu مفرد.",
   "glosses": {
     "e1": [
-      "tidak ada",
-      "keraguan",
-      "dalam",
-      "perkara itu"
+      "tidak ada satu pun",
+      "lelaki",
+      "di",
+      "rumah itu"
     ],
     "e2": [
       "tidak ada",
       "penuntut",
       "ilmu",
-      "(yang) terhalang"
+      "(yang) malas"
     ],
     "e3": [
       "tidak ada",
-      "dua hal yang berlawanan",
-      "(yang) berkumpul"
+      "dua lelaki",
+      "(yang) hadir"
     ],
     "e4": [
       "tidak ada",
       "di",
       "rumah itu",
-      "makanan",
-      "dan tidak ada",
-      "minuman"
+      "roti",
+      "maupun",
+      "susu"
     ],
     "e5": [
       "tidak ada",
       "orang-orang mukmin",
-      "(yang) pendusta"
+      "(yang) merugi"
     ]
   },
   "why": {
-    "q1": "Ia مفرد, yaitu bukan مضاف dan bukan شبيه بالمضاف, maka ia مبني.",
-    "q2": "مضاف itu منصوب, bukan مبني.",
-    "q3": "خبر «عندنا» didahulukan sehingga memisahkan keduanya.",
-    "q4": "اسم bagi «لا» yang berpengaruh itu نكرة. Adapun معرفة itu مرفوع dengan mengulang «لا».",
-    "q5": "Pada «لا تكذبْ» ia ناهية, pada «لا يكذبُ» ia menafikan فعل, dan pada «لا عمرٌو» ia عاطفة.",
-    "q6": "Ia نكرة yang bersambung dengannya dan مبني على الفتح.",
-    "q7": "خبر-nya مرفوع seperti خبر «إنّ».",
-    "q8": "Syaratnya: اسم-nya نكرة, bersambung dengannya, dan «لا» tidak diulang. Jika diulang, ia boleh berpengaruh dan boleh juga tidak.",
-    "q9": "Ia مبني dengan tanda نصب-nya.",
-    "q10": "Ia جمع مذكر سالم yang مبني على الياء.",
-    "q11": "اسم «لا» itu مبني على الفتح في محل نصب, dan خبر-nya dibuang, perkiraannya «حقّ»."
+    "q12": "Tidak ada pembohong yang disukai. كَاذِبَ tepat setelah لَا dan tidak dilengkapi kata lain, jadi harakat ـَ di sini tetap: مبني, menempati posisi نصب.",
+    "q13": "Tidak ada orang zalim yang disukai: “tidak ada pemilik **kezaliman**”. ظُلْمٍ melengkapi صَاحِبَ, jadi ia مضاف dan benar-benar منصوب.",
+    "q14": "Zaid tidak punya harta maupun makanan. عِنْدَ زَيْدٍ (pada Zaid) berada sebelum مَالٌ, jadi مَالٌ tetap مرفوع dan لَا diulang.",
+    "q4": "Zaid tidak ada di rumah, begitu pula Amr. Zaid adalah معرفة, jadi لَا tidak bekerja: رفع, dan لَا diulang.",
+    "q5": "Tidak ada paksaan dalam agama. Yang lain berarti: **jangan** berbohong; orang mukmin **tidak** berbohong; Zaid berhasil, **bukan** Amr.",
+    "q6": "Tidak ada kebaikan dalam kebohongan. خَيْرَ tepat setelah لَا, dengan ـَ yang tetap.",
+    "q15": "Tidak ada pencari kebaikan yang merugi. Apa keterangan tentang pencari kebaikan? Bahwa dia tidak merugi: خَاسِرٌ, dengan ـٌ.",
+    "q8": "Jika hanya syarat terakhir yang tidak terpenuhi, yaitu لَا diulang, kamu boleh memilih: لَا رَجُلَ … وَلَا امْرَأَةَ atau لَا رَجُلٌ … وَلَا امْرَأَةٌ.",
+    "q9": "Bentuk dua menunjukkan نصب dengan ي, jadi tetap dengan ي. مبني menerangkan akhirannya. في محل menerangkan posisinya.",
+    "q16": "Kata ini اسم bagi لَا, jadi memakai akhiran نصب: ـِينَ. مُجْتَهِدِينَ.",
+    "q11": "إِلَهَ adalah اسم bagi لَا, tetap dengan ـَ. Yang tersirat adalah خبر: حَقٌّ, “yang benar, yang berhak disembah”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q12": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q2": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q13": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q3": {
-      "prompt": "Mengapa pengaruh «لا» batal?",
-      "correct": "Karena terpisah dari اسم-nya",
+    "q14": {
+      "prompt": "Mengapa لَا tidak bekerja di sini?",
+      "correct": "Ada kata di antara لَا dan kata bendanya",
       "wrong": [
-        "Karena اسم-nya معرفة",
-        "Karena خبر-nya dibuang",
-        "Karena ia «لا» الناهية"
+        "Kata bendanya معرفة",
+        "خبر tidak disebutkan",
+        "لَا ini berarti “jangan”"
       ]
     },
     "q4": {
       "prompt": "Kalimat mana yang benar?"
     },
     "q5": {
-      "prompt": "«لا» mana yang نافية للجنس?"
+      "prompt": "لَا mana yang berarti “tidak ada …”?"
     },
     "q6": {
-      "prompt": "Ketuk اسم «لا»"
+      "prompt": "Apa yang tidak ada? Ketuk اسم bagi لَا"
     },
-    "q7": {
-      "prompt": "Ketuk خبر «لا»"
+    "q15": {
+      "prompt": "Ketuk kata yang menerangkannya (خبر)"
     },
-    "q10": {
-      "text": "Lengkapi dari «مُجْتَهِد»: «لَا {مجتهدين} خَائِبُونَ»"
+    "q8": {
+      "text": "لَا wajib bekerja seperti إِنَّ jika tiga hal terpenuhi. Kata bendanya {نكرة} (umum). Kata benda itu {يتصل} (bersambung) dengannya, tanpa kata di antaranya. Dan لَا tidak {تتكرر} (diulang)."
+    },
+    "q9": {
+      "text": "لَا رَجُلَيْنِ فِي الدَّارِ — Tidak ada dua lelaki di rumah itu. رَجُلَيْنِ adalah اسم bagi لَا. Akhirannya tetap: مبني على {الياء}. Posisinya في محل {نصب}."
+    },
+    "q16": {
+      "text": "**Tidak ada orang-orang rajin** yang merugi. Ubah مُجْتَهِد menjadi jamak:\nلَا {مجتهدين} خَاسِرُونَ"
     },
     "q11": {
-      "text": "Kalimat tauhid: «لَا {إله} إِلَّا اللهُ»"
+      "text": "Tiada **tuhan** yang berhak disembah selain Allah. Lengkapi:\nلَا {إله} إِلَّا اللهُ"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "اسم «لا»",
-          "Hukum",
+          "Kata bendanya",
+          "Akhirannya",
           "Contoh"
         ],
         "rows": [
           [
-            "مفرد",
-            "مبني dengan tanda نصب-nya",
-            "لَا **رَجُلَ** فِي الدَّارِ"
+            "tidak dilengkapi kata lain (مفرد)",
+            "tetap, seperti saat نصب",
+            "لَا **رَجُلَ** فِي البَيْتِ — Tidak ada lelaki di rumah itu."
           ],
           [
             "مضاف",
             "منصوب",
-            "لَا **طَالِبَ** عِلْمٍ مَذْمُومٌ"
+            "لَا **طَالِبَ** عِلْمٍ كَسُولٌ — Tidak ada penuntut ilmu yang malas."
           ],
           [
-            "شبيه بالمضاف",
+            "mirip مضاف (شبيه بالمضاف)",
             "منصوب",
-            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ"
+            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ — Tidak ada orang yang mendaki gunung di sini."
           ]
         ]
       }
     },
     {
       "points": [
-        "Ia berpengaruh seperti «إنّ» jika اسم-nya **نكرة dan bersambung dengannya**.",
-        "Jika terpisah atau اسم-nya معرفة: رفع dan diulang.",
-        "Jika diulang, ia boleh berpengaruh dan boleh tidak: «لَا حَوْلَ وَلَا قُوَّةَ»."
+        "لَا bekerja seperti إِنَّ jika kata bendanya **نكرة yang tepat setelahnya**.",
+        "Jika ada pemisah, atau kata bendanya معرفة: رفع, dan لَا **wajib** diulang.",
+        "Jika لَا diulang padahal syaratnya terpenuhi, لَا **boleh** bekerja, boleh tidak: لَا حَوْلَ وَلَا قُوَّةَ — Tiada daya dan tiada kekuatan."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Tidak ada satu pun lelaki** di rumah itu.",
+    "e2": "**Tidak ada penuntut ilmu** yang malas.",
+    "e3": "**Tidak ada dua lelaki** yang hadir.",
+    "e4": "Di rumah itu **tidak ada roti maupun susu**.",
+    "e5": "**Tidak ada orang mukmin** yang merugi."
+  },
+  "glossary": {
+    "حرف نفي للجنس": "“tidak ada satu pun …”",
+    "اسم «لا»": "hal yang dinyatakan tidak ada",
+    "خبر «لا»": "keterangan tentangnya",
+    "مبني": "kata yang akhirnya tetap",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "مضاف": "kata pertama dalam “X milik Y”",
+    "منصوب": "berstatus نصب",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فتحة": "harakat a (ـَ)",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "ألف": "huruf ا sebagai tanda",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "مبتدأ مؤخر": "مبتدأ yang diakhirkan",
+    "حرف عطف": "kata sambung, seperti “dan”",
+    "معطوف": "kata setelah “dan, atau, kemudian …”",
+    "واو": "huruf و sebagai tanda"
+  }
 }

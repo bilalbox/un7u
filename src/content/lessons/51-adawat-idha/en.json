@@ -1,25 +1,25 @@
 {
-  "goal": "Give the إعراب of the best known أدوات with care.",
+  "goal": "Learn the words that join events: **when, suddenly, until, if only, if it were not for, yes**.",
   "cards": [
     {
-      "title": "إذْ وإذا",
-      "body": "**إِذْ**: a ظرف for the past: «جِئْتُكَ إِذْ طَلَعَتِ الشَّمْسُ».\n**إِذَا** الظرفية الشرطية: a ظرف for the future, غير جازم.\n**إِذَا الفجائية**: a حرف that comes before الجملة الاسمية and shows surprise: «خَرَجْتُ فَإِذَا المَطَرُ نَازِلٌ»."
+      "title": "When it happened, when it happens, and suddenly!",
+      "body": "جِئْتُكَ **إِذْ** طَلَعَتِ الشَّمْسُ — I came to you **when** the sun rose. إِذْ looks back at the past.\n**إِذَا** طَلَعَتِ الشَّمْسُ جِئْتُكَ — **When** the sun rises, I will come to you. إِذَا looks ahead. It gives no جزم.\nخَرَجْتُ **فَإِذَا** المَطَرُ نَازِلٌ — I went out, **and there was** the rain, falling! This إِذَا means “suddenly” (فجائية). A noun comes after it, not a verb."
     },
     {
-      "title": "لمّا",
-      "body": "With a مضارع it is **نافية جازمة**: «لَمَّا يَحْضُرْ».\nWith a ماضٍ it is **حينية**: «لَمَّا جَاءَ زَيْدٌ أَكْرَمْتُهُ», that is, a حرف وجود لوجود, or a ظرف with the meaning of «حين»."
+      "title": "لَمَّا: not yet, or when",
+      "body": "**لَمَّا** يَحْضُرْ — He has **not yet** come. With a present-tense verb, and جزم.\n**لَمَّا** جَاءَ زَيْدٌ أَكْرَمْتُهُ — **When** Zayd came, I honoured him. With a past verb.\nLook at the verb after it."
     },
     {
-      "title": "حتى",
-      "body": "**خافضة**: «سِرْتُ حَتَّى الفَجْرِ».\n**عاطفة**: «مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ».\n**ابتدائية**, with a جملة مستأنفة after it.\nAs for the مضارع after it, it is منصوب by an «أن» that is مضمرة."
+      "title": "حَتَّى: until, or even",
+      "body": "سَهِرْتُ **حَتَّى** الفَجْر**ِ** — I stayed up **until** dawn. It gives خفض, like إِلَى.\nمَاتَ النَّاسُ **حَتَّى** الأَنْبِيَاء**ُ** — People have died, **even** the prophets. It joins, like وَ, so both words have the same state.\nIt can also open a new sentence (ابتدائية). And before a present-tense verb it means “until” or “so that”, and the verb takes نصب."
     },
     {
-      "title": "لو ولولا",
-      "body": "**لَوْ**: a حرف امتناع لامتناع (one thing did not happen because the other did not): «لَوْ زُرْتَنِي لَأَكْرَمْتُكَ».\n**لَوْلَا**: a حرف امتناع لوجود (one thing did not happen because the other is there). After it comes a مبتدأ whose خبر is omitted: «لَوْلَا العِلْمُ لَهَلَكَ النَّاسُ»."
+      "title": "If you had …, and if it weren’t for …",
+      "body": "**لَوْ** زُرْتَنِي لَأَكْرَمْتُكَ — **If** you had visited me, I would have honoured you. You didn’t, so I didn’t. The second failed because the first failed.\n**لَوْلَا** العِلْمُ لَهَلَكَ النَّاسُ — **If it were not for** knowledge, people would perish. But there is knowledge, so they don’t. After لَوْلَا comes a مبتدأ, and its خبر, “exists”, is never said."
     },
     {
-      "title": "نعم وبلى",
-      "body": "**نَعَمْ** confirms what comes before it.\n**بَلَى** cancels the نفي: «أَلَمْ تَحْضُرْ؟ بَلَى» means I was present. If you answered «نعم», it would mean: I was not present."
+      "title": "Two words for “yes”",
+      "body": "أَلَمْ تَحْضُرْ؟ — **Didn’t** you come?\n**بَلَى** — **Yes, I did.** It cancels the “not”.\n**نَعَمْ** — **Right, I didn’t.** It agrees with what was said, “not” and all.\nSo after a question with “not”, say بَلَى if you did."
     }
   ],
   "glosses": {
@@ -41,124 +41,167 @@
       "dawn"
     ],
     "e4": [
-      "if not for",
-      "air",
+      "if it weren’t for",
+      "the air",
       "would die",
       "human beings"
     ],
     "e5": [
-      "were present",
-      "the students",
+      "arrived",
+      "the guests",
       "even",
       "the sick one"
     ]
   },
   "why": {
-    "q1": "After it comes a جملة اسمية, and it means surprise.",
-    "q2": "After it comes a مضارع that is مجزوم, and it means: it has not ripened yet.",
-    "q3": "After it comes a فعل ماضٍ.",
-    "q4": "«بلى» cancels the نفي, while «نعم» confirms it.",
-    "q5": "It is understood as «لولا الأمل موجود».",
-    "q6": "The person did not study, and so did not pass.",
-    "q7": "Ignorance did not happen because there is a teacher.",
-    "q8": "«إذ» is for the past, «إذا» for the future. Both are مضاف to the جملة after them.",
-    "q9": "It means: «إلى المساء».",
-    "q10": "As for «لولا», it is امتناع لوجود.",
-    "q11": "It cancels the نفي and affirms the فعل."
+    "q12": "I went out, and suddenly the lion was in front of me! A noun follows, الأَسَدُ, not a verb.",
+    "q13": "I took the fruit when it was not yet ripe. The verb after لَمَّا is present-tense and ends in ـْ.",
+    "q3": "When the sun rose, we travelled. A past verb follows: طَلَعَتْ.",
+    "q4": "بَلَى cancels the “not”: yes, it is useful. نَعَمْ would agree with the “not”: right, it isn’t. كَلَّا means “certainly not”.",
+    "q14": "If it weren’t for hope, people would weep. After لَوْلَا comes a مبتدأ. Its خبر, مَوْجُودٌ (exists), is left out.",
+    "q15": "If you had worked hard, you would have succeeded. لَوْ says that neither happened.",
+    "q7": "If it weren’t for the teacher, we would not have learnt when we were young. But there was a teacher, so we learnt. إِذْ means “when”, in the past.",
+    "q8": "Both are completed by the sentence after them, which is a مضاف إليه.",
+    "q16": "Here it means “until”, like إِلَى. As “even” it would join two nouns with the same state.",
+    "q10": "لَوْ. With لَوْلَا the second thing fails because the first **exists**.",
+    "q11": "بَلَى, not نَعَمْ: the question has a “not” in it, and you cancel it."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of «إذا» is it?"
+    "q12": {
+      "prompt": "What does إِذَا mean here?",
+      "correct": "suddenly (فجائية)",
+      "wrong": [
+        "when, if: it looks ahead (ظرفية شرطية)",
+        "namely: it explains (تفسيرية)",
+        "if, with جزم (جازمة)"
+      ]
     },
-    "q2": {
-      "prompt": "Which kind of «لمّا» is it?"
+    "q13": {
+      "prompt": "What does لَمَّا mean here?",
+      "correct": "not yet, with جزم (نافية جازمة)",
+      "wrong": [
+        "when (حينية)",
+        "except (استثنائية)",
+        "suddenly (فجائية)"
+      ]
     },
     "q3": {
-      "prompt": "Which kind of «لمّا» is it?"
+      "prompt": "What does لَمَّا mean here?",
+      "correct": "when (حينية)",
+      "wrong": [
+        "not yet, with جزم (نافية جازمة)",
+        "except (استثنائية)",
+        "and (عاطفة)"
+      ]
     },
     "q4": {
-      "prompt": "You are asked: «أَلَيْسَ العِلْمُ نَافِعًا؟» and want to say that it is beneficial. What do you answer?"
+      "prompt": "You are asked: أَلَيْسَ العِلْمُ نَافِعًا؟ — **Isn’t** knowledge useful? You want to say that it **is**. What do you answer?"
     },
-    "q5": {
+    "q14": {
       "prompt": "What is the إعراب of the marked word?"
     },
-    "q6": {
-      "prompt": "What does «لو» mean?",
-      "correct": "Did not pass, because of not studying",
+    "q15": {
+      "prompt": "What does this sentence tell us?",
+      "correct": "You didn’t succeed, because you didn’t work hard",
       "wrong": [
-        "Did not pass, because of studying",
-        "Passed, because of studying",
-        "Certainty about the future"
+        "You didn’t succeed, because you worked hard",
+        "You succeeded, because you worked hard",
+        "You will surely succeed"
       ]
     },
     "q7": {
-      "prompt": "Tap the أداة that shows امتناع لوجود"
+      "prompt": "Tap the word that means “if it weren’t for”"
     },
     "q8": {
-      "text": "«إذ» is a ظرف for what {مضى}, and «إذا» is a ظرف for what {يُستقبل}"
+      "text": "إِذْ means “when” for what is {مضى} (past). إِذَا means “when” for what {يُستقبل} (is still to come)."
     },
-    "q9": {
-      "text": "«سِرْتُ حَتَّى المَسَاءِ»: «حتى» is a حرف {خفض}, and «المساء» is an اسم that is {مخفوض}"
+    "q16": {
+      "text": "مَشَيْتُ حَتَّى المَسَاءِ — I walked until the evening. حَتَّى is a حرف {خفض}, so المَسَاءِ is a noun that is {مخفوض}."
     },
     "q10": {
-      "text": "The حرف امتناع لامتناع is {لو}"
+      "text": "Type the word for “if … had …”, when neither thing happened (حرف امتناع لامتناع): {لو}"
     },
     "q11": {
-      "text": "Answer to say that you did do it: «أَلَمْ تُصَلِّ؟» The answer: «{بلى}، صَلَّيْتُ»"
+      "text": "أَلَمْ تُصَلِّ؟ — Didn’t you pray? You did. Answer:\n«{بلى}، صَلَّيْتُ» — Yes, I prayed."
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "أداة",
-          "After it",
+          "Word",
+          "What follows",
           "Meaning"
         ],
         "rows": [
           [
             "إِذْ",
-            "usually a جملة ماضية",
-            "a ظرف for the past"
+            "mostly a past sentence",
+            "when (it happened)"
           ],
           [
-            "إِذَا الشرطية",
-            "جملة فعلية",
-            "a ظرف for the future"
+            "إِذَا",
+            "a sentence with a verb",
+            "when, if (it happens)"
           ],
           [
             "إِذَا الفجائية",
-            "جملة اسمية",
-            "surprise"
+            "a sentence with a noun first",
+            "and suddenly"
           ],
           [
-            "لَمَّا الجازمة",
-            "مضارع",
-            "نفي until now"
+            "لَمَّا with جزم",
+            "a مضارع verb",
+            "not yet"
           ],
           [
-            "لَمَّا الحينية",
-            "ماضٍ",
+            "لَمَّا",
+            "a past verb",
             "when"
           ],
           [
             "لَوْ",
-            "جملة فعلية",
-            "امتناع لامتناع"
+            "a sentence with a verb",
+            "if … had … (but no)"
           ],
           [
             "لَوْلَا",
-            "a مبتدأ, its خبر omitted",
-            "امتناع لوجود"
+            "a مبتدأ without its خبر",
+            "if it weren’t for …"
           ]
         ]
       }
     },
     {
       "points": [
-        "«**نعم**» confirms what comes before it, and «**بلى**» cancels the نفي: «أَلَمْ تَحْضُرْ؟ بَلَى».",
-        "«حتى» may be خافضة, عاطفة, or ابتدائية, and the مضارع after it is منصوب by an «أن» that is مضمرة."
+        "**نَعَمْ** agrees with what was said. **بَلَى** cancels a “not”: أَلَمْ تَحْضُرْ؟ بَلَى — Didn’t you come? Yes, I did.",
+        "حَتَّى: “until” with خفض, “even” when it joins, or the start of a new sentence. A مضارع verb after it takes نصب."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I went out, **and suddenly** the rain was falling.",
+    "e2": "**When** the guest arrived, we rejoiced.",
+    "e3": "I stayed up **until dawn**.",
+    "e4": "**If it weren’t for the air**, human beings would die.",
+    "e5": "The guests arrived, **even the sick one**."
+  },
+  "glossary": {
+    "فجائية": "“and suddenly there was …”",
+    "حينية": "“when …”",
+    "حرف امتناع لوجود": "“if it were not for …”",
+    "حرف امتناع لامتناع": "“if … had …” (but it did not)",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "حرف عطف": "joining word, such as “and”",
+    "مبتدأ": "what we’re talking about",
+    "فعل ماضٍ": "past-tense verb",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "فاعل": "doer",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "معطوف": "the word after “and, or, then …”"
+  }
 }

@@ -1,21 +1,21 @@
 {
-  "goal": "Understand what changes the end of a word, when the vowel mark appears, and when it is only understood (مقدَّر).",
+  "goal": "Find what changes a word’s ending, and know when that ending can’t be heard.",
   "cards": [
     {
-      "title": "الإعراب",
-      "body": "Look at the end of the word:\n«حَضَرَ **زَيْدٌ**»\n«رَأَيْتُ **زَيْدًا**»\n«مَرَرْتُ بِـ**زَيْدٍ**»\nIts ending changed because its **عامل** changed. This is إعراب."
+      "title": "The ending answers to its job • الإعراب",
+      "body": "وَصَلَ **زَيْدٌ** — **Zayd** arrived.\nرَأَيْتُ **زَيْدًا** — I saw **Zayd**.\nذَهَبْتُ إِلَى **زَيْدٍ** — I went to **Zayd**.\nOne person, three endings. This change at the end of a word is called **إعراب**."
     },
     {
-      "title": "العامل",
-      "body": "What causes the إعراب at the end of a word:\nIn «حَضَرَ زَيْدٌ», the فعل «حضر» gives «زيد» its **رفع**.\nIn «مَرَرْتُ بِزَيْدٍ», الباء gives it its **خفض**.\nSo when you give the إعراب of a word, ask: what is its عامل?"
+      "title": "What caused it? • العامل",
+      "body": "Something in the sentence asks for each ending. We call it the **عامل**.\n**وَصَلَ** زَيْدٌ — “arrived” needs someone who arrived, so the verb gives زَيْدٌ its ـٌ.\nذَهَبْتُ **إِلَى** زَيْدٍ — إِلَى gives the next noun ـٍ.\nFor every word, ask: what acts on it?"
     },
     {
-      "title": "لفظًا أو تقديرًا",
-      "body": "The vowel mark sometimes appears and is sometimes only understood (مقدَّر):\non ألف because of **تعذر** (it is impossible to pronounce): «جَاءَ الفَتَى»\non ياء and واو because of **ثقل** (it is heavy to pronounce): «جَاءَ القَاضِي، يَدْعُو»\nbefore ياء المتكلم because of **مناسبة** (it has to match): «هَذَا كِتَابِي»"
+      "title": "The ending you can’t hear • مقدر",
+      "body": "Sometimes the word has إعراب but its vowel is only implied (**مقدر**):\nجَاءَ **الفَتَى** — **The young man** came. The final ا sound can’t carry a vowel: **تعذر** (impossible).\nجَاءَ **القَاضِي** — **The judge** came. “al-qāḍiyu” is possible but heavy: **ثقل** (heaviness).\nهَذَا **كِتَابِي** — This is **my book**. The ي of “my” needs a كسرة before it, and that takes the place of the ضمة: **مناسبة** (matching)."
     },
     {
-      "title": "البناء",
-      "body": "The opposite of إعراب: the end of the word **always stays the same**, even when its عامل changes.\nWhen you give the إعراب of a word that is مبني, say what it is مبني على and that it is **في محل** رفع, نصب, or خفض, because its vowel mark does not change."
+      "title": "Fixed words still have a job • البناء",
+      "body": "ذَهَبْتُ إِلَى **هَؤُلَاءِ** — I went to **these people**.\nهَؤُلَاءِ always ends in ـِ, whatever acts on it. That is **بناء**, the opposite of إعراب.\nIt still stands where a خفض word would stand. So we say it is **في محل** خفض: “in the place of” خفض."
     }
   ],
   "matn": "إعراب is the change in the endings of words, because of the different عوامل that come before them, whether the change is pronounced or implied.",
@@ -25,7 +25,7 @@
       "the young man"
     ],
     "e2": [
-      "judged",
+      "gave judgement",
       "the judge",
       "with justice"
     ],
@@ -43,71 +43,80 @@
       "these (people)"
     ],
     "e6": [
-      "fears",
-      "the believer",
-      "his Lord"
+      "forgets",
+      "the child",
+      "the lesson"
     ]
   },
   "why": {
-    "q1": "إعراب is at the end of the word, and its cause is the change of عامل.",
-    "q2": "It ends in ألف, and ألف can never carry a vowel mark.",
-    "q3": "It could be pronounced on the ياء, but it is heavy.",
-    "q4": "The فتحة is light, so we say «رأيتُ القاضيَ».",
-    "q5": "It always ends in a كسرة, while «القاضي» and «الفتى» are معرب with vowel marks that are مقدَّر.",
-    "q6": "الأسماء الموصولة are مبني, and «الذي» is in محل رفع as the فاعل.",
-    "q7": "The ياء requires a كسرة before it, so the end of the word is already taken by it.",
-    "q8": "بناء is the opposite of إعراب.",
-    "q9": "Because ألف cannot carry a vowel mark.",
-    "q10": "It is hard to pronounce, so it is only understood (مقدَّر).",
-    "q11": "«جاء» needs a فاعل, while «رأيت» needs a مفعول به."
+    "q12": "زَيْدٌ, زَيْدًا, زَيْدٍ: the change is at the end, and the عامل causes it. When the end stays the same, that is بناء.",
+    "q2": "Mūsā ends in a long ā. Try to add “u” after it: it can’t be done. The ضمة is there only by implication.",
+    "q13": "“al-qāḍiyu” can be said, but Arabs found it heavy and left the vowel out. This ي belongs to the word itself; it does not mean “my”.",
+    "q4": "رَأَيْتُ القَاضِيَ — I saw the judge. A فتحة is light, so it is pronounced. ضمة and كسرة are heavy on ي.",
+    "q5": "هَؤُلَاءِ (these people) always ends in ـِ. القَاضِي and الفَتَى may look fixed, but they are معرب: their vowels are only implied.",
+    "q14": "The one I saw in the market arrived. الَّذِي (the one who) never changes. Who arrived? He did, so it is in the place of a فاعل.",
+    "q15": "You hear ṣadīq**ī**, not ṣadīq**u**. The كسرة before “my” takes the place where the ضمة would be.",
+    "q8": "Every Arabic word is one or the other. بناء is like a wall, and إعراب moves.",
+    "q16": "تعذر means “being impossible”. It hides all three vowels: ضمة, فتحة and كسرة.",
+    "q17": "ثقل means “heaviness”. It hides ضمة and كسرة, but not the light فتحة.",
+    "q18": "“Came” needs a doer: مُحَمَّدٌ. “I saw” already has its doer, “I”, and needs someone who was seen: مُحَمَّدًا."
   },
   "questions": {
-    "q1": {
+    "q12": {
       "prompt": "What is إعراب?",
-      "correct": "The change at the end of a word because of a change of عامل",
+      "correct": "The end of a word changes because of what acts on it",
       "wrong": [
-        "The end of a word always staying the same",
-        "The change at the beginning of a word because of a change of meaning",
+        "The end of a word always stays the same",
+        "The start of a word changes with its meaning",
         "Knowing what words mean"
       ]
     },
     "q2": {
-      "prompt": "Why does the ضمة not appear here?"
+      "prompt": "جَاءَ مُوسَى — Musa came. Why can’t you hear the ضمة on the doer?",
+      "correct": "The final ا can’t carry a vowel (تعذر)",
+      "wrong": [
+        "It would be heavy to say (ثقل)",
+        "It has to match the ي of “my” (مناسبة)",
+        "The word is مبني"
+      ]
     },
-    "q3": {
-      "prompt": "Why does the ضمة not appear here?"
+    "q13": {
+      "prompt": "حَكَمَ القَاضِي — The judge gave judgement. Why can’t you hear the ضمة on القَاضِي?",
+      "correct": "It would be heavy to say on ي (ثقل)",
+      "wrong": [
+        "No vowel is possible there (تعذر)",
+        "It has to match the ي of “my” (مناسبة)",
+        "The word is مبني"
+      ]
     },
     "q4": {
-      "prompt": "Which vowel mark appears on the ياء of «القاضي»?",
-      "correct": "الفتحة",
-      "wrong": [
-        "الضمة",
-        "الكسرة",
-        "No vowel mark appears"
-      ]
+      "prompt": "القَاضِي — the judge. Which vowel can you hear on its final ي?"
     },
     "q5": {
       "prompt": "Which word is مبني?"
     },
-    "q6": {
+    "q14": {
       "prompt": "Tap the اسم that is مبني"
     },
+    "q15": {
+      "text": "سَافَرَ صَدِيقِي — My friend travelled. صَدِيق is the doer, so it is {مرفوع}. Its ضمة is only implied ({المقدرة}), because the ي of “my” needs a matching كسرة ({المناسبة})."
+    },
     "q8": {
-      "text": "The end of a word always staying the same is called {البناء}, and its change because of a change of عامل is called {الإعراب}"
+      "text": "When a word’s ending never changes, that is {البناء}. When it changes because of what acts on the word, that is {الإعراب}."
     },
-    "q9": {
-      "text": "What prevents the vowel mark from appearing on the ألف of «الهُدَى» is {التعذر/تعذر}"
+    "q16": {
+      "text": "الفَتَى (the young man) ends in an ا sound. No vowel can stand on it. Type the Arabic name of this reason: {التعذر/تعذر}"
     },
-    "q10": {
-      "text": "What prevents the ضمة from appearing on the ياء of «الدَّاعِي» is {الثقل/ثقل}"
+    "q17": {
+      "text": "القَاضِي (the judge) could take a ضمة on its ي, but it would be hard to say. Type the Arabic name of this reason: {الثقل/ثقل}"
     },
-    "q11": {
-      "prompt": "What makes the end of «محمد» different in «جَاءَ مُحَمَّدٌ» and «رَأَيْتُ مُحَمَّدًا»?",
-      "correct": "The change of عامل",
+    "q18": {
+      "prompt": "جَاءَ مُحَمَّدٌ — Muhammad came. رَأَيْتُ مُحَمَّدًا — I saw Muhammad. What made the ending change?",
+      "correct": "What acts on it is different (العامل)",
       "wrong": [
-        "The change of its dictionary meaning",
-        "The change in the number of letters",
-        "Because it is مبني"
+        "It is another person",
+        "It has more letters",
+        "The word is مبني"
       ]
     }
   },
@@ -115,45 +124,79 @@
     {
       "table": {
         "head": [
-          "It ends in",
-          "What is مقدَّر",
-          "Cause",
+          "Word ends in",
+          "You can’t hear",
+          "Why",
           "Example"
         ],
         "rows": [
           [
-            "ألف",
-            "all of them",
-            "التعذر",
-            "الفَتَى"
+            "ا sound",
+            "any vowel",
+            "تعذر: impossible",
+            "الفَتَى — the young man"
           ],
           [
-            "ياء",
+            "ي",
             "ضمة, كسرة",
-            "الثقل",
-            "القَاضِي"
+            "ثقل: heavy",
+            "القَاضِي — the judge"
           ],
           [
-            "واو",
-            "الضمة",
-            "الثقل",
-            "يَدْعُو"
+            "و",
+            "ضمة",
+            "ثقل: heavy",
+            "يَدْعُو — he calls"
           ],
           [
-            "before ياء المتكلم",
-            "all of them",
-            "المناسبة",
-            "كِتَابِي"
+            "ي of “my”",
+            "any vowel",
+            "مناسبة: matching",
+            "كِتَابِي — my book"
           ]
         ]
       }
     },
     {
       "points": [
-        "إعراب: the end of the word changes because of the **عامل**.",
-        "بناء: the end of the word always stays the same, so we say «في محل كذا».",
-        "The فتحة appears on ياء and واو because it is light."
+        "إعراب: the end of a word changes because of the **عامل**.",
+        "بناء: the end stays the same, so we say the word is في محل: in the place of رفع, نصب or خفض.",
+        "فتحة is light, so you do hear it on ي and و: رَأَيْتُ القَاضِيَ — I saw the judge."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The young man** arrived.",
+    "e2": "**The judge** gave a just judgement.",
+    "e3": "I saw **the judge**.",
+    "e4": "This is **my book**.",
+    "e5": "I greeted **these people**.",
+    "e6": "The child **forgets** the lesson."
+  },
+  "glossary": {
+    "إعراب": "a word’s ending changes with its job",
+    "بناء": "a word’s ending never changes",
+    "عامل": "the word that causes an ending",
+    "مقدر": "implied: understood, not heard",
+    "تعذر": "the ا cannot carry a vowel",
+    "ثقل": "the vowel would be hard to say",
+    "مناسبة": "the ي of “my” needs a كسرة before it",
+    "في محل": "in the place of a رفع, نصب or خفض word",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة مقدرة": "an implied u vowel, not heard",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم إشارة": "pointing word: “this”, “these”",
+    "فعل مضارع": "verb for the present or future",
+    "ضمة": "u vowel (ـُ)"
+  }
 }

@@ -1,33 +1,33 @@
 {
-  "goal": "Mengenal sepuluh حروف العطف beserta maknanya.",
+  "goal": "Sambungkan kata dengan “dan”, “kemudian”, “atau”, “tetapi”, dan beri kata kedua akhiran yang tepat.",
   "cards": [
     {
-      "title": "عطف النسق",
-      "body": "تابع yang dipisahkan dari متبوع-nya oleh **حرف عطف**: «جَاءَ زَيْدٌ **وَعَمْرٌو**». Yang pertama disebut **معطوف عليه** dan yang kedua disebut **معطوف**. إعراب keduanya sama."
+      "title": "Kata yang disambung berakhiran sama",
+      "body": "أَكَلْتُ خُبْز**ًا** وَتَمْر**ًا** — Aku makan roti **dan** kurma.\nApa yang kumakan? Roti, dan juga kurma. Keduanya objek, jadi keduanya memakai ـً.\nKata setelah وَ adalah **معطوف**. Kata sebelumnya adalah **معطوف عليه**. Status i‘rab keduanya selalu sama."
     },
     {
-      "title": "Urutan dan gabungan",
-      "body": "«**الواو**» untuk menggabungkan semata.\n«**الفاء**» untuk urutan yang langsung, tanpa jeda.\n«**ثُمَّ**» untuk urutan dengan jeda.\n«**حَتَّى**» untuk batas akhir (غاية)."
+      "title": "Dan, lalu, kemudian, bahkan",
+      "body": "دَخَلَ الأَبُ **وَ**الِابْنُ — Ayah **dan** anaknya masuk. Tidak diketahui siapa yang lebih dulu.\nدَخَلَ الأَبُ **فَ**الِابْنُ — Ayah masuk, **lalu** anaknya langsung menyusul.\nدَخَلَ الأَبُ **ثُمَّ** الِابْنُ — Ayah masuk, dan **beberapa waktu kemudian** anaknya.\nدَخَلَ النَّاسُ **حَتَّى** الأَطْفَالُ — Orang-orang masuk, **bahkan** anak-anak."
     },
     {
-      "title": "Memilih dan menentukan",
-      "body": "«**أَوْ**» untuk pilihan atau keraguan.\n«**أَمْ**» untuk meminta penentuan setelah همزة الاستفهام.\n«**إِمَّا**» maknanya seperti «أو»."
+      "title": "Atau",
+      "body": "كُلْ خُبْزًا **أَوْ** تَمْرًا — Makanlah roti **atau** kurma. Silakan pilih.\nأَخُبْزًا أَكَلْتَ **أَمْ** تَمْرًا؟ — Roti yang kamu makan **atau** kurma? Penanya ingin tahu yang mana. أَمْ datang setelah pertanyaan dengan أَ.\n**إِمَّا** … وَإِمَّا — entah … atau"
     },
     {
-      "title": "Beralih dan menafikan",
-      "body": "«**بَلْ**» untuk إضراب, yaitu meninggalkan yang pertama dan beralih ke yang kedua.\n«**لَا**» untuk menafikan hukum dari yang kedua.\n«**لَكِنْ**» untuk menetapkan hukum bagi yang kedua setelah نفي atau نهي."
+      "title": "Bukan yang ini, melainkan yang itu",
+      "body": "جَاءَ زَيْدٌ **بَلْ** خَالِدٌ — Zaid datang; **eh, justru** Khalid.\nجَاءَ زَيْدٌ **لَا** خَالِدٌ — Zaid yang datang, **bukan** Khalid.\nمَا جَاءَ زَيْدٌ **لَكِنْ** خَالِدٌ — Zaid tidak datang, **tetapi** Khalid datang. لَكِنْ tanpa tasydid ini datang setelah “tidak”."
     },
     {
-      "title": "عطف البيان",
-      "body": "Jenis lain tanpa حرف, yaitu تابع yang جامد dan menjelaskan متبوع-nya: «أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ**»."
+      "title": "Jenis tanpa kata sambung",
+      "body": "أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ** — Abu Hafs, yaitu **Umar**, bersumpah demi Allah.\nIni **عطف البيان**: nama kedua yang memperjelas siapa yang dimaksud. Tidak ada وَ, tetapi status i‘rab tetap mengikuti. Jenis ini sangat mirip dengan بدل, dua pelajaran lagi."
     }
   ],
-  "matn": "حروف العطف ada sepuluh: الواو, الفاء, «ثُمَّ، أَوْ، أَمْ، إِمَّا، بَلْ، لَا، لَكِنْ», dan «حَتَّى» di sebagian tempat. Jika dengannya kamu menggabungkan sebuah kata kepada yang مرفوع, kamu me-رفع-kannya; kepada yang منصوب, kamu me-نصب-kannya; kepada yang مخفوض, kamu men-خفض-kannya; dan kepada yang مجزوم, kamu men-جزم-kannya.",
+  "matn": "حروف العطف ada sepuluh: الواو, الفاء, «ثُمَّ، أَوْ، أَمْ، إِمَّا، بَلْ، لَا، لَكِنْ», dan «حَتَّى» di sebagian tempat. Jika dengannya kamu menggabungkan sebuah kata kepada yang مرفوع, kamu memberinya رفع; kepada yang منصوب, kamu memberinya نصب; kepada yang مخفوض, kamu memberinya خفض; dan kepada yang مجزوم, kamu memberinya جزم.",
   "glosses": {
     "e1": [
-      "hadir",
+      "masuk",
       "ayah",
-      "dan anak"
+      "dan anaknya"
     ],
     "e2": [
       "aku salat",
@@ -37,12 +37,13 @@
     ],
     "e3": [
       "makanlah",
-      "kurma",
+      "roti",
       "atau",
-      "anggur"
+      "kurma"
     ],
     "e4": [
-      "aku melewati",
+      "aku memberi salam",
+      "kepada",
       "para guru",
       "dan para siswa"
     ],
@@ -60,117 +61,179 @@
     ]
   },
   "why": {
-    "q1": "Para siswa masuk tepat setelahnya.",
-    "q2": "«ثم» untuk urutan dengan jeda.",
-    "q3": "Ia menetapkan kelulusan bagi yang pertama dan menafikannya dari yang kedua.",
-    "q4": "Yang معطوف pada منصوب itu منصوب, dan الأسماء الخمسة itu منصوب dengan ألف.",
-    "q5": "«أم» adalah حرف عطف, dan setelahnya adalah معطوف.",
-    "q6": "«لكنْ» yang bersukun adalah حرف عطف. نون-nya berharakat كسرة karena dua سكون bertemu.",
-    "q7": "معطوف mengikuti إعراب معطوف عليه.",
-    "q8": "Setiap حرف punya makna: menggabungkan, urutan dengan jeda, pilihan, dan beralih.",
-    "q9": "معطوف pada yang مرفوع, maka ia مرفوع.",
-    "q10": "معطوف pada yang منصوب. Karena مثنى, ia منصوب dengan ياء.",
-    "q11": "«أم» datang setelah همزة الاستفهام untuk meminta penentuan.",
-    "q12": "عطف berlaku pada فعل sebagaimana berlaku pada اسم."
+    "q13": "Guru dan direktur bertanya kepada siswa. المُدِيرُ berharakat ـُ, jadi disambungkan dengan المُعَلِّمُ, yaitu pelaku.",
+    "q14": "Guru bertanya kepada siswa dan direktur. المُدِيرَ berharakat ـَ, jadi disambungkan dengan الطَّالِبَ, yaitu yang ditanya.",
+    "q1": "Guru masuk, lalu para siswa tanpa jeda. Untuk “lama kemudian”, bahasa Arab memakai ثُمَّ.",
+    "q15": "ثُمَّ berarti “kemudian, setelah beberapa waktu”. فَـ berarti dia langsung membangunnya.",
+    "q16": "Orang jujurlah yang berhasil, bukan pembohong. Keberhasilan milik yang pertama, bukan yang kedua.",
+    "q4": "Keduanya dilihat, jadi keduanya منصوب. Lima kata khusus menunjukkannya dengan ا.",
+    "q5": "Zaid yang bersamamu atau Amr? أَمْ (atau) menyambungkan Amr dengan Zaid, jadi keduanya ـٌ.",
+    "q17": "Jangan makan roti itu, tetapi (makanlah) kurmanya. لَكِنْ menyambungkan التَّمْرَ dengan الخُبْزَ. Di sini berharakat ـِ hanya agar mudah diucapkan.",
+    "q18": "Roti dibeli dan susu dibeli: dua objek, satu akhiran.",
+    "q8": "للتشبيه (membandingkan) milik كَأَنَّ, dan للتمني (berharap) milik لَيْتَ.",
+    "q19": "Mereka juga masuk, jadi مرفوع seperti para guru: المُدِيرُونَ. (Satu direktur: المُدِيرُ.)",
+    "q20": "Disambungkan dengan كِتَابًا yang منصوب, jadi bentuk dua memakai ي: قَلَمَيْنِ.",
+    "q21": "أَمْ menanyakan yang mana dari keduanya. أَوْ membiarkan pilihan terbuka.",
+    "q22": "Aku tidak akan berbohong dan tidak akan mencuri. لَنْ (tidak akan) mencakup kedua kata kerja, jadi keduanya berakhiran ـَ. Kata kerja bisa disambung seperti kata benda."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa makna الفاء di sini?",
-      "correct": "Urutan langsung (ترتيب وتعقيب)",
+    "q13": {
+      "prompt": "Siapa yang bertanya?",
+      "correct": "Guru dan direktur",
       "wrong": [
-        "Urutan dengan jeda (ترتيب وتراخٍ)",
-        "Menggabungkan semata (مطلق الجمع)",
-        "Pilihan (تخيير)"
+        "Hanya guru",
+        "Siswa dan direktur",
+        "Hanya direktur"
       ]
     },
-    "q2": {
-      "prompt": "حرف mana yang cocok jika ada jarak waktu yang panjang di antara keduanya?"
+    "q14": {
+      "prompt": "Satu harakat berubah. Siapa yang ditanya sekarang?",
+      "correct": "Siswa dan direktur",
+      "wrong": [
+        "Hanya siswa",
+        "Hanya direktur",
+        "Guru dan direktur"
+      ]
     },
-    "q3": {
-      "prompt": "Apa makna «لا» di sini?",
-      "correct": "Menafikan hukum dari معطوف",
+    "q1": {
+      "prompt": "Apa makna فَـ di sini?",
+      "correct": "Para siswa masuk segera setelahnya",
+      "wrong": [
+        "Mereka masuk lama kemudian",
+        "Mereka masuk tanpa urutan yang disebutkan",
+        "Salah satunya masuk"
+      ]
+    },
+    "q15": {
+      "prompt": "“Dia membeli tanah, dan **bertahun-tahun kemudian** membangun rumah.” Kata mana yang mengisi bagian kosong?"
+    },
+    "q16": {
+      "prompt": "Apa fungsi لَا di sini?",
+      "correct": "Meniadakan hal itu dari yang kedua",
       "wrong": [
         "Melarang suatu perbuatan",
-        "نفي الجنس",
-        "إضراب"
+        "Menyatakan tidak ada satu pun",
+        "Menarik kembali kata pertama"
       ]
     },
     "q4": {
-      "prompt": "Pilih harakat yang benar:"
+      "prompt": "“Aku melihat ayahmu dan saudaramu.” Pilih yang benar."
     },
     "q5": {
-      "prompt": "Ketuk معطوف-nya"
+      "prompt": "Ketuk معطوف, kata yang disambungkan dengan kata sebelumnya"
     },
-    "q6": {
-      "prompt": "Ketuk حرف العطف-nya"
+    "q17": {
+      "prompt": "Ketuk kata sambungnya"
+    },
+    "q18": {
+      "text": "اِشْتَرَيْتُ خُبْزًا وَلَبَنًا — Aku membeli roti dan susu. وَ adalah kata sambung: حرف {عطف}. لَبَنًا adalah {معطوف} yang disambungkan dengan خُبْزًا, jadi juga {منصوب}."
     },
     "q8": {
-      "text": "الواو {لمطلق الجمع}, ثم {للترتيب مع التراخي}, أو {للتخيير}, dan بل {للإضراب}"
+      "text": "Nama Arab untuk maknanya. وَ, sekadar “dan”: {لمطلق الجمع}. ثُمَّ, “kemudian”: {للترتيب مع التراخي}. أَوْ, “atau”: {للتخيير}. بَلْ, “justru, melainkan”: {للإضراب}."
     },
-    "q9": {
-      "text": "Lengkapi dari «المُهَنْدِس»: «حَضَرَ العُمَّالُ وَ{المهندسون/المهندس}»"
+    "q19": {
+      "text": "Para guru dan **para direktur** masuk. Sesuaikan المُدِير:\nدَخَلَ المُعَلِّمُونَ وَ{المديرون/المدير}"
     },
-    "q10": {
-      "text": "Lengkapi dari «فَرَس»: «رَكِبْتُ نَاقَةً وَ{فرسين} اثْنَيْنِ»"
+    "q20": {
+      "text": "Aku membeli sebuah buku dan **dua pena**. Ubah قَلَم menjadi bentuk dua:\nاِشْتَرَيْتُ كِتَابًا وَ{قلمين}"
     },
-    "q11": {
-      "text": "Lengkapi dengan حرف عطف yang meminta penentuan: «أَقَمْحًا زَرَعْتَ {أم} شَعِيرًا؟»"
+    "q21": {
+      "text": "Susu yang kamu minum **atau** air? “Atau” mana yang mengikuti pertanyaan dengan أَ?\nأَلَبَنًا شَرِبْتَ {أم} مَاءً؟"
     },
-    "q12": {
-      "prompt": "Apa إعراب bagi فعل yang ditandai?"
+    "q22": {
+      "prompt": "Bagaimana dengan kata kerja yang ditandai?",
+      "correct": "Disambungkan dengan kata kerja منصوب, jadi منصوب",
+      "wrong": [
+        "Disambungkan dengan kata kerja مجزوم, jadi مجزوم",
+        "مضارع berstatus رفع dengan ضمة",
+        "Tetap dengan فتحة"
+      ]
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "حرف",
+          "Kata",
           "Makna"
         ],
         "rows": [
           [
-            "الواو",
-            "menggabungkan"
+            "وَ",
+            "dan"
           ],
           [
-            "الفاء",
-            "urutan tanpa jeda"
+            "فَـ",
+            "lalu, segera setelahnya"
           ],
           [
             "ثُمَّ",
-            "urutan dengan jeda"
+            "kemudian, setelah beberapa waktu"
           ],
           [
             "حَتَّى",
-            "batas akhir"
+            "bahkan, hingga"
           ],
           [
-            "أَوْ، إِمَّا",
-            "pilihan atau keraguan"
+            "أَوْ, إِمَّا",
+            "atau, entah"
           ],
           [
             "أَمْ",
-            "meminta penentuan"
+            "atau (yang mana?)"
           ],
           [
             "بَلْ",
-            "beralih"
+            "justru, melainkan"
           ],
           [
             "لَا",
-            "menafikan yang kedua"
+            "bukan"
           ],
           [
             "لَكِنْ",
-            "menetapkan yang kedua setelah نفي"
+            "tetapi, setelah “tidak”"
           ]
         ]
       }
     },
     {
       "points": [
-        "معطوف mengikuti إعراب معطوف عليه, baik اسم maupun فعل."
+        "Kata yang disambungkan mengikuti status i‘rab kata sebelumnya, baik kata benda maupun kata kerja."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Ayah **dan anaknya** masuk.",
+    "e2": "Aku salat subuh, **kemudian zuhur**.",
+    "e3": "Makanlah roti **atau kurma**.",
+    "e4": "Aku memberi salam kepada para guru **dan para siswa**.",
+    "e5": "Bukan Khalid yang datang, **melainkan saudaranya**.",
+    "e6": "Dia tidak makan **dan tidak minum**."
+  },
+  "glossary": {
+    "معطوف": "kata setelah “dan, atau, kemudian …”",
+    "معطوف عليه": "kata sebelum “dan, atau, kemudian …”",
+    "حرف عطف": "kata sambung, seperti “dan”",
+    "تابع": "kata yang mengikuti status i‘rab kata sebelumnya",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "ياء": "huruf ي sebagai tanda",
+    "كسرة": "harakat i (ـِ)",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "واو": "huruf و sebagai tanda",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)"
+  }
 }

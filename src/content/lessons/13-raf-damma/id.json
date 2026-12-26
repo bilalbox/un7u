@@ -1,21 +1,21 @@
 {
-  "goal": "Mengetahui empat tempat di mana ضمة menjadi tanda رفع.",
+  "goal": "Kenali empat jenis kata yang menunjukkan رفع dengan ضمة.",
   "cards": [
     {
-      "title": "Empat tempat",
-      "body": "ضمة adalah tanda asal bagi رفع, dan terdapat pada:\n**الاسم المفرد**: «حَضَرَ الطَّالِبُ»\n**جمع التكسير**: «حَضَرَ الطُّلَّابُ»\n**جمع المؤنث السالم**: «حَضَرَتِ الطَّالِبَاتُ»\n**المضارع** yang akhirnya tidak bersambung dengan apa pun: «يَحْضُرُ»"
+      "title": "Empat jenis kata, satu tanda",
+      "body": "وَصَلَ **الطَّالِبُ** — **Siswa itu** tiba. Satu orang: مفرد.\nوَصَلَ **الطُّلَّابُ** — **Para siswa** tiba. Bentuk jamaknya berbeda: جمع تكسير.\nوَصَلَتِ **الطَّالِبَاتُ** — **Para siswi** tiba. Jamak dengan ـَات: جمع مؤنث سالم.\n**يَرْجِعُ** الطَّالِبُ — Siswa itu **sedang kembali**. مضارع tanpa tambahan di akhirnya.\nKeempatnya berstatus مرفوع dan berakhiran ـُ."
     },
     {
-      "title": "المفرد وجمع التكسير",
-      "body": "**مفرد** di sini: yang bukan مثنى, bukan جمع, dan bukan termasuk الأسماء الخمسة.\n**جمع التكسير**: jamak yang bentuk مفرد-nya berubah: «كِتَاب» → «كُتُب»."
+      "title": "Jamak yang “dipecah” • جمع تكسير",
+      "body": "وَلَد (anak laki-laki) → **أَوْلَاد** (anak-anak laki-laki)\nرَجُل (lelaki) → **رِجَال** (para lelaki)\nبَيْت (rumah) → **بُيُوت** (rumah-rumah)\nBentuk katanya sendiri berubah. Dalam bahasa Arab ini disebut jamak yang dipecah: **جمع تكسير**."
     },
     {
-      "title": "جمع المؤنث السالم",
-      "body": "Jamak dengan **tambahan ألف dan تاء**: «مُسْلِمَة» → «مُسْلِمَات». Adapun «أَبْيَات» adalah جمع تكسير karena تاء-nya asli dari «بَيْت», dan «قُضَاة» juga جمع تكسير karena ألف-nya asli."
+      "title": "Menambahkan ـَات • جمع مؤنث سالم",
+      "body": "مُسْلِمَة (muslimah) → مُسْلِمَ**ات** (para muslimah)\nطَالِبَة (siswi) → طَالِبَ**ات**\nHuruf ا dan ت harus sama-sama **tambahan**. Perhatikan:\nأَبْيَات (bait-bait syair) berasal dari بَيْت yang memang sudah memiliki ت.\nقُضَاة (para hakim) berasal dari قَاضٍ; huruf ا menggantikan huruf asalnya.\nKeduanya termasuk جمع تكسير."
     },
     {
-      "title": "Tidak bersambung dengan apa pun di akhirnya",
-      "body": "Artinya tidak bersambung dengan ألف الاثنين, واو الجماعة, ياء المخاطبة, نون التوكيد, atau نون النسوة."
+      "title": "“Tanpa tambahan di akhirnya”",
+      "body": "**يَكْتُبُ** — dia menulis. Kata ini berakhir dengan huruf aslinya, jadi memakai ـُ.\nيَكْتُبَ**انِ** (mereka berdua menulis), يَكْتُبُ**ونَ** (mereka menulis), تَكْتُبِ**ينَ** (kamu, perempuan, menulis): ada tambahan untuk pelakunya, jadi tandanya bukan ضمة. Tandanya dibahas di pelajaran berikutnya."
     }
   ],
   "matn": "رفع memiliki empat tanda: ضمة, واو, ألف, dan نون. ضمة menjadi tanda رفع di empat tempat: pada الاسم المفرد, جمع التكسير, جمع المؤنث السالم, dan فعل مضارع yang akhirnya tidak bersambung dengan apa pun.",
@@ -25,74 +25,77 @@
       "hujan"
     ],
     "e2": [
-      "buku-buku",
-      "(adalah) teman"
+      "pintu-pintu itu",
+      "terbuka"
     ],
     "e3": [
       "tiba",
       "para guru perempuan"
     ],
     "e4": [
-      "menanami",
-      "petani itu",
-      "tanah itu"
+      "sedang membuka",
+      "direktur itu",
+      "pintu itu"
     ],
     "e5": [
-      "hadir",
+      "duduk",
       "para hakim"
     ],
     "e6": [
-      "berusaha",
-      "para ibu",
-      "untuk kebaikan"
+      "lupa",
+      "orang-orang",
+      "pelajaran itu"
     ]
   },
   "why": {
-    "q1": "ألف dan تاء padanya adalah tambahan. تاء pada «أبيات» dan «أصوات» itu asli, dan ألف pada «قضاة» juga asli.",
-    "q2": "مفرد-nya «حديقة», dan bentuknya berubah ketika dijamakkan.",
-    "q3": "Akhirnya tidak bersambung dengan apa pun, sedangkan yang lain مرفوع dengan ثبوت النون.",
-    "q4": "مفرد-nya «مسجد» dan bentuknya berubah, sedangkan «المسلمات» adalah جمع مؤنث سالم.",
-    "q5": "«تحرس» adalah مضارع yang tidak bersambung dengan salah satu dari hal-hal tadi, dan الهاء adalah مفعول به.",
-    "q6": "Inilah empat tempat itu dalam matan.",
-    "q7": "ألف dan تاء adalah tambahan pada «طالبة».",
-    "q8": "Bentuk مفرد-nya berubah, maka ia جمع تكسير.",
-    "q9": "تاء pada مفرد dibuang, lalu ditambahkan ألف dan تاء.",
-    "q10": "ضمة adalah tanda asal, sedangkan الواو, الألف, dan النون adalah penggantinya.",
-    "q11": "Akhir فعل itu ألف, dan ألف tidak dapat menerima harakat."
+    "q12": "شَجَرَة (pohon) → شَجَرَات (pohon-pohon): ا dan ت sama-sama tambahan. Pada أَبْيَات huruf ت sudah ada dalam بَيْت. قُضَاة (para hakim) dan أَبْوَاب (pintu-pintu) termasuk جمع تكسير.",
+    "q13": "Anak-anak bermain di pasar. وَلَد menjadi أَوْلَاد: bentuk katanya berubah. Sebagai pelaku, akhirannya ـُ.",
+    "q3": "يَقْرَأُ (dia membaca) tidak memiliki tambahan. Yang lain memiliki akhiran untuk “mereka”, “kamu (perempuan)”, dan “mereka berdua”.",
+    "q14": "Para muslimah mengunjungi rumah-rumah itu. بَيْت (rumah) berubah bentuk menjadi بُيُوت. المُسْلِمَاتُ hanya diberi tambahan ـَات.",
+    "q15": "Anak-anak bermain dan ibu tertawa. تَضْحَكُ berakhir dengan huruf aslinya ك berharakat ـُ. يَلْعَبُونَ mendapat tambahan ـُونَ untuk “mereka”.",
+    "q6": "Inilah empat tempat dalam matn. Bentuk dua (المثنى) dan jamak maskulin dengan ـُونَ memakai huruf.",
+    "q7": "Siapa yang berhasil? Mereka. طَالِبَة mendapat ـَات, dan huruf ت di akhir berharakat ـُ.",
+    "q16": "وَلَد → أَوْلَاد. Sebagai pelaku, statusnya مرفوع: الأَوْلَادُ.",
+    "q17": "Lepaskan ة lalu tambahkan ـَات. Sebagai pelaku: المُسْلِمَاتُ.",
+    "q10": "ضمة adalah tanda asal. Di pelajaran berikutnya و, ا, dan ن menggantikannya.",
+    "q18": "yansā berakhir dengan ā panjang yang tidak menerima harakat. Kata kerja ini tetap berstatus مرفوع."
   },
   "questions": {
-    "q1": {
-      "prompt": "Kata mana yang جمع مؤنث سالم?"
+    "q12": {
+      "prompt": "Kata mana yang termasuk جمع مؤنث سالم, yaitu jamak dengan tambahan ـَات?"
     },
-    "q2": {
-      "prompt": "Mengapa kata yang ditandai itu مرفوع dengan ضمة?",
-      "correct": "Karena ia جمع تكسير",
+    "q13": {
+      "prompt": "Mengapa kata yang ditandai menunjukkan رفع dengan ضمة?",
+      "correct": "Termasuk جمع تكسير",
       "wrong": [
-        "Karena ia اسم مفرد",
-        "Karena ia جمع مؤنث سالم",
-        "Karena ia فعل مضارع"
+        "Bentuk tunggal (مفرد)",
+        "Jamak dengan ـَات (جمع مؤنث سالم)",
+        "Termasuk فعل مضارع"
       ]
     },
     "q3": {
-      "prompt": "فعل mana yang مرفوع dengan ضمة?"
+      "prompt": "Kata kerja mana yang menunjukkan رفع dengan ضمة?"
     },
-    "q4": {
-      "prompt": "Ketuk جمع التكسير-nya"
+    "q14": {
+      "prompt": "Ketuk kata yang termasuk جمع تكسير"
     },
-    "q5": {
-      "prompt": "Ketuk فعل yang مرفوع dengan ضمة"
+    "q15": {
+      "prompt": "Ketuk kata kerja yang مرفوع dengan ضمة"
     },
     "q6": {
-      "text": "ضمة menjadi tanda رفع pada: اسم yang {المفرد}, جمع {التكسير}, «جمع {المؤنث} السالم», dan فعل {المضارع}"
+      "text": "ضمة menjadi tanda رفع pada: kata benda tunggal (الاسم {المفرد}), jamak yang dipecah (جمع {التكسير}), jamak dengan ـَات (جمع {المؤنث} السالم), dan kata kerja kini/nanti (الفعل {المضارع})."
     },
-    "q8": {
-      "text": "Jadikan «كِتَاب» sebagai جمع تكسير: «هَذِهِ {كتب} مُفِيدَةٌ»"
+    "q7": {
+      "text": "نَجَحَتِ الطَّالِبَاتُ — Para siswi berhasil. الطَّالِبَاتُ adalah pelaku ({فاعل}). Tanda رفع pada kata ini adalah {الضمة} karena termasuk jamak feminin (جمع {مؤنث} سالم)."
     },
-    "q9": {
-      "text": "Jadikan «مُؤْمِنَة» sebagai جمع مؤنث سالم: «{المؤمنات/مؤمنات} صَابِرَاتٌ»"
+    "q16": {
+      "text": "Anak-anak laki-laki itu tertawa. Ubah وَلَد (anak laki-laki) menjadi jamak:\nضَحِكَ {الأولاد/أولاد}"
+    },
+    "q17": {
+      "text": "Para muslimah itu berkata jujur. Ubah مُسْلِمَة (muslimah) menjadi jamak:\nصَدَقَتِ {المسلمات/مسلمات}"
     },
     "q10": {
-      "prompt": "Ada berapa tanda رفع?",
+      "prompt": "Ada berapa tanda رفع seluruhnya?",
       "correct": "Empat",
       "wrong": [
         "Tiga",
@@ -100,13 +103,13 @@
         "Satu"
       ]
     },
-    "q11": {
-      "prompt": "Dalam «يَرْضَى الأَبُ», bagaimana ضمة pada فعل «يرضى»?",
-      "correct": "مقدرة karena تعذر",
+    "q18": {
+      "prompt": "يَنْسَى الطِّفْلُ — Anak kecil itu lupa. Bagaimana dengan ضمة pada يَنْسَى?",
+      "correct": "Diperkirakan: ا tidak bisa berharakat (تعذر)",
       "wrong": [
-        "مقدرة karena ثقل",
-        "Tampak (ظاهرة)",
-        "Tidak ada ضمة karena فعل itu مبني"
+        "Diperkirakan: berat diucapkan (ثقل)",
+        "Terdengar",
+        "Tidak ada: kata kerjanya مبني"
       ]
     }
   },
@@ -114,34 +117,60 @@
     {
       "table": {
         "head": [
-          "Tempat",
+          "Jenis kata",
           "Contoh"
         ],
         "rows": [
           [
-            "الاسم المفرد",
-            "حَضَرَ **الطَّالِبُ**"
+            "مفرد (tunggal)",
+            "وَصَلَ **الطَّالِبُ** — Siswa itu tiba."
           ],
           [
-            "جمع التكسير",
-            "حَضَرَ **الطُّلَّابُ**"
+            "جمع تكسير",
+            "وَصَلَ **الطُّلَّابُ** — Para siswa tiba."
           ],
           [
-            "جمع المؤنث السالم",
-            "حَضَرَتِ **الطَّالِبَاتُ**"
+            "جمع مؤنث سالم",
+            "وَصَلَتِ **الطَّالِبَاتُ** — Para siswi tiba."
           ],
           [
-            "المضارع tanpa sambungan",
-            "**يَحْضُرُ**"
+            "مضارع tanpa tambahan",
+            "**يَرْجِعُ** — dia kembali"
           ]
         ]
       }
     },
     {
       "points": [
-        "Pada جمع التكسير bentuk مفرد berubah, sedangkan pada جمع المؤنث السالم ditambahkan ألف dan تاء.",
-        "«أَبْيَات» dan «قُضَاة» adalah جمع تكسير karena salah satu hurufnya asli."
+        "جمع تكسير mengubah bentuk kata. جمع مؤنث سالم menambahkan ا dan ت.",
+        "أَبْيَات dan قُضَاة termasuk جمع تكسير: salah satu dari kedua hurufnya bukan tambahan."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Hujan** turun.",
+    "e2": "**Pintu-pintu itu** **terbuka**.",
+    "e3": "**Para guru perempuan** tiba.",
+    "e4": "Direktur itu **sedang membuka** pintu.",
+    "e5": "**Para hakim** duduk.",
+    "e6": "**Orang-orang lupa** pelajaran itu."
+  },
+  "glossary": {
+    "رفع": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ",
+    "مفرد": "satu kata, atau bentuk tunggal",
+    "جمع تكسير": "jamak yang mengubah bentuk katanya",
+    "جمع مؤنث سالم": "jamak feminin beraturan: ـَات",
+    "مضارع": "bentuk untuk masa kini atau masa depan",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar"
+  }
 }

@@ -1,38 +1,39 @@
 {
-  "goal": "Know when خفض is shown with a كسرة, a ياء, or a فتحة.",
+  "goal": "Recognise خفض by its three signs: a كسرة, ي or a فتحة.",
   "cards": [
     {
-      "title": "الكسرة",
-      "body": "This is the original sign, and it is found in:\na مفرد that is **منصرف**: «فِي بَيْتٍ»\na جمع التكسير that is **منصرف**: «فِي بُيُوتٍ»\nجمع المؤنث السالم: «فِي سَاحَاتٍ»"
+      "title": "The basic sign: كسرة",
+      "body": "فِي بَيْت**ٍ** — in **a house**\nفِي بُيُوت**ٍ** — in **houses**\nإِلَى طَالِبَات**ٍ** — to **female students**\nMost singulars, most broken plurals and all plurals in ـَات show خفض with ـِ or ـٍ. Words that can take تنوين like this are called منصرف."
     },
     {
-      "title": "الياء",
-      "body": "It stands in for the كسرة in:\nالأسماء الخمسة: «إِلَى أَبِيكَ»\nالمثنى: «مِنَ الرَّجُلَيْنِ»\nجمع المذكر السالم: «عَلَى المُؤْمِنِينَ»"
+      "title": "The letter ي",
+      "body": "إِلَى أَب**ِي**كَ — to **your father**: the five nouns\nمِنَ الرَّجُل**َيْ**نِ — from **the two men**: the dual\nعَلَى المُؤْمِن**ِي**نَ — upon **the believers**: the masculine plural\nThe dual and the masculine plural look the same in نصب and خفض. The word before tells you which it is."
     },
     {
-      "title": "الفتحة",
-      "body": "It stands in for the كسرة in **الاسم الذي لا ينصرف**, the اسم that does not accept تنوين: «سَلَّمْتُ عَلَى إِبْرَاهِيمَ»."
+      "title": "A فتحة that means خفض",
+      "body": "سَلَّمْتُ عَلَى إِبْرَاهِيم**َ** — I greeted **Ibrahim**.\nعَلَى should give ـِ, but this name takes ـَ. Some nouns never take تنوين, and they never take ـِ when they stand alone. Such a noun **لا ينصرف**."
     },
     {
-      "title": "The best known الاسم الذي لا ينصرف",
-      "body": "A علم that is مؤنث «فَاطِمَة», a non-Arabic name «يُوسُف», one that ends in an added ألف and نون «عُثْمَان», one on the وزن الفعل «أَحْمَد», and «عُمَر».\nOther than a علم: صيغة منتهى الجموع «مَسَاجِد», an adjective on the pattern «أَفْعَل» such as «أَحْسَن», and what ends in ألف التأنيث «صَحْرَاء»."
+      "title": "Which nouns are these?",
+      "body": "**Names**: of women (فَاطِمَة), from other languages (يُوسُف), ending in an added ـَان (عُثْمَان), shaped like a verb (أَحْمَد), and عُمَر.\n**Other words**: plurals on the pattern of مَسَاجِد (mosques) and مَدَارِس (schools), adjectives like أَحْسَن (better), and words with a feminine ending ـَاء such as صَحْرَاء (desert).\nYou don’t need to learn the list today. Notice them when a ـَ surprises you."
     },
     {
       "title": "When does the كسرة come back?",
-      "body": "If it takes **ال** or is **مضاف**, it is مخفوض with a كسرة: «فِي المَسَاجِدِ», «فِي مَسَاجِدِ المَدِينَةِ»."
+      "body": "فِي مَسَاجِد**َ** — in mosques\nفِي **الـ**مَسَاجِد**ِ** — in **the** mosques\nفِي مَسَاجِد**ِ** المَدِينَةِ — in the mosques **of the city**\nWith ال, or with an “of” word after it, the noun goes back to the ordinary ـِ."
     }
   ],
   "matn": "خفض has three signs: the كسرة, the ياء, and the فتحة.\nThe كسرة is a sign of خفض in three places: in الاسم المفرد that is منصرف, in جمع التكسير that is منصرف, and in جمع المؤنث السالم.\nThe ياء is a sign of خفض in three places: in الأسماء الخمسة, in the مثنى, and in the جمع (المذكر السالم).\nThe فتحة is a sign of خفض in الاسم الذي لا ينصرف.",
   "glosses": {
     "e1": [
       "I travelled",
-      "from",
-      "Baghdad"
+      "to",
+      "Makkah"
     ],
     "e2": [
-      "listen",
+      "went",
+      "the boy",
       "to",
-      "your father"
+      "his father"
     ],
     "e3": [
       "I read",
@@ -40,10 +41,11 @@
       "two books"
     ],
     "e4": [
-      "is pleased",
-      "Allah",
-      "with",
-      "the believers"
+      "took",
+      "the child",
+      "the food",
+      "from",
+      "the Muslims"
     ],
     "e5": [
       "I prayed",
@@ -57,61 +59,64 @@
       "the mosques"
     ],
     "e7": [
-      "sit",
-      "the people",
-      "in",
-      "the courtyards"
+      "greeted",
+      "the manager",
+      "(upon)",
+      "the (female) students"
     ]
   },
   "why": {
-    "q1": "It is a علم that is مؤنث, so it is لا ينصرف.",
-    "q2": "When الممنوع من الصرف is مضاف, it is مخفوض with a كسرة.",
-    "q3": "It ends in an added ألف and نون, so it is لا ينصرف.",
-    "q4": "«محمد» accepts تنوين and the كسرة.",
-    "q5": "It is one of الأسماء الخمسة, and here it is a مضاف إليه.",
-    "q6": "It is a علم that is مؤنث and does not take تنوين.",
-    "q7": "It is a علم on the وزن الفعل.",
-    "q8": "Three places for the ياء.",
-    "q9": "The مثنى is مخفوض with ياء.",
-    "q10": "الأسماء الخمسة are مخفوض with ياء.",
-    "q11": "The ألف is the sign of رفع in the مثنى and the sign of نصب in الأسماء الخمسة."
+    "q12": "The mother went to Fatimah. After إِلَى the name must be مخفوض, but a woman’s name takes no تنوين and no ـِ. Its sign is ـَ.",
+    "q13": "Schools **of the city**: once such a noun is joined to another, or has ال, it takes ـِ again.",
+    "q14": "Names with an added ـَان take no تنوين and show خفض with ـَ: عُثْمَانَ.",
+    "q4": "We say إِلَى مُحَمَّدٍ (to Muhammad). أَحْمَد has the shape of a verb, زَيْنَب is a woman’s name, and إِبْرَاهِيم comes from another language.",
+    "q15": "The student took the letter from her brother. After مِنْ, أَخ (brother) shows خفض with ي: أَخِيهَا.",
+    "q16": "Muhammad visited Egypt when he was a boy. مِصْرَ is the name of a country and is treated as feminine. مُحَمَّدٌ and وَلَدٌ both have تنوين.",
+    "q17": "أَحْمَد has the shape of a verb (“I praise”). Names like this take no تنوين.",
+    "q8": "أَبِيكَ (your father), الرَّجُلَيْنِ (the two men), المُؤْمِنِينَ (the believers).",
+    "q18": "After عَلَى the dual takes ي, not ا: الرَّجُلَيْنِ.",
+    "q19": "After مِنْ the five nouns take ي: أَخِيكَ.",
+    "q20": "ا shows رفع in the dual (الرَّجُلَانِ, the two men) and نصب in the five nouns (أَبَاكَ, your father), but never خفض."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the sign of خفض of the marked word?"
+    "q12": {
+      "prompt": "What is the sign of خفض in the marked word?"
     },
-    "q2": {
-      "prompt": "Why is «مَدَارِس» مخفوض with a كسرة here?",
-      "correct": "Because it is مضاف",
+    "q13": {
+      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — I read in the schools of the city. مَدَارِس usually takes ـَ. Why ـِ here?",
+      "correct": "Because “of the city” follows it (مضاف)",
       "wrong": [
-        "Because it is منصرف to begin with",
-        "Because it is a جمع مؤنث سالم",
-        "Because it has «ال»"
+        "Because it can take تنوين",
+        "Because it is a plural in ـَات",
+        "Because it has ال"
       ]
     },
-    "q3": {
-      "prompt": "Which one has the correct vowel marks?"
+    "q14": {
+      "prompt": "“I greeted Uthman.” Which has the right ending?"
     },
     "q4": {
-      "prompt": "Which word is منصرف?"
+      "prompt": "Which name does take تنوين and ـِ?"
     },
-    "q5": {
-      "prompt": "Tap the اسم that is مخفوض with ياء"
+    "q15": {
+      "prompt": "Tap the noun that shows خفض with ي"
     },
-    "q6": {
-      "prompt": "Tap the اسم that is لا ينصرف"
+    "q16": {
+      "prompt": "Tap the noun that takes no تنوين (لا ينصرف)"
+    },
+    "q17": {
+      "text": "ذَهَبْتُ إِلَى أَحْمَدَ — I went to Ahmad. The name is مخفوض because of {إلى}. Its sign is {الفتحة}, standing in for {الكسرة}, because it لا {ينصرف}."
     },
     "q8": {
-      "text": "What is مخفوض with ياء: «الأسماء {الخمسة}», {المثنى}, and «جمع {المذكر} السالم»"
+      "text": "These show خفض with ي: the five nouns (الأسماء {الخمسة}), the dual ({المثنى}), and the masculine plural (جمع {المذكر} السالم)."
     },
-    "q9": {
-      "text": "Make «الرَّجُل» مثنى: «سَلَّمْتُ عَلَى {الرجلين/رجلين}»"
+    "q18": {
+      "text": "The child greeted **the two men**. Make الرَّجُل dual:\nسَلَّمَ الطِّفْلُ عَلَى {الرجلين/رجلين}"
     },
-    "q10": {
-      "text": "Put in the word «أَخ» as مضاف to الكاف: «أَخَذْتُ الكِتَابَ مِنْ {أخيك}»"
+    "q19": {
+      "text": "I took the pen from **your brother**. Join أَخ to ـكَ (your):\nأَخَذْتُ القَلَمَ مِنْ {أخيك}"
     },
-    "q11": {
-      "prompt": "Which of these is not a sign of خفض?"
+    "q20": {
+      "prompt": "Which is **not** a sign of خفض?"
     }
   },
   "summary": [
@@ -119,42 +124,73 @@
       "table": {
         "head": [
           "Sign",
-          "Place",
+          "Where",
           "Example"
         ],
         "rows": [
           [
-            "الكسرة",
-            "مفرد and جمع التكسير that are منصرف",
-            "فِي **بَيْتٍ**، فِي **بُيُوتٍ**"
+            "كسرة",
+            "Most singulars and broken plurals",
+            "فِي **بَيْتٍ** — in a house; فِي **بُيُوتٍ** — in houses"
           ],
           [
-            "الكسرة",
-            "جمع المؤنث السالم",
-            "فِي **سَاحَاتٍ**"
+            "كسرة",
+            "Plurals in ـَات",
+            "إِلَى **طَالِبَاتٍ** — to female students"
           ],
           [
-            "الياء",
+            "ي",
             "الأسماء الخمسة",
-            "إِلَى **أَبِيكَ**"
+            "إِلَى **أَبِيكَ** — to your father"
           ],
           [
-            "الياء",
-            "المثنى and جمع المذكر السالم",
-            "مِنَ **الرَّجُلَيْنِ**"
+            "ي",
+            "Dual and masculine plural",
+            "مِنَ **الرَّجُلَيْنِ** — from the two men"
           ],
           [
-            "الفتحة",
-            "الاسم الذي لا ينصرف",
-            "عَلَى **إِبْرَاهِيمَ**"
+            "فتحة",
+            "Nouns without تنوين (لا ينصرف)",
+            "عَلَى **إِبْرَاهِيمَ** — upon Ibrahim"
           ]
         ]
       }
     },
     {
       "points": [
-        "الاسم الذي لا ينصرف goes back to the كسرة when it takes «ال» or is مضاف: «فِي **المَسَاجِدِ**»."
+        "With ال, or joined to another noun, these words take ـِ again: فِي **المَسَاجِدِ** — in the mosques."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I travelled **to Makkah**.",
+    "e2": "The boy went **to his father**.",
+    "e3": "I read **in two books**.",
+    "e4": "The child took the food **from the Muslims**.",
+    "e5": "I prayed **in many mosques**.",
+    "e6": "I prayed **in the mosques**.",
+    "e7": "The manager greeted **the female students**."
+  },
+  "glossary": {
+    "خفض": "the state after a preposition; basic sign ـِ",
+    "نيابة": "standing in for the basic sign",
+    "لا ينصرف": "takes no تنوين and uses ـَ for خفض",
+    "الأسماء الخمسة": "five nouns, such as أَب and أَخ, that take letters as signs",
+    "مثنى": "dual: exactly two",
+    "جمع مذكر سالم": "regular masculine plural: ـُونَ",
+    "جمع مؤنث سالم": "regular feminine plural: ـَات",
+    "فعل ماضٍ": "past-tense verb",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "فتحة": "a vowel (ـَ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "ياء": "the letter ي as a sign",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "نعت": "adjective describing a noun",
+    "كسرة": "i vowel (ـِ)"
+  }
 }

@@ -1,21 +1,21 @@
 {
-  "goal": "Turn a sentence into the مبني للمجهول and give the إعراب of the مفعول whose فاعل is not mentioned.",
+  "goal": "Turn “he opened the door” into “the door was opened”, and see what happens to the endings.",
   "cards": [
     {
-      "title": "What happens?",
-      "body": "The فاعل is dropped, and the مفعول به takes its place and becomes **مرفوع**:\n«كَتَبَ الطَّالِبُ **الدَّرْسَ**»\n«كُتِبَ **الدَّرْسُ**»"
+      "title": "The doer disappears",
+      "body": "كَتَبَ الطَّالِبُ **الدَّرْسَ** — The student wrote **the lesson**.\nكُتِبَ **الدَّرْسُ** — **The lesson** was written. By whom? We are not told.\nThe object moves into the empty place of the doer, so its ending changes from ـَ to ـُ. It is now the **نائب فاعل**, the “deputy” of the doer."
     },
     {
-      "title": "How the فعل changes",
-      "body": "**الماضي**: its first letter takes a ضمة and the letter before the last a كسرة: «كَتَبَ» → «كُتِبَ».\n**المضارع**: its first letter takes a ضمة and the letter before the last a فتحة: «يَكْتُبُ» → «يُكْتَبُ»."
+      "title": "The verb changes its vowels",
+      "body": "**Past**: u at the start, i before the last letter.\nكَتَبَ (he wrote) → ك**ُ**ت**ِ**بَ (it was written)\n**Present**: u at the start, a before the last letter.\nيَكْتُبُ (he writes) → ي**ُ**كْت**َ**بُ (it is written)"
     },
     {
-      "title": "If there is an ألف in the middle",
-      "body": "In the ماضٍ the ألف turns into a ياء: «قَالَ» → «قِيلَ», «بَاعَ» → «بِيعَ». In the مضارع it stays an ألف: «يُقَالُ، يُبَاعُ»."
+      "title": "Verbs with ا in the middle",
+      "body": "قَالَ (he said) → ق**ِي**لَ (it was said)\nبَاعَ (he sold) → ب**ِي**عَ (it was sold)\nIn the past ا becomes ي. In the present it is ا: يُقَالُ (it is said), يُبَاعُ (it is sold)."
     },
     {
-      "title": "ظاهر ومضمر",
-      "body": "**الظاهر**: «أُكْرِمَ الضَّيْفُ».\n**المضمر**: «أُكْرِمْتُ، أُكْرِمْنَا»."
+      "title": "A noun or a pronoun",
+      "body": "أُكْرِمَ **الضَّيْفُ** — **The guest** was honoured. A noun.\nأُكْرِمْ**تُ** — **I** was honoured. أُكْرِمْ**نَا** — **We** were honoured. Here the ending is the نائب فاعل."
     }
   ],
   "matn": "It is the اسم that is مرفوع and whose فاعل is not mentioned with it. If the فعل is a ماضٍ, its first letter takes a ضمة and the letter before its last takes a كسرة. If it is a مضارع, its first letter takes a ضمة and the letter before its last takes a فتحة.",
@@ -25,12 +25,12 @@
       "the door"
     ],
     "e2": [
-      "is respected",
-      "the scholar"
+      "is honoured",
+      "the teacher"
     ],
     "e3": [
-      "were rewarded",
-      "the winners"
+      "were asked",
+      "the travellers"
     ],
     "e4": [
       "was told",
@@ -38,63 +38,80 @@
     ],
     "e5": [
       "was created",
-      "man",
-      "weak"
+      "the human being",
+      "from",
+      "the earth"
     ],
     "e6": [
       "we were commanded",
-      "to be truthful"
+      "to pray"
     ]
   },
   "why": {
-    "q1": "It was «زرع الفلاحُ الأرضَ قمحًا», then the مفعول took the place of the فاعل.",
-    "q2": "Its first letter takes a ضمة and the letter before the last a كسرة.",
-    "q3": "Its first letter takes a ضمة and the letter before the last a فتحة.",
-    "q4": "The فاعل is dropped and the مفعول به becomes مرفوع.",
-    "q5": "Its فعل is مبني للمجهول, and the مثنى is مرفوع with ألف.",
-    "q6": "The first letter of the فعل has a ضمة and the letter before the last a فتحة.",
-    "q7": "This is the rule in the matn: the letter before the last has a كسرة in the ماضٍ and a فتحة in the مضارع.",
-    "q8": "The ألف turns into a ياء and the letter before it takes a كسرة.",
-    "q9": "It becomes مرفوع, and its sign of رفع is the واو.",
-    "q10": "الأسماء الخمسة are مرفوع with واو.",
-    "q11": "Its first letter has a ضمة and the letter before the last a كسرة.",
-    "q12": "التاء is a ضمير متصل في محل رفع نائب فاعل."
+    "q13": "The land was sold to the neighbour. The seller is not mentioned. The land was the object of “sold”, and now it stands in for the doer: ـُ.",
+    "q2": "Past: u, then i before the last letter: shuriba.",
+    "q3": "Present: u at the start, a before the last letter: yufhamu.",
+    "q14": "The boy goes, the verb becomes أُكِلَ, and the food takes ـُ. أَكَلَ الطَّعَامُ would mean “the food ate”!",
+    "q15": "The doctor was asked about the sick man. سُئِلَ has u then i, so it is passive. ـُ on الطَّبِيبُ does not make him the one who asked: we don’t know who did.",
+    "q5": "The two cars were sold. They did not sell anything; they were sold. So they stand in for the doer, and the dual shows رفع with ا.",
+    "q6": "u at the start, a before the last letter: yukramu. With i, يُكْرِمُ, it would mean “he honours”.",
+    "q7": "كُتِبَ (it was written): u–i. يُكْتَبُ (it is written): u–a. يكسر means “gets a كسرة”, يفتح “gets a فتحة”.",
+    "q8": "ا becomes ي with ـِ before it: بِيعَ.",
+    "q16": "The object becomes the نائب فاعل, so ـِينَ turns into ـُونَ: المُعَلِّمُونَ.",
+    "q10": "نصب with ا becomes رفع with و: أَخُوكَ.",
+    "q17": "The money was stolen, so the men went out. سُرِقَ has u then i: we don’t know who stole it. خَرَجَ has its doer after it.",
+    "q18": "Who was invited? I was. “I” is the ـتُ on the verb. What is left out is the person who invited me."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the نائب الفاعل"
+    "q13": {
+      "prompt": "What was sold? Tap the نائب فاعل"
     },
     "q2": {
-      "prompt": "What is the مبني للمجهول of «شَرِبَ»?"
+      "prompt": "شَرِبَ — he drank. How do you say “it was drunk”?"
     },
     "q3": {
-      "prompt": "What is the مبني للمجهول of «يَفْهَمُ»?"
+      "prompt": "يَفْهَمُ — he understands. How do you say “it is understood”?"
     },
-    "q4": {
-      "prompt": "Which is the correct form of «قَطَعَ الوَلَدُ الغُصْنَ» after its فاعل is dropped?"
+    "q14": {
+      "prompt": "أَكَلَ الوَلَدُ الطَّعَامَ — The boy ate the food. How do you say “The food was eaten”?"
+    },
+    "q15": {
+      "prompt": "سُئِلَ *الطَّبِيبُ* — what do we know about the doctor?",
+      "correct": "Someone asked the doctor",
+      "wrong": [
+        "The doctor asked someone",
+        "The doctor asked the sick man",
+        "The sick man asked the doctor"
+      ]
     },
     "q5": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
+    },
+    "q6": {
+      "text": "يُكْرَمُ الضَّيْفُ — The guest is honoured. يُكْرَمُ is a present verb, passive: مبني {للمجهول}. The guest is honoured by someone, so الضَّيْفُ is {نائب فاعل}, and it is {مرفوع}."
+    },
+    "q7": {
+      "text": "To make a past verb passive, put u on the first letter and i before the last. In Arabic: يضم أوله و{يكسر} ما قبل آخره.\nFor a present verb, u and then a: يضم أوله و{يفتح} ما قبل آخره."
     },
     "q8": {
-      "text": "Turn «بَاعَ» into the مبني للمجهول: «{بيع/بيعت} البَيْتُ»"
+      "text": "The house **was sold**. Change بَاعَ (he sold) to the passive:\n{بيع/بيعت} البَيْتُ"
     },
-    "q9": {
-      "text": "Turn the مفعول into a نائب فاعل: «كَرَّمَ المُدِيرُ المُعَلِّمِينَ» → «كُرِّمَ {المعلمون}»"
+    "q16": {
+      "text": "The manager honoured the teachers → **The teachers** were honoured.\nأَكْرَمَ المُدِيرُ المُعَلِّمِينَ → أُكْرِمَ {المعلمون}"
     },
     "q10": {
-      "text": "Turn the مفعول into a نائب فاعل: «دَعَا زَيْدٌ أَخَاكَ» → «دُعِيَ {أخوك}»"
+      "text": "Zayd invited your brother → **Your brother** was invited.\nدَعَا زَيْدٌ أَخَاكَ → دُعِيَ {أخوك}"
     },
-    "q11": {
-      "prompt": "Tap the فعل that is مبني للمجهول"
+    "q17": {
+      "prompt": "Tap the passive verb"
     },
-    "q12": {
-      "prompt": "What is the نائب الفاعل in «ضُرِبْتُ ظُلْمًا»?",
-      "correct": "التاء",
+    "q18": {
+      "prompt": "دُعِيتُ إِلَى البَيْتِ — I was invited to the house. Where is the نائب فاعل?",
+      "correct": "The ending ـتُ, “I”",
       "wrong": [
-        "ظُلْمًا",
-        "a ضمير مستتر",
-        "It is omitted (محذوف)"
+        "البَيْتِ, the house",
+        "A hidden pronoun",
+        "It is left out"
       ]
     }
   },
@@ -102,38 +119,60 @@
     {
       "table": {
         "head": [
-          "الفعل",
-          "المعلوم",
-          "المجهول",
-          "Change"
+          "Verb",
+          "Active",
+          "Passive",
+          "What changes"
         ],
         "rows": [
           [
-            "الماضي",
-            "كَتَبَ",
-            "كُتِبَ",
-            "ضمة on the first, كسرة before the last"
+            "Past",
+            "كَتَبَ — he wrote",
+            "كُتِبَ — it was written",
+            "u … i"
           ],
           [
-            "المضارع",
-            "يَكْتُبُ",
-            "يُكْتَبُ",
-            "ضمة on the first, فتحة before the last"
+            "Present",
+            "يَكْتُبُ — he writes",
+            "يُكْتَبُ — it is written",
+            "u … a"
           ],
           [
-            "ألف in the middle",
-            "قَالَ",
-            "قِيلَ",
-            "the ألف becomes a ياء"
+            "ا in the middle",
+            "قَالَ — he said",
+            "قِيلَ — it was said",
+            "ا becomes ي"
           ]
         ]
       }
     },
     {
       "points": [
-        "The فاعل is dropped, and the مفعول به takes its place and becomes **مرفوع**.",
-        "«كَتَبَ الطَّالِبُ الدَّرْسَ» → «كُتِبَ **الدَّرْسُ**»."
+        "The doer is left out, and the object takes its place and becomes **مرفوع**.",
+        "كَتَبَ الطَّالِبُ الدَّرْسَ (the student wrote the lesson) → كُتِبَ **الدَّرْسُ** (the lesson was written)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The door was opened.**",
+    "e2": "**The teacher is honoured.**",
+    "e3": "**The travellers were asked.**",
+    "e4": "**The truth was told.**",
+    "e5": "**The human being was created** from earth.",
+    "e6": "**We were commanded** to pray."
+  },
+  "glossary": {
+    "نائب فاعل": "what the action was done to, when the doer is not named",
+    "مبني للمجهول": "passive: the doer is not mentioned",
+    "فعل ماضٍ": "past-tense verb",
+    "مضارع": "the form for the present or future",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فعل مضارع": "verb for the present or future",
+    "واو": "the letter و as a sign",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)"
+  }
 }

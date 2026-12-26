@@ -1,30 +1,30 @@
 {
-  "goal": "Know حروف الخفض and what they mean.",
+  "goal": "Learn what the small words **from, to, on, in, with, like** and **by** do to the noun after them.",
   "cards": [
     {
-      "title": "Three causes of خفض",
-      "body": "**الحرف**: «مِنَ البَيْتِ».\n**الإضافة**: «بَابُ البَيْتِ».\n**التبعية** to what is مخفوض: «مِنَ البَيْتِ الكَبِيرِ»."
+      "title": "Three reasons for ـِ",
+      "body": "**A حرف before it**: مِنَ البَيْت**ِ** — from the house.\n**إضافة**: بَابُ البَيْت**ِ** — the door of the house.\n**It follows a مخفوض noun**: مِنَ البَيْتِ الكَبِير**ِ** — from the big house.\nYou have met all three. This lesson is about the first."
     },
     {
-      "title": "What حروف الخفض mean (1)",
-      "body": "**مِنْ** for ابتداء (the starting point).\n**إِلَى** for انتهاء (the end point).\n**عَنْ** for مجاوزة (moving away).\n**عَلَى** for استعلاء (being on top).\n**فِي** for ظرفية (being inside)."
+      "title": "What they mean (1)",
+      "body": "**مِنْ** — from: where something starts (الابتداء)\n**إِلَى** — to: where it ends (الانتهاء)\n**عَنْ** — away from, about: leaving something behind (المجاوزة)\n**عَلَى** — on: being above (الاستعلاء)\n**فِي** — in: the place or time that holds it (الظرفية)\nThese are the basic meanings. Each has others."
     },
     {
-      "title": "What حروف الخفض mean (2)",
-      "body": "**رُبَّ** for تقليل or تكثير (few or many), and it gives خفض only to a نكرة.\n**الباء** for تعدية and استعانة (by means of).\n**الكاف** for تشبيه (like).\n**اللام** for ملك and استحقاق (belonging)."
+      "title": "What they mean (2)",
+      "body": "**رُبَّ** رَجُلٍ — many a man, or a few men: رُبَّ goes only before a نكرة.\n**بِـ**القَلَمِ — **with** the pen: what helps you do it (الاستعانة). Or it links a verb to its object (التعدية): ذَهَبْتُ **بِـ**الطِّفْلِ, I **took** the child.\n**كَـ**الأَسَدِ — **like** a lion (التشبيه)\n**لِـ**زَيْدٍ — **belonging to** Zayd (الملك), or due to someone (الاستحقاق): الحَمْدُ **لِـ**لهِ."
     },
     {
-      "title": "القسم, واو رُبَّ, مُذْ, and مُنْذُ",
-      "body": "**الواو**, **الباء**, and **التاء** for an oath.\n**واو رُبَّ**: «وَلَيْلٍ كَمَوْجِ البَحْرِ».\n**مُذْ** and **مُنْذُ** for time: «مَا رَأَيْتُهُ مُنْذُ يَوْمِ الجُمُعَةِ»."
+      "title": "Swearing, and time",
+      "body": "**وَ**اللهِ, **بِـ**اللهِ, **تَـ**اللهِ — **By** Allah! These three swear an oath.\n**وَ**لَيْلٍ كَمَوْجِ البَحْرِ — **Many a** night like the waves of the sea. This وَ stands for رُبَّ (واو رُبَّ). The line is from a poem.\nمَا رَأَيْتُهُ **مُنْذُ** يَوْمِ الجُمُعَةِ — I haven’t seen him **since** Friday. مُذْ and مُنْذُ mean “since” or “for”."
     }
   ],
   "matn": "المخفوضات are of three kinds: what is مخفوض because of a حرف, what is مخفوض because of إضافة, and what follows a word that is مخفوض. What is مخفوض because of a حرف is what gets its خفض from «مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ», الباء, الكاف, and اللام, from the حروف القسم, which are الواو, الباء, and التاء, from واو رُبَّ, and from «مُذْ» and «مُنْذُ».",
   "glosses": {
     "e1": [
       "travelled",
-      "the pilgrim",
+      "the old man",
       "from",
-      "Madinah",
+      "the village",
       "to",
       "Makkah"
     ],
@@ -54,119 +54,163 @@
     ]
   },
   "why": {
-    "q1": "Zayd is likened to a lion in courage.",
-    "q2": "The house belongs to him.",
-    "q3": "«رُبَّ» comes only before a نكرة and gives it خفض.",
-    "q4": "The starting point is with «من» and the end point with «إلى».",
-    "q5": "The حرف خفض «في» gives it خفض.",
-    "q6": "It is a علم that is مؤنث, so it is لا ينصرف.",
-    "q7": "These are the original meanings of these حروف.",
+    "q1": "Zayd is like a lion: brave like one.",
+    "q13": "The car belongs to Khalid. English says “belongs to” or “is Khalid’s”.",
+    "q3": "“Many a” needs an indefinite noun, “friend”, not “the friend” or “Zayd”. And رُبَّ gives it ـٍ.",
+    "q4": "مِنْ says where the walk starts, إِلَى says where it ends.",
+    "q14": "The fish slept in the sea. فِي (in) gives البَحْرِ its ـِ. السَّمَكُ is the doer.",
+    "q15": "The man travelled from the village to Damascus. إِلَى gives خفض, but this city’s name does not take ـِ: it shows خفض with ـَ.",
+    "q7": "Look inside the names: ابتداء “beginning”, انتهاء “ending”, استعلاء “being high”, ظرف “container”.",
     "q8": "This is how the matn divides them.",
-    "q9": "جمع المذكر السالم is مخفوض with ياء.",
-    "q10": "الأسماء الخمسة are مخفوض with ياء.",
-    "q11": "«عن» is for مجاوزة (moving away).",
-    "q12": "It is the جواب القسم, and التاء in «تالله» is a حرف قسم."
+    "q9": "After عَلَى the noun is مخفوض, and this plural shows it with ي: المُعَلِّمِينَ.",
+    "q10": "After مِنْ comes خفض. The five nouns show it with ي: أَبِيهِ.",
+    "q16": "عَنْ. After سَأَلَ (asked) it means “about”.",
+    "q17": "By Allah, I will surely help the sick man! نَّ at the end means “surely”, and it fixes the verb’s ending on ـَ. Nothing here gives نصب."
   },
   "questions": {
     "q1": {
-      "prompt": "What does الكاف mean?"
+      "prompt": "What does كَـ tell us?",
+      "correct": "What Zayd is like (التشبيه)",
+      "wrong": [
+        "Who owns it (الملك)",
+        "Swearing (القسم)",
+        "Being on top (الاستعلاء)"
+      ]
     },
-    "q2": {
-      "prompt": "What does اللام mean?"
+    "q13": {
+      "prompt": "What does لِـ tell us?",
+      "correct": "Who owns it (الملك)",
+      "wrong": [
+        "The reason (التعليل)",
+        "Swearing (القسم)",
+        "Where it ends (الانتهاء)"
+      ]
     },
     "q3": {
-      "prompt": "Which اسم is correct after «رُبَّ»?"
+      "prompt": "“**Many a** loyal friend …” Which is correct after رُبَّ?"
     },
     "q4": {
-      "prompt": "Which حرف fits the gap?"
+      "prompt": "“I walked from the house **to** the mosque.” Which word fits?"
     },
-    "q5": {
-      "prompt": "Tap the اسم that is مخفوض"
+    "q14": {
+      "prompt": "In what? Tap the مخفوض noun"
     },
-    "q6": {
-      "prompt": "Tap the اسم that is مخفوض with a فتحة"
+    "q15": {
+      "prompt": "One noun after a حرف خفض ends in ـَ. Tap it"
     },
     "q7": {
-      "text": "من is {للابتداء}, إلى is {للانتهاء}, على is {للاستعلاء}, and في is {للظرفية}"
+      "text": "مِنْ (from) shows where something starts: {للابتداء}. إِلَى (to) shows where it ends: {للانتهاء}. عَلَى (on) shows being above: {للاستعلاء}. فِي (in) shows the place or time that holds it: {للظرفية}."
     },
     "q8": {
-      "text": "There are three المخفوضات: what is مخفوض {^بالحرف}, what is مخفوض {^بالإضافة}, and what is {تابع} to a مخفوض"
+      "text": "A noun is مخفوض for one of three reasons. A small word such as “from” stands before it, or it completes another noun (“the door **of the house**”): {^بالحرف}, {^بالإضافة}. Or it follows a noun that is already مخفوض: it is a {تابع}."
     },
     "q9": {
-      "text": "Complete with the جمع of «المُعَلِّم»: «سَلَّمْتُ عَلَى {المعلمين/معلمين}»"
+      "text": "I greeted **the teachers**. Make المُعَلِّم plural after عَلَى:\nسَلَّمْتُ عَلَى {المعلمين/معلمين}"
     },
     "q10": {
-      "text": "Complete from «أَب» as مضاف to الهاء: «أَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}»"
+      "text": "The boy took the money from **his father**. Join أَب to ـهُ (his):\nأَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}"
     },
-    "q11": {
-      "text": "Complete with the حرف خفض that means مجاوزة: «رَمَيْتُ السَّهْمَ {عن} القَوْسِ»"
+    "q16": {
+      "text": "I asked **about** the road. Which small word means “about, away from”?\nسَأَلْتُ {عن} الطَّرِيقِ"
     },
-    "q12": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q17": {
+      "prompt": "What role and case does the marked word have?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "حرف",
-          "Meaning",
+          "Word",
+          "It tells us",
           "Example"
         ],
         "rows": [
           [
             "مِنْ",
-            "الابتداء",
-            "مِنَ البَيْتِ"
+            "the start (الابتداء)",
+            "مِنَ البَيْتِ — from the house"
           ],
           [
             "إِلَى",
-            "الانتهاء",
-            "إِلَى المَسْجِدِ"
+            "the end (الانتهاء)",
+            "إِلَى المَسْجِدِ — to the mosque"
           ],
           [
             "عَنْ",
-            "المجاوزة",
-            "عَنِ القَوْسِ"
+            "leaving behind, about (المجاوزة)",
+            "عَنِ الطَّرِيقِ — about the road"
           ],
           [
             "عَلَى",
-            "الاستعلاء",
-            "عَلَى الكُرْسِيِّ"
+            "being on top (الاستعلاء)",
+            "عَلَى الأَرْضِ — on the ground"
           ],
           [
             "فِي",
-            "الظرفية",
-            "فِي الدَّارِ"
+            "the place or time inside (الظرفية)",
+            "فِي البَيْتِ — in the house"
           ],
           [
             "رُبَّ",
-            "التقليل, التكثير",
-            "رُبَّ رَجُلٍ"
+            "few or many",
+            "رُبَّ رَجُلٍ — many a man"
           ],
           [
-            "الباء",
-            "الاستعانة, التعدية",
-            "بِالقَلَمِ"
+            "بِـ",
+            "what helps (الاستعانة), or a link to the object (التعدية)",
+            "بِالقَلَمِ — with the pen"
           ],
           [
-            "الكاف",
-            "التشبيه",
-            "كَالأَسَدِ"
+            "كَـ",
+            "likeness (التشبيه)",
+            "كَالأَسَدِ — like a lion"
           ],
           [
-            "اللام",
-            "الملك, الاستحقاق",
-            "لِزَيْدٍ"
+            "لِـ",
+            "owning (الملك), being due (الاستحقاق)",
+            "لِزَيْدٍ — Zayd’s"
           ]
         ]
       }
     },
     {
       "points": [
-        "حروف القسم: الواو, الباء, and التاء. For time: مُذْ and مُنْذُ.",
-        "There are three causes of خفض: الحرف, الإضافة, and التبعية."
+        "To swear: وَ, بِـ, تَـ (by …). For time: مُذْ, مُنْذُ (since, for).",
+        "Three reasons for خفض: a حرف, إضافة, or following a مخفوض noun."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The old man travelled **from the village to Makkah**.",
+    "e2": "Knowledge is **like light**.",
+    "e3": "Praise **belongs to Allah**.",
+    "e4": "I wrote **with the pen**.",
+    "e5": "**By the pen**, knowledge is an honour!",
+    "e6": "I haven’t slept **for two days**."
+  },
+  "glossary": {
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "للابتداء": "where it starts: “from”",
+    "للانتهاء": "where it ends: “to”",
+    "الملك": "who owns it: “belongs to”",
+    "التشبيه": "what it is like: “like”",
+    "الاستعانة": "what helps you do it: “with” a pen",
+    "القسم": "swearing: “by …”",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فتحة": "a vowel (ـَ)",
+    "مبتدأ": "what we’re talking about",
+    "حرف توكيد": "particle that stresses the sentence",
+    "اسم «إنّ»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "منصوب": "in the state of نصب",
+    "خبر «إنّ»": "what is said about it, after إِنَّ or a word like it",
+    "حرف نفي": "negative particle: “not”",
+    "ياء": "the letter ي as a sign"
+  }
 }

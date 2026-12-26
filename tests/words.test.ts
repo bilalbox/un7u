@@ -2,12 +2,16 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { getLesson, lessons, loadExplanation } from '../src/content';
 import { dueCount, exportProgress, importProgress, resetProgress, saveQuiz, recordOf } from '../src/lib/progress.svelte';
 import { bare } from '../src/lib/text';
+import exempt from './not-asked.json';
 import { clearWords, findWord, isKnown, recordWord, savedWords, vocabulary, wordQuestion, wordsToAsk } from '../src/lib/words.svelte';
 
 /** Words a warm-up asks at most. */
 const LIMIT = 12;
-/** Names and particles: translated below the word, but not asked. */
-const NOT_ASKED = ['من', 'إلى', 'في', 'على', 'مم', 'داوود', 'جالوت', 'والله'];
+/**
+ * Names, particles, and rare words of a rule or a quotation: translated where
+ * they stand, but not asked. By lesson, without vowel marks.
+ */
+const notAsked = (id: string) => `${exempt.everywhere} ${(exempt as Record<string, string>)[id] ?? ''}`.split(' ');
 
 const withWarmUp = lessons.filter((l) => vocabulary.some((w) => w.lesson === l.id));
 const place = (id: string) => lessons.findIndex((l) => l.id === id);
@@ -18,14 +22,14 @@ const vowelled = (text: string) =>
   (text.match(/[\u0621-\u0652]+/g) ?? []).filter((w) => (w.match(/[\u064b-\u0650\u0652]/g) ?? []).length >= 2);
 
 describe('word list', () => {
-  it('covers unit 1 and one harder lesson', () => {
-    expect(withWarmUp.map((l) => l.id)).toEqual([...lessons.filter((l) => l.unit === 1).map((l) => l.id), 'hal']);
+  it('covers every lesson', () => {
+    expect(withWarmUp.map((l) => l.id)).toEqual(lessons.map((l) => l.id));
   });
   it('has each word once, with a meaning in both languages', () => {
     expect(new Set(vocabulary.map((w) => w.id)).size).toBe(vocabulary.length);
     const forms = vocabulary.flatMap((w) => [w.text, ...(w.forms ?? [])].map(bare));
     expect(new Set(forms).size).toBe(forms.length);
-    for (const w of vocabulary) for (const m of [w.meaning.en, w.meaning.id]) expect(m, w.id).toMatch(/^[a-z][a-z ,()-]*$/i);
+    for (const w of vocabulary) for (const m of [w.meaning.en, w.meaning.id]) expect(m, w.id).toMatch(/^[a-z][a-z ,’()-]*$/i);
   });
   it('offers one right meaning and three different wrong ones', () => {
     for (const w of vocabulary)
@@ -42,19 +46,20 @@ describe.each(withWarmUp.map((l) => [l.id, l] as const))('words of %s', (id, les
     expect(vocabulary.filter((w) => w.lesson === id).length).toBeLessThanOrEqual(LIMIT);
   });
   it('uses only words of the list, none before the lesson that teaches it', async () => {
-    const texts = [JSON.stringify([lesson.examples.map((e) => e.words.map((w) => w.text)), lesson.questions])];
-    for (const locale of ['ar', 'en', 'id'] as const) {
+    // A quoted verse is translated whole; its words are not taught.
+    const examples = lesson.examples.filter((e) => !e.source);
+    const texts = [JSON.stringify([examples.map((e) => e.words.map((w) => w.text)), lesson.questions])];
+    // The Arabic explanations have no warm-up, and may use any word.
+    for (const locale of ['en', 'id'] as const) {
       const { content } = await loadExplanation(id, locale);
-      // Isolated endings (ـَيْنِ) are not words. The حال explanations gloss
-      // “how?” and the implied “he” inline, not as new exercise vocabulary.
-      // Nor does the matn teach words: it is quoted with its meaning beside it.
-      const { cards, why, matn, matnNote, ...rest } = content;
-      const notes = JSON.stringify([cards, why]);
-      texts.push(JSON.stringify(rest), id === 'hal' ? notes.replace(/كَيْفَ|هُوَ/g, '') : notes);
+      // The matn teaches no words: it is quoted with its meaning beside it.
+      const { matn, matnNote, ...rest } = content;
+      texts.push(JSON.stringify(rest));
     }
     const off = new Set<string>();
-    for (const text of vowelled(texts.join(' '))) {
-      if (text.startsWith('ـ') || NOT_ASKED.includes(bare(text))) continue;
+    for (const text of vowelled(texts.join(' ').replaceAll('**', ''))) {
+      // Isolated endings (ـَيْنِ) are not words.
+      if (text.startsWith('ـ') || notAsked(id).includes(bare(text))) continue;
       const w = findWord(text);
       if (!w || place(w.lesson) > place(id)) off.add(text);
     }
@@ -76,7 +81,6 @@ describe('warm-up', () => {
     expect(wordsToAsk(first, 'id').every((w) => w.lesson === first.id)).toBe(true);
     expect(wordsToAsk(first, 'en').length).toBeGreaterThan(5);
     expect(wordsToAsk(first, 'ar')).toEqual([]);
-    expect(wordsToAsk(lessons.find((l) => l.unit === 2)!, 'id')).toEqual([]);
   });
   it('asks a missed word again in a later lesson that uses it, but not a skipped one', () => {
     expect(ids(second)).not.toContain('talib');
@@ -92,7 +96,7 @@ describe('warm-up', () => {
     recordWord(word('talib'), true);
     expect(isKnown(first, words[1]!.text)).toBe(true);
     expect(isKnown(second, 'الطَّالِبَ')).toBe(true);
-    expect(isKnown(lessons.find((l) => l.unit === 2)!, 'الطَّالِبُ')).toBe(false);
+    expect(isKnown(lessons.find((l) => l.unit === 2)!, 'الطَّالِبُ')).toBe(true);
     expect(ids(first)).not.toContain('talib');
   });
 });
@@ -113,7 +117,7 @@ describe('copy of the progress', () => {
   });
   it('keeps answers to questions no longer asked, but does not call them due', async () => {
     const record = (key: string) => ({ key, box: 1, due: 0, seen: 1, right: 1 });
-    const keys = ['fil-fail/q1', 'hal/q1', 'hal/q4', 'hal/q12', 'fail/q1', 'fail/e1-1-irab'];
+    const keys = ['fil-fail/q1', 'hal/q1', 'hal/q4', 'hal/q12', 'fail/q3', 'fail/e1-1-irab'];
     await importProgress(JSON.stringify({ app: 'nahw', version: 1, questions: keys.map(record), lessons: [] }));
     expect(dueCount()).toBe(4);
     expect(JSON.parse(exportProgress()).questions.length).toBe(keys.length);

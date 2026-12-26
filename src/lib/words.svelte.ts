@@ -4,7 +4,7 @@ import type { Lesson, Locale, VocabWord } from '../content/types';
 import { shuffle, type Item } from './questions';
 import { bare } from './text';
 
-/** The words of the lessons that start with a warm-up (for now, unit 1 and الحال). */
+/** The words of the warm-ups, each under the first lesson that uses it. */
 export const vocabulary = list as VocabWord[];
 
 // ---------------------------------------------------------- finding words
@@ -14,7 +14,7 @@ const byForm = new Map(vocabulary.flatMap((w) => [w.text, ...(w.forms ?? [])].ma
 /** The word in the list that `text`, a word of a sentence, is a form of. */
 export function findWord(text: string): VocabWord | undefined {
   const plain = bare(text);
-  for (const prefix of ['', 'و', 'ال', 'وال', 'لل'])
+  for (const prefix of ['', 'و', 'ال', 'وال', 'لل', 'بال'])
     if (plain.startsWith(prefix)) {
       const word = byForm.get(plain.slice(prefix.length));
       if (word) return word;

@@ -11,7 +11,7 @@ import type {
 } from '../content/types';
 import { ui } from '../ui';
 import { fadeWord, type Fade } from './harakat';
-import { bare, normalize, pieces, toJarr } from './text';
+import { bare, normalize, mixed, toJarr } from './text';
 
 /** A question as it is asked: tied to its lesson, with a key for progress. */
 export interface Item {
@@ -38,7 +38,7 @@ export function shuffle<T>(list: readonly T[]): T[] {
 
 // ---------------------------------------------------------------- blanks
 
-export type Part = { text: string } | { blank: number };
+export type Part = { text: string; bold?: true } | { blank: number };
 export interface Blank {
   accepted: string[];
   /** Interchangeable with the other `free` blanks of the question. */
@@ -68,15 +68,18 @@ export function parseBlanks(text: string): { parts: Part[]; blanks: Blank[] } {
 export function clozeGroups(text: string): { arabic: boolean; parts: Part[] }[] {
   const { parts } = parseBlanks(text);
   const coded = parts.map((p) => ('text' in p ? p.text : String.fromCharCode(0xe000 + p.blank))).join('');
-  return pieces(coded).map(({ text, arabic }) => ({
+  return mixed(coded).map(({ arabic, runs }) => ({
     arabic,
-    parts: text
-      .split(/([\ue000-\uf8ff])/)
-      .filter(Boolean)
-      .map((t) => {
-        const code = t.charCodeAt(0);
-        return code >= 0xe000 && code <= 0xf8ff ? { blank: code - 0xe000 } : { text: t };
-      }),
+    parts: runs.flatMap(({ text, bold }) =>
+      text
+        .split(/([\ue000-\uf8ff])/)
+        .filter(Boolean)
+        .map((t): Part => {
+          const code = t.charCodeAt(0);
+          if (code >= 0xe000 && code <= 0xf8ff) return { blank: code - 0xe000 };
+          return bold ? { text: t, bold: true } : { text: t };
+        }),
+    ),
   }));
 }
 

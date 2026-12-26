@@ -1,37 +1,37 @@
 {
-  "goal": "Meng-إعراب الجملة الاسمية dan membedakan jenis-jenis خبر.",
+  "goal": "Temukan apa yang dibicarakan (المبتدأ) dan keterangannya (الخبر), apa pun bentuknya.",
   "cards": [
     {
-      "title": "المبتدأ",
-      "body": "اسم yang **مرفوع** dan tidak didahului عامل لفظي seperti فعل atau حرف خفض. Kita memulai dengannya untuk memberitakan tentangnya: «**العَدْلُ** أَسَاسُ المُلْكِ»."
+      "title": "Apa yang dibicarakan? • المبتدأ",
+      "body": "**الشَّارِعُ** بَعِيدٌ — **Jalan itu** jauh.\nKalimat dibuka dengan kata benda, dan sisanya berbicara tentangnya. Tidak ada kata kerja atau kata seperti فِي di depannya yang mengubah akhirannya, jadi statusnya مرفوع. Inilah **مبتدأ**."
     },
     {
-      "title": "الخبر",
-      "body": "Yang **menyempurnakan makna** bersama مبتدأ. Ia مرفوع dan mengikuti مبتدأ: «الطَّالِبُ نَاجِحٌ، الطَّالِبَانِ نَاجِحَانِ، الطُّلَّابُ نَاجِحُونَ»."
+      "title": "Bagaimana dengannya? • الخبر",
+      "body": "الطَّالِبُ **نَاجِحٌ** — Siswa itu **berhasil**.\n**خبر** melengkapi maknanya. خبر juga berstatus مرفوع dan sesuai dengan مبتدأ:\nالطَّالِبَانِ نَاجِحَانِ — Kedua siswa itu berhasil.\nالطُّلَّابُ نَاجِحُونَ — Para siswa berhasil."
     },
     {
-      "title": "الخبر المفرد وغير المفرد",
-      "body": "**المفرد**: yang bukan جملة dan bukan شبه جملة, walaupun مثنى atau جمع.\n**غير المفرد** ada empat: جار ومجرور «زَيْدٌ فِي الدَّارِ», ظرف «زَيْدٌ عِنْدَكَ», فعل beserta فاعل-nya «زَيْدٌ قَامَ أَبُوهُ», dan مبتدأ beserta خبر-nya «زَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ»."
+      "title": "Lima bentuk خبر",
+      "body": "Zaid …\nزَيْدٌ **كَرِيمٌ** — dermawan: satu kata (مفرد)\nزَيْدٌ **فِي البَيْتِ** — di rumah: frasa\nزَيْدٌ **عِنْدَكَ** — di tempatmu: frasa tempat\nزَيْدٌ **سَافَرَ أَبُوهُ** — ayahnya bepergian: kata kerja dan pelakunya\nزَيْدٌ **أَبُوهُ كَرِيمٌ** — ayahnya dermawan: kalimat kecil\nDalam bab ini مفرد berarti “bukan frasa atau kalimat”, meskipun bentuk dua atau jamak."
     },
     {
-      "title": "المبتدأ المضمر",
-      "body": "مبتدأ bisa berupa ضمير منفصل yang مبني في محل رفع: «أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ، هُوَ، هِيَ، هُمَا، هُمْ، هُنَّ»."
+      "title": "Jika dibuka dengan kata ganti",
+      "body": "**أَنَا** طَالِبٌ — **Aku** seorang siswa. **هُمْ** طُلَّابٌ — **Mereka** para siswa.\nأَنَا aku, نَحْنُ kami\nأَنْتَ, أَنْتِ, أَنْتُمَا, أَنْتُمْ, أَنْتُنَّ kamu: laki-laki, perempuan, berdua, banyak, banyak perempuan\nهُوَ dia, هِيَ dia (perempuan), هُمَا mereka berdua, هُمْ mereka, هُنَّ mereka (perempuan)\nAkhiran kata ganti tidak berubah, jadi kita mengatakan bahwa kata ini **menempati posisi** رفع: في محل رفع."
     }
   ],
   "matn": "مبتدأ adalah اسم yang مرفوع dan bebas dari عامل yang diucapkan (لفظي). خبر adalah اسم yang مرفوع dan disandarkan kepada مبتدأ, seperti ucapanmu «زَيْدٌ قَائِمٌ» (Zaid berdiri) … خبر ada dua macam: مفرد dan غير مفرد.",
   "glosses": {
     "e1": [
-      "kejujuran",
-      "(adalah) penyelamat"
+      "perdamaian",
+      "(adalah) kebaikan"
     ],
     "e2": [
       "kami",
       "(adalah) orang-orang muslim"
     ],
     "e3": [
-      "kunci-kunci itu",
+      "kunci itu",
       "di dalam",
-      "laci"
+      "pintu"
     ],
     "e4": [
       "guru itu",
@@ -39,97 +39,118 @@
       "pelajaran itu"
     ],
     "e5": [
-      "taman itu",
-      "bunga-bunganya",
+      "kota itu",
+      "jalan-jalannya",
       "indah"
     ],
     "e6": [
       "di dalam",
-      "rumah itu",
+      "kamar itu",
       "(ada) tamu-tamu"
     ]
   },
   "why": {
-    "q1": "Ia menyempurnakan makna bersama مبتدأ, yaitu «العلم».",
-    "q2": "Ia مبتدأ مؤخر, dan ظرف sebelumnya adalah خبر مقدم.",
-    "q3": "«فوق» adalah ظرف مكان.",
-    "q4": "Dalam bab خبر, مفرد adalah yang bukan جملة dan bukan شبه جملة, walaupun ia مثنى.",
-    "q5": "«ثمرها» adalah مبتدأ ثانٍ dan «حلو» adalah خبر-nya.",
-    "q6": "مبتدأ dan خبر sama-sama مرفوع.",
-    "q7": "Pada اسم منقوص, ضمة dikira-kirakan (مقدَّر).",
-    "q8": "عامل-nya bersifat معنوي, yaitu الابتداء.",
-    "q9": "خبر mengikuti مبتدأ, dan di sini مرفوع dengan واو.",
-    "q10": "Ia mengikuti مبتدأ dalam تثنية dan تأنيث.",
-    "q11": "ضمير itu مبني, maka kita mengatakan «في محل رفع»."
+    "q12": "Ilmu adalah cahaya bagi manusia. نُورٌ melengkapi maknanya. لِلنَّاسِ (bagi manusia) hanya tambahan.",
+    "q2": "Ada seorang lelaki di dekat pintu. “Di dekat pintu” menerangkan tempat, jadi itulah خبر yang didahulukan. Lelaki itu مبتدأ: مرفوع.",
+    "q13": "Anak itu di atas pohon. فَوْقَ (di atas) menunjukkan tempatnya.",
+    "q14": "Kedua anak itu kecil. صَغِيرَانِ berbentuk dua, tetapi tetap satu kata. Itulah arti مفرد dalam bab ini.",
+    "q15": "Rumah itu pintunya terbuka. “Pintunya terbuka” adalah satu kalimat utuh yang menerangkan rumah itu.",
+    "q6": "Kedua bagiannya مرفوع: ـُونَ pada مبتدأ dan ـٌ pada خبر.",
+    "q7": "Tidak ada kata kerja, jadi tidak ada فاعل. عَادِلٌ tanpa ال, jadi ia menerangkan hakim, bukan sifat dalam satu frasa.",
+    "q8": "Tidak ada kata kerja atau partikel yang membuatnya مرفوع. Penyebabnya makna, bukan kata: kalimat dimulai dengannya.",
+    "q16": "خبر berbentuk jamak seperti مبتدأ dan juga مرفوع: مُجْتَهِدُونَ.",
+    "q17": "Tambahkan ة untuk feminin yang menjadi ت, lalu ـَانِ: جَدِيدَتَانِ.",
+    "q18": "Kalimat ini berbicara tentang “kalian” dan dibuka dengan kata itu: مبتدأ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk خبر-nya"
+    "q12": {
+      "prompt": "Apa keterangan tentang ilmu? Ketuk خبر"
     },
     "q2": {
-      "prompt": "Ketuk مبتدأ-nya"
+      "prompt": "Siapa yang dibicarakan? Ketuk مبتدأ"
     },
-    "q3": {
-      "prompt": "Apa jenis خبر-nya?"
+    "q13": {
+      "prompt": "خبر jenis apa yang ditandai?",
+      "correct": "Frasa tempat (شبه جملة)",
+      "wrong": [
+        "Satu kata (مفرد)",
+        "Kalimat kata kerja (جملة فعلية)",
+        "Kalimat kata benda (جملة اسمية)"
+      ]
     },
-    "q4": {
-      "prompt": "Apa jenis خبر-nya?"
+    "q14": {
+      "prompt": "خبر jenis apa yang ditandai?",
+      "correct": "Satu kata (مفرد)",
+      "wrong": [
+        "Kalimat kata benda (جملة اسمية)",
+        "Frasa (شبه جملة)",
+        "Kalimat kata kerja (جملة فعلية)"
+      ]
     },
-    "q5": {
-      "prompt": "Apa jenis خبر-nya?"
+    "q15": {
+      "prompt": "خبر jenis apa yang ditandai?",
+      "correct": "Kalimat kata benda (جملة اسمية)",
+      "wrong": [
+        "Kalimat kata kerja (جملة فعلية)",
+        "Satu kata (مفرد)",
+        "Frasa (شبه جملة)"
+      ]
     },
     "q6": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "“Orang-orang mukmin itu bersaudara.” Mana yang benar?"
+    },
+    "q7": {
+      "text": "القَاضِي عَادِلٌ — Hakim itu adil. القَاضِي membuka kalimat: inilah {مبتدأ}. Harakat ضمة padanya {المقدرة}, diperkirakan, karena berat pada ي. عَادِلٌ menerangkannya: inilah {خبر}."
     },
     "q8": {
-      "text": "مبتدأ adalah اسم yang {المرفوع} dan bebas dari العوامل {اللفظية}"
+      "text": "Definisi matn: مبتدأ adalah kata benda yang {المرفوع}, tanpa penyebab yang diucapkan di depannya. Dalam bahasa Arab: العاري عن العوامل {اللفظية}."
     },
-    "q9": {
-      "text": "Lengkapi dengan خبر dari «مُخْلِص» yang sesuai dengan مبتدأ-nya: «العُمَّالُ {مخلصون}»"
+    "q16": {
+      "text": "Kaum muslimin **rajin**. Sesuaikan مُجْتَهِد dengan المُسْلِمُونَ:\nالمُسْلِمُونَ {مجتهدون}"
     },
-    "q10": {
-      "text": "Lengkapi dengan خبر dari «نَظِيف» yang sesuai dengan مبتدأ-nya: «الغُرْفَتَانِ {نظيفتان}»"
+    "q17": {
+      "text": "Kedua kamar itu **baru**. Sesuaikan جَدِيد dengan الغُرْفَتَانِ (feminin, dua):\nالغُرْفَتَانِ {جديدتان}"
     },
-    "q11": {
-      "text": "«أَنْتُمْ كِرَامٌ»: «أنتم» adalah ضمير منفصل في محل رفع {مبتدأ}"
+    "q18": {
+      "text": "أَنْتُمْ طُلَّابٌ — Kalian adalah para siswa. Akhiran أَنْتُمْ tidak pernah berubah. Fungsi apa yang membuatnya في محل رفع? {مبتدأ}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الخبر",
+        "text": "الخبر: keterangannya",
         "children": [
           {
-            "text": "مفرد",
+            "text": "satu kata (مفرد)",
             "children": [
               {
-                "text": "الطَّالِبُ **نَاجِحٌ**"
+                "text": "الطَّالِبُ **نَاجِحٌ** — siswa itu berhasil"
               }
             ]
           },
           {
-            "text": "جملة",
+            "text": "kalimat (جملة)",
             "children": [
               {
-                "text": "فعلية",
-                "note": "زَيْدٌ **قَامَ أَبُوهُ**"
+                "text": "dengan kata kerja",
+                "note": "زَيْدٌ **سَافَرَ أَبُوهُ** — Zaid, ayahnya bepergian"
               },
               {
-                "text": "اسمية",
-                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ**"
+                "text": "dengan kata benda",
+                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ** — Zaid, ayahnya dermawan"
               }
             ]
           },
           {
-            "text": "شبه جملة",
+            "text": "frasa (شبه جملة)",
             "children": [
               {
-                "text": "جار ومجرور",
-                "note": "زَيْدٌ **فِي الدَّارِ**"
+                "text": "kata depan dan kata benda",
+                "note": "زَيْدٌ **فِي البَيْتِ** — Zaid di rumah"
               },
               {
-                "text": "ظرف",
-                "note": "زَيْدٌ **عِنْدَكَ**"
+                "text": "tempat atau waktu",
+                "note": "زَيْدٌ **عِنْدَكَ** — Zaid di tempatmu"
               }
             ]
           }
@@ -138,10 +159,42 @@
     },
     {
       "points": [
-        "مبتدأ dan خبر sama-sama مرفوع, dan خبر مفرد mengikuti مبتدأ-nya.",
-        "«مفرد» di sini berarti bukan جملة dan bukan شبه جملة, walaupun مثنى atau جمع.",
-        "مبتدأ yang نكرة diakhirkan jika خبر-nya شبه جملة: «فِي البَيْتِ **ضُيُوفٌ**»."
+        "Kedua bagiannya مرفوع, dan خبر yang satu kata sesuai dengan مبتدأ.",
+        "مفرد di sini berarti “bukan kalimat atau frasa”, meskipun kata itu berbentuk dua atau jamak.",
+        "Untuk “ada …”, frasanya didahulukan: فِي الغُرْفَةِ **ضُيُوفٌ** — ada tamu di kamar itu."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Perdamaian adalah kebaikan.**",
+    "e2": "**Kami adalah orang-orang muslim.**",
+    "e3": "**Kunci itu ada di** pintu.",
+    "e4": "**Guru itu menjelaskan** pelajaran.",
+    "e5": "**Kota itu jalan-jalannya indah.**",
+    "e6": "Di kamar itu **ada tamu**."
+  },
+  "glossary": {
+    "مبتدأ": "pokok pembicaraan",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "شبه جملة": "frasa tempat atau waktu, seperti “di rumah”",
+    "جملة فعلية": "kalimat yang diawali kata kerja",
+    "جملة اسمية": "kalimat yang diawali kata benda",
+    "خبر مقدم": "خبر yang didahulukan",
+    "مبتدأ مؤخر": "مبتدأ yang diakhirkan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "واو": "huruf و sebagai tanda",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "مبتدأ أول": "مبتدأ pertama: yang dibicarakan seluruh kalimat",
+    "مبتدأ ثان": "مبتدأ kedua di dalam خبر",
+    "خبر المبتدأ الثاني": "keterangan tentang مبتدأ kedua"
+  }
 }

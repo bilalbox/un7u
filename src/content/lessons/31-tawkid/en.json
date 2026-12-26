@@ -1,28 +1,28 @@
 {
-  "goal": "Know توكيد لفظي, توكيد معنوي, and their words.",
+  "goal": "Say “the king **himself**” and “**all of** the book” with the right endings.",
   "cards": [
     {
-      "title": "Two kinds",
-      "body": "**اللفظي**: by repeating the same word: «جَاءَ جَاءَ زَيْدٌ».\n**المعنوي**: with particular words."
+      "title": "Two ways to make a word firm • التوكيد",
+      "body": "**Say it again**: جَاءَ **جَاءَ** زَيْدٌ — Zayd came, he **came**! This is **توكيد لفظي**.\n**Add a word such as “himself” or “all”**: جَاءَ المَلِكُ **نَفْسُهُ** — The king **himself** came. This is **توكيد معنوي**.\nEither way, the added word copies the case of the word it makes firm."
     },
     {
-      "title": "النفس والعين",
-      "body": "They remove the possibility of a figurative meaning: «جَاءَ المَلِكُ **نَفْسُهُ**» means the king himself, not his messenger.\nThey take the plurals «أَنْفُس» and «أَعْيُن» with a مثنى and a جمع: «جَاءَ الطُّلَّابُ أَنْفُسُهُمْ»."
+      "title": "The king himself, not someone he sent • النفس، العين",
+      "body": "جَاءَ المَلِكُ — The king came. Perhaps only his messenger?\nجَاءَ المَلِكُ **نَفْسُهُ** — The king **himself** came. No doubt now. عَيْنُهُ means the same.\nFor two or more, use the plural: جَاءَ الطُّلَّابُ **أَنْفُسُهُمْ** — The students **themselves** came."
     },
     {
-      "title": "كل وأجمع",
-      "body": "They remove the possibility that only **some** are meant: «حَضَرَ الطُّلَّابُ **كُلُّهُمْ**», «حَضَرَ القَوْمُ **أَجْمَعُونَ**»."
+      "title": "All of them, not just some • كل، أجمع",
+      "body": "وَصَلَ الطُّلَّابُ — The students arrived. Perhaps only most of them?\nوَصَلَ الطُّلَّابُ **كُلُّهُمْ** — The students arrived, **all of them**.\nوَصَلَ القَوْمُ **أَجْمَعُونَ** — The people arrived, **all together**. This word takes ـُونَ and ـِينَ like a masculine plural."
     },
     {
-      "title": "The ضمير it needs",
-      "body": "«نفس», «عين», and «كل» must be مضاف to a **ضمير that refers back to المؤكَّد**. So «كُلُّ» in «كُلُّ الطُّلَّابِ نَاجِحُونَ» is a مبتدأ, not a توكيد. «أجمع», however, does not need a ضمير."
+      "title": "It needs “his, her, their”",
+      "body": "الكِتَابُ كُلُّ**هُ** — the book, all of **it**\nالمَدِينَةُ كُلُّ**هَا** — the city, all of **it** (feminine)\nThe pronoun points back to the noun. Without one, كُلّ is not توكيد: in كُلُّ الطُّلَّابِ نَاجِحُونَ (all the students are successful) it is the مبتدأ. Only أَجْمَع needs no pronoun."
     }
   ],
   "matn": "The توكيد follows the مؤكَّد in its رفع, نصب, and خفض, and in being معرفة. It is made with particular words: «النَّفْسُ» (self), «العَيْنُ» (self), «كُلُّ» (all), «أَجْمَعُ» (all together), and the words that come after «أَجْمَعُ» for more stress: «أَكْتَعُ، أَبْتَعُ، أَبْصَعُ».",
   "glosses": {
     "e1": [
-      "was present",
-      "the minister",
+      "arrived",
+      "the prince",
       "himself"
     ],
     "e2": [
@@ -32,19 +32,20 @@
     ],
     "e3": [
       "I greeted",
-      "(to)",
+      "(upon)",
       "the guests",
       "all together"
     ],
     "e4": [
-      "patience",
-      "patience"
+      "invite",
+      "your brother",
+      "your brother"
     ],
     "e5": [
       "wrote",
-      "the poet",
+      "the king",
       "himself",
-      "the poem"
+      "the letter"
     ],
     "e6": [
       "yes",
@@ -54,91 +55,104 @@
     ]
   },
   "why": {
-    "q1": "The same word is repeated.",
-    "q2": "It means that I met him in person, not someone acting for him.",
-    "q3": "المؤكَّد comes before it, and it is مضاف to its ضمير.",
-    "q4": "The توكيد follows المؤكَّد in نصب.",
-    "q5": "Its ضمير refers back to «الدار», so that is المؤكَّد.",
-    "q6": "The word before the توكيد is المؤكَّد.",
-    "q7": "It is a تابع of «القاضي», which is مرفوع with a ضمة مقدرة.",
-    "q8": "As explained in the lesson.",
-    "q9": "Its ضمير refers back to «المدينة».",
-    "q10": "It is a توكيد, مرفوع with واو.",
-    "q11": "It takes the form «أنفس» with a جمع.",
-    "q12": "It takes the same إعراب as جمع المذكر السالم."
+    "q13": "The king himself asked the doctor. نَفْسُهُ has ـُ like المَلِكُ, although it stands next to the doctor.",
+    "q14": "The king asked the doctor himself, not his helper. نَفْسَهُ has ـَ like الطَّبِيبَ.",
+    "q15": "He has arrived, the guest has arrived! The verb is simply repeated.",
+    "q16": "The students succeeded, all of them. كُلُّهُمْ comes after the students and has هُمْ pointing back to them. In the others كُلّ is itself the doer, the مبتدأ or the object.",
+    "q4": "The people were seen: ـَ. كُلّ copies that: كُلَّهُمْ.",
+    "q17": "The man built the school itself. هَا (it, feminine) points to the school, not to the man.",
+    "q6": "The boy drank the milk, all of it. كُلَّهُ has ـَ like اللَّبَنَ. All of the milk, not all of the boy!",
+    "q18": "عَيْن also means “eye”, but after a noun and with its pronoun it means “himself”.",
+    "q8": "لفظي comes from لَفْظ, “spoken word”. معنوي comes from مَعْنًى, “meaning”.",
+    "q9": "The city is feminine, so the pronoun is هَا: كُلَّهَا.",
+    "q19": "The people are the doer: رفع, so it is ـُونَ: أَجْمَعُونَ.",
+    "q20": "For more than one: أَنْفُس, plus هُمْ (their): أَنْفُسُهُمْ.",
+    "q21": "I greeted the people, all of them. القَوْمِ is مخفوض after عَلَى, and أَجْمَعِينَ follows it. It is formed like a masculine plural, so its sign is ي."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of توكيد is it?",
-      "correct": "لفظي",
+    "q13": {
+      "prompt": "“Himself”: who?",
+      "correct": "The king himself asked",
       "wrong": [
-        "معنوي",
-        "It is a نعت",
-        "It is a معطوف"
+        "The doctor himself was asked",
+        "Each asked himself",
+        "We can’t tell"
       ]
     },
-    "q2": {
-      "prompt": "What does the marked word do?",
-      "correct": "It removes the possibility that someone else is meant",
+    "q14": {
+      "prompt": "One ending has changed. “Himself”: who?",
+      "correct": "The doctor himself was asked",
       "wrong": [
-        "It removes the possibility that only some are meant",
-        "It shows the state of الأمير",
-        "It describes الأمير as generous"
+        "The king himself asked",
+        "Each asked himself",
+        "We can’t tell"
       ]
     },
-    "q3": {
-      "prompt": "In which sentence is «كل» a توكيد?"
+    "q15": {
+      "prompt": "What kind of توكيد is this?",
+      "correct": "لفظي: the word is said again",
+      "wrong": [
+        "معنوي: a word like “himself” is added",
+        "None: it is a نعت",
+        "None: it is a معطوف"
+      ]
+    },
+    "q16": {
+      "prompt": "In which one does كُلّ make a noun firm (“…, all of them”)?"
     },
     "q4": {
-      "prompt": "Which one has the correct vowel marks?"
+      "prompt": "“I saw the people, all of them.” Which has the right endings?"
     },
-    "q5": {
-      "prompt": "Tap the توكيد"
+    "q17": {
+      "prompt": "Tap the word that makes another word firm"
     },
     "q6": {
-      "prompt": "Tap المؤكَّد"
+      "prompt": "Which word is made firm? Tap it"
+    },
+    "q18": {
+      "text": "دَخَلَ الأَمِيرُ عَيْنُهُ — The prince himself came in. عَيْنُهُ is {توكيد} معنوي. The prince is the doer, so عَيْنُهُ is {مرفوع} too. The ـهُ is في محل خفض: {مضاف إليه}."
     },
     "q8": {
-      "text": "There are two kinds of توكيد: {لفظي} by repeating the word, and {معنوي} with particular words such as {النفس}, العين, and كل"
+      "text": "There are two kinds of توكيد. Repeating the word is {لفظي}. Adding a special word is {معنوي}: {النفس}, العين or كل."
     },
     "q9": {
-      "text": "Complete with «كل» and the ضمير that fits: «زُرْتُ المَدِينَةَ {كلها}»"
+      "text": "I visited the city, **all of it**. Use كُلّ with the right pronoun:\nزُرْتُ المَدِينَةَ {كلها}"
     },
-    "q10": {
-      "text": "Complete from «أَجْمَع»: «حَضَرَ النَّاسُ {أجمعون}»"
+    "q19": {
+      "text": "The people came in, **all together**. Make أَجْمَع fit:\nدَخَلَ النَّاسُ {أجمعون}"
     },
-    "q11": {
-      "text": "Complete with the جمع of «نفس» and a ضمير: «جَاءَ المُدِيرُونَ {أنفسهم}»"
+    "q20": {
+      "text": "The teachers **themselves** came. Use the plural of نَفْس with the right pronoun:\nجَاءَ المُعَلِّمُونَ {أنفسهم}"
     },
-    "q12": {
-      "prompt": "What is the sign of خفض of the marked word?"
+    "q21": {
+      "prompt": "What is the sign of خفض in the marked word?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "التوكيد",
+        "text": "التوكيد: making firm",
         "children": [
           {
             "text": "لفظي",
-            "note": "repeating the word",
+            "note": "say it again",
             "children": [
               {
-                "text": "جَاءَ جَاءَ زَيْدٌ"
+                "text": "جَاءَ جَاءَ زَيْدٌ — Zayd came, he came"
               }
             ]
           },
           {
             "text": "معنوي",
-            "note": "particular words",
+            "note": "add a special word",
             "children": [
               {
-                "text": "النفس، العين",
-                "note": "really that one"
+                "text": "نَفْس, عَيْن",
+                "note": "himself, itself"
               },
               {
-                "text": "كل، أجمع",
-                "note": "all of it"
+                "text": "كُلّ, أَجْمَع",
+                "note": "all of it, all together"
               }
             ]
           }
@@ -147,10 +161,39 @@
     },
     {
       "points": [
-        "«نفس», «عين», and «كل» are مضاف to a ضمير of المؤكَّد, while «أجمع» does not need one.",
-        "The توكيد follows the إعراب of المؤكَّد.",
-        "«**كُلُّ** الطُّلَّابِ نَاجِحُونَ» has a مبتدأ, not a توكيد."
+        "نَفْس, عَيْن and كُلّ need a pronoun that points back. أَجْمَع does not.",
+        "The added word copies the case of the word it makes firm.",
+        "In **كُلُّ** الطُّلَّابِ نَاجِحُونَ (all the students are successful) كُلُّ is the مبتدأ, not توكيد."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The prince **himself** arrived.",
+    "e2": "I read the book, **all of it**.",
+    "e3": "I greeted the guests, **every one of them**.",
+    "e4": "Invite your brother, **your brother**!",
+    "e5": "The king **himself** wrote the letter.",
+    "e6": "Yes, **yes**, I understood the lesson."
+  },
+  "glossary": {
+    "توكيد": "makes the word before it firm: “himself”, “all of it”",
+    "توكيد لفظي": "the same word said again",
+    "توكيد معنوي": "“himself” or “all of them”, to rule out a mistake",
+    "تابع": "a word that takes the case of the word before it",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "ياء": "the letter ي as a sign",
+    "فعل أمر": "command, such as “write!”",
+    "ألف": "the letter ا as a sign",
+    "حرف جواب": "answers a question: “yes”"
+  }
 }

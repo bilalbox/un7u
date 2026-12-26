@@ -1,32 +1,32 @@
 {
-  "goal": "Mengetahui hukum اسم setelah «إلا» dan أخوات-nya.",
+  "goal": "Katakan “semua **kecuali** Zaid” dengan akhiran yang tepat pada Zaid.",
   "cards": [
     {
-      "title": "Rukun استثناء",
-      "body": "«حَضَرَ **القَوْمُ** **إِلَّا** **زَيْدًا**»:\nالقوم: **المستثنى منه**\nإلا: **أداة الاستثناء**\nزيدًا: **المستثنى**"
+      "title": "Tiga bagian",
+      "body": "وَصَلَ **القَوْمُ** **إِلَّا** **زَيْدًا** — Kaum itu tiba **kecuali** Zaid.\nالقَوْمُ — kelompoknya: **المستثنى منه**\nإِلَّا — “kecuali”: **أداة الاستثناء**\nزَيْدًا — yang dikecualikan: **المستثنى**\nUntuk menentukan akhirannya, ajukan dua pertanyaan: **Apakah kelompoknya disebutkan? Apakah ada kata “tidak”?**"
     },
     {
-      "title": "تام موجب",
-      "body": "المستثنى منه disebutkan dan tidak ada نفي sebelumnya, maka مستثنى **wajib منصوب**: «حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا»."
+      "title": "Kelompok disebutkan, tanpa “tidak” • تام موجب",
+      "body": "وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** — Para siswa tiba kecuali Khalid.\nPara siswa disebutkan, dan kalimatnya tidak negatif. Yang dikecualikan **wajib** منصوب."
     },
     {
-      "title": "تام منفي",
-      "body": "المستثنى منه disebutkan dan didahului نفي, maka boleh **نصب** sebagai استثناء, atau **mengikuti** المستثنى منه sebagai بدل: «مَا حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا» atau «إِلَّا خَالِدٌ»."
+      "title": "Kelompok disebutkan, dengan “tidak” • تام منفي",
+      "body": "مَا وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** / خَالِد**ٌ** — Para siswa tidak tiba, kecuali Khalid.\nAda dua akhiran yang benar: نصب, atau sama dengan status kelompoknya. Para siswa berstatus مرفوع, jadi خَالِدٌ mengikutinya sebagai بدل."
     },
     {
-      "title": "ناقص منفي",
-      "body": "المستثنى منه tidak disebutkan, maka kata setelah «إلا» di-إعراب **sesuai عامل-nya**, seakan-akan «إلا» tidak ada: «مَا حَضَرَ إِلَّا خَالِدٌ» menjadi فاعل, «مَا رَأَيْتُ إِلَّا خَالِدًا» menjadi مفعول به."
+      "title": "Kelompok tidak disebutkan, dengan “tidak” • ناقص منفي",
+      "body": "مَا وَصَلَ إِلَّا خَالِد**ٌ** — **Hanya** Khalid yang tiba.\nمَا رَأَيْتُ إِلَّا خَالِد**ًا** — Aku **hanya** melihat Khalid.\n“Tidak … kecuali” berarti “hanya”. Tutup مَا dan إِلَّا, lalu baca sisanya: وَصَلَ خَالِدٌ, “Khalid tiba”: dia pelaku. رَأَيْتُ خَالِدًا, “aku melihat Khalid”: dia objek."
     },
     {
-      "title": "Kata استثناء lainnya",
-      "body": "Setelah **غير** dan **سوى**, مستثنى selalu مخفوض karena إضافة, sedangkan «غير» sendiri mengambil إعراب milik مستثنى setelah «إلا».\nSetelah **خلا**, **عدا**, dan **حاشا** boleh نصب dan boleh خفض. Jika «خلا» dan «عدا» didahului «**ما**», wajib نصب."
+      "title": "Cara lain mengatakan “kecuali”",
+      "body": "**غَيْرَ** زَيْد**ٍ**, **سِوَى** زَيْد**ٍ** — selain Zaid. Namanya selalu مخفوض. Kata غَيْر sendiri memakai akhiran seperti kata setelah إِلَّا.\n**خَلَا**, **عَدَا**, **حَاشَا** — kecuali. Setelah kata-kata ini, نصب dan خفض sama-sama benar.\n**مَا خَلَا**, **مَا عَدَا** — juga “kecuali”. Anggap dua kata ini sebagai satu. Setelahnya hanya نصب yang benar. Kaidah ini untuk خَلَا dan عَدَا, bukan untuk حَاشَا."
     }
   ],
   "matn": "حروف untuk استثناء ada delapan: «إِلَّا، غَيْرُ، سِوَى، سُوَى، سَوَاءٌ، خَلَا، عَدَا، حَاشَا». مستثنى setelah «إِلَّا» menjadi منصوب jika kalimatnya تام dan موجب, seperti «قَامَ القَوْمُ إِلَّا زَيْدًا» (orang-orang berdiri, kecuali Zaid) …",
   "matnNote": "Penulis menyebut kedelapannya حروف secara umum, padahal «غير» dan «سوى» adalah اسم. Karena itu «غير» di-إعراب dalam pelajaran ini.",
   "glosses": {
     "e1": [
-      "lulus",
+      "berhasil",
       "para siswa",
       "kecuali",
       "seorang siswa"
@@ -36,125 +36,165 @@
       "absen",
       "seorang pun",
       "kecuali",
-      "Sa'id"
+      "Sa‘id"
     ],
     "e3": [
       "tidak",
       "berhasil",
-      "kecuali",
+      "kecuali (hanya)",
       "orang yang rajin"
     ],
     "e4": [
-      "aku membaca",
-      "buku-buku itu",
+      "aku makan",
+      "makanan itu",
       "selain",
-      "sebuah buku"
+      "roti"
     ],
     "e5": [
       "aku mengunjungi",
-      "masjid-masjid itu",
-      "(apa)",
+      "sekolah-sekolah itu",
       "selain",
-      "sebuah masjid"
+      "dari",
+      "sebuah sekolah"
     ]
   },
   "why": {
-    "q1": "المستثنى منه disebutkan dan tidak didahului نفي.",
-    "q2": "Kalimatnya ناقص, jadi seperti ucapan «قرأت كتابًا».",
-    "q3": "«ما نجح إلا المجتهدُ» itu ناقص, maka kata setelah «إلا» menjadi فاعل. Adapun «نجح القوم إلا زيدًا» itu تام موجب yang wajib نصب.",
-    "q4": "Kalimatnya تام منفي: boleh mengikuti sebagai بدل atau نصب sebagai استثناء.",
-    "q5": "Selalu مخفوض karena ia مضاف إليه.",
-    "q6": "Yaitu kata yang terletak setelah «إلا».",
-    "q7": "Yaitu kata umum yang darinya مستثنى dikeluarkan.",
-    "q8": "Yang pertama kadang dibuang, sehingga kalimatnya menjadi ناقص.",
-    "q9": "Inilah keadaan-keadaan مستثنى dengan «إلا».",
-    "q10": "Ia مستثنى yang مثنى, منصوب dengan ياء.",
-    "q11": "Kata setelah «غير» dan «سوى» selalu مخفوض, dan boleh خفض setelah «خلا», «عدا», dan «حاشا».",
-    "q12": "Kalimatnya ناقص, maka ia فاعل yang مرفوع dengan واو."
+    "q13": "Para tentara kembali kecuali satu orang. Para tentara disebutkan, dan kalimatnya positif. Jadi hanya نصب yang benar.",
+    "q14": "Aku hanya makan sebuah apel. Tidak ada kelompok yang disebutkan. Tutup مَا dan إِلَّا: “aku makan sebuah apel”. Apa yang kumakan? Itulah objek.",
+    "q15": "Hanya tentara itu yang membantu panglima. الجُنْدِيُّ berharakat ـُ: dialah pelakunya. الأَمِيرَ berharakat ـَ: dialah yang dibantu. “Tidak … kecuali” berarti “hanya”.",
+    "q3": "Hanya orang yang rajin yang berhasil. Dia pelaku: ـُ. Pada “kaum itu berhasil kecuali Zaid”, kelompoknya disebutkan dan tidak ada “tidak”, jadi harus زَيْدًا.",
+    "q4": "Kelompoknya (para tamu) disebutkan, dan ada kata “tidak”. Jadi Zaid boleh mengikuti الضُّيُوفُ dengan ـٌ, atau منصوب dengan ـً.",
+    "q16": "سِوَى berarti “selain”, dan kata benda setelahnya adalah مضاف إليه: selalu ـٍ.",
+    "q17": "Aku membaca kisah-kisah itu kecuali satu. قِصَّةً berada setelah إِلَّا: kisah inilah yang tidak dibaca.",
+    "q18": "Direktur itu memuliakan para siswa kecuali seorang yang malas. Yang malas dikeluarkan dari kelompok siswa.",
+    "q8": "Kelompoknya bisa tidak disebutkan. Kalimatnya lalu disebut ناقص, “tidak lengkap”, dan berarti “hanya”.",
+    "q9": "Dua pertanyaan menentukannya: Apakah kelompoknya disebutkan? Apakah ada “tidak”?",
+    "q10": "Kelompok disebutkan, tanpa “tidak”: نصب. Bentuk dua menunjukkannya dengan ي: مُسَافِرَيْنِ.",
+    "q11": "غَيْر dan سِوَى selalu diikuti خفض. Setelah خَلَا, عَدَا, dan حَاشَا, خفض adalah salah satu dari dua pilihan.",
+    "q12": "Tutup مَا dan إِلَّا: “saudaramu datang”. Dia pelaku: أَخُوكَ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Mengapa مستثنى di sini wajib منصوب?",
-      "correct": "Karena kalimatnya تام موجب",
+    "q13": {
+      "prompt": "Mengapa kata yang ditandai wajib منصوب?",
+      "correct": "Kelompoknya disebutkan, dan tidak ada kata “tidak”",
       "wrong": [
-        "Karena kalimatnya تام منفي",
-        "Karena kalimatnya ناقص منفي",
-        "Karena ia مفعول به"
+        "Kelompoknya disebutkan, dan ada kata “tidak”",
+        "Kelompoknya tidak disebutkan, dan ada kata “tidak”",
+        "Karena menjadi objek"
       ]
     },
-    "q2": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q14": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+    },
+    "q15": {
+      "prompt": "Siapa yang membantu?",
+      "correct": "Hanya tentara itu",
+      "wrong": [
+        "Hanya panglima",
+        "Semua kecuali tentara itu",
+        "Tidak ada"
+      ]
     },
     "q3": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "Kalimat mana yang akhirannya benar setelah إِلَّا?"
     },
     "q4": {
-      "prompt": "Dua bentuk mana yang boleh dalam «مَا جَاءَ الضُّيُوفُ إِلَّا ...»?",
-      "correct": "«زَيْدٌ» atau «زَيْدًا»",
+      "prompt": "مَا جَاءَ الضُّيُوفُ إِلَّا … — Para tamu tidak datang, kecuali Zaid. Dua akhiran mana yang benar?",
+      "correct": "زَيْدٌ atau زَيْدًا",
       "wrong": [
-        "«زَيْدٌ» atau «زَيْدٍ»",
-        "«زَيْدًا» atau «زَيْدٍ»",
-        "«زَيْدًا» saja"
+        "زَيْدٌ atau زَيْدٍ",
+        "زَيْدًا atau زَيْدٍ",
+        "hanya زَيْدًا"
       ]
     },
-    "q5": {
-      "prompt": "Bagaimana harakat اسم setelah «سوى»?"
+    "q16": {
+      "prompt": "“Orang-orang tiba selain seorang lelaki.” Bentuk mana yang tepat setelah سِوَى?"
     },
-    "q6": {
-      "prompt": "Ketuk مستثنى-nya"
+    "q17": {
+      "prompt": "Apa yang dikecualikan? Ketuk مستثنى"
     },
-    "q7": {
-      "prompt": "Ketuk المستثنى منه"
+    "q18": {
+      "prompt": "Kata mana yang menyebut kelompoknya? Ketuk مستثنى منه"
     },
     "q8": {
-      "text": "Rukun استثناء: {^المستثنى منه}, {^أداة الاستثناء}, dan {^المستثنى}"
+      "text": "Tiga bagiannya adalah kelompok, kata “kecuali”, dan yang dikecualikan. Dalam bahasa Arab: {^المستثنى منه}, {^أداة الاستثناء}, {^المستثنى}."
     },
     "q9": {
-      "text": "تام موجب: wajib {النصب}. تام منفي: boleh النصب atau {الإتباع}. ناقص منفي: sesuai {العوامل}"
+      "text": "Kelompok disebutkan, tanpa “tidak” (تام موجب): selalu {النصب}. Kelompok disebutkan, dengan “tidak” (تام منفي): النصب, atau mengikuti kelompoknya, {الإتباع}. Kelompok tidak disebutkan (ناقص منفي): sesuai kebutuhan kalimat, بحسب {العوامل}."
     },
     "q10": {
-      "text": "Lengkapi dari «مُسَافِر»: «وَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ»"
+      "text": "Para musafir tiba kecuali **dua musafir**. Ubah مُسَافِر menjadi bentuk dua:\nوَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ"
     },
     "q11": {
-      "text": "Lengkapi dengan أداة استثناء yang kata setelahnya مخفوض: «جَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ»"
+      "text": "Orang-orang datang **kecuali** Zaid. زَيْدٍ berstatus مخفوض, jadi إِلَّا tidak cocok. Kata “kecuali” mana yang cocok?\nجَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ"
     },
     "q12": {
-      "text": "Lengkapi dari «أَخ» sebagai مضاف kepada الكاف: «مَا جَاءَ إِلَّا {أخوك}»"
+      "text": "**Hanya saudaramu** yang datang. Gabungkan أَخ dengan ـكَ (-mu):\nمَا جَاءَ إِلَّا {أخوك}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Kalimat",
-          "Hukum setelah «إلا»",
+          "Kelompok disebutkan? “Tidak”?",
+          "Setelah إِلَّا",
           "Contoh"
         ],
         "rows": [
           [
-            "تام موجب",
-            "wajib نصب",
-            "حَضَرَ الطُّلَّابُ إِلَّا **خَالِدًا**"
+            "Ya, tanpa “tidak” (تام موجب)",
+            "hanya نصب",
+            "وَصَلَ الطُّلَّابُ إِلَّا **خَالِدًا** — Para siswa tiba kecuali Khalid."
           ],
           [
-            "تام منفي",
-            "نصب atau بدل",
-            "مَا حَضَرَ الطُّلَّابُ إِلَّا **خَالِدٌ**"
+            "Ya, dengan “tidak” (تام منفي)",
+            "نصب, atau ikut kelompoknya",
+            "مَا وَصَلَ الطُّلَّابُ إِلَّا **خَالِدٌ** — Para siswa tidak tiba, kecuali Khalid."
           ],
           [
-            "ناقص منفي",
-            "sesuai عامل",
-            "مَا حَضَرَ إِلَّا **خَالِدٌ**"
+            "Tidak, dengan “tidak” (ناقص منفي)",
+            "seolah مَا dan إِلَّا tidak ada",
+            "مَا وَصَلَ إِلَّا **خَالِدٌ** — Hanya Khalid yang tiba."
           ]
         ]
       }
     },
     {
       "points": [
-        "**تام**: المستثنى منه disebutkan. **موجب**: tidak ada نفي.",
-        "Setelah «غير» dan «سوى»: selalu خفض.",
-        "Setelah «خلا», «عدا», dan «حاشا»: نصب atau خفض. Jika didahului «ما», wajib نصب."
+        "**تام**: kelompoknya disebutkan. **موجب**: tidak ada kata “tidak”.",
+        "Setelah غَيْر dan سِوَى: selalu خفض.",
+        "Setelah خَلَا, عَدَا, dan حَاشَا: نصب atau خفض. Setelah مَا خَلَا dan مَا عَدَا: hanya نصب."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Para siswa berhasil **kecuali satu orang**.",
+    "e2": "Tidak ada yang absen **kecuali Sa‘id**.",
+    "e3": "**Hanya orang yang rajin** yang berhasil.",
+    "e4": "Aku makan makanan itu **selain roti**.",
+    "e5": "Aku mengunjungi sekolah-sekolah itu **kecuali satu**."
+  },
+  "glossary": {
+    "مستثنى": "yang dikecualikan: “kecuali **Zaid**”",
+    "مستثنى منه": "kelompok asal yang dikecualikan",
+    "تام": "kelompoknya disebutkan",
+    "موجب": "tanpa kata “tidak”",
+    "منفي": "dengan kata “tidak”",
+    "حرف استثناء": "“kecuali”",
+    "أداة حصر": "“hanya”: setelah kata “tidak”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "بدل": "menyebut hal yang sama dengan kata sebelumnya",
+    "مفعول به": "objek langsung",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "حرف مصدري": "membuat kata kerja setelahnya berfungsi sebagai kata benda",
+    "فعل ماضٍ جامد": "kata kerja lampau yang hanya punya satu bentuk"
+  }
 }

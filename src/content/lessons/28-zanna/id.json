@@ -1,46 +1,46 @@
 {
-  "goal": "Mengenal فعل-فعل yang me-نصب-kan مبتدأ dan خبر sekaligus.",
+  "goal": "Pelajari kata kerja dengan dua objek, seperti “aku mengira **jalan itu** **panjang**”.",
   "cards": [
     {
-      "title": "Pengaruhnya",
-      "body": "Masuk pada مبتدأ dan خبر setelah mengambil فاعل-nya, lalu **me-نصب-kan keduanya** sebagai dua مفعول:\n«الأَمْرُ سَهْلٌ»\n«ظَنَنْتُ **الأَمْرَ سَهْلًا**»"
+      "title": "“Aku mengira jalan itu panjang”",
+      "body": "الطَّرِيق**ُ** طَوِيل**ٌ** — Jalan itu panjang.\nظَنَنْتُ الطَّرِيق**َ** طَوِيل**ًا** — Aku mengira jalan itu panjang.\nTentang apa? Jalan itu. Apa perkiraanku tentangnya? Panjang. Keduanya menjadi objek ظَنَنْتُ dan keduanya منصوب."
     },
     {
-      "title": "Maknanya",
-      "body": "**الرجحان** (dugaan kuat): «ظَنَنْتُ، حَسِبْتُ، خِلْتُ، زَعَمْتُ».\n**اليقين** (keyakinan): «رَأَيْتُ، عَلِمْتُ، وَجَدْتُ».\n**التصيير** (menjadikan): «اتَّخَذْتُ، جَعَلْتُ».\nPenulis matan juga memasukkan «**سَمِعْتُ**» ke dalamnya."
+      "title": "Tiga kelompok",
+      "body": "**Mengira**: ظَنَنْتُ, حَسِبْتُ, خِلْتُ aku mengira; زَعَمْتُ aku menganggap\n**Yakin**: رَأَيْتُ aku memandang (bahwa), عَلِمْتُ aku mengetahui, وَجَدْتُ aku mendapati\n**Mengubah sesuatu menjadi lain**: جَعَلْتُ aku menjadikan, اتَّخَذْتُ aku mengambil (sebagai)\nMatn juga memasukkan سَمِعْتُ (aku mendengar) di sini."
     },
     {
-      "title": "«رأى» dengan hati dan «رأى» dengan mata",
-      "body": "«رَأَيْتُ العِلْمَ نَافِعًا»: رؤية **قلبية**, artinya aku mengetahui, punya dua مفعول.\n«رَأَيْتُ زَيْدًا»: رؤية **بصرية**, artinya melihat dengan mata, punya satu مفعول."
+      "title": "Melihat dengan mata atau dengan hati",
+      "body": "رَأَيْتُ زَيْدًا — Aku melihat Zaid. Dengan mata: **satu** objek.\nرَأَيْتُ العِلْمَ نُورًا — Aku memandang ilmu **sebagai** cahaya. Dengan hati: **dua** objek.\nYang kedua memerlukan kata tambahan agar maknanya lengkap."
     },
     {
-      "title": "Tiga النواسخ",
-      "body": "«**كان**»: رفع lalu نصب.\n«**إنّ**»: نصب lalu رفع.\n«**ظنّ**»: نصب pada keduanya."
+      "title": "Satu kalimat, tiga perubahan",
+      "body": "الجَوُّ بَارِدٌ — Cuaca dingin.\nكَانَ الجَوّ**ُ** بَارِد**ًا** — Tadi cuaca dingin.\nإِنَّ الجَوّ**َ** بَارِد**ٌ** — Sesungguhnya cuaca dingin.\nظَنَنْتُ الجَوّ**َ** بَارِد**ًا** — Aku mengira cuaca dingin."
     }
   ],
-  "matn": "Adapun «ظَنَنْتُ» dan saudara-saudaranya, mereka me-نصب-kan مبتدأ dan خبر, karena keduanya menjadi مفعول baginya. Mereka adalah «ظَنَنْتُ» (saya menyangka), «حَسِبْتُ» (saya mengira), «خِلْتُ» (saya membayangkan), «زَعَمْتُ» (saya menganggap), «رَأَيْتُ» (saya memandang), «عَلِمْتُ» (saya mengetahui), «وَجَدْتُ» (saya mendapati), «اتَّخَذْتُ» (saya mengambil sebagai), «جَعَلْتُ» (saya menjadikan), dan «سَمِعْتُ» (saya mendengar).",
+  "matn": "Adapun «ظَنَنْتُ» dan saudara-saudaranya, mereka memberi نصب pada مبتدأ dan خبر, karena keduanya menjadi مفعول baginya. Mereka adalah «ظَنَنْتُ» (saya menyangka), «حَسِبْتُ» (saya mengira), «خِلْتُ» (saya membayangkan), «زَعَمْتُ» (saya menganggap), «رَأَيْتُ» (saya memandang), «عَلِمْتُ» (saya mengetahui), «وَجَدْتُ» (saya mendapati), «اتَّخَذْتُ» (saya mengambil sebagai), «جَعَلْتُ» (saya menjadikan), dan «سَمِعْتُ» (saya mendengar).",
   "glosses": {
     "e1": [
       "aku mengira",
       "jalan itu",
-      "dekat"
+      "panjang"
     ],
     "e2": [
       "mengira",
-      "lelaki itu",
-      "fatamorgana",
-      "(sebagai) air"
+      "anak kecil itu",
+      "bulan",
+      "(sebagai) matahari"
     ],
     "e3": [
       "aku mendapati",
-      "kesabaran",
+      "buku itu",
       "bermanfaat"
     ],
     "e4": [
       "menjadikan",
-      "tukang kayu itu",
-      "kayu itu",
-      "kursi"
+      "lelaki itu",
+      "rumah itu",
+      "sekolah"
     ],
     "e5": [
       "menjadikan",
@@ -51,99 +51,139 @@
     "e6": [
       "aku mengira",
       "kedua siswa itu",
-      "tidak hadir"
+      "sakit"
     ]
   },
   "why": {
-    "q1": "Ia me-نصب-kan مبتدأ dan خبر sekaligus.",
-    "q2": "Kejujuran tidak dilihat dengan mata, maka ini قلبية yang me-نصب-kan dua مفعول.",
-    "q3": "«جَعَلْتُ الطِّينَ إِبْرِيقًا», artinya aku menjadikan tanah liat itu kendi.",
-    "q4": "الهلال dilihat dengan mata.",
-    "q5": "Asalnya خبر: «الكذبُ مذمومٌ».",
-    "q6": "Asalnya مبتدأ: «الثمنُ مرتفعٌ».",
-    "q7": "Asalnya keduanya adalah مبتدأ dan خبر.",
-    "q8": "Inilah tiga النواسخ: «كان» me-رفع-kan lalu me-نصب-kan, «إنّ» sebaliknya, dan «ظنّ» me-نصب-kan keduanya.",
-    "q9": "Ia مفعول kedua yang منصوب dengan ياء.",
-    "q10": "Ia مفعول pertama dari الأسماء الخمسة, maka منصوب dengan ألف.",
-    "q11": "Ia مفعول kedua yang جمع مذكر سالم, maka منصوب dengan ياء.",
-    "q12": "«المالُ دائمٌ» adalah kalimat yang benar, sedangkan «الفقيرُ ثوبٌ» tidak masuk akal."
+    "q1": "ظَنَنْتُ sudah memiliki pelaku, yaitu “aku”. Sisanya adalah objek: ـَ dan ـً.",
+    "q13": "Aku memandang perdamaian itu baik. Mata tidak bisa melihat bahwa perdamaian itu baik, jadi kata kerja ini memiliki dua objek.",
+    "q3": "جَعَلْتُ البَيْتَ مَدْرَسَةً — Aku menjadikan rumah itu sekolah. Yang lain berarti mengira, mengetahui, dan menganggap.",
+    "q14": "Aku melihat bulan. Maknanya sudah lengkap. Yang lain memerlukan kata kedua: pelajaran itu mudah, ilmu itu cahaya, perdamaian itu baik.",
+    "q15": "Direktur itu mengira guru itu dokter. المُدِيرُ ـُ yang mengira, المُعَلِّمَ ـَ yang dikira, dan طَبِيبًا adalah perkiraannya.",
+    "q16": "Aku mendapati kota itu indah. Asalnya “kota itu indah”: خبر menjadi objek kedua.",
+    "q17": "Tetangga itu menganggap lelaki itu kaya. Asalnya “lelaki itu kaya”: مبتدأ menjadi objek pertama. الجَارُ adalah pelakunya.",
+    "q18": "Tanpa ظَنَنْتُ, yang tersisa adalah kalimat: الطَّرِيقُ نَهْرٌ — jalan itu sungai.",
+    "q8": "تنصبهما berarti “membuat keduanya berstatus نصب”.",
+    "q19": "Objek kedua juga منصوب, jadi ـَانِ menjadi ـَيْنِ: مَرِيضَيْنِ.",
+    "q20": "Saudaramu kini menjadi objek pertama: ا, أَخَاكَ.",
+    "q21": "Jamak seperti المُجْتَهِدِينَ, dan منصوب sebagai objek kedua: نَاجِحِينَ.",
+    "q22": "Aku mengira uangnya sedikit → “uangnya sedikit” masuk akal. Pada yang lain (aku meminta uang kepada tetangga, aku menambah makanan untuk tamu, aku memberi anak itu hadiah), “tetangga adalah uang” atau “anak itu hadiah” tidak masuk akal."
   },
   "questions": {
     "q1": {
-      "prompt": "Pilih yang benar setelah «ظننت» masuk pada «البَابُ مَفْتُوحٌ»:"
+      "prompt": "البَابُ مَفْتُوحٌ — Pintu itu terbuka. Bagaimana mengatakan “Aku mengira pintu itu terbuka”?"
     },
-    "q2": {
-      "prompt": "Apa makna «رأى» di sini?",
-      "correct": "Aku mengetahui dengan hatiku",
+    "q13": {
+      "prompt": "Melihat dalam arti apa ini?",
+      "correct": "Aku melihat dengan hati: aku yakin",
       "wrong": [
-        "Aku melihat dengan mataku",
-        "Aku bermimpi dalam tidurku",
-        "Aku mengubah"
+        "Aku melihatnya dengan mata",
+        "Aku memimpikannya",
+        "Aku mengubahnya"
       ]
     },
     "q3": {
-      "prompt": "فعل mana yang bermakna تصيير (menjadikan)?"
+      "prompt": "Kata kerja mana yang berarti mengubah sesuatu menjadi lain?"
     },
-    "q4": {
-      "prompt": "Dalam kalimat mana «رأى» me-نصب-kan satu مفعول saja?"
+    "q14": {
+      "prompt": "Pada kalimat mana رَأَيْتُ berarti melihat dengan mata, dengan satu objek?"
     },
-    "q5": {
-      "prompt": "Ketuk مفعول kedua"
+    "q15": {
+      "prompt": "Siapa yang dikira dokter oleh direktur?",
+      "correct": "Guru itu",
+      "wrong": [
+        "Direktur itu sendiri",
+        "Dokter itu",
+        "Tidak ada"
+      ]
     },
-    "q6": {
-      "prompt": "Ketuk مفعول pertama"
+    "q16": {
+      "prompt": "Ketuk objek kedua: bagaimana kota itu menurutku?"
     },
-    "q9": {
-      "text": "Masukkan «ظننت» pada «الحَارِسَانِ نَائِمَانِ»: «ظَنَنْتُ الحَارِسَيْنِ {نائمين}»"
+    "q17": {
+      "prompt": "Ketuk objek pertama: apa yang dibicarakan?"
     },
-    "q10": {
-      "text": "Masukkan «علمت» pada «أَخُوكَ صَادِقٌ»: «عَلِمْتُ {أخاك} صَادِقًا»"
+    "q18": {
+      "text": "ظَنَنْتُ الطَّرِيقَ نَهْرًا — Aku mengira jalan itu sungai. الطَّرِيقَ adalah objek pertama, مفعول به {أول}. نَهْرًا adalah objek kedua, مفعول به {ثانٍ}. Keduanya {منصوب}."
     },
-    "q11": {
-      "text": "Lengkapi dari «مُخْلِص»: «وَجَدْتُ العَامِلِينَ {مخلصين}»"
+    "q8": {
+      "text": "كَانَ (dahulu) membuat kata bendanya رفع dan {تنصب} خبر. إِنَّ (sesungguhnya) membuat kata bendanya نصب dan {ترفع} خبر. ظَنَّ (mengira) {تنصبهما}, keduanya sekaligus."
     },
-    "q12": {
-      "prompt": "Pada kalimat mana kedua مفعول-nya berasal dari مبتدأ dan خبر?"
+    "q19": {
+      "text": "الوَلَدَانِ مَرِيضَانِ — Kedua anak itu sakit. Sekarang katakan “Aku mengira kedua anak itu **sakit**”:\nظَنَنْتُ الوَلَدَيْنِ {مريضين}"
+    },
+    "q20": {
+      "text": "أَخُوكَ مَشْغُولٌ — Saudaramu sibuk. Sekarang katakan “Aku mengira **saudaramu** sibuk”:\nظَنَنْتُ {أخاك} مَشْغُولًا"
+    },
+    "q21": {
+      "text": "Aku mendapati orang-orang yang rajin itu **berhasil**. Sesuaikan نَاجِح:\nوَجَدْتُ المُجْتَهِدِينَ {ناجحين}"
+    },
+    "q22": {
+      "prompt": "Hilangkan kata kerjanya. Pada kalimat mana kedua objek membentuk kalimat yang masuk akal?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "ناسخ",
-          "المبتدأ",
-          "الخبر",
+          "Kata",
+          "مبتدأ",
+          "خبر",
           "Contoh"
         ],
         "rows": [
           [
-            "كان",
+            "كَانَ (dahulu)",
             "مرفوع",
             "منصوب",
-            "كَانَ الجَوُّ بَارِدًا"
+            "كَانَ الجَوُّ بَارِدًا — tadi cuaca dingin"
           ],
           [
-            "إنّ",
+            "إِنَّ (sesungguhnya)",
             "منصوب",
             "مرفوع",
-            "إِنَّ الجَوَّ بَارِدٌ"
+            "إِنَّ الجَوَّ بَارِدٌ — sesungguhnya cuaca dingin"
           ],
           [
-            "ظنّ",
+            "ظَنَّ (mengira)",
             "منصوب",
             "منصوب",
-            "ظَنَنْتُ الجَوَّ بَارِدًا"
+            "ظَنَنْتُ الجَوَّ بَارِدًا — aku mengira cuaca dingin"
           ]
         ]
       }
     },
     {
       "points": [
-        "**الرجحان** (dugaan): «ظَنَّ، حَسِبَ، خَالَ، زَعَمَ».",
-        "**اليقين** (keyakinan): «رَأَى، عَلِمَ، وَجَدَ».",
-        "**التصيير** (menjadikan): «اِتَّخَذَ، جَعَلَ».",
-        "«رأى» dengan hati punya dua مفعول, dengan mata punya satu مفعول."
+        "**Mengira**: ظَنَّ, حَسِبَ, خَالَ (mengira), زَعَمَ (menganggap).",
+        "**Yakin**: رَأَى (memandang), عَلِمَ (mengetahui), وَجَدَ (mendapati).",
+        "**Menjadikan**: اِتَّخَذَ (menjadikan), جَعَلَ (menjadikan).",
+        "Melihat dengan hati memiliki dua objek, melihat dengan mata satu objek."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Aku mengira jalan itu panjang.**",
+    "e2": "Anak kecil itu **mengira bulan adalah matahari**.",
+    "e3": "**Aku mendapati buku itu bermanfaat.**",
+    "e4": "Lelaki itu **menjadikan rumah itu sekolah**.",
+    "e5": "Salim **menjadikan saudaramu sahabat**.",
+    "e6": "**Aku mengira kedua siswa itu sakit.**"
+  },
+  "glossary": {
+    "مفعول به أول": "objek pertama: siapa atau apa yang dibicarakan",
+    "مفعول به ثان": "objek kedua: keterangan tentang objek pertama",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "منصوب": "berstatus نصب",
+    "ناسخ": "mengubah status i‘rab مبتدأ dan خبر",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فتحة": "harakat a (ـَ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "ألف": "huruf ا sebagai tanda",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ياء": "huruf ي sebagai tanda"
+  }
 }

@@ -1,34 +1,34 @@
 {
-  "goal": "Move from the إعراب of words to the إعراب of sentences, and tell الجملة الكبرى from الجملة الصغرى.",
+  "goal": "Step up from words to sentences: a whole sentence can do the job of one word.",
   "cards": [
     {
-      "title": "Why do we study the جملة?",
-      "body": "A whole جملة may stand in the place of a single word: «زَيْدٌ **كَرِيمٌ**» and «زَيْدٌ **يُكْرِمُ الضَّيْفَ**». The first خبر is a word, and the second خبر is a جملة."
+      "title": "A sentence inside a sentence",
+      "body": "زَيْدٌ **صَادِقٌ** — Zayd is **truthful**. What do we say about Zayd? One word.\nزَيْدٌ **يُكْرِمُ الضَّيْفَ** — Zayd **honours the guest**. What do we say about him now? A whole sentence, with its own verb and doer.\nBoth fill the same place: the خبر. That is why a sentence, like a word, can have an إعراب."
     },
     {
-      "title": "اسمية وفعلية",
-      "body": "What counts is the word that is originally the **beginning** of the جملة:\n«زَيْدٌ قَائِمٌ» is a جملة اسمية.\n«قَامَ زَيْدٌ» is a جملة فعلية.\n«هَلْ قَامَ زَيْدٌ» is a جملة فعلية, because the حرف before it does not change it.\n«زَيْدًا أَكْرَمْتُ» is a جملة فعلية, because its مفعول was only put first."
+      "title": "Noun first or verb first?",
+      "body": "زَيْدٌ حَاضِرٌ — Zayd is here. It begins with a noun: **اسمية**.\nحَضَرَ زَيْدٌ — Zayd came. It begins with a verb: **فعلية**.\n**What counts is the real beginning.** Small words don’t count: هَلْ حَضَرَ زَيْدٌ؟ — Did Zayd come? Still فعلية. And an object put first doesn’t count: زَيْدًا أَكْرَمْتُ — It was Zayd I honoured. Still فعلية."
     },
     {
-      "title": "كبرى وصغرى",
-      "body": "**الكبرى**: a جملة whose مبتدأ has a خبر that is a جملة.\n**الصغرى**: a جملة that is a خبر.\n«زَيْدٌ أَبُوهُ مُنْطَلِقٌ»: the whole is كبرى, and «أَبُوهُ مُنْطَلِقٌ» is صغرى."
+      "title": "Big and small",
+      "body": "زَيْدٌ **أَبُوهُ كَرِيمٌ** — Zayd: **his father is generous**. (Zayd’s father is generous.)\nأَبُوهُ كَرِيمٌ is a sentence of its own, and it is the خبر of زَيْدٌ. It is the **صغرى**, the small one.\nThe whole thing is the **كبرى**, the big one."
     },
     {
-      "title": "الكلام والجملة",
-      "body": "Every كلام is a جملة, but not every جملة is a كلام. The جملة الشرط «إِنْ قَامَ زَيْدٌ» is a جملة, but it is not a كلام because it is not مفيد by itself."
+      "title": "جملة and كلام",
+      "body": "In Unit 1, كلام had to give a complete meaning. جملة is wider: a verb with its doer, or a مبتدأ with its خبر, is enough.\nإِنْ حَضَرَ زَيْدٌ — **If Zayd comes** … There is a verb and a doer, so it is a جملة. But the listener is still waiting, so it is not كلام."
     }
   ],
   "matn": "A لفظ that is مفيد is called كلام and جملة … Then the جملة is called اسمية if it begins with an اسم … and فعلية if it begins with a فعل.",
   "glosses": {
     "e1": [
       "the teacher",
-      "his character",
-      "(is) good"
+      "his work",
+      "(is) useful"
     ],
     "e2": [
-      "the bird",
+      "the father",
       "builds",
-      "its nest"
+      "his house"
     ],
     "e3": [
       "has",
@@ -42,70 +42,70 @@
     "e5": [
       "used to",
       "the man",
-      "advise",
-      "his children"
+      "help",
+      "people"
     ]
   },
   "why": {
-    "q1": "It was «قرأت الكتاب», and what counts is the original form.",
-    "q2": "Its beginning is originally a مبتدأ.",
-    "q3": "The خبر of «الشجرة» is the جملة «ثمرها ناضج».",
-    "q4": "This is what is the خبر of «المؤمن».",
-    "q5": "It has a فعل and a فاعل, but it is not مفيد by itself. As for «ماء المطر», it is not a جملة at all.",
-    "q6": "«شوارعها واسعة» is a جملة صغرى that is the خبر of «المدينة».",
-    "q7": "The حروف that come before it do not count.",
-    "q8": "A جملة fills the place of the خبر, which is مرفوع.",
-    "q9": "What is the خبر is الصغرى.",
-    "q10": "«هل» is a حرف that does not change the kind of جملة."
+    "q11": "It was the medicine that I drank. ـَ shows that الدَّوَاءَ is the object. Its real place is after the verb: “I drank the medicine”.",
+    "q2": "Indeed, knowledge is light. Take إِنَّ away and it begins with “knowledge”, a noun. There is no “particle sentence” in Arabic.",
+    "q12": "The tree: its fruit is ripe. “Its fruit is ripe” is a sentence of its own. In “the fruit **of the tree** is ripe” there is only one مبتدأ.",
+    "q4": "The believer: his tongue is truthful. What do we say about the believer? “His tongue is truthful.” That is the small sentence.",
+    "q5": "“If the rain falls” … then what? “The rain fell” and “the rain is falling” are complete. “The water of the rain” is not even a جملة: it has no خبر.",
+    "q13": "The school: its doors are open. “Its doors are open” is the small sentence, and it begins with أَبْوَابُهَا.",
+    "q7": "“Really”, because small words in front, and an object put first, don’t count.",
+    "q8": "One word could stand there, for example نُورٌ (light), and it would be مرفوع.",
+    "q9": "كبرى is the feminine of أَكْبَر, “bigger”. The one inside is صغرى, “smaller”.",
+    "q10": "Leave out هَلْ, and it begins with the verb يَنَامُ: فعلية."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of جملة is this?",
-      "correct": "فعلية, because its مفعول was only put first",
+    "q11": {
+      "prompt": "What kind of sentence is this?",
+      "correct": "فعلية: the object was only put first",
       "wrong": [
-        "اسمية, because it begins with an اسم",
-        "كبرى, because it contains two جملة",
-        "It is not a جملة"
+        "اسمية: it begins with a noun",
+        "كبرى: it holds two sentences",
+        "not a جملة at all"
       ]
     },
     "q2": {
-      "prompt": "Which kind of جملة is this?",
-      "correct": "اسمية, and the حرف before it does not affect its kind",
+      "prompt": "What kind of sentence is this?",
+      "correct": "اسمية: the small word before it doesn’t count",
       "wrong": [
-        "فعلية, because «إنّ» resembles a فعل",
-        "شبه جملة",
-        "حرفية, because it begins with a حرف"
+        "فعلية: إِنَّ is like a verb",
+        "شبه جملة: it is only a phrase",
+        "a “particle sentence”: it begins with a particle"
       ]
     },
-    "q3": {
-      "prompt": "Which of these is a جملة كبرى?"
+    "q12": {
+      "prompt": "Which one holds a smaller sentence inside it?"
     },
     "q4": {
-      "prompt": "Which is الجملة الصغرى here?",
+      "prompt": "Which part is the small sentence?",
       "correct": "لِسَانُهُ صَادِقٌ",
       "wrong": [
         "المُؤْمِنُ لِسَانُهُ",
         "المُؤْمِنُ صَادِقٌ",
-        "The whole جملة"
+        "the whole sentence"
       ]
     },
     "q5": {
-      "prompt": "Which of these is a جملة but not a كلام?"
+      "prompt": "Which one has a verb and a doer, but leaves you waiting (جملة, not كلام)?"
     },
-    "q6": {
-      "prompt": "Tap the second مبتدأ"
+    "q13": {
+      "prompt": "Tap the مبتدأ of the small sentence"
     },
     "q7": {
-      "text": "الجملة الاسمية originally begins with an {اسم}, and الجملة الفعلية begins with a {فعل}"
+      "text": "A جملة اسمية really begins with an {اسم} (noun). A جملة فعلية really begins with a {فعل} (verb)."
     },
     "q8": {
-      "text": "«العِلْمُ يَرْفَعُ أَهْلَهُ»: the whole is a جملة {كبرى}, and «يرفع أهله» is a جملة {صغرى} in the محل of {رفع} as a خبر"
+      "text": "العِلْمُ يَرْفَعُ أَهْلَهُ — Knowledge raises its people. The whole sentence is {كبرى} (big). يَرْفَعُ أَهْلَهُ, “raises its people”, is {صغرى} (small). It fills the place of the خبر, so it is في محل {رفع}."
     },
     "q9": {
-      "text": "A جملة whose مبتدأ has a خبر that is a جملة is called {كبرى/الكبرى}"
+      "text": "A sentence whose خبر is itself a sentence is called {كبرى/الكبرى}. Type the word for “big”."
     },
     "q10": {
-      "text": "«هَلْ يَنَامُ الطِّفْلُ؟» is a جملة {فعلية}"
+      "text": "هَلْ يَنَامُ الطِّفْلُ؟ — Is the child sleeping? What kind of جملة is it?\nجملة {فعلية}"
     }
   },
   "summary": [
@@ -114,28 +114,28 @@
         "text": "الجملة",
         "children": [
           {
-            "text": "by its beginning",
+            "text": "how does it begin?",
             "children": [
               {
-                "text": "اسمية",
-                "note": "زَيْدٌ قَائِمٌ"
+                "text": "with a noun (اسمية)",
+                "note": "زَيْدٌ حَاضِرٌ — Zayd is here"
               },
               {
-                "text": "فعلية",
-                "note": "قَامَ زَيْدٌ"
+                "text": "with a verb (فعلية)",
+                "note": "حَضَرَ زَيْدٌ — Zayd came"
               }
             ]
           },
           {
-            "text": "by its خبر",
+            "text": "is there a sentence inside?",
             "children": [
               {
-                "text": "كبرى",
-                "note": "its خبر is a جملة"
+                "text": "the big one (كبرى)",
+                "note": "its خبر is a sentence"
               },
               {
-                "text": "صغرى",
-                "note": "it is a خبر"
+                "text": "the small one (صغرى)",
+                "note": "it is that خبر"
               }
             ]
           }
@@ -144,9 +144,39 @@
     },
     {
       "points": [
-        "What counts is the original form: «زَيْدًا أَكْرَمْتُ» and «هَلْ قَامَ زَيْدٌ» are فعلية.",
-        "Every كلام is a جملة, but not every جملة is a كلام."
+        "Look for the real beginning: زَيْدًا أَكْرَمْتُ (it was Zayd I honoured) and هَلْ حَضَرَ زَيْدٌ (did Zayd come?) are both فعلية.",
+        "Every كلام is a جملة, but not every جملة is كلام: “if Zayd comes” is not complete."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The teacher’s **work is useful**.",
+    "e2": "The father **builds his house**.",
+    "e3": "Has the traveller **arrived**?",
+    "e4": "It was **the truth that I said**.",
+    "e5": "The man used to **help people**."
+  },
+  "glossary": {
+    "جملة": "a verb with its doer, or a مبتدأ with its خبر",
+    "كلام": "in grammar: speech that is complete and makes sense",
+    "جملة اسمية": "sentence that begins with a noun",
+    "جملة فعلية": "sentence that begins with a verb",
+    "جملة كبرى": "a big sentence: its خبر is itself a sentence",
+    "جملة صغرى": "a small sentence that is the خبر of another",
+    "مبتدأ": "what we’re talking about",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مبتدأ ثان": "a second مبتدأ inside the خبر",
+    "خبر المبتدأ الثاني": "what is said about the second مبتدأ",
+    "فعل مضارع": "verb for the present or future",
+    "ضمة مقدرة": "an implied u vowel, not heard",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف استفهام": "question particle",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مفعول به مقدم": "whom or what was acted on, put first",
+    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it"
+  }
 }

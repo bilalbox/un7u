@@ -1,21 +1,21 @@
 {
-  "goal": "Know the five kinds of منادى, which are مبني and which are منصوب.",
+  "goal": "Call someone: “O Zayd!”, “O seeker of knowledge!”, and know when the ending is fixed and when it is ـَ.",
   "cards": [
     {
-      "title": "النداء",
-      "body": "Asking the one you call to turn to you, with a حرف such as **يَا**, **أَيَا**, **هَيَا**, **أَيْ**, and الهمزة: «يَا زَيْدُ»."
+      "title": "Calling someone",
+      "body": "**يَا** زَيْد**ُ** — **O** Zayd!\nيَا is by far the most common word for calling. Older ones are أَيَا, هَيَا, أَيْ and the letter أَ. The person called is the **منادى**.\nCalling is like saying “I call Zayd”, so every منادى stands in the position of نصب. But not every one shows it."
     },
     {
-      "title": "مبني with its own sign of رفع",
-      "body": "**المفرد العلم**: «يَا زَيْدُ، يَا زَيْدَانِ، يَا زَيْدُونَ».\n**النكرة المقصودة**: calling a particular person in front of you, «يَا رَجُلُ».\nBoth are في محل نصب."
+      "title": "مفرد here means “just one word”",
+      "body": "As in the last lesson, مفرد does **not** mean “singular” here. It means that **no other word completes it**.\nيَا **مُسْلِمُونَ** — O Muslims! Many people, but one word with nothing to complete it: مفرد.\nيَا **طَالِبَ العِلْمِ** — O seeker of knowledge! One person, but العِلْمِ completes the word: not مفرد."
     },
     {
-      "title": "Only منصوب",
-      "body": "**النكرة غير المقصودة**: as when a blind person says «يَا رَجُلًا خُذْ بِيَدِي».\n**المضاف**: «يَا طَالِبَ العِلْمِ».\n**الشبيه بالمضاف**: what is joined to something that completes its meaning, «يَا طَالِعًا جَبَلًا»."
+      "title": "Fixed ending, as in رفع",
+      "body": "**A name** (المفرد العلم): يَا زَيْد**ُ** — O Zayd! يَا زَيْد**َانِ** — you two Zayds! يَا زَيْد**ُونَ** — you Zayds!\n**A particular person in front of you** (النكرة المقصودة): يَا رَجُل**ُ** — You there, man! You see him and you mean him.\nNo تنوين. The ending is fixed, in the position of نصب."
     },
     {
-      "title": "What مفرد means here",
-      "body": "What is not مضاف and not شبيه بالمضاف. So the مثنى and the جمع are included in it."
+      "title": "Truly منصوب",
+      "body": "**Anyone who can help** (النكرة غير المقصودة): a blind man calls يَا رَجُل**ًا** خُذْ بِيَدِي — **Somebody**, take my hand! He has no particular man in mind. Compare يَا رَجُل**ُ**, for the man you see.\n**A مضاف**: يَا طَالِب**َ** العِلْمِ — O seeker of knowledge!\n**Like a مضاف** (الشبيه بالمضاف): يَا طَالِع**ًا** جَبَلًا — O you who are climbing a mountain! جَبَلًا completes it, without إضافة."
     }
   ],
   "matn": "The منادى is of five kinds: المفرد العلم, النكرة المقصودة, النكرة غير المقصودة, المضاف, and المشبه بالمضاف. المفرد العلم and النكرة المقصودة are مبني with a ضمة and no تنوين, such as «يَا زَيْدُ» (O Zayd) and «يَا رَجُلُ» (O man). The other three can only be منصوب.",
@@ -27,93 +27,115 @@
     ],
     "e2": [
       "O",
-      "people",
-      "(of) the Book"
+      "seeker",
+      "(of) knowledge",
+      "be patient"
     ],
     "e3": [
-      "O",
-      "young man",
-      "say the name",
-      "(of) Allah"
+      "you there,",
+      "boy",
+      "wash for prayer"
     ],
     "e4": [
       "O",
-      "heedless one",
-      "wake up"
+      "(anyone who is) lazy",
+      "be careful"
     ],
     "e5": [
       "O",
-      "you who memorize",
-      "the Qur'an",
-      "rejoice"
+      "you who read",
+      "a book",
+      "come here"
     ],
     "e6": [
       "O",
       "Muslims",
-      "unite"
+      "be patient"
     ]
   },
   "why": {
-    "q1": "After it there is a مضاف إليه that is مخفوض.",
-    "q2": "It gives «كتبًا» its نصب, so it is joined to what completes its meaning, without إضافة.",
-    "q3": "It is a نكرة مقصودة, so it is مبني على الضم with no تنوين.",
-    "q4": "It is مبني with its own sign of رفع, and the مثنى is مرفوع with ألف.",
-    "q5": "A مضاف is منصوب.",
-    "q6": "It is a مفرد علم that is مبني على الضم في محل نصب.",
-    "q7": "A منادى is originally منصوب, so in form it is مبني and its محل is نصب.",
-    "q8": "Five kinds: المفرد العلم and النكرة المقصودة are مبني, while the other three are منصوب.",
-    "q9": "It is a منادى مضاف from الأسماء الخمسة, so it is منصوب with ألف.",
-    "q10": "It is منصوب with ياء because it is a جمع مذكر سالم, and its نون is dropped because of إضافة.",
-    "q11": "«يا» is the main one of حروف النداء.",
-    "q12": "The منادى is «عبد», which is مضاف, and لفظ الجلالة is the مضاف إليه."
+    "q13": "O owner of the car! السَّيَّارَةِ completes صَاحِبَ and has ـِ: this is إضافة.",
+    "q14": "عِلْمًا completes the meaning, seeking **what?**, but it has ـً, not ـٍ. So it is not إضافة, only like it.",
+    "q3": "You mean that very man, so the ending is fixed: ـُ, without تنوين. يَا شُرْطِيًّا would call any policeman who can hear.",
+    "q15": "“O person, **whoever you are**, help me!” Nobody in particular is meant, so it is truly منصوب: ـً. With ـُ you would be calling someone you see.",
+    "q4": "You two Muhammads, work hard! A منادى that is one word is fixed on the sign of رفع. For a dual that sign is ا.",
+    "q5": "العِلْمِ completes طَالِبَ, so it is a مضاف: منصوب, and without تنوين.",
+    "q6": "Fatimah, read the lesson! She is called by name, so her ending is fixed: ـُ.",
+    "q7": "What you hear is ـُ. But calling is like “I call Zayd”, so the position is نصب.",
+    "q8": "Five kinds in all: two fixed, three منصوب.",
+    "q9": "بَكْرٍ completes it: مضاف, so نصب. One of the five nouns shows نصب with ا: أَبَا.",
+    "q10": "مضاف is منصوب, so و becomes ي: مُعَلِّمِينَ. Before الخَيْرِ the ن drops: مُعَلِّمِي.",
+    "q11": "يَا calls anyone, near or far.",
+    "q12": "“O servant **of Allah**!” The one called is the servant: عَبْدَ. اللهِ completes it, so it is the مضاف إليه."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of منادى is it?"
+    "q13": {
+      "prompt": "“O owner **of the car**!” What kind of منادى is it?",
+      "correct": "مضاف, completed by a word with ـِ",
+      "wrong": [
+        "like a مضاف (شبيه بالمضاف)",
+        "a name (مفرد علم)",
+        "a particular person in front of you (نكرة مقصودة)"
+      ]
     },
-    "q2": {
-      "prompt": "Which kind of منادى is it?"
+    "q14": {
+      "prompt": "“O you who are seeking knowledge!” What kind of منادى is it?",
+      "correct": "like a مضاف (شبيه بالمضاف)",
+      "wrong": [
+        "مضاف",
+        "a particular person in front of you (نكرة مقصودة)",
+        "a name (مفرد علم)"
+      ]
     },
     "q3": {
-      "prompt": "You see a police officer in front of you and call that officer in particular. Which vowel marks do you choose?"
+      "prompt": "You see a policeman in front of you and call **him**. Which do you say?"
+    },
+    "q15": {
+      "prompt": "You are lost, and you see nobody. You call to **any** person who may hear. Which do you say?"
     },
     "q4": {
-      "prompt": "With what is the منادى مبني?"
+      "prompt": "“You two Muhammads!” The marked word has a fixed ending. What is it fixed on?"
     },
     "q5": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "“O seeker of knowledge, be patient!” Which one is correct?"
     },
     "q6": {
-      "prompt": "Tap the منادى"
+      "prompt": "Who is being called? Tap the منادى"
+    },
+    "q7": {
+      "text": "يَا زَيْدُ — O Zayd! He is called by name: {مفرد علم}. The ending is fixed: مبني على {الضم}. The position is في محل {نصب}."
+    },
+    "q8": {
+      "text": "Two kinds have a fixed ending: a name, and a common noun for someone you have in mind, النكرة {المقصودة}. Three kinds are منصوب: a common noun for anyone at all, a word joined to another by إضافة, and a word completed without إضافة. The last two are {^المضاف} and {^الشبيه بالمضاف}."
     },
     "q9": {
-      "text": "Put in the word «أَب» as مضاف to «بكر»: «يَا {أبا} بَكْرٍ»"
+      "text": "Call Abu Bakr: “O **father** of Bakr!” Which form of أَب fits?\nيَا {أبا} بَكْرٍ"
     },
     "q10": {
-      "text": "Call «مُعَلِّمُونَ» as مضاف to «الخير»: «يَا {معلمي} الخَيْرِ»"
+      "text": "Call out: “O **teachers of good**!” Change مُعَلِّمُونَ (teachers) so that it fits before الخَيْرِ:\nيَا {معلمي} الخَيْرِ"
     },
     "q11": {
-      "text": "Complete with the best known حرف النداء: «{يا} عَبْدَ اللهِ»"
+      "text": "**O** Abdullah! Type the most common word for calling:\n{يا} عَبْدَ اللهِ"
     },
     "q12": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المنادى",
+        "text": "المنادى: the one called",
         "children": [
           {
-            "text": "مبني with its own sign of رفع",
+            "text": "fixed ending, as in رفع",
             "children": [
               {
-                "text": "المفرد العلم",
-                "note": "يَا **زَيْدُ**"
+                "text": "a name (المفرد العلم)",
+                "note": "يَا **زَيْدُ** — O Zayd!"
               },
               {
-                "text": "النكرة المقصودة",
-                "note": "يَا **رَجُلُ**"
+                "text": "someone you mean (النكرة المقصودة)",
+                "note": "يَا **رَجُلُ** — You there, man!"
               }
             ]
           },
@@ -121,16 +143,16 @@
             "text": "منصوب",
             "children": [
               {
-                "text": "النكرة غير المقصودة",
-                "note": "يَا **رَجُلًا**"
+                "text": "anyone at all (النكرة غير المقصودة)",
+                "note": "يَا **رَجُلًا** — Somebody!"
               },
               {
                 "text": "المضاف",
-                "note": "يَا **طَالِبَ** العِلْمِ"
+                "note": "يَا **طَالِبَ** العِلْمِ — O seeker of knowledge!"
               },
               {
                 "text": "الشبيه بالمضاف",
-                "note": "يَا **طَالِعًا** جَبَلًا"
+                "note": "يَا **طَالِعًا** جَبَلًا — O you who are climbing a mountain!"
               }
             ]
           }
@@ -139,9 +161,34 @@
     },
     {
       "points": [
-        "A منادى that is مبني is في محل نصب.",
-        "The مثنى is مبني على الألف, and جمع المذكر السالم is مبني على الواو: «يَا مُسْلِمُونَ»."
+        "Even when the ending is fixed, the position is نصب: في محل نصب.",
+        "A dual is fixed on ا, a plural in ـُونَ on و: يَا مُسْلِمُونَ — O Muslims!"
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**O Khalid**, come here!",
+    "e2": "**O seeker** of knowledge, be patient!",
+    "e3": "**You there, boy**, wash for prayer!",
+    "e4": "**O anyone who is lazy**, be careful!",
+    "e5": "**O you who are reading** a book, come here!",
+    "e6": "**O Muslims**, be patient!"
+  },
+  "glossary": {
+    "منادى": "the person called: “O **Zayd**!”",
+    "حرف نداء": "calling particle: “O …”",
+    "علم": "a name, such as “Zayd”",
+    "نكرة مقصودة": "a common noun for someone you have in mind",
+    "شبيه بالمضاف": "a word completed by what follows, without إضافة",
+    "مضاف": "the first noun in “X of Y”",
+    "مبني": "a word whose ending stays fixed",
+    "في محل": "in the place of a رفع, نصب or خفض word",
+    "منصوب": "in the state of نصب",
+    "فعل أمر": "command, such as “write!”",
+    "فتحة": "a vowel (ـَ)",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مفعول به": "direct object"
+  }
 }

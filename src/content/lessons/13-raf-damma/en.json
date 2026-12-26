@@ -1,98 +1,101 @@
 {
-  "goal": "Know the four places where the ضمة is the sign of رفع.",
+  "goal": "Know the four kinds of word that show رفع with a ضمة.",
   "cards": [
     {
-      "title": "Four places",
-      "body": "The ضمة is the original sign of رفع, and it is found in:\n**الاسم المفرد**: «حَضَرَ الطَّالِبُ»\n**جمع التكسير**: «حَضَرَ الطُّلَّابُ»\n**جمع المؤنث السالم**: «حَضَرَتِ الطَّالِبَاتُ»\n**المضارع** with nothing attached to its end: «يَحْضُرُ»"
+      "title": "Four kinds of word, one sign",
+      "body": "وَصَلَ **الطَّالِبُ** — **The student** arrived. One person: مفرد.\nوَصَلَ **الطُّلَّابُ** — **The students** arrived. A plural with a new shape: جمع تكسير.\nوَصَلَتِ **الطَّالِبَاتُ** — **The female students** arrived. A plural in ـَات: جمع مؤنث سالم.\n**يَرْجِعُ** الطَّالِبُ — The student **is coming back**. A مضارع with nothing added at its end.\nAll four are مرفوع, and all four end in ـُ."
     },
     {
-      "title": "المفرد وجمع التكسير",
-      "body": "**مفرد** here means what is not مثنى, not جمع, and not one of الأسماء الخمسة.\n**جمع التكسير**: a plural in which the form of the مفرد has changed: «كِتَاب» → «كُتُب»."
+      "title": "The “broken” plural • جمع تكسير",
+      "body": "وَلَد (boy) → **أَوْلَاد** (boys)\nرَجُل (man) → **رِجَال** (men)\nبَيْت (house) → **بُيُوت** (houses)\nLike “man, men” in English, the word itself changes shape. Arabic calls this a broken plural: **جمع تكسير**."
     },
     {
-      "title": "جمع المؤنث السالم",
-      "body": "A plural made by **adding ألف and تاء**: «مُسْلِمَة» → «مُسْلِمَات». But «أَبْيَات» is a جمع تكسير because its تاء is original, from «بَيْت», and «قُضَاة» is also a جمع تكسير because its ألف is original."
+      "title": "Adding ـَات • جمع مؤنث سالم",
+      "body": "مُسْلِمَة (Muslim woman) → مُسْلِمَ**ات** (Muslim women)\nطَالِبَة (female student) → طَالِبَ**ات**\nBoth ا and ت must be **added**. Look out for these:\nأَبْيَات (lines of verse) comes from بَيْت, which already has the ت.\nقُضَاة (judges) comes from قَاضٍ; its ا stands for a root letter.\nBoth are broken plurals."
     },
     {
-      "title": "Nothing attached to its end",
-      "body": "This means it is not joined to ألف الاثنين, واو الجماعة, ياء المخاطبة, نون التوكيد, or نون النسوة."
+      "title": "“Nothing added at its end”",
+      "body": "**يَكْتُبُ** — he writes. It ends at its own last letter, so it takes ـُ.\nيَكْتُبَ**انِ** (they two write), يَكْتُبُ**ونَ** (they write), تَكْتُبِ**ينَ** (you, a woman, write): something has been added for the doer, so the ضمة is not the sign here. The next lesson shows what is."
     }
   ],
   "matn": "رفع has four signs: the ضمة, the واو, the ألف, and the نون. The ضمة is a sign of رفع in four places: in الاسم المفرد, in جمع التكسير, in جمع المؤنث السالم, and in the فعل مضارع that has nothing attached to its end.",
   "glosses": {
     "e1": [
-      "fell",
+      "came down",
       "the rain"
     ],
     "e2": [
-      "books",
-      "(are) friends"
+      "the doors",
+      "(are) open"
     ],
     "e3": [
       "arrived",
       "the (female) teachers"
     ],
     "e4": [
-      "cultivates",
-      "the farmer",
-      "the land"
+      "is opening",
+      "the manager",
+      "the door"
     ],
     "e5": [
-      "attended",
+      "sat down",
       "the judges"
     ],
     "e6": [
-      "strive",
-      "the mothers",
-      "for good"
+      "forget",
+      "people",
+      "the lesson"
     ]
   },
   "why": {
-    "q1": "Its ألف and تاء are added. The تاء in «أبيات» and «أصوات» is original, and so is the ألف in «قضاة».",
-    "q2": "Its مفرد is «حديقة», and its form changed in the plural.",
-    "q3": "Nothing is attached to its end, while the others are مرفوع with ثبوت النون.",
-    "q4": "Its مفرد is «مسجد» and its form changed, while «المسلمات» is a جمع مؤنث سالم.",
-    "q5": "«تحرس» is a مضارع not joined to any of the things mentioned, and الهاء is the مفعول به.",
-    "q6": "These are the four places in the matn.",
-    "q7": "ألف and تاء were added to «طالبة».",
-    "q8": "The form of its مفرد changed, so it is a جمع تكسير.",
-    "q9": "The تاء of the مفرد is dropped, then ألف and تاء are added.",
-    "q10": "The ضمة is the original sign, while الواو, الألف, and النون stand in for it.",
-    "q11": "The فعل ends in ألف, and ألف cannot carry a vowel mark."
+    "q12": "شَجَرَة (tree) → شَجَرَات (trees): ا and ت are both added. In أَبْيَات the ت already belongs to بَيْت, and قُضَاة (judges) and أَبْوَاب (doors) are broken plurals.",
+    "q13": "The boys played in the market. وَلَد became أَوْلَاد: the shape of the word changed. As the doer it takes ـُ.",
+    "q3": "يَقْرَأُ (he reads) has nothing added. The others have an ending for “they”, “you (a woman)” and “they two”.",
+    "q14": "The Muslim women visited the houses. بَيْت (house) changed its shape to بُيُوت. المُسْلِمَاتُ only added ـَات.",
+    "q15": "The children are playing and the mother is laughing. تَضْحَكُ ends in its own ك with ـُ. يَلْعَبُونَ has ـُونَ added for “they”.",
+    "q6": "These are the four places in the matn. The dual (المثنى) and the masculine plural in ـُونَ use letters instead.",
+    "q7": "Who succeeded? They did. طَالِبَة took ـَات, and the final ت carries ـُ.",
+    "q16": "وَلَد → أَوْلَاد. As the doer it is مرفوع: الأَوْلَادُ.",
+    "q17": "Take off the ة and add ـَات. As the doer: المُسْلِمَاتُ.",
+    "q10": "ضمة is the basic sign. In the next lesson و, ا and ن stand in for it.",
+    "q18": "yansā ends in a long ā, which takes no vowel. The verb is still مرفوع."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which word is a جمع مؤنث سالم?"
+    "q12": {
+      "prompt": "Which word is a جمع مؤنث سالم: a plural made by adding ـَات?"
     },
-    "q2": {
-      "prompt": "Why is the marked word مرفوع with a ضمة?",
-      "correct": "Because it is a جمع تكسير",
+    "q13": {
+      "prompt": "Why does the marked word show رفع with a ضمة?",
+      "correct": "It is a broken plural (جمع تكسير)",
       "wrong": [
-        "Because it is an اسم مفرد",
-        "Because it is a جمع مؤنث سالم",
-        "Because it is a فعل مضارع"
+        "It is singular (مفرد)",
+        "It is a plural in ـَات (جمع مؤنث سالم)",
+        "It is a فعل مضارع"
       ]
     },
     "q3": {
-      "prompt": "Which فعل is مرفوع with a ضمة?"
+      "prompt": "Which verb shows رفع with a ضمة?"
     },
-    "q4": {
-      "prompt": "Tap the جمع التكسير"
+    "q14": {
+      "prompt": "Tap the broken plural (جمع تكسير)"
     },
-    "q5": {
-      "prompt": "Tap the فعل that is مرفوع with a ضمة"
+    "q15": {
+      "prompt": "Tap the verb that is مرفوع with a ضمة"
     },
     "q6": {
-      "text": "The ضمة is a sign of رفع in: the اسم that is {المفرد}, جمع {التكسير}, «جمع {المؤنث} السالم», and the فعل {المضارع}"
+      "text": "A ضمة is the sign of رفع in: the singular noun (الاسم {المفرد}), the broken plural (جمع {التكسير}), the ـَات plural (جمع {المؤنث} السالم), and the present/future verb (الفعل {المضارع})."
     },
-    "q8": {
-      "text": "Turn «كِتَاب» into a جمع تكسير: «هَذِهِ {كتب} مُفِيدَةٌ»"
+    "q7": {
+      "text": "نَجَحَتِ الطَّالِبَاتُ — The female students succeeded. الطَّالِبَاتُ is the doer ({فاعل}). Its sign of رفع is {الضمة}, because it is a feminine plural (جمع {مؤنث} سالم)."
     },
-    "q9": {
-      "text": "Turn «مُؤْمِنَة» into a جمع مؤنث سالم: «{المؤمنات/مؤمنات} صَابِرَاتٌ»"
+    "q16": {
+      "text": "The boys laughed. Make وَلَد (boy) plural:\nضَحِكَ {الأولاد/أولاد}"
+    },
+    "q17": {
+      "text": "The Muslim women told the truth. Make مُسْلِمَة (Muslim woman) plural:\nصَدَقَتِ {المسلمات/مسلمات}"
     },
     "q10": {
-      "prompt": "How many signs does رفع have?",
+      "prompt": "How many signs of رفع are there in all?",
       "correct": "Four",
       "wrong": [
         "Three",
@@ -100,13 +103,13 @@
         "One"
       ]
     },
-    "q11": {
-      "prompt": "In «يَرْضَى الأَبُ», what about the ضمة of the فعل «يرضى»?",
-      "correct": "مقدرة because of تعذر",
+    "q18": {
+      "prompt": "يَنْسَى الطِّفْلُ — The child forgets. What about the ضمة on يَنْسَى?",
+      "correct": "It is implied: ا can’t carry a vowel (تعذر)",
       "wrong": [
-        "مقدرة because of ثقل",
-        "It appears (ظاهرة)",
-        "There is no ضمة because the فعل is مبني"
+        "It is implied: it would be heavy (ثقل)",
+        "You can hear it",
+        "There is none: the verb is مبني"
       ]
     }
   },
@@ -114,34 +117,60 @@
     {
       "table": {
         "head": [
-          "Place",
+          "Kind of word",
           "Example"
         ],
         "rows": [
           [
-            "الاسم المفرد",
-            "حَضَرَ **الطَّالِبُ**"
+            "مفرد (singular)",
+            "وَصَلَ **الطَّالِبُ** — The student arrived."
           ],
           [
-            "جمع التكسير",
-            "حَضَرَ **الطُّلَّابُ**"
+            "جمع تكسير",
+            "وَصَلَ **الطُّلَّابُ** — The students arrived."
           ],
           [
-            "جمع المؤنث السالم",
-            "حَضَرَتِ **الطَّالِبَاتُ**"
+            "جمع مؤنث سالم",
+            "وَصَلَتِ **الطَّالِبَاتُ** — The female students arrived."
           ],
           [
-            "المضارع with nothing attached",
-            "**يَحْضُرُ**"
+            "مضارع, nothing added",
+            "**يَرْجِعُ** — he comes back"
           ]
         ]
       }
     },
     {
       "points": [
-        "In a جمع التكسير the form of the مفرد changes, while in a جمع المؤنث السالم ألف and تاء are added.",
-        "«أَبْيَات» and «قُضَاة» are جمع تكسير because one of their letters is original."
+        "A جمع تكسير changes the word’s shape. A جمع مؤنث سالم adds ا and ت.",
+        "أَبْيَات and قُضَاة are broken plurals: one of the two letters is not an addition."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The rain** came down.",
+    "e2": "**The doors** are **open**.",
+    "e3": "**The teachers** (women) arrived.",
+    "e4": "The manager **is opening** the door.",
+    "e5": "**The judges** sat down.",
+    "e6": "**People forget** the lesson."
+  },
+  "glossary": {
+    "رفع": "the state of doers and topics; basic sign ـُ",
+    "مفرد": "a single word, or singular",
+    "جمع تكسير": "plural that changes the word’s shape",
+    "جمع مؤنث سالم": "regular feminine plural: ـَات",
+    "مضارع": "the form for the present or future",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "فعل مضارع": "verb for the present or future",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "ضمة مقدرة": "an implied u vowel, not heard"
+  }
 }

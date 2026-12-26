@@ -1,34 +1,34 @@
 {
-  "goal": "Beralih dari إعراب kata ke إعراب kalimat, dan membedakan الجملة الكبرى dari الجملة الصغرى.",
+  "goal": "Naik dari kata ke kalimat: satu kalimat utuh bisa mengerjakan tugas satu kata.",
   "cards": [
     {
-      "title": "Mengapa kita mempelajari جملة?",
-      "body": "Satu جملة utuh bisa menempati kedudukan satu kata: «زَيْدٌ **كَرِيمٌ**» dan «زَيْدٌ **يُكْرِمُ الضَّيْفَ**». خبر yang pertama berupa kata, dan خبر yang kedua berupa جملة."
+      "title": "Kalimat di dalam kalimat",
+      "body": "زَيْدٌ **صَادِقٌ** — Zaid **jujur**. Apa keterangan tentang Zaid? Satu kata.\nزَيْدٌ **يُكْرِمُ الضَّيْفَ** — Zaid **memuliakan tamu itu**. Apa keterangan tentangnya sekarang? Satu kalimat utuh, dengan kata kerja dan pelakunya sendiri.\nKeduanya mengisi tempat yang sama: خبر. Karena itulah kalimat, seperti kata, bisa punya إعراب."
     },
     {
-      "title": "اسمية وفعلية",
-      "body": "Patokannya adalah kata yang pada asalnya menjadi **awal** جملة:\n«زَيْدٌ قَائِمٌ» adalah جملة اسمية.\n«قَامَ زَيْدٌ» adalah جملة فعلية.\n«هَلْ قَامَ زَيْدٌ» adalah جملة فعلية, karena حرف sebelumnya tidak mengubahnya.\n«زَيْدًا أَكْرَمْتُ» adalah جملة فعلية, karena مفعول-nya hanya didahulukan."
+      "title": "Diawali kata benda atau kata kerja?",
+      "body": "زَيْدٌ حَاضِرٌ — Zaid hadir. Diawali kata benda: **اسمية**.\nحَضَرَ زَيْدٌ — Zaid datang. Diawali kata kerja: **فعلية**.\n**Yang dihitung adalah awal yang sebenarnya.** Kata kecil tidak dihitung: هَلْ حَضَرَ زَيْدٌ؟ — Apakah Zaid datang? Tetap فعلية. Objek yang didahulukan juga tidak dihitung: زَيْدًا أَكْرَمْتُ — Zaidlah yang kumuliakan. Tetap فعلية."
     },
     {
-      "title": "كبرى وصغرى",
-      "body": "**الكبرى**: جملة yang خبر dari مبتدأ-nya berupa جملة.\n**الصغرى**: جملة yang menjadi خبر.\n«زَيْدٌ أَبُوهُ مُنْطَلِقٌ»: seluruhnya كبرى, dan «أَبُوهُ مُنْطَلِقٌ» صغرى."
+      "title": "Besar dan kecil",
+      "body": "زَيْدٌ **أَبُوهُ كَرِيمٌ** — Zaid, **ayahnya dermawan**.\nأَبُوهُ كَرِيمٌ adalah kalimat tersendiri, dan menjadi خبر bagi زَيْدٌ. Inilah **صغرى**, kalimat kecil.\nKeseluruhannya adalah **كبرى**, kalimat besar."
     },
     {
-      "title": "الكلام والجملة",
-      "body": "Setiap كلام adalah جملة, tetapi tidak setiap جملة adalah كلام. جملة الشرط «إِنْ قَامَ زَيْدٌ» adalah جملة, tetapi bukan كلام karena sendirian ia tidak مفيد."
+      "title": "جملة dan كلام",
+      "body": "Di Unit 1, كلام harus memberi makna yang lengkap. جملة lebih luas: cukup ada kata kerja dengan pelakunya, atau مبتدأ dengan خبر.\nإِنْ حَضَرَ زَيْدٌ — **Jika Zaid datang** … Ada kata kerja dan pelaku, jadi ini جملة. Tetapi pendengar masih menunggu, jadi ini bukan كلام."
     }
   ],
   "matn": "لفظ yang مفيد disebut كلام dan جملة … Kemudian جملة itu disebut اسمية jika diawali اسم … dan فعلية jika diawali فعل.",
   "glosses": {
     "e1": [
       "guru itu",
-      "akhlaknya",
-      "baik"
+      "pekerjaannya",
+      "bermanfaat"
     ],
     "e2": [
-      "burung itu",
+      "ayah itu",
       "membangun",
-      "sarangnya"
+      "rumahnya"
     ],
     "e3": [
       "apakah",
@@ -42,70 +42,70 @@
     "e5": [
       "dahulu",
       "lelaki itu",
-      "menasihati",
-      "anak-anaknya"
+      "membantu",
+      "orang-orang"
     ]
   },
   "why": {
-    "q1": "Asalnya «قرأت الكتاب», dan patokannya adalah asalnya.",
-    "q2": "Awalnya pada asalnya adalah مبتدأ.",
-    "q3": "خبر dari «الشجرة» adalah جملة «ثمرها ناضج».",
-    "q4": "Ialah yang menjadi خبر bagi «المؤمن».",
-    "q5": "Di dalamnya ada فعل dan فاعل, tetapi sendirian ia tidak مفيد. Adapun «ماء المطر» sama sekali bukan جملة.",
-    "q6": "«شوارعها واسعة» adalah جملة صغرى yang menjadi خبر bagi «المدينة».",
-    "q7": "حرف-حرف di depannya tidak diperhitungkan.",
-    "q8": "Tempat خبر yang مرفوع diisi oleh جملة.",
-    "q9": "Yang menjadi خبر itulah الصغرى.",
-    "q10": "«هل» adalah حرف yang tidak mengubah jenis جملة."
+    "q11": "Obat itulah yang kuminum. ـَ menunjukkan bahwa الدَّوَاءَ adalah objek. Tempat aslinya setelah kata kerja: “aku minum obat”.",
+    "q2": "Sesungguhnya ilmu adalah cahaya. Tanpa إِنَّ, kalimatnya diawali “ilmu”, kata benda. Dalam bahasa Arab tidak ada “kalimat partikel”.",
+    "q12": "Pohon itu, buahnya matang. “Buahnya matang” adalah kalimat tersendiri. Pada “buah **pohon itu** matang” hanya ada satu مبتدأ.",
+    "q4": "Orang mukmin, lidahnya jujur. Apa keterangan tentang orang mukmin? “Lidahnya jujur.” Itulah kalimat kecilnya.",
+    "q5": "“Jika hujan turun” … lalu apa? “Hujan turun” dan “hujan sedang turun” sudah lengkap. “Air hujan” bahkan bukan جملة: tidak ada خبر.",
+    "q13": "Sekolah itu, pintu-pintunya terbuka. “Pintu-pintunya terbuka” adalah kalimat kecilnya, dan diawali أَبْوَابُهَا.",
+    "q7": "“Pada asalnya”, karena kata kecil di depan dan objek yang didahulukan tidak dihitung.",
+    "q8": "Satu kata bisa menempati tempat itu, misalnya نُورٌ (cahaya), dan statusnya مرفوع.",
+    "q9": "كبرى adalah bentuk feminin أَكْبَر, “lebih besar”. Yang di dalamnya adalah صغرى, “lebih kecil”.",
+    "q10": "Tanpa هَلْ, kalimatnya diawali kata kerja يَنَامُ: فعلية."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis جملة ini?",
-      "correct": "فعلية, karena مفعول-nya hanya didahulukan",
+    "q11": {
+      "prompt": "Jenis kalimat apakah ini?",
+      "correct": "فعلية: objeknya hanya didahulukan",
       "wrong": [
-        "اسمية, karena diawali اسم",
-        "كبرى, karena berisi dua جملة",
-        "Bukan جملة"
+        "اسمية: diawali kata benda",
+        "كبرى: berisi dua kalimat",
+        "bukan جملة"
       ]
     },
     "q2": {
-      "prompt": "Apa jenis جملة ini?",
-      "correct": "اسمية, dan حرف sebelumnya tidak berpengaruh pada jenisnya",
+      "prompt": "Jenis kalimat apakah ini?",
+      "correct": "اسمية: kata kecil sebelumnya tidak dihitung",
       "wrong": [
-        "فعلية, karena «إنّ» mirip فعل",
-        "شبه جملة",
-        "حرفية, karena diawali حرف"
+        "فعلية: إِنَّ mirip kata kerja",
+        "شبه جملة: ini hanya frasa",
+        "“kalimat partikel”: diawali partikel"
       ]
     },
-    "q3": {
-      "prompt": "Mana yang merupakan جملة كبرى?"
+    "q12": {
+      "prompt": "Kalimat mana yang memuat kalimat kecil di dalamnya?"
     },
     "q4": {
-      "prompt": "Mana الجملة الصغرى di sini?",
+      "prompt": "Bagian mana yang merupakan kalimat kecil?",
       "correct": "لِسَانُهُ صَادِقٌ",
       "wrong": [
         "المُؤْمِنُ لِسَانُهُ",
         "المُؤْمِنُ صَادِقٌ",
-        "Seluruh جملة itu"
+        "seluruh kalimat"
       ]
     },
     "q5": {
-      "prompt": "Mana yang merupakan جملة tetapi bukan كلام?"
+      "prompt": "Mana yang punya kata kerja dan pelaku, tetapi membuatmu masih menunggu (جملة, bukan كلام)?"
     },
-    "q6": {
-      "prompt": "Ketuk مبتدأ kedua"
+    "q13": {
+      "prompt": "Ketuk مبتدأ kalimat kecilnya"
     },
     "q7": {
-      "text": "الجملة الاسمية pada asalnya diawali {اسم}, dan الجملة الفعلية diawali {فعل}"
+      "text": "جملة اسمية pada asalnya diawali {اسم} (kata benda). جملة فعلية diawali {فعل} (kata kerja)."
     },
     "q8": {
-      "text": "«العِلْمُ يَرْفَعُ أَهْلَهُ»: seluruhnya adalah جملة {كبرى}, dan «يرفع أهله» adalah جملة {صغرى} dalam محل {رفع} sebagai خبر"
+      "text": "العِلْمُ يَرْفَعُ أَهْلَهُ — Ilmu meninggikan pemiliknya. Seluruh kalimat adalah {كبرى} (besar). يَرْفَعُ أَهْلَهُ, “meninggikan pemiliknya”, adalah {صغرى} (kecil). Ia mengisi tempat خبر, jadi في محل {رفع}."
     },
     "q9": {
-      "text": "جملة yang خبر dari مبتدأ-nya berupa جملة disebut {كبرى/الكبرى}"
+      "text": "Kalimat yang خبر di dalamnya juga berupa kalimat disebut {كبرى/الكبرى}. Ketik kata yang berarti “besar”."
     },
     "q10": {
-      "text": "«هَلْ يَنَامُ الطِّفْلُ؟» adalah جملة {فعلية}"
+      "text": "هَلْ يَنَامُ الطِّفْلُ؟ — Apakah anak kecil itu tidur? Jenis جملة apakah ini?\nجملة {فعلية}"
     }
   },
   "summary": [
@@ -114,28 +114,28 @@
         "text": "الجملة",
         "children": [
           {
-            "text": "menurut awalnya",
+            "text": "bagaimana awalnya?",
             "children": [
               {
-                "text": "اسمية",
-                "note": "زَيْدٌ قَائِمٌ"
+                "text": "kata benda (اسمية)",
+                "note": "زَيْدٌ حَاضِرٌ — Zaid hadir"
               },
               {
-                "text": "فعلية",
-                "note": "قَامَ زَيْدٌ"
+                "text": "kata kerja (فعلية)",
+                "note": "حَضَرَ زَيْدٌ — Zaid datang"
               }
             ]
           },
           {
-            "text": "menurut خبر-nya",
+            "text": "adakah kalimat di dalamnya?",
             "children": [
               {
-                "text": "كبرى",
-                "note": "خبر-nya جملة"
+                "text": "yang besar (كبرى)",
+                "note": "خبر di dalamnya berupa kalimat"
               },
               {
-                "text": "صغرى",
-                "note": "menjadi خبر"
+                "text": "yang kecil (صغرى)",
+                "note": "kalimat itulah yang menjadi خبر"
               }
             ]
           }
@@ -144,9 +144,39 @@
     },
     {
       "points": [
-        "Patokannya adalah asalnya: «زَيْدًا أَكْرَمْتُ» dan «هَلْ قَامَ زَيْدٌ» adalah فعلية.",
-        "Setiap كلام adalah جملة, tetapi tidak setiap جملة adalah كلام."
+        "Cari awal yang sebenarnya: زَيْدًا أَكْرَمْتُ (Zaidlah yang kumuliakan) dan هَلْ حَضَرَ زَيْدٌ (apakah Zaid datang?) sama-sama فعلية.",
+        "Setiap كلام adalah جملة, tetapi tidak setiap جملة adalah كلام: “jika Zaid datang” belum lengkap."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Guru itu, **pekerjaannya bermanfaat**.",
+    "e2": "Ayah itu **membangun rumahnya**.",
+    "e3": "Apakah musafir itu **telah tiba**?",
+    "e4": "**Kebenaranlah yang kukatakan**.",
+    "e5": "Dahulu lelaki itu **membantu orang-orang**."
+  },
+  "glossary": {
+    "جملة": "kata kerja dengan pelakunya, atau مبتدأ dengan خبر",
+    "كلام": "dalam nahwu: ucapan yang lengkap dan bermakna",
+    "جملة اسمية": "kalimat yang diawali kata benda",
+    "جملة فعلية": "kalimat yang diawali kata kerja",
+    "جملة كبرى": "kalimat besar: خبر di dalamnya juga berupa kalimat",
+    "جملة صغرى": "kalimat kecil yang menjadi خبر dalam kalimat lain",
+    "مبتدأ": "pokok pembicaraan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مبتدأ ثان": "مبتدأ kedua di dalam خبر",
+    "خبر المبتدأ الثاني": "keterangan tentang مبتدأ kedua",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف استفهام": "partikel tanya",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مفعول به مقدم": "objek yang didahulukan",
+    "اسم «كان»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  }
 }

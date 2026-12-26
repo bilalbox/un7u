@@ -1,34 +1,34 @@
 {
-  "goal": "Membedakan kata yang akhirnya berubah dan kata yang akhirnya selalu tetap.",
+  "goal": "Bedakan kata yang akhirnya berubah (معرب) dari kata yang akhirnya selalu tetap (مبني).",
   "cards": [
     {
-      "title": "المعرب",
-      "body": "Kata yang **akhirnya berubah** jika kedudukannya dalam kalimat berubah:\n«حَضَرَ **الضَّيْفُ**»\n«أَكْرَمْتُ **الضَّيْفَ**»\n«ذَهَبْتُ إِلَى **الضَّيْفِ**»"
+      "title": "Akhirnya berubah • المعرب",
+      "body": "وَصَلَ **الضَّيْفُ** — **Tamu itu** tiba.\nرَأَيْتُ **الضَّيْفَ** — Aku melihat **tamu itu**.\nذَهَبْتُ إِلَى **الضَّيْفِ** — Aku pergi kepada **tamu itu**.\nTamu itu tiba, dilihat, lalu didatangi: fungsinya berbeda, akhirannya pun berbeda ـُ ـَ ـِ. Kata seperti ini disebut **معرب**."
     },
     {
-      "title": "المبني",
-      "body": "Kata yang **akhirnya selalu tetap** di mana pun letaknya:\n«حَضَرَ **هَؤُلَاءِ**»\n«أَكْرَمْتُ **هَؤُلَاءِ**»\n«ذَهَبْتُ إِلَى **هَؤُلَاءِ**»"
+      "title": "Akhirnya tetap • المبني",
+      "body": "وَصَلَ **هَؤُلَاءِ** — **Mereka ini** tiba.\nرَأَيْتُ **هَؤُلَاءِ** — Aku melihat **mereka ini**.\nذَهَبْتُ إِلَى **هَؤُلَاءِ** — Aku pergi kepada **mereka ini**.\nFungsinya sama-sama berbeda, tetapi akhirannya selalu ـِ. Kata seperti ini disebut **مبني**: “dibangun”, tetap seperti tembok."
     },
     {
-      "title": "المعربات",
-      "body": "**Sebagian besar اسم**: «رَجُل، كِتَاب، مُحَمَّد».\n**فعل مضارع**: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ», kecuali jika bersambung dengan نون النسوة atau نون التوكيد, maka ia مبني."
+      "title": "Apa saja yang berubah?",
+      "body": "**Kebanyakan kata benda**: رَجُل (lelaki), كِتَاب (buku), مُحَمَّد (Muhammad).\n**فعل مضارع** juga:\nيَكْتُبُ — dia menulis\nلَنْ يَكْتُبَ — dia tidak akan menulis\nلَمْ يَكْتُبْ — dia tidak menulis (lampau)\nPengecualiannya adalah مضارع yang diakhiri ن untuk “mereka (perempuan)” atau ن penegas. Itu مبني."
     },
     {
-      "title": "المبنيات",
-      "body": "Semua **حرف**, فعل **ماضٍ**, dan فعل **أمر**.\nDari golongan اسم: **ضمير**, **اسم إشارة**, **اسم موصول**, اسم استفهام, dan اسم شرط, kecuali beberapa yang dikecualikan."
+      "title": "Apa saja yang tetap?",
+      "body": "**Semua حرف**: مِنْ (dari), هَلْ (apakah)\n**Bentuk lampau dan perintah**: كَتَبَ (dia telah menulis), اُكْتُبْ (tulislah!)\nBeberapa kelompok kata benda: **kata ganti** (هُوَ dia), **kata tunjuk** (هَذَا ini), **kata penghubung** (الَّذِي yang), serta kata tanya dan kata syarat, dengan sedikit pengecualian."
     },
     {
-      "title": "Bagaimana mengenalinya?",
-      "body": "Taruh kata itu di tiga tempat: «حَضَرَ …», «رَأَيْتُ …», «مَرَرْتُ بِـ…», lalu lihat akhirnya: berubah atau selalu tetap?"
+      "title": "Uji kata apa pun",
+      "body": "Letakkan kata itu di tiga tempat dan perhatikan akhirnya:\nوَصَلَ … — … tiba\nرَأَيْتُ … — Aku melihat …\nذَهَبْتُ إِلَى … — Aku pergi kepada …\nJika akhirannya berbeda-beda, kata itu معرب. Jika selalu sama, مبني."
     }
   ],
   "glosses": {
     "e1": [
-      "datang",
+      "tiba",
       "tamu itu"
     ],
     "e2": [
-      "aku memuliakan",
+      "aku melihat",
       "tamu itu"
     ],
     "e3": [
@@ -37,11 +37,11 @@
       "tamu itu"
     ],
     "e4": [
-      "datang",
+      "tiba",
       "mereka ini"
     ],
     "e5": [
-      "aku memuliakan",
+      "aku melihat",
       "mereka ini"
     ],
     "e6": [
@@ -50,76 +50,76 @@
       "mereka ini"
     ]
   },
-  "why": {
-    "q1": "Kita mengatakan «كِتَابٌ، كِتَابًا، كِتَابٍ», jadi akhirnya berubah.",
-    "q2": "Ia اسم إشارة, dan akhirnya selalu فتحة.",
-    "q3": "Akhirnya berubah: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ».",
-    "q4": "Akhir حرف tidak berubah walaupun letaknya berubah.",
-    "q5": "Mula-mula ia menjadi فاعل, kemudian menjadi مفعول به.",
-    "q6": "اسم إشارة itu مبني. «من» juga مبني, tetapi ia حرف.",
-    "q7": "«من» adalah اسم استفهام dan «هذا» adalah اسم إشارة. Keduanya مبني.",
-    "q8": "Ia مضارع, sedangkan «جلس» itu ماضٍ dan مبني.",
-    "q9": "Inilah hal pertama yang Anda perhatikan ketika meng-إعراب suatu kata.",
-    "q10": "Sebagian besar اسم itu معرب.",
-    "q11": "Lawannya adalah معرب.",
-    "q12": "Semua ضمير itu مبني."
-  },
   "notice": {
-    "e1": "Lihat akhir kata «الضيف», lalu bandingkan dengan akhirnya pada dua contoh berikutnya.",
-    "e2": "Apakah akhir kata «الضيف» masih seperti tadi?",
-    "e3": "Sudah berapa harakat yang Anda lihat di akhir «الضيف»?",
-    "e4": "Kita menaruh «هؤلاء» di tempat «الضيف». Lihat akhirnya.",
-    "e5": "Apakah akhir «هؤلاء» berubah seperti akhir «الضيف»?",
-    "e6": "Jadi, apa perbedaan «الضيف» dan «هؤلاء»?"
+    "e1": "Lihat harakat terakhir الضَّيْفُ (tamu itu). Bandingkan dengan dua contoh berikutnya.",
+    "e2": "Tamunya sama. Apakah akhirannya juga masih sama?",
+    "e3": "Sudah berapa akhiran berbeda yang dimiliki kata ini?",
+    "e4": "Sekarang هَؤُلَاءِ (mereka ini) menggantikan tamu itu. Lihat akhirannya.",
+    "e5": "Apakah هَؤُلَاءِ berubah seperti الضَّيْفَ di tempat yang sama?",
+    "e6": "Jadi, apa perbedaan الضَّيْف dan هَؤُلَاءِ?"
+  },
+  "why": {
+    "q1": "Kita mengatakan كِتَابٌ, كِتَابًا, كِتَابٍ (sebuah buku) sesuai fungsinya. هَذَا (ini), الَّذِي (yang), dan نَحْنُ (kami) selalu sama.",
+    "q13": "أُولَئِكَ (mereka itu) adalah kata tunjuk dan selalu berakhiran ـَ. Pintu, pasar, dan Muhammad berubah: بَابٌ, بَابًا, بَابٍ.",
+    "q3": "Bentuk مضارع berubah: يَكْتُبُ (dia menulis), لَنْ يَكْتُبَ (dia tidak akan menulis), لَمْ يَكْتُبْ (dia tidak menulis). Bentuk lampau (الماضي) dan perintah (الأمر) adalah مبني.",
+    "q4": "حرف tidak pernah menjadi pelaku atau objek, jadi tidak ada yang mengubah akhirnya.",
+    "q14": "Mula-mula dokter itu menjadi pelaku (فاعل, ـُ). Lalu ia menjadi orang yang diberi ucapan terima kasih (مفعول به, ـَ).",
+    "q15": "Mereka ini tiba dari kota. هَؤُلَاءِ adalah kata tunjuk: selalu ـِ. Kata مِنَ juga مبني, tetapi termasuk حرف, bukan اسم.",
+    "q7": "Siapa lelaki ini? الرَّجُلُ bisa menjadi الرَّجُلَ atau الرَّجُلِ. مَنْ (siapa) dan هَذَا (ini) tidak pernah berubah.",
+    "q8": "Orang tua itu duduk membaca. يَقْرَأُ (dia membaca) adalah مضارع, jadi akhirnya bisa berubah. جَلَسَ (dia duduk) adalah bentuk lampau dan مبني.",
+    "q9": "Tanyakan ini dulu tentang setiap kata. معربة dan مبنية adalah bentuk feminin karena كلمة (kata) feminin.",
+    "q10": "Nama negeri dan nama orang biasanya معرب, seperti kebanyakan kata benda.",
+    "q11": "مبني berarti “dibangun”: akhirnya tetap seperti bangunan. Lawannya adalah معرب.",
+    "q12": "Semuanya kata ganti: ضمير, jamaknya ضمائر. Setiap kata ganti adalah مبني."
   },
   "questions": {
     "q1": {
-      "prompt": "اسم mana yang معرب?"
+      "prompt": "Kata mana yang akhirnya berubah (معرب)?"
     },
-    "q2": {
-      "prompt": "اسم mana yang مبني?"
+    "q13": {
+      "prompt": "Kata mana yang akhirnya tetap (مبني)?"
     },
     "q3": {
-      "prompt": "فعل mana yang معرب?"
+      "prompt": "Kata kerja mana yang akhirnya berubah (معرب)?"
     },
     "q4": {
-      "prompt": "Apa hukum حرف seperti «مِنْ» dan «هَلْ»?",
-      "correct": "Semuanya مبني",
+      "prompt": "Kata seperti مِنْ (dari) dan هَلْ (apakah) termasuk حرف. Apakah akhirnya berubah?",
+      "correct": "Tidak pernah: semua حرف adalah مبني",
       "wrong": [
-        "Semuanya معرب",
-        "Sebagian معرب dan sebagian مبني",
-        "معرب jika terletak setelah فعل"
+        "Selalu: semua حرف adalah معرب",
+        "Sebagian berubah, sebagian tidak",
+        "Hanya setelah kata kerja"
       ]
     },
-    "q5": {
-      "prompt": "Mengapa kita mengatakan «حَضَرَ الطَّبِيبُ» lalu «شَكَرْتُ الطَّبِيبَ»?",
-      "correct": "Karena «الطبيب» itu معرب, maka akhirnya berubah mengikuti kedudukannya",
+    "q14": {
+      "prompt": "وَصَلَ الطَّبِيبُ — Dokter itu tiba. شَكَرْتُ الطَّبِيبَ — Aku berterima kasih kepada dokter itu. Mengapa akhirannya berubah?",
+      "correct": "Kata itu معرب dan fungsinya berbeda",
       "wrong": [
-        "Karena «الطبيب» itu مبني, maka akhirnya selalu tetap",
-        "Karena yang kedua adalah dokter lain",
-        "Karena فعل pada kedua kalimat itu ماضٍ"
+        "Kata itu مبني",
+        "Dokternya berbeda",
+        "Kedua kata kerjanya lampau"
       ]
     },
-    "q6": {
+    "q15": {
       "prompt": "Ketuk اسم yang مبني"
     },
     "q7": {
       "prompt": "Ketuk اسم yang معرب"
     },
     "q8": {
-      "prompt": "Ketuk فعل yang معرب"
+      "prompt": "Ketuk kata kerja yang معرب"
     },
     "q9": {
-      "text": "Kata yang akhirnya berubah mengikuti kedudukannya disebut {معربة}, dan yang akhirnya selalu tetap disebut {مبنية}"
+      "text": "Kata yang akhirnya berubah sesuai fungsinya disebut {معربة}. Kata yang akhirnya tetap disebut {مبنية}."
     },
     "q10": {
-      "text": "Di antara اسم yang مبني: {^الضمائر}, {^أسماء الإشارة}, dan الأسماء الموصولة"
+      "text": "Kata benda berikut مبني: kata ganti seperti “dia” ({^الضمائر}), kata tunjuk seperti “ini” ({^أسماء الإشارة}), dan kata penghubung seperti “yang” (الأسماء الموصولة)."
     },
     "q11": {
-      "text": "اسم yang akhirnya selalu tetap disebut اسم {مبنيا/مبني/المبني}"
+      "text": "Akhir هَؤُلَاءِ selalu sama. Apa sebutan untuk اسم seperti ini? {مبنيا/مبني/المبني}"
     },
     "q12": {
-      "text": "«هُوَ», «أَنْتَ», dan «نَحْنُ» itu مبني karena termasuk {ضمائر/ضمير/الضمائر}"
+      "text": "هُوَ (dia), أَنْتَ (kamu), dan نَحْنُ (kami) semuanya مبني. Termasuk jenis kata apa? Ketik dalam bahasa Arab: {ضمائر/ضمير/الضمائر}"
     }
   },
   "summary": [
@@ -127,38 +127,63 @@
       "table": {
         "head": [
           "",
-          "المعرب",
-          "المبني"
+          "معرب",
+          "مبني"
         ],
         "rows": [
           [
-            "Akhirnya",
-            "berubah",
-            "tetap"
+            "Akhir kata",
+            "Berubah",
+            "Tetap"
           ],
           [
-            "اسم",
-            "sebagian besar",
-            "ضمير, إشارة, موصول"
+            "Kata benda",
+            "Kebanyakan",
+            "Kata ganti, “ini”, “yang”"
           ],
           [
-            "فعل",
-            "المضارع",
-            "ماضٍ dan أمر"
+            "Kata kerja",
+            "مضارع: يَكْتُبُ",
+            "Lampau dan perintah: كَتَبَ, اُكْتُبْ"
           ],
           [
             "حرف",
-            "tidak ada",
-            "semuanya"
+            "Tidak ada",
+            "Semuanya"
           ]
         ]
       }
     },
     {
       "points": [
-        "مضارع menjadi مبني jika bersambung dengan نون النسوة atau نون التوكيد.",
-        "Untuk memeriksanya, taruh kata itu di tiga tempat dan lihat akhirnya."
+        "مضارع menjadi مبني jika diakhiri ن untuk “mereka (perempuan)” atau ن penegas.",
+        "Untuk menguji sebuah kata, letakkan dalam “… tiba”, “aku melihat …”, dan “aku pergi kepada …”, lalu perhatikan akhirnya."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Tamu itu** tiba.",
+    "e2": "Aku melihat **tamu itu**.",
+    "e3": "Aku pergi **kepada tamu itu**.",
+    "e4": "**Mereka ini** tiba.",
+    "e5": "Aku melihat **mereka ini**.",
+    "e6": "Aku pergi **kepada mereka ini**."
+  },
+  "glossary": {
+    "معرب": "kata yang akhirnya berubah",
+    "مبني": "kata yang akhirnya tetap",
+    "مضارع": "bentuk untuk masa kini atau masa depan",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "اسم إشارة": "kata tunjuk: “ini”, “itu”"
+  }
 }

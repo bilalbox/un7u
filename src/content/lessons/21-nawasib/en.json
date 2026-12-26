@@ -1,21 +1,21 @@
 {
-  "goal": "Know the words that give the فعل مضارع its نصب, and what they mean.",
+  "goal": "Know the small words that put a verb in نصب, and what each one means.",
   "cards": [
     {
-      "title": "Four that give نصب by themselves",
-      "body": "**أَنْ**: مصدرية, «أُحِبُّ أَنْ أَقْرَأَ» means «أُحِبُّ القِرَاءَةَ».\n**لَنْ**: negates the future.\n**إِذَنْ**: for a reply and a result.\n**كَيْ**: gives the reason (تعليل)."
+      "title": "Four that do it themselves",
+      "body": "**أَنْ** — to: أُحِبُّ أَنْ أَقْرَأَ — I like **to** read.\n**لَنْ** — will not: لَنْ أَكْذِبَ — I **will not** lie.\n**كَيْ** — so that: أَقْرَأُ كَيْ أَفْهَمَ — I read **so that** I understand.\n**إِذَنْ** — then, in that case: a reply to what someone has said.\nAfter each of them the verb ends in ـَ."
     },
     {
-      "title": "اللام وحتى",
-      "body": "The مضارع after them is منصوب by an «أن» that is **مضمرة** (hidden):\n**لام كي** for the reason: «جِئْتُ لِأَتَعَلَّمَ»\n**لام الجحود** after a negated «كان»: «مَا كَانَ زَيْدٌ لِيَكْذِبَ»\n**حتى** for the end point (غاية): «اِجْلِسْ حَتَّى يَأْذَنَ لَكَ»"
+      "title": "Those with a hidden أَنْ",
+      "body": "جِئْتُ **لِ**أَتَعَلَّمَ — I came **to** learn. This لِـ gives the purpose: لام كي.\nمَا كَانَ زَيْدٌ **لِ**يَكْذِبَ — Zayd **would never** lie. This لِـ makes “was not” stronger: لام الجحود.\nاِنْتَظِرْ **حَتَّى** يَرْجِعَ — Wait **until** he comes back.\nGrammarians say that a hidden أَنْ stands after these words and puts the verb in نصب."
     },
     {
-      "title": "الفاء والواو وأو",
-      "body": "**الفاء** for سببية and **الواو** for معية, when نفي or طلب comes before them: «اِجْتَهِدْ فَتَنْجَحَ».\n**أو** with the meaning of «إلى أن» or «إلا أن»: «لَأَلْزَمَنَّكَ أَوْ تَقْضِيَنِي حَقِّي»."
+      "title": "فَـ, وَ and أَوْ after an order or a “no”",
+      "body": "لَا تَكْذِبْ **فَ**تَنْدَمَ — Don’t lie, **or you will** regret it. فَـ shows the result.\nلَا تَأْكُلْ **وَ**تَضْحَكَ — Don’t eat **while** you laugh. وَ means both at once.\nلَأَنْتَظِرَنَّ **أَوْ** يَرْجِعَ — I will wait **until** he comes back. أَوْ can mean “until” or “unless”.\nفَـ and وَ do this only after a request, an order, a prohibition or a “not”."
     },
     {
-      "title": "How do you tell the two لام apart?",
-      "body": "If «ما كان» or «لم يكن» comes before it, it is **لام الجحود**. If it gives the reason, it is **لام كي**."
+      "title": "Which لِـ is it?",
+      "body": "Ask: **what for?**\nذَهَبَ لِيَلْعَبَ — He went. What for? To play. → لام كي\nNow look for **مَا كَانَ** or **لَمْ يَكُنْ** (was not) before it:\nمَا كَانَ لِيَلْعَبَ — He was not one to play. → لام الجحود"
     }
   ],
   "matn": "The words that give نصب are ten: «أَنْ، لَنْ، إِذَنْ، كَيْ», لام كي, لام الجحود, «حَتَّى», and the reply (جواب) with الفاء, الواو, and «أَوْ».",
@@ -28,7 +28,7 @@
       "Arabic"
     ],
     "e2": [
-      "work hard",
+      "be patient",
       "so that",
       "you succeed"
     ],
@@ -37,123 +37,138 @@
       "to visit you"
     ],
     "e4": [
-      "never",
+      "not",
       "was",
-      "the friend",
-      "to betray",
-      "his friend"
+      "the believer",
+      "(one) to lie"
     ],
     "e5": [
       "wait",
       "until",
-      "returns",
+      "comes back",
       "your father"
     ],
     "e6": [
       "do not",
-      "be careless",
-      "lest you regret it"
+      "leave",
+      "the prayer",
+      "or you will regret it"
     ]
   },
   "why": {
-    "q1": "A negated «كان» comes before it, namely «ما كان».",
-    "q2": "It gives the reason for going.",
-    "q3": "«إذن» is a حرف جواب وجزاء. It gives the مضارع after it نصب because it stands at the beginning of the reply, and because the فعل refers to the future and follows it directly.",
-    "q4": "An أمر comes before the فاء, and an أمر is a kind of طلب.",
-    "q5": "It is «أن» المصدرية, and the meaning is: «يسرني نجاحك».",
-    "q6": "«لن» negates the future.",
-    "q7": "A negated «كان» comes before the second.",
-    "q8": "It is one of الأفعال الخمسة, so its نصب is with حذف النون.",
-    "q9": "«لن» is for negating the future.",
-    "q10": "It means: «إلى أن تبلغ».",
-    "q11": "«أرى» is منصوب with a فتحة مقدرة on the ألف, while the others should have a فتحة ظاهرة."
+    "q12": "The father would never wrong his children. مَا كَانَ (was not) comes before it, so this لِـ makes the denial stronger.",
+    "q13": "I went to school to learn. What for? To learn. That is a purpose.",
+    "q14": "إِذَنْ opens the reply, the verb follows at once and is about the future, so it is منصوب: تَنْجَحَ. تَنْجَحُوا would speak to several friends, تَنْجَحْ is جزم, and نَجَحَ is past.",
+    "q4": "Visit me, and I will honour you. The honouring is the result of the visit, and زُرْنِي (visit me!) is an order.",
+    "q15": "The child likes to play in the house. أَنْ means “to” here, and يَلْعَبَ after it ends in ـَ.",
+    "q6": "“Will not” is لَنْ, with ـَ. “Did not” would be لَمْ, with ـْ.",
+    "q7": "Learning is the purpose of coming. مَا كُنْتُ (I was not) turns the other into a strong denial.",
+    "q8": "After أَنْ the ن goes: يُسَافِرُوا.",
+    "q9": "لَنْ is for the future. The verb after it ends in ـَ: أَكْذِبَ.",
+    "q16": "حَتَّى gives the point where the waiting ends. The verb after it ends in ـَ: يَخْرُجَ.",
+    "q17": "I would like to see my brother. أَرَى ends in ا, so its فتحة is implied. The others need ـَ: أَكْتُبَ (write), تَنْدَمَ (regret), أَتَعَلَّمَ (learn)."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of لام is on the marked فعل?"
-    },
-    "q2": {
-      "prompt": "Which kind of لام is on the marked فعل?"
-    },
-    "q3": {
-      "prompt": "Your friend says: «سَأَجْتَهِدُ». What do you reply?"
-    },
-    "q4": {
-      "prompt": "Why is the marked فعل منصوب?",
-      "correct": "Because it comes after فاء السببية with a طلب before it",
+    "q12": {
+      "prompt": "Which لِـ is in the marked verb?",
+      "correct": "لام الجحود: it strengthens “was not”",
       "wrong": [
-        "Because it is معطوف to the فعل أمر",
-        "Because «كي» comes before it in speech",
-        "Because it is a فعل ماضٍ"
+        "لام كي: it gives the purpose",
+        "لام الأمر: “let …!”",
+        "لام القسم: it answers an oath"
       ]
     },
-    "q5": {
-      "prompt": "Tap the word that gives نصب"
+    "q13": {
+      "prompt": "Which لِـ is in the marked verb?",
+      "correct": "لام كي: it gives the purpose",
+      "wrong": [
+        "لام الجحود: it strengthens “was not”",
+        "لام الأمر: “let …!”",
+        "An extra لام of خفض"
+      ]
+    },
+    "q14": {
+      "prompt": "Your friend says سَأَصْبِرُ — “I will be patient.” How do you answer “Then you will succeed”?"
+    },
+    "q4": {
+      "prompt": "Why does the marked verb end in ـَ?",
+      "correct": "It follows a فَـ of result, after an order",
+      "wrong": [
+        "It is a second order joined to the first",
+        "The word كَيْ stands before it",
+        "It is a past verb"
+      ]
+    },
+    "q15": {
+      "prompt": "Tap the word that puts the verb in نصب"
+    },
+    "q6": {
+      "text": "لَنْ نَتْرُكَ الصَّلَاةَ — We will not give up the prayer. لَنْ negates the future and gives {نصب}. The verb نَتْرُكَ is {منصوب}. Its sign is {الفتحة}."
     },
     "q7": {
-      "text": "The لام in «جِئْتُ لِأَتَعَلَّمَ» is لام {كي}, and in «مَا كُنْتُ لِأَكْذِبَ» it is لام {الجحود}"
+      "text": "جِئْتُ لِأَتَعَلَّمَ — I came to learn: this is لام {كي}.\nمَا كُنْتُ لِأَكْذِبَ — I would never lie: this is لام {الجحود}."
     },
     "q8": {
-      "text": "Put «أن» before «يُسَافِرُونَ»: «يُرِيدُونَ أَنْ {يسافروا}»"
+      "text": "They want **to travel**. Change يُسَافِرُونَ (they travel) to follow أَنْ:\nيُرِيدُونَ أَنْ {يسافروا}"
     },
     "q9": {
-      "text": "Fill in the حرف نصب that negates the future: «{لن} أَكْذِبَ أَبَدًا»"
+      "text": "I **will not** ever lie. Which word means “will not” and gives نصب?\n{لن} أَكْذِبَ أَبَدًا"
     },
-    "q10": {
-      "text": "Fill in the حرف نصب that shows the end point (غاية): «سِرْ {حتى} تَبْلُغَ المَسْجِدَ»"
+    "q16": {
+      "text": "Wait **until** the doctor comes out. Which word means “until”?\nاِنْتَظِرْ {حتى} يَخْرُجَ الطَّبِيبُ"
     },
-    "q11": {
-      "prompt": "Which sentence has the correct vowel marks?"
+    "q17": {
+      "prompt": "Which sentence has the right endings?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "نواصب المضارع",
+        "text": "What gives a verb نصب",
         "children": [
           {
-            "text": "give نصب by themselves",
+            "text": "by itself",
             "children": [
               {
                 "text": "أَنْ",
-                "note": "مصدرية"
+                "note": "to"
               },
               {
                 "text": "لَنْ",
-                "note": "negates the future"
+                "note": "will not"
               },
               {
                 "text": "إِذَنْ",
-                "note": "reply and result"
+                "note": "then, in that case"
               },
               {
                 "text": "كَيْ",
-                "note": "the reason"
+                "note": "so that"
               }
             ]
           },
           {
-            "text": "with an «أن» that is مضمرة",
+            "text": "with a hidden أَنْ",
             "children": [
               {
                 "text": "لام كي",
-                "note": "جِئْتُ لِأَتَعَلَّمَ"
+                "note": "جِئْتُ لِأَتَعَلَّمَ — I came to learn"
               },
               {
                 "text": "لام الجحود",
-                "note": "مَا كَانَ لِيَكْذِبَ"
+                "note": "مَا كَانَ لِيَكْذِبَ — he would never lie"
               },
               {
-                "text": "حتى",
-                "note": "حَتَّى يَأْذَنَ"
+                "text": "حَتَّى",
+                "note": "until"
               },
               {
-                "text": "الفاء والواو",
-                "note": "after نفي or طلب"
+                "text": "فَـ and وَ",
+                "note": "“so” and “while”, after a “not” or a request"
               },
               {
-                "text": "أو",
-                "note": "meaning «إلى أن» or «إلا أن»"
+                "text": "أَوْ",
+                "note": "when it means “until” or “unless”"
               }
             ]
           }
@@ -162,8 +177,39 @@
     },
     {
       "points": [
-        "A negated «كان» comes before لام الجحود, while لام كي gives the reason."
+        "لام الجحود comes after “was not”. لام كي tells what something is for."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I want **to learn** Arabic.",
+    "e2": "Be patient **so that you succeed**.",
+    "e3": "I came **to visit you**.",
+    "e4": "The believer **would never lie**.",
+    "e5": "Wait **until your father comes back**.",
+    "e6": "Don’t give up the prayer, **or you will regret it**."
+  },
+  "glossary": {
+    "ناصب": "a word that puts the verb in نصب, such as لَنْ",
+    "منصوب": "in the state of نصب",
+    "حرف مصدري": "makes the verb after it act as a noun",
+    "لام كي": "the لِـ that gives a purpose: “in order to”",
+    "لام الجحود": "the لِـ after “was not”, for strong denial",
+    "الأفعال الخمسة": "five verb forms that end in ن, such as يَكْتُبُونَ",
+    "فعل مضارع": "verb for the present or future",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "مفعول به": "direct object",
+    "فعل أمر": "command, such as “write!”",
+    "فعل ماضٍ": "past-tense verb",
+    "حرف نفي": "negative particle: “not”",
+    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it",
+    "حرف غاية": "says “until”",
+    "فاعل": "doer",
+    "واو": "the letter و as a sign",
+    "حرف نهي": "“do not …!”",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)"
+  }
 }

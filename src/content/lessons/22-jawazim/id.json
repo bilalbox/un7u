@@ -1,52 +1,54 @@
 {
-  "goal": "Membedakan yang men-جزم-kan satu فعل dan yang men-جزم-kan dua فعل.",
+  "goal": "Bedakan kata yang memberi جزم pada satu kata kerja dari yang memberinya pada dua kata kerja.",
   "cards": [
     {
-      "title": "Yang men-جزم-kan satu فعل",
-      "body": "«**لَمْ، لَمَّا، أَلَمْ، أَلَمَّا**»: untuk نفي.\n**لام الأمر والدعاء**: «لِيَكْتُبْ», «لِيَغْفِرْ لَنَا رَبُّنَا».\n«**لا في النهي والدعاء**»: «لَا تَكْذِبْ», «رَبَّنَا لَا تُؤَاخِذْنَا»."
+      "title": "Satu kata kerja",
+      "body": "**لَمْ** — tidak (lampau): لَمْ يَكْتُبْ — Dia **tidak** menulis.\n**لَمَّا** — belum: لَمَّا يَكْتُبْ — Dia **belum** menulis.\n**أَلَمْ** — bukankah: أَلَمْ تَسْمَعْ؟ — **Tidakkah** kamu mendengar?\n**لِـ** — hendaklah: لِيَكْتُبْ — **Hendaklah** dia menulis.\n**لَا** — jangan: لَا تَكْذِبْ — **Jangan** berbohong.\nKepada Allah, لِـ dan لَا adalah doa, bukan perintah: لِيَغْفِرْ لَنَا رَبُّنَا — Semoga Tuhan kami mengampuni kami."
     },
     {
-      "title": "لم ولما",
-      "body": "Keduanya menafikan مضارع dan mengubah waktunya menjadi lampau. Namun نفي pada **لَمَّا** berlanjut sampai sekarang dan kejadiannya masih ditunggu: «لَمَّا يَصِلِ القِطَارُ», artinya kereta itu belum tiba."
+      "title": "Tidak, atau belum?",
+      "body": "**لَمْ** يَصِلِ الضَّيْفُ — Tamu itu **tidak** tiba.\n**لَمَّا** يَصِلِ الضَّيْفُ — Tamu itu **belum** tiba. Kita masih menantinya.\nKeduanya mengubah kata kerja kini menjadi “tidak” lampau. (Harakat ـِ pada يَصِلِ hanya memudahkan penyambungan dengan kata berikutnya.)"
     },
     {
-      "title": "Yang men-جزم-kan dua فعل",
-      "body": "Yaitu أدوات الشرط. Yang pertama disebut **فعل الشرط** dan yang kedua disebut **جواب الشرط**: «مَنْ **يَزْرَعْ يَحْصُدْ**»."
+      "title": "Dua kata kerja: jika … maka …",
+      "body": "مَنْ **يَصْبِرْ يَنْجَحْ** — **Siapa bersabar, dia berhasil.**\nيَصْبِرْ adalah syaratnya: **فعل الشرط**.\nيَنْجَحْ adalah akibatnya: **جواب الشرط**.\nSatu kata, مَنْ, memberi جزم pada keduanya."
     },
     {
-      "title": "Makna أدوات الشرط",
-      "body": "**إِنْ** dan **إِذْمَا** untuk syarat semata.\n**مَنْ** untuk yang berakal, **مَا** dan **مَهْمَا** untuk selainnya.\n**مَتَى** dan **أَيَّانَ** untuk waktu.\n**أَيْنَ**, **أَنَّى**, dan **حَيْثُمَا** untuk tempat.\n**كَيْفَمَا** untuk keadaan, dan **أَيّ** sesuai dengan مضاف إليه-nya."
+      "title": "Makna setiap kata syarat",
+      "body": "**إِنْ**, **إِذْمَا** — jika\n**مَنْ** — siapa pun\n**مَا**, **مَهْمَا** — apa pun\n**مَتَى**, **أَيَّانَ** — kapan pun\n**أَيْنَ**, **أَنَّى**, **حَيْثُمَا** — di mana pun\n**كَيْفَمَا** — bagaimanapun\n**أَيّ** — yang mana pun, bergantung pada kata setelahnya"
     }
   ],
-  "matn": "Kata yang men-جزم-kan ada delapan belas: «لَمْ، لَمَّا، أَلَمْ، أَلَمَّا», لام untuk perintah dan doa, «لَا» untuk larangan dan doa, «إِنْ، مَا، مَنْ، مَهْمَا، إِذْمَا، أَيٌّ، مَتَى، أَيَّانَ، أَيْنَ، أَنَّى، حَيْثُمَا، كَيْفَمَا», dan «إِذَا» khusus dalam syair.",
-  "matnNote": "«إذا» adalah tambahan di luar yang delapan belas, karena ia men-جزم-kan hanya dalam syair.",
+  "matn": "Kata yang memberi جزم ada delapan belas: «لَمْ، لَمَّا، أَلَمْ، أَلَمَّا», لام untuk perintah dan doa, «لَا» untuk larangan dan doa, «إِنْ، مَا، مَنْ، مَهْمَا، إِذْمَا، أَيٌّ، مَتَى، أَيَّانَ، أَيْنَ، أَنَّى، حَيْثُمَا، كَيْفَمَا», dan «إِذَا» khusus dalam syair.",
+  "matnNote": "«إذا» adalah tambahan di luar yang delapan belas, karena ia memberi جزم hanya dalam syair.",
   "glosses": {
     "e1": [
       "belum",
-      "matang",
-      "anggur itu"
+      "tiba",
+      "tamu itu"
     ],
     "e2": [
-      "hendaklah berinfak",
+      "hendaklah membantu",
       "orang kaya itu",
-      "dari",
-      "hartanya"
+      "orang-orang",
+      "dengan hartanya"
     ],
     "e3": [
       "jangan",
-      "menunda",
+      "meninggalkan",
       "pekerjaan",
-      "hari ini"
+      "hari ini",
+      "untuk besok"
     ],
     "e4": [
       "jika",
       "kamu bersabar",
-      "kamu akan menang"
+      "kamu akan berhasil"
     ],
     "e5": [
-      "siapa",
-      "menanam",
-      "akan menuai"
+      "siapa pun",
+      "menuntut",
+      "ilmu",
+      "akan menemukannya"
     ],
     "e6": [
       "ke mana pun",
@@ -56,115 +58,121 @@
     ]
   },
   "why": {
-    "q1": "«متى» adalah اسم شرط untuk waktu, sedangkan yang lain hanya men-جزم-kan satu فعل.",
-    "q2": "Kita mengatakan «لَمَّا يَحْضُرْ» tentang orang yang masih ditunggu kehadirannya.",
-    "q3": "فعل الشرط dan جواب الشرط sama-sama مجزوم.",
-    "q4": "Ia meminta agar perbuatan itu ditinggalkan, maka ia men-جزم-kannya.",
-    "q5": "Pemahaman itu bergantung pada belajar.",
-    "q6": "Ia فعل pertama yang menjadi syarat bagi jawabannya.",
-    "q7": "«إن» men-جزم-kan dua فعل.",
-    "q8": "Setiap kata punya makna sendiri, dan semuanya men-جزم-kan dua فعل.",
-    "q9": "لام الأمر men-جزم-kan مضارع.",
-    "q10": "جزم-nya dengan حذف حرف العلة.",
-    "q11": "جزم-nya dengan حذف النون karena termasuk الأفعال الخمسة.",
-    "q12": "Ia termasuk أدوات الشرط.",
-    "q13": "Dalam نثر, «إذا» adalah أداة شرط yang tidak men-جزم-kan."
+    "q1": "مَتَى (kapan pun) memerlukan syarat dan akibat: dua kata kerja. لَمْ (tidak), لَمَّا (belum), dan لِـ (hendaklah) hanya memengaruhi satu.",
+    "q14": "لَمَّا يَرْجِعْ — Dia belum kembali, tetapi kita masih menantinya. لَمْ يَرْجِعْ hanya mengatakan bahwa dia tidak kembali.",
+    "q15": "Syarat dan akibatnya sama-sama مجزوم: keduanya ـْ.",
+    "q16": "Jangan lupakan waktu salat! Kata ini melarang, dan تَنْسَى kehilangan huruf terakhirnya: itulah جزم.",
+    "q17": "Jika kamu membaca buku itu, kamu akan memahami pelajarannya. Membaca lebih dulu; paham adalah akibatnya.",
+    "q18": "Kapan pun kamu bepergian, aku akan pergi bersamamu. Kepergianku bergantung pada kepergianmu, jadi تُسَافِرْ adalah syaratnya.",
+    "q7": "Kunjungan adalah syarat, memuliakan adalah akibatnya. إِنْ memberi جزم pada keduanya.",
+    "q8": "مَتَى kapan pun, أَيْنَ di mana pun, مَنْ siapa pun. Ketiganya memberi جزم pada dua kata kerja.",
+    "q19": "لِـ ditulis menyatu dengan kata kerja dan memberinya ـْ: لِيَكْتُبْ.",
+    "q20": "Kata kerja ini berakhir dengan huruf lemah, jadi huruf itu dibuang: تَنْسَ.",
+    "q21": "Kedua kata kerja kehilangan ن: يَصْدُقُوا dan يَنْجَحُوا.",
+    "q22": "Di sini مَا berarti “apa pun”. Kata ini memberi جزم pada kedua kata kerja, jadi ن dibuang: تَفْعَلُوا.",
+    "q13": "إِذَا (apabila) juga membuka syarat, tetapi dalam bahasa Arab biasa kata kerja setelahnya tidak مجزوم."
   },
   "questions": {
     "q1": {
-      "prompt": "Mana yang men-جزم-kan dua فعل?"
+      "prompt": "Kata mana yang memberi جزم pada **dua** kata kerja?"
     },
-    "q2": {
-      "prompt": "Apa perbedaan «لم» dan «لما»?",
-      "correct": "نفي pada «لما» berlanjut sampai sekarang, dan kejadiannya masih ditunggu",
+    "q14": {
+      "prompt": "Apa perbedaan لَمَّا dengan لَمْ?",
+      "correct": "لَمَّا berarti “belum”: masih dinantikan",
       "wrong": [
-        "«لما» men-جزم-kan dua فعل, dan «لم» men-جزم-kan satu فعل",
-        "«لم» menafikan masa mendatang, dan «لما» menafikan masa kini",
-        "«لما» masuk pada اسم, dan «لم» masuk pada فعل"
+        "لَمَّا memengaruhi dua kata kerja, لَمْ satu",
+        "لَمْ meniadakan masa depan, لَمَّا masa kini",
+        "لَمَّا di depan kata benda, لَمْ di depan kata kerja"
       ]
     },
-    "q3": {
-      "prompt": "Kalimat mana yang benar?"
+    "q15": {
+      "prompt": "“Siapa jujur, dia berhasil.” Mana yang benar?"
     },
-    "q4": {
-      "prompt": "Apa jenis «لا» di sini?"
+    "q16": {
+      "prompt": "Apa fungsi لَا di sini?",
+      "correct": "Berarti “jangan!” dan memberi جزم",
+      "wrong": [
+        "Berarti “tidak” dan tidak mengubah apa pun",
+        "Berarti “tidak ada satu pun”",
+        "Menyambung dua kata"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk جواب الشرط-nya"
+    "q17": {
+      "prompt": "Ketuk akibatnya (جواب الشرط)"
     },
-    "q6": {
-      "prompt": "Ketuk فعل الشرط-nya"
+    "q18": {
+      "prompt": "Ketuk syaratnya (فعل الشرط)"
     },
     "q7": {
-      "text": "«إِنْ تَزُرْنَا نُكْرِمْكَ»: «تزر» itu مجزوم karena menjadi {فعل الشرط}, dan «نكرم» itu مجزوم karena menjadi {جواب الشرط}"
+      "text": "إِنْ تَزُرْنَا نُكْرِمْكَ — Jika kamu mengunjungi kami, kami akan memuliakanmu. تَزُرْ berstatus مجزوم sebagai {فعل الشرط}, dan نُكْرِمْ berstatus مجزوم sebagai {جواب الشرط}."
     },
     "q8": {
-      "text": "Di antara أدوات الشرط: {متى} untuk waktu, {أين} untuk tempat, dan {من} untuk yang berakal"
+      "text": "Kata pembuka syarat: {متى} untuk waktu, {أين} untuk tempat, {من} untuk orang."
     },
-    "q9": {
-      "text": "Masukkan لام الأمر pada «يُحْسِنُ»: «{ليحسن} كُلُّ وَاحِدٍ إِلَى جَارِهِ»"
+    "q19": {
+      "text": "**Hendaklah** setiap siswa **menulis** pelajarannya. Letakkan لِـ (hendaklah) di depan يَكْتُبُ (dia menulis):\n{ليكتب} كُلُّ طَالِبٍ دَرْسَهُ"
     },
-    "q10": {
-      "text": "Masukkan «لا» الناهية pada «تَنْسَى»: «لَا {تنس} ذِكْرَ اللهِ»"
+    "q20": {
+      "text": "**Jangan lupakan** Tuhanmu. Ubah تَنْسَى (kamu lupa) agar sesuai setelah لَا:\nلَا {تنس} رَبَّكَ"
     },
-    "q11": {
-      "text": "Lengkapi جواب الشرط dari «يَرْبَحُونَ»: «إِنْ يَصْدُقُوا {يربحوا}»"
+    "q21": {
+      "text": "Jika mereka jujur, **mereka akan berhasil**. Ubah يَنْجَحُونَ (mereka berhasil) menjadi jawabannya:\nإِنْ يَصْدُقُوا {ينجحوا}"
     },
-    "q12": {
-      "text": "Berapa فعل yang di-جزم-kan oleh «حيثما»? {فعلين/فعلان/اثنين/اثنان/2/٢/dua}"
+    "q22": {
+      "text": "Kebaikan apa pun yang **kalian lakukan**, kalian akan menemukannya. Ubah تَفْعَلُونَ (kalian lakukan) menjadi syaratnya:\nمَا {تفعلوا} مِنْ خَيْرٍ تَجِدُوهُ"
     },
     "q13": {
-      "prompt": "Mana yang menurut penulis matan hanya men-جزم-kan dalam شعر?"
+      "prompt": "Menurut matn, kata mana yang memberi جزم hanya dalam syair?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "جوازم المضارع",
+        "text": "Yang memberi kata kerja جزم",
         "children": [
           {
-            "text": "satu فعل",
+            "text": "pada satu kata kerja",
             "children": [
               {
-                "text": "لَمْ، لَمَّا",
-                "note": "menafikan masa lampau"
+                "text": "لَمْ, لَمَّا",
+                "note": "tidak (lampau), belum"
               },
               {
-                "text": "لام الأمر",
-                "note": "لِيَكْتُبْ"
+                "text": "لِـ",
+                "note": "hendaklah: لِيَكْتُبْ — hendaklah dia menulis"
               },
               {
-                "text": "لا الناهية",
-                "note": "لَا تَكْذِبْ"
+                "text": "لَا",
+                "note": "jangan: لَا تَكْذِبْ — jangan berbohong"
               }
             ]
           },
           {
-            "text": "dua فعل",
+            "text": "pada dua kata kerja",
             "children": [
               {
-                "text": "إِنْ، إِذْمَا",
-                "note": "syarat semata"
+                "text": "إِنْ, إِذْمَا",
+                "note": "jika"
               },
               {
                 "text": "مَنْ",
-                "note": "yang berakal"
+                "note": "siapa pun"
               },
               {
-                "text": "مَا، مَهْمَا",
-                "note": "selain yang berakal"
+                "text": "مَا, مَهْمَا",
+                "note": "apa pun"
               },
               {
-                "text": "مَتَى، أَيَّانَ",
-                "note": "waktu"
+                "text": "مَتَى, أَيَّانَ",
+                "note": "kapan pun"
               },
               {
-                "text": "أَيْنَ، أَنَّى، حَيْثُمَا",
-                "note": "tempat"
+                "text": "أَيْنَ, أَنَّى, حَيْثُمَا",
+                "note": "di mana pun"
               },
               {
                 "text": "كَيْفَمَا",
-                "note": "keadaan"
+                "note": "bagaimanapun"
               }
             ]
           }
@@ -173,9 +181,42 @@
     },
     {
       "points": [
-        "Dalam شرط: yang pertama **فعل الشرط**, yang kedua **جواب الشرط**.",
-        "نفي pada «لمّا» berlanjut sampai sekarang dan kejadiannya masih ditunggu."
+        "Dalam kalimat syarat, kata kerja “jika” adalah **فعل الشرط** dan kata kerja “maka” adalah **جواب الشرط**.",
+        "لَمَّا berarti “belum”: masih mungkin terjadi."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Tamu itu **belum tiba**.",
+    "e2": "**Hendaklah** orang kaya itu **membantu** orang lain dengan hartanya.",
+    "e3": "**Jangan tinggalkan** pekerjaan hari ini untuk besok.",
+    "e4": "**Jika kamu bersabar, kamu akan berhasil.**",
+    "e5": "**Siapa menuntut** ilmu, **dia akan menemukannya**.",
+    "e6": "**Ke mana pun kalian pergi, kalian akan menemukan** kebaikan."
+  },
+  "glossary": {
+    "جازم": "kata yang membuat kata kerja berstatus جزم, seperti لَمْ",
+    "مجزوم": "berstatus جزم",
+    "فعل الشرط": "kata kerja syarat: bagian “jika”",
+    "جواب الشرط": "kata kerja jawaban: bagian “maka”",
+    "اسم شرط": "“siapa pun, di mana pun, kapan pun”: pembuka syarat",
+    "لام الأمر": "huruf لِـ yang berarti “hendaklah”",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "سكون": "tanpa harakat (ـْ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "حرف نهي": "“jangan …!”",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "حرف شرط": "partikel syarat: “jika”",
+    "مبتدأ": "pokok pembicaraan",
+    "حذف النون": "huruf ن di akhir dibuang"
+  }
 }

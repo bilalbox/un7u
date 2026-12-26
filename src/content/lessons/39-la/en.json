@@ -1,142 +1,178 @@
 {
-  "goal": "Know when «لا» does the same as «إنّ» and when its effect is cancelled.",
+  "goal": "Say “there is **not a single** man in the house”, and know when لَا works like إِنَّ.",
   "cards": [
     {
-      "title": "Its meaning and what it does",
-      "body": "It denies the ruling for **the whole kind**: «لَا رَجُلَ فِي الدَّارِ» means that there is not a single man. It does the same as **إنّ**: it gives نصب to the اسم and رفع to the خبر."
+      "title": "Not a single one",
+      "body": "**لَا رَجُلَ** فِي البَيْتِ — There is **not a single man** in the house.\nThis لَا denies the whole kind: no man at all. It works like إِنَّ: the noun after it is its **اسم** (نصب), and what is said about it is its **خبر** (رفع).\nلَا كَاذِب**َ** مَحْبُوب**ٌ** — No liar is liked."
     },
     {
-      "title": "Its conditions",
-      "body": "Its اسم must be a **نكرة**.\nIts اسم must come **directly after it**.\nIt is not repeated. If it is repeated, it may have its effect or not."
+      "title": "When does it work?",
+      "body": "The noun must be a **نكرة**: “no man”, not “no Zayd”.\nIt must come **right after** لَا.\nIf both are true and لَا is said once, it **must** work: لَا رَجُلَ فِي البَيْتِ.\nIf both are true and لَا is **repeated**, it **may** work or not. You choose:\nلَا رَجُل**َ** فِي البَيْتِ وَلَا امْرَأَة**َ** / لَا رَجُل**ٌ** فِي البَيْتِ وَلَا امْرَأَة**ٌ** — There is no man in the house, and no woman."
     },
     {
-      "title": "When its اسم is مفرد",
-      "body": "This means that it is not مضاف and not شبيه بالمضاف. It is **مبني with its own sign of نصب**:\n«لَا رَجُلَ»: with a فتحة\n«لَا رَجُلَيْنِ»: with ياء\n«لَا مُسْلِمَاتِ»: with a كسرة"
+      "title": "مفرد here means “just one word”",
+      "body": "So far مفرد has meant “singular”. In this chapter it means: **not completed by another word**. So “two men” and “Muslims” are مفرد too.\nSuch a noun has a **fixed ending** (مبني), the one it would show in نصب, and never تنوين:\nلَا رَجُل**َ** — no man, لَا رَجُل**َيْنِ** — no two men, لَا مُسْلِمَات**ِ** — no Muslim women.\nThe ending is fixed, but the noun still stands in the **position** of نصب: في محل نصب."
     },
     {
-      "title": "When its اسم is مضاف",
-      "body": "**المضاف** and الشبيه بالمضاف are منصوب: «لَا **طَالِبَ عِلْمٍ** مَذْمُومٌ», «لَا **طَالِعًا جَبَلًا** حَاضِرٌ»."
+      "title": "When another word completes it",
+      "body": "لَا **طَالِبَ عِلْمٍ** كَسُولٌ — No **seeker of knowledge** is lazy. طَالِبَ is a مضاف.\nلَا **طَالِعًا جَبَلًا** حَاضِرٌ — No **one climbing a mountain** is here. جَبَلًا completes the meaning without إضافة: this is called **شبيه بالمضاف**, “like a مضاف”.\nThese two are not fixed. They are truly **منصوب**."
     },
     {
-      "title": "If a condition is missing",
-      "body": "If something separates the two, or its اسم is a معرفة, رفع is required and «لا» is repeated: «لَا زَيْدٌ حَاضِرٌ وَلَا عَمْرٌو»."
+      "title": "When a condition is missing",
+      "body": "لَا **زَيْدٌ** حَاضِرٌ وَلَا عَمْرٌو — **Neither** Zayd is here **nor** Amr. Zayd is a معرفة.\nلَا فِي البَيْتِ **رَجُلٌ** وَلَا امْرَأَةٌ — In the house there is **neither** a man **nor** a woman. فِي البَيْتِ stands in between.\nNow لَا does not work: the noun is مرفوع, and لَا **must** be repeated."
     }
   ],
   "matn": "Know that «لَا» gives نصب to a نكرة, without تنوين, when it comes directly before the نكرة and «لَا» is not repeated, such as «لَا رَجُلَ فِي الدَّارِ» (There is no man in the house).\nIf it does not come directly before it, رفع is required, and «لَا» must be repeated, such as «لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ» (In the house there is neither a man nor a woman).\nIf it is repeated, it may have its effect or not. So you may say «لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ», or you may say «لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ» (There is no man in the house, and no woman).",
   "matnNote": "What the author calls نصب without تنوين, the lesson calls مبني with its sign of نصب, when the اسم of «لا» is مفرد.",
   "glosses": {
     "e1": [
-      "(there is) no",
-      "doubt",
-      "about",
-      "the matter"
+      "(there is) not a single",
+      "man",
+      "in",
+      "the house"
     ],
     "e2": [
       "no",
       "seeker",
       "(of) knowledge",
-      "(is) deprived"
+      "(is) lazy"
     ],
     "e3": [
       "no",
-      "two opposites",
-      "(are) together"
+      "two men",
+      "(are) here"
     ],
     "e4": [
-      "(there is) not",
+      "(there is) neither",
       "in",
       "the house",
-      "food",
+      "bread",
       "nor",
-      "drink"
+      "milk"
     ],
     "e5": [
       "no",
       "believers",
-      "(are) liars"
+      "(are) losers"
     ]
   },
   "why": {
-    "q1": "It is مفرد, meaning not مضاف and not شبيه بالمضاف, so it is مبني.",
-    "q2": "A مضاف is منصوب, not مبني.",
-    "q3": "The خبر «عندنا» comes first and separates the two.",
-    "q4": "The اسم of a «لا» that has its effect is a نكرة. A معرفة is مرفوع, with «لا» repeated.",
-    "q5": "In «لا تكذبْ» it is ناهية, in «لا يكذبُ» it negates a فعل, and in «لا عمرٌو» it is عاطفة.",
-    "q6": "It is a نكرة directly after it, and it is مبني على الفتح.",
-    "q7": "Its خبر is مرفوع, like the خبر of «إنّ».",
-    "q8": "Its conditions: its اسم is a نكرة, it comes directly after it, and «لا» is not repeated. If it is repeated, it may have its effect or not.",
-    "q9": "It is مبني with its own sign of نصب.",
-    "q10": "It is a جمع مذكر سالم that is مبني على الياء.",
-    "q11": "The اسم of «لا» is مبني على الفتح في محل نصب, and its خبر is omitted, understood as «حقّ»."
+    "q12": "No liar is liked. كَاذِبَ comes right after لَا and nothing completes it, so its ـَ is fixed: مبني, in the position of نصب.",
+    "q13": "No one who does wrong is liked: “no owner **of injustice**”. ظُلْمٍ completes صَاحِبَ, so it is a مضاف, and truly منصوب.",
+    "q14": "Zayd has neither money nor food. عِنْدَ زَيْدٍ (with Zayd) stands before مَالٌ, so مَالٌ stays مرفوع and لَا is repeated.",
+    "q4": "Neither Zayd nor Amr is in the house. Zayd is a معرفة, so لَا does not work: رفع, and لَا twice.",
+    "q5": "There is no compulsion in religion. The others mean: **don’t** lie; the believer does **not** lie; Zayd succeeded, **not** Amr.",
+    "q6": "There is no good in lying. خَيْرَ comes right after لَا, with a fixed ـَ.",
+    "q15": "No seeker of good is a loser. What do we say about the seeker of good? That he is no loser: خَاسِرٌ, with ـٌ.",
+    "q8": "If only the last one is missing, so that لَا is repeated, you may choose: لَا رَجُلَ … وَلَا امْرَأَةَ or لَا رَجُلٌ … وَلَا امْرَأَةٌ.",
+    "q9": "A dual shows نصب with ي, so it is fixed on ي. مبني tells you the ending. في محل tells you the position.",
+    "q16": "It is the اسم of لَا, so it takes the ending of نصب: ـِينَ. مُجْتَهِدِينَ.",
+    "q11": "إِلَهَ is the اسم of لَا, fixed on ـَ. Its خبر is understood: حَقٌّ, “true, worthy of worship”."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q12": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q2": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q13": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q3": {
-      "prompt": "Why is the effect of «لا» cancelled?",
-      "correct": "Because it is separated from its اسم",
+    "q14": {
+      "prompt": "Why does لَا not work here?",
+      "correct": "Something stands between لَا and the noun",
       "wrong": [
-        "Because its اسم is a معرفة",
-        "Because its خبر is omitted",
-        "Because it is «لا» الناهية"
+        "The noun is definite",
+        "The خبر has been left out",
+        "This لَا means “don’t”"
       ]
     },
     "q4": {
       "prompt": "Which sentence is correct?"
     },
     "q5": {
-      "prompt": "Which «لا» is نافية للجنس?"
+      "prompt": "Which لَا means “there is no …”?"
     },
     "q6": {
-      "prompt": "Tap the اسم of «لا»"
+      "prompt": "What is there none of? Tap the اسم of لَا"
     },
-    "q7": {
-      "prompt": "Tap the خبر of «لا»"
+    "q15": {
+      "prompt": "Tap the word that says something about them (the خبر)"
     },
-    "q10": {
-      "text": "Complete from «مُجْتَهِد»: «لَا {مجتهدين} خَائِبُونَ»"
+    "q8": {
+      "text": "لَا must work like إِنَّ when three things are true. Its noun is {نكرة} (indefinite). The noun {يتصل} (is joined) to it, with nothing between. And لَا does not {تتكرر} (get repeated)."
+    },
+    "q9": {
+      "text": "لَا رَجُلَيْنِ فِي الدَّارِ — There are no two men in the house. رَجُلَيْنِ is the اسم of لَا. Its ending is fixed: مبني على {الياء}. Its position is في محل {نصب}."
+    },
+    "q16": {
+      "text": "**No hardworking people** are losers. Make مُجْتَهِد plural:\nلَا {مجتهدين} خَاسِرُونَ"
     },
     "q11": {
-      "text": "The declaration of tawhid: «لَا {إله} إِلَّا اللهُ»"
+      "text": "There is no **god** worthy of worship but Allah. Complete it:\nلَا {إله} إِلَّا اللهُ"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "The اسم of «لا»",
-          "Ruling",
+          "The noun",
+          "Its ending",
           "Example"
         ],
         "rows": [
           [
-            "مفرد",
-            "مبني with its own sign of نصب",
-            "لَا **رَجُلَ** فِي الدَّارِ"
+            "nothing completes it (مفرد)",
+            "fixed, as in نصب",
+            "لَا **رَجُلَ** فِي البَيْتِ — There is no man in the house."
           ],
           [
             "مضاف",
             "منصوب",
-            "لَا **طَالِبَ** عِلْمٍ مَذْمُومٌ"
+            "لَا **طَالِبَ** عِلْمٍ كَسُولٌ — No seeker of knowledge is lazy."
           ],
           [
-            "شبيه بالمضاف",
+            "like a مضاف (شبيه بالمضاف)",
             "منصوب",
-            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ"
+            "لَا **طَالِعًا** جَبَلًا حَاضِرٌ — No one climbing a mountain is here."
           ]
         ]
       }
     },
     {
       "points": [
-        "It does the same as «إنّ» when its اسم is a **نكرة that comes directly after it**.",
-        "If it is separated, or its اسم is a معرفة: رفع, and it is repeated.",
-        "If it is repeated, it may have its effect or not: «لَا حَوْلَ وَلَا قُوَّةَ»."
+        "It works like إِنَّ when its noun is a **نكرة right after it**.",
+        "If something stands between, or the noun is معرفة: رفع, and لَا **must** be repeated.",
+        "If لَا is repeated though nothing is missing, it **may** work or not: لَا حَوْلَ وَلَا قُوَّةَ — There is no power and no strength."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "There is **not a single man** in the house.",
+    "e2": "**No seeker of knowledge** is lazy.",
+    "e3": "**No two men** are here.",
+    "e4": "In the house there is **neither bread nor milk**.",
+    "e5": "**No believers** are losers."
+  },
+  "glossary": {
+    "حرف نفي للجنس": "“there is not a single …”",
+    "اسم «لا»": "what there is none of",
+    "خبر «لا»": "what is said about it",
+    "مبني": "a word whose ending stays fixed",
+    "نكرة": "indefinite, like “a boy”",
+    "مضاف": "the first noun in “X of Y”",
+    "منصوب": "in the state of نصب",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فتحة": "a vowel (ـَ)",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "ألف": "the letter ا as a sign",
+    "حرف نفي": "negative particle: “not”",
+    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
+    "حرف عطف": "joining word, such as “and”",
+    "معطوف": "the word after “and, or, then …”",
+    "واو": "the letter و as a sign"
+  }
 }

@@ -1,132 +1,134 @@
 {
-  "goal": "Know the four kinds of إعراب, which belong only to the اسم, and which only to the فعل.",
+  "goal": "Know the four states of إعراب, and which belong to nouns, to verbs, or to both.",
   "cards": [
     {
-      "title": "Four kinds",
-      "body": "Each kind has its original sign:\n**رفع** has the ضمة\n**نصب** has the فتحة\n**خفض** has the كسرة\n**جزم** has the سكون"
+      "title": "Four states, four basic signs",
+      "body": "**رفع** — ضمة: وَصَلَ الطَّبِيبُ — **The doctor** arrived.\n**نصب** — فتحة: رَأَيْتُ الطَّبِيبَ — I saw **the doctor**.\n**خفض** — كسرة: ذَهَبْتُ إِلَى الطَّبِيبِ — I went **to the doctor**.\n**جزم** — سكون: لَمْ يَكْذِبْ — He **did not lie**."
     },
     {
-      "title": "What is shared and what is not",
-      "body": "**رفع** and **نصب** belong to both the اسم and the فعل. **خفض** belongs only to the اسم, and **جزم** only to the فعل مضارع."
+      "title": "Who can have which?",
+      "body": "**رفع** and **نصب** are shared: a noun or a فعل مضارع can have them.\n**خفض** is only for nouns: إِلَى البَيْتِ — to the house.\n**جزم** is only for the فعل مضارع: لَمْ يَفْهَمْ — he did not understand.\nIf a word is مخفوض, it is an اسم. If it is مجزوم, it is a فعل."
     },
     {
-      "title": "A dot for each kind",
-      "body": "In the examples there is a coloured dot at the end of a word: **رفع** in front of it, **نصب** above it, **خفض** below it, and **جزم** a ring above it.\nThis is close to the dots Abul Aswad ad-Du'ali used when he marked the ends of words in the mushaf."
+      "title": "A dot for each state",
+      "body": "From here on, a coloured dot at the end of a word shows its state:\n**رفع** — in front of the last letter\n**نصب** — above it\n**خفض** — below it\n**جزم** — a small circle above it\nLong ago, Abū al-Aswad al-Duʾalī marked word endings in the Qur’an with dots in much the same way."
     }
   ],
   "matn": "Its kinds are four: رفع, نصب, خفض, and جزم. Of these, the اسم has رفع, نصب, and خفض, and never جزم. The فعل has رفع, نصب, and جزم, and never خفض.",
   "glosses": {
     "e1": [
-      "writes",
+      "is writing",
       "the student",
       "the lesson"
     ],
     "e2": [
-      "will never",
-      "regret",
-      "the truthful one"
+      "will not",
+      "lie",
+      "the judge"
     ],
     "e3": [
       "did not",
-      "stay away",
-      "anyone"
+      "understand",
+      "the boy",
+      "the lesson"
     ],
     "e4": [
-      "I looked",
-      "at",
-      "the stars"
+      "went",
+      "the people",
+      "to",
+      "the mosque"
     ],
     "e5": [
-      "the zakat",
-      "(of) knowledge",
-      "(is) spreading it"
+      "the book",
+      "(of) the teacher",
+      "(is) useful"
     ],
     "e6": [
-      "explains",
+      "is explaining",
       "the teacher",
-      "the rule",
+      "the lesson",
       "to the students"
     ]
   },
   "why": {
-    "q1": "There is no خفض in the فعل.",
-    "q2": "There is no جزم in the اسم.",
-    "q3": "«لم» comes before it and gives it جزم, so it ends in a سكون.",
-    "q4": "It is what was drunk, so it is the مفعول به and is منصوب.",
-    "q5": "A حرف خفض comes before it, which is «على».",
-    "q6": "It ends in a ضمة, and it is the فاعل.",
-    "q7": "These are the original signs. The signs that stand in for them come later.",
-    "q8": "As in the matn.",
-    "q9": "«لن» is a حرف نصب, and the sign is the فتحة.",
-    "q10": "A حرف خفض comes before it, which is «في».",
-    "q11": "جزم belongs only to the فعل مضارع, while the ماضٍ is مبني."
+    "q1": "خفض comes after words like “to” and in “X **of** Y”. You can go to a house, but not “to he-went”, so verbs never have it.",
+    "q2": "جزم comes after words like لَمْ (did not): لَمْ يَكْتُبْ — he did not write. Nouns never have it.",
+    "q12": "The student did not lie. لَمْ (did not) comes before the verb and puts it in جزم. The sign is the سكون: ـْ.",
+    "q13": "The child ate the food. The food is what was eaten (مفعول به). Its ending ـَ is the sign of نصب.",
+    "q14": "The old man sat in the mosque. فِي (in) is a حرف خفض, so the noun after it ends in ـِ.",
+    "q15": "The guest heard the manager. The first noun ends in ـَ, so it is the one heard. الضَّيْفُ ends in ـُ: it is مرفوع, the doer, although it comes last.",
+    "q7": "These are the basic signs. In the next unit you will meet others that stand in for them.",
+    "q8": "As the matn says. For verbs it is the other way round: they have جزم and never خفض.",
+    "q16": "The new ending ـَ is a فتحة, the sign of نصب. لَنْ always does this to a فعل مضارع.",
+    "q17": "فِي (in) is a حرف خفض. مجرور is another name for the same state.",
+    "q18": "يَفْهَمُ (he understands) is a فعل مضارع: لَمْ يَفْهَمْ. فَهِمَ (he understood) is past and مبني, and a book and food are nouns."
   },
   "questions": {
     "q1": {
-      "prompt": "Which kind of إعراب belongs only to the اسم?"
+      "prompt": "Which state belongs only to nouns?"
     },
     "q2": {
-      "prompt": "Which kind of إعراب belongs only to the فعل?"
+      "prompt": "Which state belongs only to verbs?"
     },
-    "q3": {
-      "prompt": "Which kind of إعراب does the marked word have?"
+    "q12": {
+      "prompt": "What state is the marked word in?"
     },
-    "q4": {
-      "prompt": "Which kind of إعراب does the marked word have?"
+    "q13": {
+      "prompt": "What state is the marked word in?"
     },
-    "q5": {
-      "prompt": "Tap the اسم that is مخفوض"
+    "q14": {
+      "prompt": "Tap the noun that is مخفوض"
     },
-    "q6": {
-      "prompt": "Tap the اسم that is مرفوع"
+    "q15": {
+      "prompt": "Who heard whom? Tap the noun that is مرفوع"
     },
     "q7": {
-      "text": "The original signs: the ضمة for {الرفع}, the فتحة for {النصب}, the كسرة for {الخفض}, and the سكون for {الجزم}"
+      "text": "The basic signs: ضمة (ـُ) for {الرفع}, فتحة (ـَ) for {النصب}, كسرة (ـِ) for {الخفض}, and سكون (ـْ) for {الجزم}."
     },
     "q8": {
-      "text": "The اسم has الرفع, النصب, and {الخفض}, and it does not have {جزم}"
+      "text": "Nouns can have رفع, نصب and {الخفض}. They never have {جزم}."
     },
-    "q9": {
-      "text": "«لَنْ يَكْسَلَ المُجْتَهِدُ»: the فعل «يكسل» is {منصوب} by «لن»"
+    "q16": {
+      "text": "لَنْ يَرْجِعَ الضَّيْفُ — The guest will not come back. لَنْ changes يَرْجِعُ to يَرْجِعَ. The verb is now {منصوب}."
     },
-    "q10": {
-      "text": "«فِي البَيْتِ رَجُلٌ»: the word «البيت» is an اسم that is {مخفوض/مجرور}"
+    "q17": {
+      "text": "فِي البَيْتِ رَجُلٌ — In the house there is a man. البَيْتِ comes after فِي and ends in ـِ. It is {مخفوض/مجرور}."
     },
-    "q11": {
-      "prompt": "Which word can be مجزوم?"
+    "q18": {
+      "prompt": "Which word could ever be مجزوم?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Kind",
-          "Sign",
-          "الاسم",
-          "الفعل"
+          "State",
+          "Basic sign",
+          "Nouns",
+          "Verbs"
         ],
         "rows": [
           [
-            "الرفع",
-            "الضمة",
+            "رفع",
+            "ضمة (ـُ)",
             "✓",
             "✓"
           ],
           [
-            "النصب",
-            "الفتحة",
+            "نصب",
+            "فتحة (ـَ)",
             "✓",
             "✓"
           ],
           [
-            "الخفض",
-            "الكسرة",
+            "خفض",
+            "كسرة (ـِ)",
             "✓",
             "—"
           ],
           [
-            "الجزم",
-            "السكون",
+            "جزم",
+            "سكون (ـْ)",
             "—",
             "✓"
           ]
@@ -135,9 +137,43 @@
     },
     {
       "points": [
-        "خفض belongs only to the اسم, and جزم only to the فعل مضارع.",
-        "The ماضٍ and the أمر are مبني, so they are not part of this table."
+        "خفض is only for nouns, and جزم only for the فعل مضارع.",
+        "Past verbs and commands are مبني, so this table is not about them."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The student **is writing the lesson**.",
+    "e2": "The judge **will not lie**.",
+    "e3": "The boy **did not understand** the lesson.",
+    "e4": "The people went **to the mosque**.",
+    "e5": "**The teacher’s** book is useful.",
+    "e6": "**The teacher is explaining the lesson** to the students."
+  },
+  "glossary": {
+    "رفع": "the state of doers and topics; basic sign ـُ",
+    "نصب": "the state of objects; basic sign ـَ",
+    "خفض": "the state after a preposition; basic sign ـِ",
+    "جزم": "a state of the فعل مضارع; basic sign ـْ",
+    "فعل مضارع": "verb for the present or future",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فاعل": "doer",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف نفي": "negative particle: “not”",
+    "ضمة مقدرة": "an implied u vowel, not heard",
+    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)",
+    "فعل ماضٍ": "past-tense verb",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مبتدأ": "what we’re talking about",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "خبر المبتدأ": "what we say about the مبتدأ"
+  }
 }

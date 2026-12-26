@@ -1,25 +1,25 @@
 {
-  "goal": "Know the ruling for the end of the فعل ماضٍ, the مضارع, and the أمر.",
+  "goal": "Know how a past verb, a present/future verb and a command end.",
   "cards": [
     {
-      "title": "الماضي",
-      "body": "It is مبني, by default with a **فتحة**: «كَتَبَ».\nIt ends in a ضمة with واو الجماعة: «كَتَبُوا».\nIt ends in a سكون with a ضمير رفع that carries a vowel: «كَتَبْتُ، كَتَبْنَا، كَتَبْنَ»."
+      "title": "The past: it has happened • الماضي",
+      "body": "كَتَب**َ** — he wrote. The basic ending is ـَ.\nكَتَب**ُ**وا — they wrote. Before the و that means “they”: ـُ.\nكَتَب**ْ**تُ، كَتَب**ْ**نَا — I wrote, we wrote. Before “I”, “we” and “you”: ـْ.\nNo word such as لَمْ or لَنْ changes these endings. The past verb is **مبني**."
     },
     {
-      "title": "مفتوح الآخر أبدًا",
-      "body": "For the author of the matn, the فتحة never leaves the ماضٍ. If it does not appear in «كَتَبُوا» and «كَتَبْتُ», it is understood (مقدَّر). In the إعراب here we follow the common way: «**مبني على الضم**» or «**مبني على السكون**», and what is meant is the same."
+      "title": "“Always ending in a فتحة”",
+      "body": "The matn says the past verb always ends in ـَ. In كَتَبُوا (they wrote) and كَتَبْتُ (I wrote) the author treats the فتحة as implied.\nThis app uses the more common wording: **مبني على الضم** and **مبني على السكون**, fixed with ـُ and fixed with ـْ. Both describe the same verb."
     },
     {
-      "title": "الأمر",
-      "body": "It is مبني with the sign that gives its مضارع its جزم:\nالسكون: «اُكْتُبْ»\nحذف حرف العلة: «اُدْعُ»\nحذف النون: «اُكْتُبُوا»\nBecause of this likeness the author of the matn said: «مجزوم أبدًا»."
+      "title": "The command: do it! • الأمر",
+      "body": "Take away the start of the مضارع and use the ending it has after لَمْ:\nلَمْ يَكْتُبْ → اُكْتُب**ْ** — Write!\nلَمْ يَدْعُ → اُدْع**ُ** — Call!\nلَمْ يَكْتُبُوا → اُكْتُبُ**وا** — Write, all of you!\nIt looks like جزم, so the matn says “always مجزوم”. But nothing in front causes it: a command is **مبني**."
     },
     {
-      "title": "المضارع",
-      "body": "It begins with one of the letters of «**أَنَيْتُ**»: الهمزة in «أَكْتُبُ», النون in «نَكْتُبُ», الياء in «يَكْتُبُ», and التاء in «تَكْتُبُ».\nIt is **مرفوع** as long as no ناصب or جازم comes before it."
+      "title": "The present and future • المضارع",
+      "body": "Its first letter is one of four, remembered with the word **أَنَيْتُ**:\n**أَ**كْتُبُ — I write\n**نَ**كْتُبُ — we write\n**يَ**كْتُبُ — he writes\n**تَ**كْتُبُ — you write, or she writes\nWith no word like لَنْ or لَمْ before it, it is **مرفوع**."
     },
     {
-      "title": "When does the مضارع become مبني?",
-      "body": "With نون النسوة it is مبني with a سكون: «يَكْتُبْنَ».\nWith نون التوكيد attached directly to it, it is مبني with a فتحة: «لَيَكْتُبَنَّ»."
+      "title": "Two endings that freeze it",
+      "body": "Only the مضارع changes its ending, but with these two it stops changing:\nيَكْتُب**ْنَ** — they (women) write. Fixed with ـْ.\nلَيَكْتُب**َنَّ** — he will surely write. Fixed with ـَ."
     }
   ],
   "matn": "The kinds of فعل are three: ماضٍ, مضارع, and أمر, such as «ضَرَبَ» (he hit), «يَضْرِبُ» (he hits), and «اضْرِبْ» (hit!). The ماضٍ always ends in a فتحة. The أمر is always مجزوم. The مضارع is what has at its beginning one of the four added letters brought together in your word «أَنَيْتُ». It is always مرفوع, until a ناصب or a جازم comes before it.",
@@ -27,8 +27,8 @@
   "glosses": {
     "e1": [
       "built",
-      "the workers",
-      "the bridge"
+      "the men",
+      "the mosque"
     ],
     "e2": [
       "they went",
@@ -45,111 +45,150 @@
     ],
     "e5": [
       "the mothers",
-      "raise",
+      "love",
       "their children"
     ],
     "e6": [
-      "be truthful (all of you)",
+      "tell the truth (all of you)",
       "always"
     ]
   },
   "why": {
-    "q1": "It is joined to a ضمير رفع that carries a vowel, which is the «نا» that is the فاعل.",
-    "q2": "Its نون is added, from the letters of «أنيت», while the نون in «ندم» is original. «أكرم» and «تعلّم» are ماضٍ.",
-    "q3": "Being free of any ناصب or جازم is what gives it its رفع.",
-    "q4": "Its مضارع is «يرمي», which is مجزوم by dropping the ياء.",
-    "q5": "It begins with the همزة for المتكلم, one of the letters of «أنيت».",
-    "q6": "It is a ماضٍ joined to واو الجماعة.",
-    "q7": "A ضمير رفع that carries a vowel gives the end of the ماضٍ a سكون.",
-    "q8": "الهمزة, النون, الياء, and التاء.",
-    "q9": "It is a فعل أمر that is مبني على السكون.",
-    "q10": "It is مبني على حذف حرف العلة, namely the ألف.",
-    "q11": "The مضارع for الغائب begins with a ياء.",
-    "q12": "نون النسوة makes the مضارع مبني على السكون, and it is not the نون of الأفعال الخمسة."
+    "q1": "We heard the news. Before نَا (we) the ع has ـْ: the past verb is fixed with a سكون.",
+    "q13": "نَفْهَمُ — we understand: the ن means “we” and was added to فَهِمَ. In نَزَلَ (came down) and نَجَحَ (succeeded) the ن is part of the root, and أَكْرَمَ (honoured) is past.",
+    "q3": "Nothing acts on it, so it is مرفوع. And خفض is only for nouns.",
+    "q14": "Walk to the mosque! From يَمْشِي (he walks): after لَمْ it is يَمْشِ, and the command ends the same way. The ـِ only shows that ي is missing.",
+    "q15": "I memorise the Quran that I heard. أَحْفَظُ begins with أَ for “I”. سَمِعْتُهُ (I heard it) is past.",
+    "q16": "The guests went home and the rain came down. رَجَعُوا has و for “they”, so the letter before it takes ـُ.",
+    "q7": "The reading is over, so the verb is past. The ت of “I” silences the letter before it.",
+    "q8": "Past, present/future, command. أ is for “I”, ن “we”, ي “he” or “they”, ت “you” or “she”.",
+    "q17": "Drop يَـ, begin with اِ and end with ـْ: اِجْلِسْ.",
+    "q18": "Drop the final و, as after لَمْ: اُدْعُ.",
+    "q11": "Begin with يَـ for “he”, and end with ـُ because nothing comes before it: يَكْتُبُ.",
+    "q12": "The female students are writing the lesson. This ن means “they (women)”: it is the doer, not the sign of رفع. It fixes the verb with ـْ."
   },
   "questions": {
     "q1": {
-      "prompt": "With what is the marked فعل مبني?"
+      "prompt": "The marked verb is مبني. What is it fixed with?"
     },
-    "q2": {
-      "prompt": "Which of these is a فعل مضارع?"
+    "q13": {
+      "prompt": "Which verb is about now or later (مضارع)?"
     },
     "q3": {
-      "prompt": "What is the ruling for a فعل مضارع when no ناصب or جازم comes before it?"
+      "prompt": "يَكْتُبُ — he writes. With no word like لَنْ or لَمْ before it, what is the status of a مضارع?"
     },
-    "q4": {
-      "prompt": "With what is the marked فعل أمر مبني?"
+    "q14": {
+      "prompt": "What is this command fixed with?",
+      "correct": "Dropping the weak letter",
+      "wrong": [
+        "A سكون",
+        "A كسرة",
+        "Dropping the ن"
+      ]
     },
-    "q5": {
-      "prompt": "Tap the فعل مضارع"
+    "q15": {
+      "prompt": "Tap the present verb (مضارع)"
     },
-    "q6": {
-      "prompt": "Tap the فعل that is مبني على الضم"
+    "q16": {
+      "prompt": "Tap the verb that is fixed with ـُ"
+    },
+    "q7": {
+      "text": "قَرَأْتُ — I read. It is a past verb (فعل {ماضٍ}), fixed with {السكون}. The ت means “I”: it is the doer, في محل رفع {فاعل}."
     },
     "q8": {
-      "text": "There are three kinds of فعل: ماضٍ, {^مضارع}, and {^أمر}. The مضارع is known by the letters of «{أنيت}»"
+      "text": "There are three kinds of verb: ماضٍ (past), {^مضارع} and {^أمر}. A مضارع begins with one of the letters of «{أنيت}»."
     },
-    "q9": {
-      "text": "Turn «يَجْلِسُ» into an أمر for المخاطب المفرد: «{اجلس} هُنَا»"
+    "q17": {
+      "text": "**Sit** in the house! Change يَجْلِسُ (he sits) to a command to one man:\n{اجلس} فِي البَيْتِ"
     },
-    "q10": {
-      "text": "Turn «يَسْعَى» into an أمر for المخاطب المفرد: «{اسع} فِي الخَيْرِ»"
+    "q18": {
+      "text": "**Invite** your friend! Change يَدْعُو (he invites) to a command to one man:\n{ادع} صَدِيقَكَ"
     },
     "q11": {
-      "text": "Turn «كَتَبَ» into a مضارع: «{يكتب} الطَّالِبُ دَرْسَهُ»"
+      "text": "The student **is writing** his lesson. Change كَتَبَ (he wrote) to the present:\n{يكتب} الطَّالِبُ دَرْسَهُ"
     },
     "q12": {
-      "prompt": "What is the إعراب of the marked فعل?"
+      "prompt": "What about the marked verb?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "الفعل",
-          "Ruling",
-          "Sign",
+          "Verb",
+          "Does it change?",
+          "Ending",
           "Example"
         ],
         "rows": [
           [
-            "الماضي",
-            "مبني",
-            "الفتح",
-            "كَتَبَ"
+            "Past (ماضٍ)",
+            "No: مبني",
+            "ـَ",
+            "كَتَبَ — he wrote"
           ],
           [
             "",
             "",
-            "الضم with الواو",
-            "كَتَبُوا"
+            "ـُ before و “they”",
+            "كَتَبُوا — they wrote"
           ],
           [
             "",
             "",
-            "السكون with a ضمير رفع that carries a vowel",
-            "كَتَبْتُ"
+            "ـْ before “I, we, you”",
+            "كَتَبْتُ — I wrote"
           ],
           [
-            "الأمر",
-            "مبني",
-            "the sign of جزم of its مضارع",
-            "اُكْتُبْ، اُدْعُ"
+            "Command (أمر)",
+            "No: مبني",
+            "As after لَمْ",
+            "اُكْتُبْ — write! اُدْعُ — call!"
           ],
           [
-            "المضارع",
-            "معرب",
-            "مرفوع if it has no عامل",
-            "يَكْتُبُ"
+            "Present/future (مضارع)",
+            "Yes: معرب",
+            "ـُ if nothing acts on it",
+            "يَكْتُبُ — he writes"
           ]
         ]
       }
     },
     {
       "points": [
-        "The مضارع begins with one of the letters of «أَنَيْتُ».",
-        "The مضارع is مبني على السكون with نون النسوة, and مبني على الفتح with نون التوكيد attached directly to it."
+        "A مضارع begins with أ, ن, ي or ت.",
+        "With the ن for women it is fixed with ـْ, and with the emphatic ـَنَّ it is fixed with ـَ."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The men **built** the mosque.",
+    "e2": "**They went** to the market.",
+    "e3": "**Call upon** your Lord.",
+    "e4": "**We worship** Allah.",
+    "e5": "The mothers **love** their children.",
+    "e6": "**Tell the truth**, all of you, always."
+  },
+  "glossary": {
+    "فعل ماضٍ": "past-tense verb",
+    "فعل مضارع": "verb for the present or future",
+    "فعل أمر": "command, such as “write!”",
+    "مبني": "a word whose ending stays fixed",
+    "معرب": "a word whose ending changes",
+    "واو الجماعة": "the و that means “they” or “you all”",
+    "نون النسوة": "the ن that means “they” or “you” for women",
+    "أنيت": "the letters أ ن ي ت that begin a مضارع",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مبتدأ": "what we’re talking about",
+    "ظرف زمان": "word that says when"
+  }
 }

@@ -1,31 +1,31 @@
 {
-  "goal": "Know the ten حروف العطف and what they mean.",
+  "goal": "Join words with “and”, “then”, “or”, “but”, and give the second word the right ending.",
   "cards": [
     {
-      "title": "عطف النسق",
-      "body": "A تابع separated from its متبوع by a **حرف عطف**: «جَاءَ زَيْدٌ **وَعَمْرٌو**». The first is called the **معطوف عليه** and the second the **معطوف**. Their إعراب is the same."
+      "title": "Joined words share one ending",
+      "body": "أَكَلْتُ خُبْز**ًا** وَتَمْر**ًا** — I ate bread **and** dates.\nWhat did I eat? Bread, and also dates. Both are objects, so both take ـً.\nThe word after وَ is the **معطوف**. The word before it is the **معطوف عليه**. They always have the same case."
     },
     {
-      "title": "Order and joining",
-      "body": "«**الواو**» for joining only.\n«**الفاء**» for order right away, with no delay.\n«**ثُمَّ**» for order with a delay.\n«**حَتَّى**» for the end point (غاية)."
+      "title": "And, and then, later, even",
+      "body": "دَخَلَ الأَبُ **وَ**الِابْنُ — The father **and** the son came in. We don’t know who was first.\nدَخَلَ الأَبُ **فَ**الِابْنُ — The father came in, **then** the son right after him.\nدَخَلَ الأَبُ **ثُمَّ** الِابْنُ — The father came in, and **later** the son.\nدَخَلَ النَّاسُ **حَتَّى** الأَطْفَالُ — The people came in, **even** the children."
     },
     {
-      "title": "Choosing and picking out",
-      "body": "«**أَوْ**» for a choice or for doubt.\n«**أَمْ**» for asking which one, after همزة الاستفهام.\n«**إِمَّا**» has the same meaning as «أو»."
+      "title": "Or",
+      "body": "كُلْ خُبْزًا **أَوْ** تَمْرًا — Eat bread **or** dates. You may choose.\nأَخُبْزًا أَكَلْتَ **أَمْ** تَمْرًا؟ — Was it bread you ate **or** dates? The speaker wants to know which one. أَمْ comes after a question with أَ.\n**إِمَّا** … وَإِمَّا — either … or"
     },
     {
-      "title": "Turning away and negating",
-      "body": "«**بَلْ**» for إضراب, which is leaving the first and turning to the second.\n«**لَا**» for denying the ruling for the second.\n«**لَكِنْ**» for affirming the ruling for the second after نفي or نهي."
+      "title": "Not this one but that one",
+      "body": "جَاءَ زَيْدٌ **بَلْ** خَالِدٌ — Zayd came; **no, rather** Khalid.\nجَاءَ زَيْدٌ **لَا** خَالِدٌ — Zayd came, **not** Khalid.\nمَا جَاءَ زَيْدٌ **لَكِنْ** خَالِدٌ — Zayd did not come, **but** Khalid did. This لَكِنْ, without a shadda, comes after a “not”."
     },
     {
-      "title": "عطف البيان",
-      "body": "Another kind, with no حرف: a تابع that is جامد and makes its متبوع clear: «أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ**»."
+      "title": "A kind with no joining word",
+      "body": "أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ** — Abu Hafs, **Umar**, swore by Allah.\nThis is **عطف البيان**: a second name that makes clear who is meant. It has no وَ, but it copies the case all the same. It is very close to the بدل, two lessons from now."
     }
   ],
   "matn": "The حروف العطف are ten: الواو, الفاء, «ثُمَّ، أَوْ، أَمْ، إِمَّا، بَلْ، لَا، لَكِنْ», and «حَتَّى» in some places. If you use them to join a word to one that is مرفوع, you give it رفع; to one that is منصوب, نصب; to one that is مخفوض, خفض; and to one that is مجزوم, جزم.",
   "glosses": {
     "e1": [
-      "were present",
+      "came in",
       "the father",
       "and the son"
     ],
@@ -37,13 +37,14 @@
     ],
     "e3": [
       "eat",
-      "dates",
+      "bread",
       "or",
-      "grapes"
+      "dates"
     ],
     "e4": [
-      "I passed",
-      "by the teachers",
+      "I greeted",
+      "(upon)",
+      "the teachers",
       "and the students"
     ],
     "e5": [
@@ -60,117 +61,179 @@
     ]
   },
   "why": {
-    "q1": "The students came in right after him.",
-    "q2": "«ثم» is for order with a delay.",
-    "q3": "It affirms passing for the first and denies it for the second.",
-    "q4": "What is معطوف to a منصوب is منصوب, and الأسماء الخمسة are منصوب with ألف.",
-    "q5": "«أم» is a حرف عطف, and what comes after it is the معطوف.",
-    "q6": "«لكنْ» with a سكون is a حرف عطف. Its نون has a كسرة here because two سكون met.",
-    "q7": "The معطوف follows the إعراب of the معطوف عليه.",
-    "q8": "Each حرف has a meaning: joining, order with a delay, choice, and turning away.",
-    "q9": "It is معطوف to something مرفوع, so it is مرفوع.",
-    "q10": "It is معطوف to something منصوب. Because it is مثنى, it is منصوب with ياء.",
-    "q11": "«أم» comes after همزة الاستفهام to ask which one.",
-    "q12": "عطف works on a فعل just as it does on an اسم."
+    "q13": "The teacher and the manager asked the student. المُدِيرُ has ـُ, so it is joined to المُعَلِّمُ, the doer.",
+    "q14": "The teacher asked the student and the manager. المُدِيرَ has ـَ, so it is joined to الطَّالِبَ, the one asked.",
+    "q1": "The teacher came in, and then the students, without delay. For “much later” Arabic uses ثُمَّ.",
+    "q15": "ثُمَّ means “then, after some time”. فَـ would say that he built it at once.",
+    "q16": "The truthful person succeeds, not the liar. Success belongs to the first and not to the second.",
+    "q4": "Both were seen, so both are منصوب. The five nouns show that with ا.",
+    "q5": "Is it Zayd who is with you or Amr? أَمْ (or) joins Amr to Zayd, so both have ـٌ.",
+    "q17": "Don’t eat the bread but (eat) the dates. لَكِنْ joins التَّمْرَ to الخُبْزَ. It takes ـِ here only to make it easier to say.",
+    "q18": "Bread was bought and milk was bought: two objects, one ending.",
+    "q8": "للتشبيه (comparing) belongs to كَأَنَّ, and للتمني (wishing) to لَيْتَ.",
+    "q19": "They came in too, so they are مرفوع like the teachers: المُدِيرُونَ. (One manager would be المُدِيرُ.)",
+    "q20": "Joined to كِتَابًا, which is منصوب, so the dual takes ي: قَلَمَيْنِ.",
+    "q21": "أَمْ asks which of the two. أَوْ would leave the choice open.",
+    "q22": "I will not lie or steal. لَنْ (will not) covers both verbs, so both end in ـَ. Verbs can be joined just like nouns."
   },
   "questions": {
-    "q1": {
-      "prompt": "What does الفاء mean here?",
-      "correct": "Order right away (ترتيب وتعقيب)",
+    "q13": {
+      "prompt": "Who asked the questions?",
+      "correct": "The teacher and the manager",
       "wrong": [
-        "Order with a delay (ترتيب وتراخٍ)",
-        "Joining only (مطلق الجمع)",
-        "A choice (تخيير)"
+        "Only the teacher",
+        "The student and the manager",
+        "Only the manager"
       ]
     },
-    "q2": {
-      "prompt": "Which حرف fits when a long time passes between the two?"
-    },
-    "q3": {
-      "prompt": "What does «لا» mean here?",
-      "correct": "It denies the ruling for the معطوف",
+    "q14": {
+      "prompt": "One ending has changed. Who was asked now?",
+      "correct": "The student and the manager",
       "wrong": [
-        "It forbids an act",
-        "نفي الجنس",
-        "إضراب"
+        "Only the student",
+        "Only the manager",
+        "The teacher and the manager"
+      ]
+    },
+    "q1": {
+      "prompt": "What does فَـ tell us here?",
+      "correct": "The students came in right after",
+      "wrong": [
+        "They came in much later",
+        "They came in, but in no stated order",
+        "One or the other came in"
+      ]
+    },
+    "q15": {
+      "prompt": "“He bought land, and **years later** built a house.” Which word goes in the gap?"
+    },
+    "q16": {
+      "prompt": "What does لَا do here?",
+      "correct": "It says this is not true of the second one",
+      "wrong": [
+        "It forbids an action",
+        "It says there is not a single one",
+        "It takes back the first word"
       ]
     },
     "q4": {
-      "prompt": "Choose the correct vowel marks:"
+      "prompt": "“I saw your father and your brother.” Choose the correct one."
     },
     "q5": {
-      "prompt": "Tap the معطوف"
+      "prompt": "Tap the معطوف, the word joined to the one before"
     },
-    "q6": {
-      "prompt": "Tap the حرف العطف"
+    "q17": {
+      "prompt": "Tap the word that joins"
+    },
+    "q18": {
+      "text": "اِشْتَرَيْتُ خُبْزًا وَلَبَنًا — I bought bread and milk. وَ is a joining word: حرف {عطف}. لَبَنًا is {معطوف}, joined to خُبْزًا, so it is also {منصوب}."
     },
     "q8": {
-      "text": "الواو is {لمطلق الجمع}, ثم is {للترتيب مع التراخي}, أو is {للتخيير}, and بل is {للإضراب}"
+      "text": "The Arabic names of the meanings. وَ, simply “and”: {لمطلق الجمع}. ثُمَّ, “then, later”: {للترتيب مع التراخي}. أَوْ, “or”: {للتخيير}. بَلْ, “no, rather”: {للإضراب}."
     },
-    "q9": {
-      "text": "Complete from «المُهَنْدِس»: «حَضَرَ العُمَّالُ وَ{المهندسون/المهندس}»"
+    "q19": {
+      "text": "The teachers and **the managers** came in. Make المُدِير fit:\nدَخَلَ المُعَلِّمُونَ وَ{المديرون/المدير}"
     },
-    "q10": {
-      "text": "Complete from «فَرَس»: «رَكِبْتُ نَاقَةً وَ{فرسين} اثْنَيْنِ»"
+    "q20": {
+      "text": "I bought a book and **two pens**. Make قَلَم dual:\nاِشْتَرَيْتُ كِتَابًا وَ{قلمين}"
     },
-    "q11": {
-      "text": "Complete with a حرف عطف that asks which one: «أَقَمْحًا زَرَعْتَ {أم} شَعِيرًا؟»"
+    "q21": {
+      "text": "Was it milk you drank **or** water? Which “or” follows a question with أَ?\nأَلَبَنًا شَرِبْتَ {أم} مَاءً؟"
     },
-    "q12": {
-      "prompt": "What is the إعراب of the marked فعل?"
+    "q22": {
+      "prompt": "What about the marked verb?",
+      "correct": "Joined to a منصوب verb, so منصوب",
+      "wrong": [
+        "Joined to a مجزوم verb, so مجزوم",
+        "A مضارع in رفع, with a ضمة",
+        "Fixed with a فتحة"
+      ]
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "حرف",
+          "Word",
           "Meaning"
         ],
         "rows": [
           [
-            "الواو",
-            "joining"
+            "وَ",
+            "and"
           ],
           [
-            "الفاء",
-            "order with no delay"
+            "فَـ",
+            "and then, right after"
           ],
           [
             "ثُمَّ",
-            "order with a delay"
+            "then, later"
           ],
           [
             "حَتَّى",
-            "end point"
+            "even, up to"
           ],
           [
-            "أَوْ، إِمَّا",
-            "choice or doubt"
+            "أَوْ, إِمَّا",
+            "or, either"
           ],
           [
             "أَمْ",
-            "asking which one"
+            "or (which one?)"
           ],
           [
             "بَلْ",
-            "turning away"
+            "no, rather"
           ],
           [
             "لَا",
-            "denying it for the second"
+            "not"
           ],
           [
             "لَكِنْ",
-            "affirming it for the second after نفي"
+            "but, after a “not”"
           ]
         ]
       }
     },
     {
       "points": [
-        "The معطوف follows the إعراب of the معطوف عليه, whether اسم or فعل."
+        "The joined word copies the case of the word before, whether it is a noun or a verb."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The father **and the son** came in.",
+    "e2": "I prayed the dawn prayer, **then the noon prayer**.",
+    "e3": "Eat bread **or dates**.",
+    "e4": "I greeted the teachers **and the students**.",
+    "e5": "It was not Khalid who came **but his brother**.",
+    "e6": "He did not eat **or drink**."
+  },
+  "glossary": {
+    "معطوف": "the word after “and, or, then …”",
+    "معطوف عليه": "the word before “and, or, then …”",
+    "حرف عطف": "joining word, such as “and”",
+    "تابع": "a word that takes the case of the word before it",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "فعل أمر": "command, such as “write!”",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "ياء": "the letter ي as a sign",
+    "كسرة": "i vowel (ـِ)",
+    "حرف نفي": "negative particle: “not”",
+    "واو": "the letter و as a sign",
+    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "فعل مضارع": "verb for the present or future",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)"
+  }
 }

@@ -1,28 +1,28 @@
 {
-  "goal": "Mengenal توكيد لفظي, توكيد معنوي, dan kata-katanya.",
+  "goal": "Ucapkan “raja itu **sendiri**” dan “**seluruh** buku itu” dengan akhiran yang tepat.",
   "cards": [
     {
-      "title": "Dua jenis",
-      "body": "**اللفظي**: dengan mengulang kata yang sama: «جَاءَ جَاءَ زَيْدٌ».\n**المعنوي**: dengan kata-kata tertentu."
+      "title": "Dua cara menegaskan kata • التوكيد",
+      "body": "**Ulangi**: جَاءَ **جَاءَ** زَيْدٌ — Zaid datang, **datang**! Ini **توكيد لفظي**.\n**Tambahkan kata seperti “sendiri” atau “semua”**: جَاءَ المَلِكُ **نَفْسُهُ** — Raja itu **sendiri** datang. Ini **توكيد معنوي**.\nDalam keduanya, kata tambahan mengikuti status i‘rab kata yang ditegaskan."
     },
     {
-      "title": "النفس والعين",
-      "body": "Untuk menghilangkan kemungkinan makna kiasan: «جَاءَ المَلِكُ **نَفْسُهُ**», artinya raja itu sendiri, bukan utusannya.\nKeduanya dijamakkan menjadi «أَنْفُس» dan «أَعْيُن» bersama مثنى dan جمع: «جَاءَ الطُّلَّابُ أَنْفُسُهُمْ»."
+      "title": "Raja itu sendiri, bukan utusannya • النفس، العين",
+      "body": "جَاءَ المَلِكُ — Raja itu datang. Mungkin hanya utusannya?\nجَاءَ المَلِكُ **نَفْسُهُ** — Raja itu **sendiri** datang. Tidak ada keraguan lagi. عَيْنُهُ bermakna sama.\nUntuk dua orang atau lebih, pakai bentuk jamak: جَاءَ الطُّلَّابُ **أَنْفُسُهُمْ** — Para siswa **sendiri** datang."
     },
     {
-      "title": "كل وأجمع",
-      "body": "Untuk menghilangkan kemungkinan bahwa yang dimaksud hanya **sebagian**: «حَضَرَ الطُّلَّابُ **كُلُّهُمْ**», «حَضَرَ القَوْمُ **أَجْمَعُونَ**»."
+      "title": "Semuanya, bukan sebagian • كل، أجمع",
+      "body": "وَصَلَ الطُّلَّابُ — Para siswa tiba. Mungkin hanya sebagian besar?\nوَصَلَ الطُّلَّابُ **كُلُّهُمْ** — Para siswa tiba **semuanya**.\nوَصَلَ القَوْمُ **أَجْمَعُونَ** — Kaum itu tiba **seluruhnya**. Kata ini memakai ـُونَ dan ـِينَ seperti jamak maskulin."
     },
     {
-      "title": "Syarat ضمير",
-      "body": "«نفس», «عين», dan «كل» harus menjadi مضاف kepada **ضمير yang kembali kepada المؤكَّد**. Karena itu «كُلُّ» dalam «كُلُّ الطُّلَّابِ نَاجِحُونَ» adalah مبتدأ, bukan توكيد. Adapun «أجمع» tidak membutuhkan ضمير."
+      "title": "Perlu kata ganti yang kembali",
+      "body": "الكِتَابُ كُلُّ**هُ** — buku itu seluruh**nya**\nالمَدِينَةُ كُلُّ**هَا** — kota itu seluruh**nya** (feminin)\nKata ganti ini merujuk ke kata bendanya. Tanpa itu, كُلّ bukan توكيد: pada كُلُّ الطُّلَّابِ نَاجِحُونَ (semua siswa berhasil) kata ini adalah مبتدأ. Hanya أَجْمَع yang tidak perlu kata ganti."
     }
   ],
-  "matn": "توكيد mengikuti مؤكَّد dalam رفع, نصب, dan خفض-nya, serta dalam keadaan معرفة-nya. Ia memakai kata-kata tertentu: «النَّفْسُ» (diri), «العَيْنُ» (diri), «كُلُّ» (semua), «أَجْمَعُ» (seluruhnya), dan kata-kata yang datang setelah «أَجْمَعُ» sebagai penguat tambahan: «أَكْتَعُ، أَبْتَعُ، أَبْصَعُ».",
+  "matn": "توكيد mengikuti مؤكَّد dalam رفع, نصب, dan خفض, serta dalam keadaan معرفة. Ia memakai kata-kata tertentu: «النَّفْسُ» (diri), «العَيْنُ» (diri), «كُلُّ» (semua), «أَجْمَعُ» (seluruhnya), dan kata-kata yang datang setelah «أَجْمَعُ» sebagai penguat tambahan: «أَكْتَعُ، أَبْتَعُ، أَبْصَعُ».",
   "glosses": {
     "e1": [
-      "hadir",
-      "menteri itu",
+      "tiba",
+      "pangeran itu",
       "sendiri"
     ],
     "e2": [
@@ -37,14 +37,15 @@
       "semuanya"
     ],
     "e4": [
-      "bersabarlah",
-      "bersabarlah"
+      "undanglah",
+      "saudaramu",
+      "saudaramu"
     ],
     "e5": [
       "menulis",
-      "penyair itu",
+      "raja itu",
       "sendiri",
-      "kasidah itu"
+      "surat itu"
     ],
     "e6": [
       "ya",
@@ -54,91 +55,104 @@
     ]
   },
   "why": {
-    "q1": "Kata yang sama diulang.",
-    "q2": "Artinya, aku menemuinya langsung, bukan wakilnya.",
-    "q3": "Ia didahului المؤكَّد dan menjadi مضاف kepada ضمير-nya.",
-    "q4": "توكيد mengikuti المؤكَّد dalam نصب.",
-    "q5": "ضمير-nya kembali kepada «الدار», maka itulah المؤكَّد.",
-    "q6": "Kata sebelum توكيد adalah المؤكَّد.",
-    "q7": "Ia تابع bagi «القاضي» yang مرفوع dengan ضمة مقدرة.",
-    "q8": "Seperti yang telah dijelaskan dalam pelajaran.",
-    "q9": "ضمير-nya kembali kepada «المدينة».",
-    "q10": "Ia توكيد yang مرفوع dengan واو.",
-    "q11": "Bentuknya menjadi «أنفس» bersama جمع.",
-    "q12": "Ia ber-إعراب seperti جمع المذكر السالم."
+    "q13": "Raja itu sendiri yang bertanya kepada dokter. نَفْسُهُ berharakat ـُ seperti المَلِكُ, meskipun letaknya di samping dokter.",
+    "q14": "Raja itu bertanya kepada dokter itu sendiri, bukan pembantunya. نَفْسَهُ berharakat ـَ seperti الطَّبِيبَ.",
+    "q15": "Sudah tiba, tamu itu sudah tiba! Kata kerjanya hanya diulang.",
+    "q16": "Para siswa berhasil, semuanya. كُلُّهُمْ berada setelah para siswa dan memiliki هُمْ yang merujuk kepada mereka. Pada yang lain, كُلّ sendiri menjadi pelaku, مبتدأ, atau objek.",
+    "q4": "Kaum itu dilihat: ـَ. كُلّ mengikutinya: كُلَّهُمْ.",
+    "q17": "Lelaki itu membangun sekolah itu sendiri. هَا (feminin) merujuk ke sekolah, bukan ke lelaki itu.",
+    "q6": "Anak itu minum susu itu seluruhnya. كُلَّهُ berharakat ـَ seperti اللَّبَنَ. Seluruh susunya, bukan seluruh anak itu!",
+    "q18": "عَيْن juga berarti “mata”, tetapi setelah kata benda dan dengan kata gantinya, artinya “sendiri”.",
+    "q8": "لفظي berasal dari لَفْظ, “ucapan”. معنوي berasal dari مَعْنًى, “makna”.",
+    "q9": "Kota berbentuk feminin, jadi kata gantinya هَا: كُلَّهَا.",
+    "q19": "Orang-orang itu pelaku: رفع, jadi ـُونَ: أَجْمَعُونَ.",
+    "q20": "Untuk lebih dari satu: أَنْفُس, ditambah هُمْ (mereka): أَنْفُسُهُمْ.",
+    "q21": "Aku memberi salam kepada kaum itu semuanya. القَوْمِ berstatus مخفوض setelah عَلَى, dan أَجْمَعِينَ mengikutinya. Bentuknya seperti jamak maskulin, jadi tandanya ي."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis توكيد-nya?",
-      "correct": "لفظي",
+    "q13": {
+      "prompt": "“Sendiri”: siapa?",
+      "correct": "Raja itu sendiri yang bertanya",
       "wrong": [
-        "معنوي",
-        "Ia نعت",
-        "Ia معطوف"
+        "Dokter itu sendiri yang ditanya",
+        "Masing-masing bertanya kepada dirinya",
+        "Tidak dapat ditentukan"
       ]
     },
-    "q2": {
-      "prompt": "Apa fungsi kata yang ditandai?",
-      "correct": "Menghilangkan kemungkinan bahwa yang dimaksud adalah orang lain",
+    "q14": {
+      "prompt": "Satu harakat berubah. “Sendiri”: siapa?",
+      "correct": "Dokter itu sendiri yang ditanya",
       "wrong": [
-        "Menghilangkan kemungkinan bahwa yang dimaksud hanya sebagian",
-        "Menjelaskan keadaan الأمير",
-        "Menyifati الأمير dengan kemurahan hati"
+        "Raja itu sendiri yang bertanya",
+        "Masing-masing bertanya kepada dirinya",
+        "Tidak dapat ditentukan"
       ]
     },
-    "q3": {
-      "prompt": "Dalam kalimat mana «كل» menjadi توكيد?"
+    "q15": {
+      "prompt": "توكيد jenis apa ini?",
+      "correct": "لفظي: katanya diulang",
+      "wrong": [
+        "معنوي: ditambah kata seperti “sendiri”",
+        "Bukan توكيد, melainkan نعت",
+        "Bukan توكيد, melainkan معطوف"
+      ]
+    },
+    "q16": {
+      "prompt": "Pada kalimat mana كُلّ menegaskan kata benda (“…, semuanya”)?"
     },
     "q4": {
-      "prompt": "Mana yang harakatnya benar?"
+      "prompt": "“Aku melihat kaum itu semuanya.” Mana yang harakat akhirnya benar?"
     },
-    "q5": {
-      "prompt": "Ketuk توكيد-nya"
+    "q17": {
+      "prompt": "Ketuk kata yang menegaskan kata lain"
     },
     "q6": {
-      "prompt": "Ketuk المؤكَّد"
+      "prompt": "Kata mana yang ditegaskan? Ketuk katanya"
+    },
+    "q18": {
+      "text": "دَخَلَ الأَمِيرُ عَيْنُهُ — Pangeran itu sendiri masuk. عَيْنُهُ adalah {توكيد} معنوي. Pangeran itu pelaku, jadi عَيْنُهُ juga {مرفوع}. ـهُ berposisi في محل خفض: {مضاف إليه}."
     },
     "q8": {
-      "text": "توكيد ada dua: {لفظي} dengan mengulang kata, dan {معنوي} dengan kata-kata tertentu seperti {النفس}, العين, dan كل"
+      "text": "Ada dua jenis توكيد. Mengulang kata disebut {لفظي}. Menambah kata tertentu disebut {معنوي}: {النفس}, العين, atau كل."
     },
     "q9": {
-      "text": "Lengkapi dengan «كل» beserta ضمير yang sesuai: «زُرْتُ المَدِينَةَ {كلها}»"
+      "text": "Aku mengunjungi kota itu **seluruhnya**. Pakai كُلّ dengan kata ganti yang tepat:\nزُرْتُ المَدِينَةَ {كلها}"
     },
-    "q10": {
-      "text": "Lengkapi dari «أَجْمَع»: «حَضَرَ النَّاسُ {أجمعون}»"
+    "q19": {
+      "text": "Orang-orang masuk **semuanya**. Sesuaikan أَجْمَع:\nدَخَلَ النَّاسُ {أجمعون}"
     },
-    "q11": {
-      "text": "Lengkapi dengan bentuk جمع dari «نفس» beserta ضمير: «جَاءَ المُدِيرُونَ {أنفسهم}»"
+    "q20": {
+      "text": "Para guru **sendiri** datang. Pakai bentuk jamak نَفْس dengan kata ganti yang tepat:\nجَاءَ المُعَلِّمُونَ {أنفسهم}"
     },
-    "q12": {
-      "prompt": "Apa tanda خفض kata yang ditandai?"
+    "q21": {
+      "prompt": "Apa tanda خفض pada kata yang ditandai?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "التوكيد",
+        "text": "التوكيد: menegaskan",
         "children": [
           {
             "text": "لفظي",
             "note": "mengulang kata",
             "children": [
               {
-                "text": "جَاءَ جَاءَ زَيْدٌ"
+                "text": "جَاءَ جَاءَ زَيْدٌ — Zaid datang, datang"
               }
             ]
           },
           {
             "text": "معنوي",
-            "note": "kata-kata tertentu",
+            "note": "menambah kata tertentu",
             "children": [
               {
-                "text": "النفس، العين",
-                "note": "benar-benar dirinya"
+                "text": "نَفْس, عَيْن",
+                "note": "sendiri"
               },
               {
-                "text": "كل، أجمع",
-                "note": "seluruhnya"
+                "text": "كُلّ, أَجْمَع",
+                "note": "seluruhnya, semuanya"
               }
             ]
           }
@@ -147,10 +161,39 @@
     },
     {
       "points": [
-        "«نفس», «عين», dan «كل» menjadi مضاف kepada ضمير milik المؤكَّد, sedangkan «أجمع» tidak membutuhkannya.",
-        "توكيد mengikuti إعراب المؤكَّد.",
-        "«**كُلُّ** الطُّلَّابِ نَاجِحُونَ» adalah مبتدأ, bukan توكيد."
+        "نَفْس, عَيْن, dan كُلّ memerlukan kata ganti yang merujuk ke belakang. أَجْمَع tidak.",
+        "Kata tambahan mengikuti status i‘rab kata yang ditegaskan.",
+        "Pada **كُلُّ** الطُّلَّابِ نَاجِحُونَ (semua siswa berhasil), كُلُّ adalah مبتدأ, bukan توكيد."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Pangeran itu **sendiri** tiba.",
+    "e2": "Aku membaca buku itu **seluruhnya**.",
+    "e3": "Aku memberi salam kepada para tamu **semuanya**.",
+    "e4": "Undanglah saudaramu, **saudaramu**!",
+    "e5": "Raja itu **sendiri** menulis surat itu.",
+    "e6": "Ya, **ya**, aku memahami pelajaran itu."
+  },
+  "glossary": {
+    "توكيد": "menegaskan kata sebelumnya: “sendiri”, “seluruhnya”",
+    "توكيد لفظي": "kata yang sama diulang",
+    "توكيد معنوي": "“sendiri” atau “semuanya”, untuk mencegah salah paham",
+    "تابع": "kata yang mengikuti status i‘rab kata sebelumnya",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "ياء": "huruf ي sebagai tanda",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "ألف": "huruf ا sebagai tanda",
+    "حرف جواب": "menjawab pertanyaan: “ya”"
+  }
 }

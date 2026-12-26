@@ -1,36 +1,36 @@
 {
-  "goal": "Mengubah kalimat menjadi مبني للمجهول dan meng-إعراب مفعول yang فاعل-nya tidak disebutkan.",
+  "goal": "Ubah “dia membuka pintu” menjadi “pintu dibuka”, dan perhatikan perubahan akhirannya.",
   "cards": [
     {
-      "title": "Apa yang terjadi?",
-      "body": "فاعل dibuang, lalu مفعول به menempati tempatnya dan menjadi **مرفوع**:\n«كَتَبَ الطَّالِبُ **الدَّرْسَ**»\n«كُتِبَ **الدَّرْسُ**»"
+      "title": "Pelakunya hilang",
+      "body": "كَتَبَ الطَّالِبُ **الدَّرْسَ** — Siswa itu menulis **pelajaran**.\nكُتِبَ **الدَّرْسُ** — **Pelajaran** ditulis. Oleh siapa? Tidak disebutkan.\nObjek menempati tempat pelaku yang kosong, jadi akhirannya berubah dari ـَ menjadi ـُ. Sekarang ia disebut **نائب فاعل**, “wakil” pelaku."
     },
     {
-      "title": "Perubahan فعل",
-      "body": "**الماضي**: huruf pertamanya ضمة dan huruf sebelum akhir كسرة: «كَتَبَ» → «كُتِبَ».\n**المضارع**: huruf pertamanya ضمة dan huruf sebelum akhir فتحة: «يَكْتُبُ» → «يُكْتَبُ»."
+      "title": "Harakat kata kerja berubah",
+      "body": "**Lampau**: u di awal, i sebelum huruf terakhir.\nكَتَبَ (dia menulis) → ك**ُ**ت**ِ**بَ (ditulis)\n**Kini/nanti**: u di awal, a sebelum huruf terakhir.\nيَكْتُبُ (dia menulis) → ي**ُ**كْت**َ**بُ (ditulis)"
     },
     {
-      "title": "Jika tengahnya ألف",
-      "body": "ألف pada ماضٍ berubah menjadi ياء: «قَالَ» → «قِيلَ», «بَاعَ» → «بِيعَ». Pada مضارع ia tetap ألف: «يُقَالُ، يُبَاعُ»."
+      "title": "Kata kerja dengan ا di tengah",
+      "body": "قَالَ (dia berkata) → ق**ِي**لَ (dikatakan)\nبَاعَ (dia menjual) → ب**ِي**عَ (dijual)\nPada bentuk lampau, ا menjadi ي. Pada bentuk kini tetap ا: يُقَالُ (dikatakan), يُبَاعُ (dijual)."
     },
     {
-      "title": "ظاهر ومضمر",
-      "body": "**الظاهر**: «أُكْرِمَ الضَّيْفُ».\n**المضمر**: «أُكْرِمْتُ، أُكْرِمْنَا»."
+      "title": "Kata benda atau kata ganti",
+      "body": "أُكْرِمَ **الضَّيْفُ** — **Tamu itu** dimuliakan. Kata benda.\nأُكْرِمْ**تُ** — **Aku** dimuliakan. أُكْرِمْ**نَا** — **Kami** dimuliakan. Di sini akhirannya adalah نائب فاعل."
     }
   ],
-  "matn": "Ia adalah اسم yang مرفوع dan فاعل-nya tidak disebutkan bersamanya. Jika فعل-nya ماضٍ, huruf pertamanya diberi ضمة dan huruf sebelum akhirnya diberi كسرة. Jika مضارع, huruf pertamanya diberi ضمة dan huruf sebelum akhirnya diberi فتحة.",
+  "matn": "Ia adalah اسم yang مرفوع dan pelakunya (فاعل) tidak disebutkan bersamanya. Jika kata kerjanya (فعل) ماضٍ, huruf pertamanya diberi ضمة dan huruf sebelum akhirnya diberi كسرة. Jika مضارع, huruf pertamanya diberi ضمة dan huruf sebelum akhirnya diberi فتحة.",
   "glosses": {
     "e1": [
       "dibuka",
       "pintu itu"
     ],
     "e2": [
-      "dihormati",
-      "orang alim itu"
+      "dimuliakan",
+      "guru itu"
     ],
     "e3": [
-      "diberi hadiah",
-      "para pemenang"
+      "ditanya",
+      "para musafir"
     ],
     "e4": [
       "dikatakan",
@@ -39,62 +39,79 @@
     "e5": [
       "diciptakan",
       "manusia",
-      "(dalam keadaan) lemah"
+      "dari",
+      "tanah"
     ],
     "e6": [
       "kami diperintahkan",
-      "untuk jujur"
+      "untuk salat"
     ]
   },
   "why": {
-    "q1": "Asalnya: «زرع الفلاحُ الأرضَ قمحًا», lalu مفعول menggantikan فاعل.",
-    "q2": "Huruf pertamanya ضمة dan huruf sebelum akhir كسرة.",
-    "q3": "Huruf pertamanya ضمة dan huruf sebelum akhir فتحة.",
-    "q4": "فاعل dibuang dan مفعول به menjadi مرفوع.",
-    "q5": "فعل-nya مبني للمجهول, dan مثنى itu مرفوع dengan ألف.",
-    "q6": "Huruf pertama فعل berharakat ضمة dan huruf sebelum akhirnya فتحة.",
-    "q7": "Inilah kaidah dalam matan: pada ماضٍ huruf sebelum akhir كسرة, dan pada مضارع فتحة.",
-    "q8": "ألف berubah menjadi ياء dan huruf sebelumnya berharakat كسرة.",
-    "q9": "Ia menjadi مرفوع, dan tanda رفع-nya واو.",
-    "q10": "الأسماء الخمسة itu مرفوع dengan واو.",
-    "q11": "Huruf pertamanya ضمة dan huruf sebelum akhirnya كسرة.",
-    "q12": "التاء adalah ضمير متصل في محل رفع نائب فاعل."
+    "q13": "Tanah itu dijual kepada tetangga. Penjualnya tidak disebutkan. Tanah tadinya objek “menjual”, kini menggantikan pelaku: ـُ.",
+    "q2": "Lampau: u, lalu i sebelum huruf terakhir: shuriba.",
+    "q3": "Kini: u di awal, a sebelum huruf terakhir: yufhamu.",
+    "q14": "Anak itu dihilangkan, kata kerjanya menjadi أُكِلَ, dan makanan berharakat ـُ. أَكَلَ الطَّعَامُ justru berarti “makanan itu makan”!",
+    "q15": "Dokter itu ditanya tentang orang sakit. سُئِلَ berpola u lalu i, jadi pasif. Harakat ـُ pada الطَّبِيبُ tidak berarti dia yang bertanya: penanyanya tidak disebutkan.",
+    "q5": "Kedua mobil itu dijual. Mobil tidak menjual, melainkan dijual. Jadi keduanya menggantikan pelaku, dan bentuk dua menunjukkan رفع dengan ا.",
+    "q6": "u di awal, a sebelum huruf terakhir: yukramu. Dengan i, يُكْرِمُ, artinya “dia memuliakan”.",
+    "q7": "كُتِبَ (telah ditulis): u–i. يُكْتَبُ (sedang ditulis): u–a. يكسر berarti “diberi كسرة”, يفتح “diberi فتحة”.",
+    "q8": "ا menjadi ي dengan ـِ sebelumnya: بِيعَ.",
+    "q16": "Objek menjadi نائب فاعل, jadi ـِينَ berubah menjadi ـُونَ: المُعَلِّمُونَ.",
+    "q10": "نصب dengan ا menjadi رفع dengan و: أَخُوكَ.",
+    "q17": "Uang itu dicuri, maka para lelaki keluar. سُرِقَ berpola u lalu i: pencurinya tidak disebutkan. Setelah خَرَجَ ada pelakunya.",
+    "q18": "Siapa yang diundang? Aku. “Aku” adalah ـتُ pada kata kerja. Yang tidak disebutkan adalah orang yang mengundang."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk نائب الفاعل-nya"
+    "q13": {
+      "prompt": "Apa yang dijual? Ketuk نائب فاعل"
     },
     "q2": {
-      "prompt": "Apa bentuk مبني للمجهول dari «شَرِبَ»?"
+      "prompt": "شَرِبَ — dia minum. Bagaimana mengatakan “diminum”?"
     },
     "q3": {
-      "prompt": "Apa bentuk مبني للمجهول dari «يَفْهَمُ»?"
+      "prompt": "يَفْهَمُ — dia memahami. Bagaimana mengatakan “dipahami”?"
     },
-    "q4": {
-      "prompt": "Mana bentuk yang benar dari «قَطَعَ الوَلَدُ الغُصْنَ» setelah فاعل-nya dibuang?"
+    "q14": {
+      "prompt": "أَكَلَ الوَلَدُ الطَّعَامَ — Anak itu memakan makanan. Bagaimana mengatakan “Makanan itu dimakan”?"
+    },
+    "q15": {
+      "prompt": "سُئِلَ *الطَّبِيبُ* — apa yang kita ketahui tentang dokter itu?",
+      "correct": "Seseorang bertanya kepadanya",
+      "wrong": [
+        "Dokter itu yang bertanya",
+        "Dokter bertanya kepada orang sakit",
+        "Orang sakit bertanya kepada dokter"
+      ]
     },
     "q5": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+    },
+    "q6": {
+      "text": "يُكْرَمُ الضَّيْفُ — Tamu itu dimuliakan. يُكْرَمُ adalah kata kerja kini yang pasif: مبني {للمجهول}. Tamu dimuliakan oleh seseorang, jadi الضَّيْفُ adalah {نائب فاعل} dan berstatus {مرفوع}."
+    },
+    "q7": {
+      "text": "Agar kata kerja lampau menjadi pasif, huruf pertama diberi u dan huruf sebelum terakhir diberi i. Dalam bahasa Arab: يضم أوله و{يكسر} ما قبل آخره.\nUntuk kata kerja kini, u lalu a: يضم أوله و{يفتح} ما قبل آخره."
     },
     "q8": {
-      "text": "Ubah «بَاعَ» menjadi مبني للمجهول: «{بيع/بيعت} البَيْتُ»"
+      "text": "Rumah itu **dijual**. Ubah بَاعَ (dia menjual) menjadi pasif:\n{بيع/بيعت} البَيْتُ"
     },
-    "q9": {
-      "text": "Jadikan مفعول sebagai نائب فاعل: «كَرَّمَ المُدِيرُ المُعَلِّمِينَ» → «كُرِّمَ {المعلمون}»"
+    "q16": {
+      "text": "Direktur itu memuliakan para guru → **Para guru** dimuliakan.\nأَكْرَمَ المُدِيرُ المُعَلِّمِينَ → أُكْرِمَ {المعلمون}"
     },
     "q10": {
-      "text": "Jadikan مفعول sebagai نائب فاعل: «دَعَا زَيْدٌ أَخَاكَ» → «دُعِيَ {أخوك}»"
+      "text": "Zaid mengundang saudaramu → **Saudaramu** diundang.\nدَعَا زَيْدٌ أَخَاكَ → دُعِيَ {أخوك}"
     },
-    "q11": {
-      "prompt": "Ketuk فعل yang مبني للمجهول"
+    "q17": {
+      "prompt": "Ketuk kata kerja pasif"
     },
-    "q12": {
-      "prompt": "Mana نائب الفاعل dalam «ضُرِبْتُ ظُلْمًا»?",
-      "correct": "التاء",
+    "q18": {
+      "prompt": "دُعِيتُ إِلَى البَيْتِ — Aku diundang ke rumah itu. Di mana نائب فاعل?",
+      "correct": "Akhiran ـتُ, “aku”",
       "wrong": [
-        "ظُلْمًا",
-        "ضمير مستتر",
-        "Dibuang (محذوف)"
+        "البَيْتِ, rumah itu",
+        "Kata ganti tersembunyi",
+        "Tidak disebutkan"
       ]
     }
   },
@@ -102,38 +119,60 @@
     {
       "table": {
         "head": [
-          "الفعل",
-          "المعلوم",
-          "المجهول",
+          "Kata kerja",
+          "Aktif",
+          "Pasif",
           "Perubahan"
         ],
         "rows": [
           [
-            "الماضي",
-            "كَتَبَ",
-            "كُتِبَ",
-            "awal ضمة, sebelum akhir كسرة"
+            "Lampau",
+            "كَتَبَ — dia menulis",
+            "كُتِبَ — ditulis",
+            "u … i"
           ],
           [
-            "المضارع",
-            "يَكْتُبُ",
-            "يُكْتَبُ",
-            "awal ضمة, sebelum akhir فتحة"
+            "Kini",
+            "يَكْتُبُ — dia menulis",
+            "يُكْتَبُ — ditulis",
+            "u … a"
           ],
           [
-            "Tengahnya ألف",
-            "قَالَ",
-            "قِيلَ",
-            "ألف menjadi ياء"
+            "ا di tengah",
+            "قَالَ — dia berkata",
+            "قِيلَ — dikatakan",
+            "ا menjadi ي"
           ]
         ]
       }
     },
     {
       "points": [
-        "فاعل dibuang, lalu مفعول به menempati tempatnya dan menjadi **مرفوع**.",
-        "«كَتَبَ الطَّالِبُ الدَّرْسَ» → «كُتِبَ **الدَّرْسُ**»."
+        "Pelaku tidak disebutkan, lalu objek menempati tempatnya dan menjadi **مرفوع**.",
+        "كَتَبَ الطَّالِبُ الدَّرْسَ (siswa itu menulis pelajaran) → كُتِبَ **الدَّرْسُ** (pelajaran itu ditulis)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Pintu itu dibuka.**",
+    "e2": "**Guru itu dimuliakan.**",
+    "e3": "**Para musafir ditanya.**",
+    "e4": "**Kebenaran dikatakan.**",
+    "e5": "**Manusia diciptakan** dari tanah.",
+    "e6": "**Kami diperintahkan** untuk salat."
+  },
+  "glossary": {
+    "نائب فاعل": "yang dikenai tindakan, ketika pelakunya tidak disebut",
+    "مبني للمجهول": "pasif: pelaku tidak disebutkan",
+    "فعل ماضٍ": "kata kerja lampau",
+    "مضارع": "bentuk untuk masa kini atau masa depan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "واو": "huruf و sebagai tanda",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

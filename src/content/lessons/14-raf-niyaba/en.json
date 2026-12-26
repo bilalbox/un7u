@@ -1,27 +1,27 @@
 {
-  "goal": "Know the three signs that stand in for the ضمة.",
+  "goal": "Know the three letters that can stand in for a ضمة as the sign of رفع: و, ا and ن.",
   "cards": [
     {
-      "title": "الواو",
-      "body": "It stands in for the ضمة in two places:\n**جمع المذكر السالم**: «فَازَ المُجْتَهِدُونَ»\n**الأسماء الخمسة**: «أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ»"
+      "title": "The letter و says رفع",
+      "body": "نَجَحَ المُؤْمِن**ُو**نَ — **The believers** succeeded. In a masculine plural (جمع مذكر سالم) the sign is **و**.\nرَجَعَ أَخ**ُو**كَ — **Your brother** came back. A few short nouns do the same. They are called **الأسماء الخمسة**, the five nouns: أَب (father), أَخ (brother), حَم (in-law), فُو (mouth), ذُو (one who has)."
     },
     {
-      "title": "The conditions of الأسماء الخمسة",
-      "body": "They are مرفوع with واو when they are **مفرد, not in the تصغير form, and مضاف to something other than ياء المتكلم**. In «جَاءَ أَبٌ» the sign is a ضمة because it is not مضاف, and in «أَبِي» it is a ضمة مقدرة."
+      "title": "When do the five nouns take و?",
+      "body": "جَاءَ أَب**ُو**كَ — **Your father** came. Someone’s father: و.\nجَاءَ أَبٌ — **A father** came. No “whose”: an ordinary ضمة.\nجَاءَ أَبِي — **My father** came. With “my”, the ضمة is only implied.\nSo the noun must be singular, not a “little” form, and joined to a word that is not “my”."
     },
     {
-      "title": "الألف",
-      "body": "It stands in for the ضمة only in the **مثنى**: «حَضَرَ الطَّالِبَانِ»."
+      "title": "The letter ا says رفع: exactly two",
+      "body": "وَصَلَ الطَّالِبُ — The student arrived.\nوَصَلَ الطَّالِبَ**ا**نِ — **The two students** arrived.\nThe **مثنى** (dual) adds ـَانِ. Its **ا** is the sign of رفع. The ن is only an ending."
     },
     {
-      "title": "ثبوت النون",
-      "body": "The نون stands in for the ضمة in **الأفعال الخمسة**, which are every مضارع joined to ألف الاثنين, واو الجماعة, or ياء المخاطبة: «يَكْتُبَانِ، تَكْتُبَانِ، يَكْتُبُونَ، تَكْتُبُونَ، تَكْتُبِينَ»."
+      "title": "The ن that stays • الأفعال الخمسة",
+      "body": "يَكْتُبَا**نِ** — they two write\nتَكْتُبَا**نِ** — you two write\nيَكْتُبُو**نَ** — they write\nتَكْتُبُو**نَ** — you all write\nتَكْتُبِي**نَ** — you (a woman) write\nIn these five verb forms ا, و and ي **are the doer**. The sign of رفع is that the **ن is there**: ثبوت النون."
     }
   ],
   "matn": "The واو is a sign of رفع in two places: in جمع المذكر السالم, and in الأسماء الخمسة, which are «أَبُوكَ» (your father), «أَخُوكَ» (your brother), «حَمُوكَ» (your father-in-law), «فُوكَ» (your mouth), and «ذُو مَالٍ» (someone with wealth).\nThe ألف is a sign of رفع only in the مثنى of the اسم.\nThe نون is a sign of رفع in the فعل مضارع when it is joined to a ضمير for two, a ضمير for a plural, or the ضمير for a woman who is spoken to.",
   "glosses": {
     "e1": [
-      "have succeeded",
+      "succeeded",
       "the believers"
     ],
     "e2": [
@@ -30,77 +30,79 @@
     ],
     "e3": [
       "the two boys",
-      "(are) well-mannered"
+      "(are) hardworking"
     ],
     "e4": [
-      "the soldiers",
-      "protect",
-      "the homeland"
+      "the students",
+      "are writing",
+      "the lesson"
     ],
     "e5": [
       "you (female)",
-      "do well",
-      "(in) reading"
+      "say, tell",
+      "the truth"
     ],
     "e6": [
       "Muhammad",
-      "(is) a possessor",
-      "(of) character",
-      "noble"
+      "(is) one who has",
+      "knowledge"
     ]
   },
   "why": {
-    "q1": "It is a جمع مذكر سالم. Its نون is there in place of the تنوين and is not the sign of رفع.",
-    "q2": "It is one of الأفعال الخمسة, and its واو is the فاعل, not a sign of إعراب.",
-    "q3": "«أب» is not مضاف, so one of the conditions of الأسماء الخمسة is missing.",
-    "q4": "It is joined to ياء المخاطبة. «يسمعن» is joined to نون النسوة and so is مبني, and «سمعوا» is ماضٍ.",
-    "q5": "It is مثنى, so its sign of رفع is the ألف.",
-    "q6": "It is مفرد, not in the تصغير form, and مضاف to something other than ياء المتكلم.",
-    "q7": "Each sign stands in for the ضمة in its own place.",
-    "q8": "A فاعل that is مثنى is مرفوع with ألف.",
-    "q9": "It is a فاعل from الأسماء الخمسة, so it is مرفوع with واو.",
-    "q10": "A فاعل that is a جمع مذكر سالم is مرفوع with واو.",
-    "q11": "It is joined to ياء المخاطبة, so it is مرفوع with ثبوت النون.",
-    "q12": "So it is مرفوع with a ضمة مقدرة on the letter before the ياء."
+    "q13": "The teachers arrived. In a masculine plural ـُونَ, the sign is **و**. The ن stands where the تنوين of the singular was; it is not the sign.",
+    "q14": "The students are sitting. This is a verb, so its و means “they” and is the doer. The sign is that ن is still there.",
+    "q3": "A generous father came. Whose father? It doesn’t say, so أَبٌ takes an ordinary ضمة. With “your” it would be أَبُوكَ.",
+    "q4": "تَسْمَعِينَ — you (a woman) hear: a مضارع with ي for the doer and ن after it. In يَسْمَعْنَ (they, women, hear) the ن is itself the doer. نَسْمَعُ is “we hear”, and سَمِعُوا (they heard) is past.",
+    "q15": "The two friends played in the house. ـَانِ means exactly two, and its ا is the sign of رفع.",
+    "q16": "One father, in the normal form, joined to “your”: all the conditions are met.",
+    "q7": "Each stands in for the ضمة. Broken plurals, ـَات plurals and singulars keep the ضمة itself.",
+    "q17": "Add ـَانِ. They are the doer, so the dual takes ا: المُعَلِّمَانِ.",
+    "q18": "أَخ is one of the five nouns. As the doer it shows رفع with و: أَخُوكَ.",
+    "q19": "They are the doer, so the masculine plural ends in ـُونَ: المُسْلِمُونَ.",
+    "q11": "Start with تَـ for “you” and end with ي for a woman. ن after it is the sign of رفع: تَكْتُبِينَ.",
+    "q12": "The ي of “my” needs a كسرة before it, so there is no room for و. The ضمة is implied."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the sign of رفع of the marked word?"
+    "q13": {
+      "prompt": "What is the sign of رفع in the marked word?"
     },
-    "q2": {
-      "prompt": "What is the sign of رفع of the marked word?"
+    "q14": {
+      "prompt": "What is the sign of رفع in the marked word?"
     },
     "q3": {
-      "prompt": "What is the sign of رفع of the marked word?"
+      "prompt": "What is the sign of رفع in the marked word?"
     },
     "q4": {
-      "prompt": "Which فعل is one of الأفعال الخمسة?"
+      "prompt": "Which verb is one of الأفعال الخمسة?"
     },
-    "q5": {
-      "prompt": "Tap the اسم that is مرفوع with ألف"
+    "q15": {
+      "prompt": "Tap the noun whose sign of رفع is ا"
+    },
+    "q16": {
+      "text": "ضَحِكَ أَبُوكَ — Your father laughed. أَبُوكَ is the doer, so it is {مرفوع}. Its sign is {الواو}, standing in for {الضمة}, because it is one of الأسماء {الخمسة}."
     },
     "q7": {
-      "text": "الواو is for «جمع {المذكر} السالم», الألف for the {المثنى}, and ثبوت النون for {الأفعال الخمسة}"
+      "text": "الواو is the sign for the masculine plural (جمع {المذكر} السالم), الألف for the dual ({المثنى}), and ثبوت النون for the five verb forms ({الأفعال الخمسة})."
     },
-    "q8": {
-      "text": "Make «المُعَلِّم» مثنى: «حَضَرَ {المعلمان/معلمان} مُبَكِّرَيْنِ»"
+    "q17": {
+      "text": "The **two** teachers came back from the city. Make المُعَلِّم dual:\nرَجَعَ {المعلمان/معلمان} مِنَ المَدِينَةِ"
     },
-    "q9": {
-      "text": "Put in the word «أَخ» as مضاف to الكاف: «نَجَحَ {أخوك} فِي الِامْتِحَانِ»"
+    "q18": {
+      "text": "**Your brother** succeeded in the lesson. Join أَخ (brother) to ـكَ (your):\nنَجَحَ {أخوك} فِي الدَّرْسِ"
     },
-    "q10": {
-      "text": "Turn «المُسْلِم» into a جمع مذكر سالم: «صَامَ {المسلمون/مسلمون} رَمَضَانَ»"
+    "q19": {
+      "text": "**The Muslims** went to the mosque. Make المُسْلِم plural:\nذَهَبَ {المسلمون/مسلمون} إِلَى المَسْجِدِ"
     },
     "q11": {
-      "text": "Change «يَكْتُبُ» to address a مخاطبة: «أَنْتِ {تكتبين} الرِّسَالَةَ»"
+      "text": "You (a woman) are writing the letter. Change يَكْتُبُ (he writes) to fit أَنْتِ:\nأَنْتِ {تكتبين} الرِّسَالَةَ"
     },
     "q12": {
-      "prompt": "Why does «أَبِي» in «جَاءَ أَبِي» not take its إعراب with واو?",
-      "correct": "Because it is مضاف to ياء المتكلم",
+      "prompt": "جَاءَ أَبِي — My father came. Why is there no و as in أَبُوكَ?",
+      "correct": "Because it is joined to “my”",
       "wrong": [
-        "Because it is مؤنث",
-        "Because it is a جمع",
-        "Because it is in the تصغير form"
+        "Because it is feminine",
+        "Because it is plural",
+        "Because it is a “little” form"
       ]
     }
   },
@@ -109,39 +111,70 @@
       "table": {
         "head": [
           "Sign",
-          "Place",
+          "Where",
           "Example"
         ],
         "rows": [
           [
-            "الواو",
-            "جمع المذكر السالم",
-            "**المُجْتَهِدُونَ**"
+            "و",
+            "جمع مذكر سالم",
+            "**المُؤْمِنُونَ** — the believers"
           ],
           [
-            "الواو",
+            "و",
             "الأسماء الخمسة",
-            "**أَبُوكَ**"
+            "**أَبُوكَ** — your father"
           ],
           [
-            "الألف",
-            "المثنى",
-            "**الطَّالِبَانِ**"
+            "ا",
+            "مثنى (exactly two)",
+            "**الطَّالِبَانِ** — the two students"
           ],
           [
-            "ثبوت النون",
+            "ن stays",
             "الأفعال الخمسة",
-            "**يَكْتُبُونَ**"
+            "**يَكْتُبُونَ** — they write"
           ]
         ]
       }
     },
     {
       "points": [
-        "الأسماء الخمسة: «أَب، أَخ، حَم، فُو، ذُو».",
-        "Their conditions: مفرد, not تصغير, and مضاف to something other than ياء المتكلم.",
-        "الواو, الألف, and الياء in الأفعال الخمسة are the **فاعل**, while the sign is النون."
+        "The five nouns: أَب father, أَخ brother, حَم in-law, فُو mouth, ذُو one who has.",
+        "They take و only when singular, in the normal form, and joined to a word other than “my”.",
+        "In the five verb forms و, ا and ي are the **doer**. The sign is ن."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The believers** succeeded.",
+    "e2": "**Your brother** travelled.",
+    "e3": "**The two boys** are **hardworking**.",
+    "e4": "The students **are writing** the lesson.",
+    "e5": "You (a woman) **tell** the truth.",
+    "e6": "Muhammad **is a man of** knowledge."
+  },
+  "glossary": {
+    "نيابة": "standing in for the basic sign",
+    "جمع مذكر سالم": "regular masculine plural: ـُونَ",
+    "الأسماء الخمسة": "five nouns, such as أَب and أَخ, that take letters as signs",
+    "مثنى": "dual: exactly two",
+    "الأفعال الخمسة": "five verb forms that end in ن, such as يَكْتُبُونَ",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "واو": "the letter و as a sign",
+    "مبتدأ": "what we’re talking about",
+    "ألف": "the letter ا as a sign",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "ضمة": "u vowel (ـُ)",
+    "فعل مضارع": "verb for the present or future",
+    "ثبوت النون": "the final ن stays",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)"
+  }
 }

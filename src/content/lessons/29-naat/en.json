@@ -1,25 +1,25 @@
 {
-  "goal": "Know the تابع that describes the word before it, and in what it follows it.",
+  "goal": "Use a describing word (نعت) and match it to its noun.",
   "cards": [
     {
-      "title": "التوابع",
-      "body": "Four things that follow the إعراب of the word before them: **النعت**, **العطف**, **التوكيد**, and **البدل**. They close the chapters of المرفوعات, المنصوبات, and المخفوضات alike."
+      "title": "Words that follow their leader • التوابع",
+      "body": "Some words have no ending of their own. They copy the noun before them: if it has ـُ, so do they. There are four kinds, one for each lesson in this unit:\n**نعت** — describing: the **new** house\n**عطف** — joining: the father **and the son**\n**توكيد** — making firm: the king **himself**\n**بدل** — renaming: your brother **Zayd**"
     },
     {
-      "title": "النعت",
-      "body": "It is a description. It makes a معرفة clear and narrows down a نكرة. The word before it is called **المنعوت**: «هَذَا كِتَابٌ **مُفِيدٌ**»."
+      "title": "Which one? What kind? • النعت",
+      "body": "هَذَا كِتَابٌ **مُفِيدٌ** — This is a **useful** book.\nWhat kind of book? A useful one. In Arabic the describing word comes **after** its noun. مُفِيدٌ is the **نعت**, and the noun it describes, كِتَابٌ, is the **منعوت**."
     },
     {
-      "title": "In what does it follow?",
-      "body": "It always follows in **الإعراب** and in **التعريف والتنكير**.\nA نعت that is **حقيقي** also follows in gender and number: «طَالِبَتَانِ مُجْتَهِدَتَانِ»."
+      "title": "What must match",
+      "body": "**Case**: فِي بَيْت**ٍ** جَدِيد**ٍ** — in a new house\n**ال or no ال**: **ال**بَيْتُ **ال**جَدِيدُ — the new house\n**Masculine or feminine, one, two or many**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — two hardworking female students"
     },
     {
-      "title": "النعت السببي",
-      "body": "It describes an اسم **after it** that is connected to the منعوت: «جَاءَ رَجُلٌ **كَرِيمَةٌ** أُمُّهُ». It follows the word before it in الإعراب and التعريف, follows the word after it in التذكير and التأنيث, and always stays مفرد."
+      "title": "A man **whose mother** is generous",
+      "body": "جَاءَ رَجُلٌ **كَرِيمَةٌ أُمُّهُ** — A man **whose mother is generous** came.\nكَرِيمَةٌ comes after the man but describes his mother. So it takes its case from رَجُلٌ (ـٌ), and is feminine because of أُمُّهُ (his mother). It always stays singular. This kind is called **نعت سببي**; the ordinary kind is **نعت حقيقي**."
     },
     {
-      "title": "نعت or خبر?",
-      "body": "«الطَّالِبُ **المُجْتَهِدُ**»: the two match in التعريف, so this is a نعت, and the listener is still waiting for the خبر.\n«الطَّالِبُ **مُجْتَهِدٌ**»: the two differ, so this is a خبر."
+      "title": "“The hardworking student” or “the student is hardworking”?",
+      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — the hardworking student … Both have ال: a نعت. You are still waiting for the news.\nالطَّالِبُ مُجْتَهِدٌ — The student **is** hardworking. Only the first has ال: a خبر. The sentence is complete."
     }
   ],
   "matn": "The نعت follows the منعوت in its رفع, نصب, and خفض, and in being معرفة or نكرة. You say «قَامَ زَيْدٌ العَاقِلُ» (Zayd the wise stood up), «رَأَيْتُ زَيْدًا العَاقِلَ» (I saw Zayd the wise), and «مَرَرْتُ بِزَيْدٍ العَاقِلِ» (I passed by Zayd the wise).",
@@ -27,12 +27,12 @@
     "e1": [
       "this",
       "(is) a day",
-      "happy"
+      "beautiful"
     ],
     "e2": [
       "I like",
       "the student",
-      "well-mannered"
+      "hardworking"
     ],
     "e3": [
       "we lived",
@@ -41,66 +41,89 @@
       "spacious"
     ],
     "e4": [
-      "won",
-      "the two players",
-      "skilful"
+      "arrived",
+      "the two teachers",
+      "new"
     ],
     "e5": [
-      "honoured",
-      "the school",
-      "the girl students",
-      "outstanding"
+      "thanked",
+      "the mother",
+      "the (female) teachers",
+      "hardworking"
     ],
     "e6": [
       "visited us",
       "a man",
-      "(who is) learned",
+      "(whose) … is rich",
       "his father"
     ]
   },
   "why": {
-    "q1": "It describes «ثوبًا» and matches it in النصب and التنكير.",
-    "q2": "What is described is called the منعوت.",
-    "q3": "It matches «الولد» in التعريف, and its خبر is «نائم».",
-    "q4": "It is a نكرة after a معرفة, and it completes the meaning.",
-    "q5": "A نعت follows its منعوت in الخفض and التنكير.",
-    "q6": "It describes the rooms, not the house, so it follows them in التأنيث.",
-    "q7": "A نعت سببي, however, always stays مفرد.",
-    "q8": "A نعت follows its منعوت in نصب.",
-    "q9": "It is a معرفة and is مرفوع with واو, like its منعوت.",
-    "q10": "It is a نكرة, مؤنث, and مثنى, and is منصوب with ياء.",
-    "q11": "Its منعوت is a معرفة, so the نعت is a معرفة too."
+    "q12": "The boy bought a new garment from the market. جَدِيدًا describes ثَوْبًا and copies its ـً.",
+    "q2": "I read the short story. القَصِيرَةَ (short) describes the story.",
+    "q13": "The small apple is for the child. Both words have ال: “the small apple” is one phrase. What we say about it is “for the child”.",
+    "q14": "The apple is small. صَغِيرَةٌ has no ال, so it is not part of “the apple”. It completes the sentence.",
+    "q15": "I asked the new owner of the house. الجَدِيدَ has ـَ like صَاحِبَ (owner), not ـِ like البَيْتِ (house).",
+    "q16": "I asked the owner of the new house. الجَدِيدِ has ـِ like البَيْتِ, so it describes the house.",
+    "q17": "Same ending, and neither has ال: مَدِينَةٍ جَمِيلَةٍ.",
+    "q18": "وَاسِعَةٌ is feminine because it describes the rooms (غُرَفُهُ), not the house. It keeps ـٌ from بَيْتٌ. The others say that the house itself is spacious.",
+    "q7": "The other kind, نعت سببي, always stays singular and takes its gender from the word after it.",
+    "q8": "Neither word has ال, so they belong together: “a generous man”.",
+    "q19": "Three matches: ال, plural, and مرفوع: المُجْتَهِدُونَ. Without ال it would not describe them.",
+    "q20": "No ال, feminine, dual and منصوب: كَبِيرَتَيْنِ.",
+    "q11": "The noun has ال, so the describing word needs it too: البَارِدَ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the نعت"
+    "q12": {
+      "prompt": "What kind of garment? Tap the نعت"
     },
     "q2": {
-      "prompt": "Tap the منعوت"
+      "prompt": "What is being described? Tap the منعوت"
     },
-    "q3": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q13": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q4": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q14": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q5": {
-      "prompt": "Which sentence is correct?"
+    "q15": {
+      "prompt": "What is new?",
+      "correct": "The owner",
+      "wrong": [
+        "The house",
+        "Both the owner and the house",
+        "We can’t tell"
+      ]
     },
-    "q6": {
-      "prompt": "Which sentence has a نعت سببي?"
+    "q16": {
+      "prompt": "Now one ending has changed. What is new?",
+      "correct": "The house",
+      "wrong": [
+        "The owner",
+        "Both the owner and the house",
+        "We can’t tell"
+      ]
+    },
+    "q17": {
+      "prompt": "“I went to a beautiful city.” Which one is correct?"
+    },
+    "q18": {
+      "prompt": "Which one means “a house **whose rooms** are spacious” (نعت سببي)?"
     },
     "q7": {
-      "text": "A نعت follows its منعوت in {الإعراب}, and in {التعريف} and التنكير, while a نعت حقيقي also follows in gender and {العدد}"
+      "text": "A نعت copies its noun in case ({الإعراب}), and in having ال or not ({التعريف} والتنكير). The ordinary kind also copies gender (النوع) and number ({العدد})."
     },
-    "q9": {
-      "text": "Complete with a نعت from «مُخْلِص»: «جَاءَ العَامِلُونَ {المخلصون}»"
+    "q8": {
+      "text": "أَكْرَمْتُ رَجُلًا كَرِيمًا — I honoured a generous man. رَجُلًا is whom I honoured: {مفعول به}. كَرِيمًا says what kind of man: {نعت}. It copies رَجُلًا, so it is {منصوب}."
     },
-    "q10": {
-      "text": "Complete with a نعت from «نَاضِج»: «أَكَلْتُ تُفَّاحَتَيْنِ {ناضجتين}»"
+    "q19": {
+      "text": "The **hardworking** students succeeded. Make مُجْتَهِد fit الطُّلَّابُ:\nنَجَحَ الطُّلَّابُ {المجتهدون}"
+    },
+    "q20": {
+      "text": "I ate two **big** apples. Make كَبِير fit تُفَّاحَتَيْنِ:\nأَكَلْتُ تُفَّاحَتَيْنِ {كبيرتين}"
     },
     "q11": {
-      "text": "Complete with a نعت from «بَارِد»: «شَرِبْتُ المَاءَ {البارد}»"
+      "text": "I drank the **cold** water. Make بَارِد fit المَاءَ:\nشَرِبْتُ المَاءَ {البارد}"
     }
   },
   "summary": [
@@ -108,48 +131,81 @@
       "table": {
         "head": [
           "",
-          "النعت الحقيقي",
-          "النعت السببي"
+          "Ordinary (حقيقي)",
+          "“whose …” (سببي)"
         ],
         "rows": [
           [
             "Describes",
-            "the word before it",
-            "the word after it"
+            "the noun before it",
+            "the noun after it"
           ],
           [
-            "الإعراب",
-            "follows what is before",
-            "follows what is before"
+            "Case",
+            "from the noun before",
+            "from the noun before"
           ],
           [
-            "التعريف, التنكير",
-            "follows what is before",
-            "follows what is before"
+            "ال or no ال",
+            "from the noun before",
+            "from the noun before"
           ],
           [
-            "التذكير, التأنيث",
-            "follows what is before",
-            "follows what is after"
+            "Gender",
+            "from the noun before",
+            "from the noun after"
           ],
           [
-            "العدد",
-            "follows what is before",
-            "always مفرد"
+            "Number",
+            "from the noun before",
+            "always singular"
           ],
           [
             "Example",
-            "رَجُلٌ **كَرِيمٌ**",
-            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ"
+            "رَجُلٌ **كَرِيمٌ** — a generous man",
+            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ — a man whose mother is generous"
           ]
         ]
       }
     },
     {
       "points": [
-        "There are four التوابع: النعت, العطف, التوكيد, and البدل.",
-        "«الطَّالِبُ **المُجْتَهِدُ**» is a نعت, while «الطَّالِبُ **مُجْتَهِدٌ**» is a خبر."
+        "Four kinds of word copy the case of the word before them: نعت, عطف, توكيد, بدل.",
+        "الطَّالِبُ **المُجْتَهِدُ** — the hardworking student (نعت). الطَّالِبُ **مُجْتَهِدٌ** — the student is hardworking (خبر)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "This is a **beautiful** day.",
+    "e2": "I like the **hardworking** student.",
+    "e3": "We lived in a **spacious** house.",
+    "e4": "The two **new** teachers arrived.",
+    "e5": "The mother thanked the **hardworking** female teachers.",
+    "e6": "A man **whose father is rich** visited us."
+  },
+  "glossary": {
+    "نعت": "adjective describing a noun",
+    "منعوت": "the noun being described",
+    "تابع": "a word that takes the case of the word before it",
+    "نعت حقيقي": "describes the noun before it",
+    "نعت سببي": "describes something of the noun before it, such as his father",
+    "معرفة": "definite, like “the boy”",
+    "نكرة": "indefinite, like “a boy”",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فعل مضارع": "verb for the present or future",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "فعل ماضٍ": "past-tense verb",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فاعل": "doer",
+    "ألف": "the letter ا as a sign",
+    "واو": "the letter و as a sign"
+  }
 }

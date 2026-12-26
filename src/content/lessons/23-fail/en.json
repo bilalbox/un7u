@@ -1,136 +1,145 @@
 {
-  "goal": "Know the first of the seven المرفوعات and give its إعراب in its different forms.",
+  "goal": "Find the doer of an action (الفاعل), whether it is a noun or a pronoun.",
   "cards": [
     {
-      "title": "There are seven المرفوعات",
-      "body": "الفاعل, نائب الفاعل, المبتدأ, الخبر, the اسم of «كان», the خبر of «إنّ», and التابع للمرفوع. We will study them one by one."
+      "title": "Seven places for رفع",
+      "body": "A noun is مرفوع for one of seven reasons. You already know three of them from Unit 1: the **doer** (الفاعل), the noun a sentence **starts with** (المبتدأ), and **what is said** about it (الخبر).\nThis unit goes through them one by one, and adds the passive, كَانَ and إِنَّ. The seventh is a word that follows a مرفوع word, such as an adjective."
     },
     {
-      "title": "الفاعل",
-      "body": "An اسم that is **مرفوع**, with **its فعل before it**, showing who did that فعل or who is described by it: «كَتَبَ **زَيْدٌ**», «مَاتَ **الرَّجُلُ**»."
+      "title": "Who did it? • الفاعل",
+      "body": "صَنَعَ **الجَارُ** البَابَ — **The neighbour** made the door.\nWho made it? The neighbour. الجَارُ is the **فاعل**: a مرفوع noun that comes after its verb and names who did it, or who it happened to:\nنَامَ **الطِّفْلُ** — **The child** slept."
     },
     {
-      "title": "ظاهر ومضمر",
-      "body": "**الظاهر**: «قَامَ الرِّجَالُ».\n**المضمر** المتصل: «كَتَبْتُ، كَتَبْنَا، كَتَبُوا».\n**المضمر** المستتر: «زَيْدٌ كَتَبَ», meaning «هو»."
+      "title": "A noun, an ending, or nothing you can see",
+      "body": "رَجَعَ **الرِّجَالُ** — **The men** came back. A noun: ظاهر.\nكَتَبْ**تُ**, كَتَبْ**نَا**, كَتَبُ**وا** — **I**, **we**, **they** wrote. The ending is the doer: an attached pronoun.\nزَيْدٌ كَتَبَ — Zayd wrote. Inside كَتَبَ there is a hidden هُوَ (he): a pronoun you don’t see."
     },
     {
-      "title": "Two rules",
-      "body": "With a فاعل that is ظاهر, the فعل **always stays مفرد**: «حَضَرَ الرِّجَالُ», not «حَضَرُوا الرِّجَالُ».\nThe فعل becomes مؤنث with a فاعل that is مؤنث: «حَضَرَتْ هِنْدٌ»."
+      "title": "Two rules for the verb",
+      "body": "When the doer is a noun after the verb, the verb **stays singular**:\nرَجَعَ الرِّجَالُ — The men came back. Not رَجَعُوا.\nWith a woman or girl, add تْ:\nرَجَعَ**تِ** البِنْتُ — The girl came back."
     }
   ],
   "matn": "المرفوعات are seven: the فاعل, the مفعول whose فاعل is not named, the مبتدأ, its خبر, the اسم of «كَانَ» and its sisters, the خبر of «إِنَّ» and its sisters, and what follows a word that is مرفوع …\nThe فاعل is the اسم that is مرفوع and has its فعل mentioned before it.",
   "glosses": {
     "e1": [
-      "understood",
-      "the pupil",
-      "the question"
+      "asked",
+      "the neighbour",
+      "the doctor"
     ],
     "e2": [
       "helped",
       "the Muslims",
-      "the wronged one"
+      "the sick man"
     ],
     "e3": [
       "read",
       "the two girls",
-      "the poem"
+      "the story"
     ],
     "e4": [
-      "we travelled",
+      "we walked",
       "to",
-      "the city"
+      "the river"
     ],
     "e5": [
-      "the worker",
-      "did well",
-      "his work"
+      "the husband",
+      "made",
+      "the food"
     ],
     "e6": [
-      "arrived",
+      "came in",
       "this",
       "guest"
     ]
   },
   "why": {
-    "q1": "The فاعل comes after the مفعول. We know it by its رفع and by the meaning.",
-    "q2": "The فاعل is مرفوع with a ضمة even when something separates it from its فعل.",
-    "q3": "تاء المتكلم is a ضمير متصل في محل رفع فاعل.",
-    "q4": "The فعل always stays مفرد with a فاعل that is ظاهر.",
-    "q5": "It is one of الأسماء الخمسة, and its فعل comes before it.",
-    "q6": "A فاعل must have its فعل mentioned before it. So here it is a مبتدأ.",
-    "q7": "It is an اسم that is مرفوع, and its فعل comes before it.",
-    "q8": "A مضمر may be متصل or مستتر.",
-    "q9": "A فاعل that is مثنى is مرفوع with ألف.",
-    "q10": "It refers back to «هند».",
-    "q11": "الفاعل, نائب الفاعل, المبتدأ, الخبر, the اسم of «كان», the خبر of «إنّ», and التابع."
+    "q12": "The sick man thanked the doctor. المَرِيضُ ends in ـُ, so he did the thanking, although he comes last. الطَّبِيبَ ends in ـَ: he was thanked.",
+    "q13": "The student asked the teacher. The order alone would suggest the teacher, but the endings decide: ـُ for the doer, ـَ for the one asked.",
+    "q3": "Who heard? I did. “I” is the ـتُ at the end of the verb. The call to prayer is what was heard.",
+    "q4": "When the doer is a noun after the verb, the verb stays singular: نَجَحَ. The noun already tells you there are many.",
+    "q14": "Your father helped the sick man. Who helped? Your father: the doer. أَب is one of the five nouns, so its sign is و.",
+    "q6": "A فاعل comes after its verb. Here the sentence starts with Zayd, so he is the مبتدأ, and the doer of جَاءَ is a hidden هُوَ (he).",
+    "q7": "The verb comes first, so الحَقُّ is the doer and not a مبتدأ.",
+    "q8": "ظاهر means “visible”, مضمر means a pronoun: attached (كَتَبْتُ, I wrote) or hidden (كَتَبَ, he wrote).",
+    "q15": "They are the doer, so the dual takes ا: الجَارَانِ. The verb stays singular.",
+    "q16": "“She” wrote, and “she” is the girl: هِيَ. The تْ only marks the verb as feminine.",
+    "q11": "Seven: the doer, the passive’s stand-in, مبتدأ, خبر, the noun of كَانَ, the خبر of إِنَّ, and a word that follows any of these."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the فاعل"
+    "q12": {
+      "prompt": "Who thanked? Tap the doer"
     },
-    "q2": {
-      "prompt": "Tap the فاعل"
+    "q13": {
+      "prompt": "Who asked the question?",
+      "correct": "The student: الطَّالِبُ is مرفوع",
+      "wrong": [
+        "The teacher: he comes first",
+        "The teacher: المُعَلِّمَ is منصوب",
+        "We can’t tell"
+      ]
     },
     "q3": {
-      "prompt": "What is the فاعل in «سَمِعْتُ الأَذَانَ»?",
-      "correct": "التاء",
+      "prompt": "سَمِعْتُ الأَذَانَ — I heard the call to prayer. Where is the doer?",
+      "correct": "The ending ـتُ, “I”",
       "wrong": [
-        "الأَذَان",
-        "a ضمير مستتر",
-        "There is no فاعل"
+        "الأَذَانَ, the call to prayer",
+        "A hidden pronoun",
+        "There is none"
       ]
     },
     "q4": {
-      "prompt": "Which sentence is the better Arabic?"
+      "prompt": "“The students succeeded.” Which is standard Arabic?"
     },
-    "q5": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q14": {
+      "prompt": "What role and case does the marked word have?"
     },
     "q6": {
-      "prompt": "Why is «زيد» in «زَيْدٌ جَاءَ» not a فاعل?",
-      "correct": "Because it comes before the فعل",
+      "prompt": "زَيْدٌ جَاءَ — Zayd came. Why isn’t زَيْدٌ called the فاعل here?",
+      "correct": "It comes before the verb",
       "wrong": [
-        "Because it is منصوب",
-        "Because its فعل is لازم",
-        "Because it is a نكرة"
+        "It is منصوب",
+        "The verb has no object",
+        "It is not a particular person"
       ]
     },
+    "q7": {
+      "text": "جَاءَ الحَقُّ — The truth came. جَاءَ is a فعل {ماضٍ}. What came? The truth: الحَقُّ is the {فاعل}, مرفوع. Its sign is {الضمة}."
+    },
     "q8": {
-      "text": "The فاعل is of two kinds: {^ظاهر} and {^مضمر}"
+      "text": "There are two kinds of فاعل: an ordinary noun or a pronoun. In Arabic: {^ظاهر} and {^مضمر}."
     },
-    "q9": {
-      "text": "Make «اللَّاعِب» مثنى: «فَازَ {اللاعبان/لاعبان}»"
+    "q15": {
+      "text": "**The two neighbours** came in. Make الجَار dual:\nدَخَلَ {الجاران/جاران}"
     },
-    "q10": {
-      "text": "Complete with the understood ضمير: the فاعل of «كتبت» in «هِنْدٌ كَتَبَتْ» is a ضمير مستتر, namely {هي}"
+    "q16": {
+      "text": "البِنْتُ كَتَبَتْ — The girl wrote. The doer of كَتَبَتْ is a hidden pronoun. Type it: {هي}"
     },
     "q11": {
-      "text": "How many اسم are counted among المرفوعات? {سبعة/سبع/7/٧/seven}"
+      "text": "How many places are there where a noun is مرفوع? Type the number: {سبعة/سبع/7/٧}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الفاعل",
+        "text": "The doer (الفاعل)",
         "children": [
           {
-            "text": "ظاهر",
+            "text": "a noun (ظاهر)",
             "children": [
               {
-                "text": "قَامَ الرِّجَالُ"
+                "text": "رَجَعَ الرِّجَالُ — the men came back"
               }
             ]
           },
           {
-            "text": "مضمر",
+            "text": "a pronoun (مضمر)",
             "children": [
               {
-                "text": "متصل",
-                "note": "كَتَبْتُ، كَتَبُوا"
+                "text": "attached",
+                "note": "كَتَبْتُ — I wrote; كَتَبُوا — they wrote"
               },
               {
-                "text": "مستتر",
-                "note": "زَيْدٌ كَتَبَ (هُوَ)"
+                "text": "hidden",
+                "note": "زَيْدٌ كَتَبَ (هُوَ) — Zayd wrote (he)"
               }
             ]
           }
@@ -139,10 +148,39 @@
     },
     {
       "points": [
-        "It is مرفوع and its فعل is mentioned before it. If the اسم is put first, it becomes a مبتدأ.",
-        "The فعل always stays مفرد with a فاعل that is ظاهر: «حَضَرَ الرِّجَالُ».",
-        "The فعل takes a تاء when its فاعل is مؤنث: «حَضَرَتْ هِنْدٌ»."
+        "The فاعل is مرفوع and comes after its verb. A noun before the verb is a مبتدأ.",
+        "The verb stays singular before a noun: رَجَعَ الرِّجَالُ — the men came back.",
+        "It takes تْ when the doer is feminine: رَجَعَتِ البِنْتُ — the girl came back."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The neighbour** asked the doctor.",
+    "e2": "**The Muslims** helped the sick man.",
+    "e3": "**The two girls** read the story.",
+    "e4": "**We walked** to the river.",
+    "e5": "The husband **made** the food.",
+    "e6": "**This** guest came in."
+  },
+  "glossary": {
+    "فاعل": "doer",
+    "ظاهر": "an ordinary noun, not a pronoun",
+    "مضمر": "a pronoun",
+    "متصل": "attached to the verb",
+    "ضمير مستتر": "a pronoun understood, not said",
+    "مرفوع": "in the state of رفع",
+    "فعل ماضٍ": "past-tense verb",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "واو": "the letter و as a sign",
+    "ألف": "the letter ا as a sign",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مبتدأ": "what we’re talking about",
+    "بدل": "names the same person or thing as the word before"
+  }
 }

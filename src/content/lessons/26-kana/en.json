@@ -1,21 +1,21 @@
 {
-  "goal": "Know what «كان» does to the مبتدأ and the خبر, and what its sisters (أخوات) mean.",
+  "goal": "See what “was”, “became” and “is not” do to a sentence.",
   "cards": [
     {
-      "title": "What it does",
-      "body": "It comes before a مبتدأ and a خبر, **gives رفع** to the مبتدأ, which is called its اسم, and **gives نصب** to the خبر, which is called its خبر:\n«الجَوُّ بَارِدٌ»\n«كَانَ الجَوُّ **بَارِدًا**»"
+      "title": "“The weather is cold” → “was cold”",
+      "body": "الجَوُّ بَارِد**ٌ** — The weather **is** cold.\nكَانَ الجَوُّ بَارِد**ًا** — The weather **was** cold.\nWe still talk about the weather: ـُ. But what we say about it now takes ـً.\nThe مبتدأ is now called **اسم كَانَ**, and stays مرفوع. The خبر is called **خبر كَانَ**, and becomes منصوب."
     },
     {
-      "title": "What they mean",
-      "body": "«**كان**» for the past.\n«**أصبح، أضحى، ظلّ، أمسى، بات**» for times of the day.\n«**صار**» for change.\n«**ليس**» for نفي.\n«**ما زال، ما انفك، ما فتئ، ما برح**» for continuing.\n«**ما دام**» for stating how long."
+      "title": "كَانَ and its sisters",
+      "body": "**كَانَ** — was\n**صَارَ** — became, turned into\n**لَيْسَ** — is not\n**مَا زَالَ** — is still (also مَا انْفَكَّ, مَا فَتِئَ, مَا بَرِحَ)\n**مَا دَامَ** — as long as … is\nTimes of the day: **أَصْبَحَ** in the morning, **أَضْحَى** mid-morning, **ظَلَّ** all day, **أَمْسَى** in the evening, **بَاتَ** at night. أَصْبَحَ is often used simply for “became”."
     },
     {
-      "title": "Their other forms",
-      "body": "The مضارع and the أمر do the same as the ماضٍ: «يَكُونُ الجَوُّ بَارِدًا», «كُنْ صَادِقًا». But «**ليس**» and «**ما دام**» exist only as ماضٍ."
+      "title": "Other tenses do the same",
+      "body": "يَكُونُ الجَوُّ بَارِدًا — The weather **is (sometimes)** cold.\nكُنْ صَادِقًا — **Be** truthful!\nOnly لَيْسَ (is not) and مَا دَامَ (as long as) have just one form."
     },
     {
-      "title": "The forms of the اسم and the خبر",
-      "body": "Its اسم may be a ضمير: «كُنْتُ مَرِيضًا».\nIts خبر may be a جملة or a شبه جملة في محل نصب: «كَانَ زَيْدٌ يَقْرَأُ»."
+      "title": "A pronoun, a phrase, a sentence",
+      "body": "كُنْ**تُ** مَرِيضًا — **I** was ill. The ending تُ is the noun of كَانَ.\nكَانَ زَيْدٌ **يَقْرَأُ** — Zayd was **reading**. A whole verb sentence is the خبر.\nكَانَ زَيْدٌ **فِي البَيْتِ** — Zayd was **in the house**. So is a phrase.\nThey have no ending to change, so we say: في محل نصب, in the place of نصب."
     }
   ],
   "matn": "As for «كَانَ» and its sisters, they give رفع to the اسم and نصب to the خبر. They are «كَانَ، أَمْسَى، أَصْبَحَ، أَضْحَى، ظَلَّ، بَاتَ، صَارَ، لَيْسَ، مَا زَالَ، مَا انْفَكَّ، مَا فَتِئَ، مَا بَرِحَ، مَا دَامَ», and the other forms made from them.",
@@ -32,13 +32,13 @@
     ],
     "e3": [
       "is not",
-      "success",
+      "the lesson",
       "easy"
     ],
     "e4": [
       "became",
-      "the water",
-      "ice"
+      "the weather",
+      "cold"
     ],
     "e5": [
       "be (all of you)",
@@ -52,97 +52,156 @@
     ]
   },
   "why": {
-    "q1": "Its اسم stays مرفوع with واو, and its خبر is منصوب with ياء.",
-    "q2": "«صَارَ الطِّينُ خَزَفًا» means that the clay turned into pottery.",
-    "q3": "We say «يكون», «يصبح», and «يصير», but «ليس» has no مضارع.",
-    "q4": "Its اسم comes later, and the خبر, which is a شبه جملة, comes first.",
-    "q5": "It is the خبر of «ظل», منصوب with a فتحة.",
-    "q6": "التاء is a ضمير متصل في محل رفع, the اسم of «كان».",
-    "q7": "الأسماء الخمسة are مرفوع with واو.",
-    "q8": "This means that it gives رفع to the اسم and نصب to the خبر. So together with «إنّ» and «ظن» it is called one of the نواسخ.",
-    "q9": "The خبر of «ليس» is منصوب with a فتحة.",
-    "q10": "The خبر of «ما زال» is منصوب with ياء because it is a جمع مذكر سالم.",
-    "q11": "Its خبر is one of الأسماء الخمسة, so it is منصوب with ألف.",
-    "q12": "الجملة الفعلية stands in the place of the خبر, which is منصوب."
+    "q13": "The teachers keep ـُونَ. What is said about them changes to ـِينَ.",
+    "q14": "المُدِيرُ has ـُ: the sentence is about the manager. صَدِيقَ has ـَ: that is what he was, “friend of the doctor”.",
+    "q15": "Your father was Zayd’s teacher. أَبُوكَ has و, so the sentence is about your father, although he comes last. مُعَلِّمَ has ـَ: it is the خبر, put first.",
+    "q2": "صَارَ المَاءُ بَارِدًا — The water became cold. لَيْسَ is “is not”, بَاتَ “spent the night”, مَا دَامَ “as long as”.",
+    "q3": "We say يَكُونُ, يُصْبِحُ and يَصِيرُ, but لَيْسَ (is not) has only this form.",
+    "q16": "Your father was in the room. The phrase “in the room” is the خبر and comes first. أَبُوكَ still has و.",
+    "q17": "The child was sad all night in the house. حَزِينًا is what we learn about the child: ـً.",
+    "q18": "Who was busy? I was: ـتُ. مَشْغُولًا is what I was, so it is the خبر: ـً.",
+    "q19": "The sentence is about your father: و. What he became takes نصب.",
+    "q8": "ترفع means “puts in رفع”, تنصب “puts in نصب”. The next two lessons show إِنَّ and verbs of thinking, which work differently.",
+    "q20": "لَيْسَ changes the خبر from ـٌ to ـً, written with ا: مُفِيدًا.",
+    "q10": "Plural like the students, and منصوب as the خبر: مُجْتَهِدِينَ.",
+    "q11": "ذُو is one of the five nouns. As the خبر of كَانَ it is منصوب: ذَا.",
+    "q21": "People used to walk to the market. “Walk to the market” is what we say about them, so it is the خبر of كَانَ, and that place is منصوب."
   },
   "questions": {
-    "q1": {
-      "prompt": "Choose what is correct after «كان» comes before «المُعَلِّمُونَ حَاضِرُونَ»:"
+    "q13": {
+      "prompt": "المُعَلِّمُونَ مَشْغُولُونَ — The teachers are busy. How do you say “The teachers **were** busy”?"
     },
-    "q2": {
-      "prompt": "Which فعل means change?"
-    },
-    "q3": {
-      "prompt": "Which فعل exists only as ماضٍ?"
-    },
-    "q4": {
-      "prompt": "Tap the اسم of «كان»"
-    },
-    "q5": {
-      "prompt": "Tap the خبر"
-    },
-    "q6": {
-      "prompt": "What is the اسم of «كان» in «كُنْتُ نَائِمًا»?",
-      "correct": "التاء",
+    "q14": {
+      "prompt": "What does this sentence mean?",
+      "correct": "The manager was the doctor’s friend",
       "wrong": [
-        "نَائِمًا",
-        "a ضمير مستتر",
-        "It is omitted (محذوف)"
+        "The doctor was the one called a friend, not the manager",
+        "The manager was a doctor",
+        "The manager’s friend is the doctor now"
       ]
     },
-    "q9": {
-      "text": "Put «ليس» before «الكَسَلُ مُفِيدٌ»: «لَيْسَ الكَسَلُ {مفيدا}»"
+    "q15": {
+      "prompt": "Who was the teacher?",
+      "correct": "Your father",
+      "wrong": [
+        "Zayd",
+        "Some other teacher",
+        "We can’t tell"
+      ]
+    },
+    "q2": {
+      "prompt": "Which verb says that something turned into something else?"
+    },
+    "q3": {
+      "prompt": "Which of these has no present form?"
+    },
+    "q16": {
+      "prompt": "Who was in the room? Tap the noun of كَانَ"
+    },
+    "q17": {
+      "prompt": "Tap the خبر: what is said about the child"
+    },
+    "q18": {
+      "prompt": "كُنْتُ مَشْغُولًا — I was busy. Where is the noun of كَانَ?",
+      "correct": "The ending ـتُ, “I”",
+      "wrong": [
+        "مَشْغُولًا, busy",
+        "A hidden pronoun",
+        "It is left out"
+      ]
+    },
+    "q19": {
+      "text": "أَصْبَحَ أَبُوكَ مَشْغُولًا — Your father became busy. أَبُوكَ is the {اسم} of أَصْبَحَ, and shows رفع with {الواو}. مَشْغُولًا is {خبرها}, منصوب."
+    },
+    "q8": {
+      "text": "كَانَ and its sisters {ترفع} the noun (الاسم) and {تنصب} the خبر."
+    },
+    "q20": {
+      "text": "الدَّرْسُ مُفِيدٌ — The lesson is useful. Now say that it **is not useful**:\nلَيْسَ الدَّرْسُ {مفيدا}"
     },
     "q10": {
-      "text": "Complete from «مُجْتَهِد»: «مَا زَالَ الطُّلَّابُ {مجتهدين}»"
+      "text": "The students are still **hardworking**. Make مُجْتَهِد fit:\nمَا زَالَ الطُّلَّابُ {مجتهدين}"
     },
     "q11": {
-      "text": "Put «كان» before «أَخُوكَ ذُو عِلْمٍ»: «كَانَ أَخُوكَ {ذا} عِلْمٍ»"
+      "text": "أَخُوكَ ذُو عِلْمٍ — Your brother is a man of knowledge. Now say that he **was**. How does ذُو change?\nكَانَ أَخُوكَ {ذا} عِلْمٍ"
     },
-    "q12": {
-      "prompt": "What is the محل of the marked sentence?"
+    "q21": {
+      "prompt": "What place does the marked verb sentence fill?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "فعل",
+          "Verb",
           "Meaning"
         ],
         "rows": [
           [
-            "كان",
-            "the past"
+            "كَانَ",
+            "was"
           ],
           [
-            "أصبح، أضحى، ظلّ، أمسى، بات",
-            "times of the day"
+            "أَصْبَحَ, أَضْحَى, ظَلَّ, أَمْسَى, بَاتَ",
+            "was in the morning, mid-morning, all day, in the evening, at night"
           ],
           [
-            "صار",
-            "change"
+            "صَارَ",
+            "became, turned into"
           ],
           [
-            "ليس",
-            "نفي"
+            "لَيْسَ",
+            "is not"
           ],
           [
-            "ما زال، ما انفك، ما فتئ، ما برح",
-            "continuing"
+            "مَا زَالَ, مَا انْفَكَّ, مَا فَتِئَ, مَا بَرِحَ",
+            "is still"
           ],
           [
-            "ما دام",
-            "how long"
+            "مَا دَامَ",
+            "as long as … is"
           ]
         ]
       }
     },
     {
       "points": [
-        "They **give رفع** to the اسم and **give نصب** to the خبر: «كَانَ الجَوُّ بَارِدًا».",
-        "The مضارع and the أمر do the same. «ليس» and «ما دام» exist only as ماضٍ."
+        "The noun stays **مرفوع**, the خبر becomes **منصوب**: كَانَ الجَوُّ بَارِدًا — the weather was cold.",
+        "يَكُونُ (is, will be) and كُنْ (be!) do the same. لَيْسَ and مَا دَامَ have only one form."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Umar **was just**.",
+    "e2": "The two students **became friends**.",
+    "e3": "The lesson **is not easy**.",
+    "e4": "The weather **became cold**.",
+    "e5": "**Be truthful**, all of you.",
+    "e6": "The rain **is still falling**."
+  },
+  "glossary": {
+    "ناسخ": "changes the case of a مبتدأ and خبر",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "مرفوع": "in the state of رفع",
+    "منصوب": "in the state of نصب",
+    "فعل ماضٍ": "past-tense verb",
+    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it",
+    "ضمة": "u vowel (ـُ)",
+    "خبر «كان»": "what is said about it, after كَانَ or a word like it",
+    "فتحة": "a vowel (ـَ)",
+    "اسم «أصبح»": "who or what the sentence is about, after كَانَ or a word like it",
+    "ألف": "the letter ا as a sign",
+    "خبر «أصبح»": "what is said about it, after كَانَ or a word like it",
+    "ياء": "the letter ي as a sign",
+    "اسم «ليس»": "who or what the sentence is about, after كَانَ or a word like it",
+    "خبر «ليس»": "what is said about it, after كَانَ or a word like it",
+    "اسم «صار»": "who or what the sentence is about, after كَانَ or a word like it",
+    "خبر «صار»": "what is said about it, after كَانَ or a word like it",
+    "فعل أمر": "command, such as “write!”",
+    "خبر «كونوا»": "what is said about it, after كَانَ or a word like it",
+    "حرف نفي": "negative particle: “not”",
+    "اسم «ما زال»": "who or what the sentence is about, after كَانَ or a word like it",
+    "فعل مضارع": "verb for the present or future"
+  }
 }

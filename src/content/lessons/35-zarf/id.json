@@ -1,46 +1,46 @@
 {
-  "goal": "Mengenal المفعول فيه: kapan dan di mana فعل terjadi.",
+  "goal": "Katakan kapan dan di mana sesuatu terjadi.",
   "cards": [
     {
-      "title": "ظرف الزمان",
-      "body": "Menjawab pertanyaan **kapan?** Maknanya mengandung «في»: «سَافَرْتُ **لَيْلًا**», yaitu «في الليل»."
+      "title": "Kapan? • ظرف الزمان",
+      "body": "سَافَرْتُ **لَيْلًا** — Aku bepergian **pada malam hari**.\nBahasa Indonesia memakai “pada” atau “di”: **pada** malam hari, **pada** hari Jumat. Bahasa Arab cukup memberi نصب pada kata waktunya. Makna فِي (di, pada) ada tanpa diucapkan."
     },
     {
-      "title": "ظرف المكان",
-      "body": "Menjawab pertanyaan **di mana?**: «وَقَفْتُ **أَمَامَ** البَابِ». اسم setelahnya biasanya **مضاف إليه** yang مخفوض."
+      "title": "Di mana? • ظرف المكان",
+      "body": "جَلَسْتُ **أَمَامَ** البَابِ — Aku duduk **di depan** pintu.\nأَمَامَ (di depan), خَلْفَ (di belakang), فَوْقَ (di atas), تَحْتَ (di bawah), عِنْدَ (di sisi, pada) semuanya berakhiran ـَ.\nDi depan **apa**? Kata benda yang melengkapinya, البَابِ, menjadi مضاف إليه, jadi berharakat ـِ. Tidak semua kata waktu atau tempat diikuti kata seperti ini: dalam سَافَرْتُ لَيْلًا tidak ada kata setelahnya."
     },
     {
-      "title": "Syarat «في»",
-      "body": "Jika maknanya tidak mengandung «في», ia bukan ظرف: pada «**يَوْمُ** الجُمُعَةِ مُبَارَكٌ» ia مبتدأ, dan pada «أُحِبُّ **يَوْمَ** الجُمُعَةِ» ia مفعول به."
+      "title": "Bisakah ditambah “pada” atau “di”?",
+      "body": "سَافَرْتُ **يَوْمَ** الجُمُعَةِ — Aku bepergian **pada** hari Jumat. Bisa: ظرف.\n**يَوْمُ** الجُمُعَةِ قَرِيبٌ — **Hari Jumat** sudah dekat. Bukan “pada hari Jumat”: hari Jumat yang dibicarakan, jadi مبتدأ.\nأُحِبُّ **يَوْمَ** الجُمُعَةِ — Aku menyukai **hari Jumat**. Apa yang kusukai? Ini objek."
     },
     {
-      "title": "ظرف yang مبني",
-      "body": "Sebagian ظرف itu مبني في محل نصب, seperti «**هُنَا، ثَمَّ، حَيْثُ، الآنَ، أَمْسِ**»."
+      "title": "Kata waktu dan tempat yang tidak berubah",
+      "body": "**هُنَا** — di sini, **ثَمَّ** — di sana, **حَيْثُ** — di tempat\n**الآنَ** — sekarang, **أَمْسِ** — kemarin\nHarakat akhirnya tetap, apa pun bentuknya. Kita mengatakan bahwa kata-kata ini في محل نصب, menempati posisi نصب."
     }
   ],
   "matn": "ظرف الزمان adalah اسم waktu yang منصوب dengan mengira-ngirakan «فِي» (pada), seperti «اليَوْمَ» (hari ini), «اللَّيْلَةَ» (malam ini), «غُدْوَةً» (pagi-pagi), «بُكْرَةً» (pagi buta), «سَحَرًا» (waktu sahur), «غَدًا» (besok), «عَتَمَةً» (setelah malam gelap), «صَبَاحًا» (pada pagi hari), «مَسَاءً» (pada sore hari), «أَبَدًا» (selamanya), «أَمَدًا» (selama suatu masa), dan «حِينًا» (selama beberapa waktu).\nظرف المكان adalah اسم tempat yang منصوب dengan mengira-ngirakan «فِي», seperti «أَمَامَ» (di depan), «خَلْفَ» (di belakang), «قُدَّامَ» (di muka), «وَرَاءَ» (di balik), «فَوْقَ» (di atas), «تَحْتَ» (di bawah), «عِنْدَ» (di sisi), «مَعَ» (bersama), «إِزَاءَ» (berhadapan dengan), «حِذَاءَ» (di dekat), «تِلْقَاءَ» (di arah), «ثَمَّ» (di sana), dan «هُنَا» (di sini).",
   "glosses": {
     "e1": [
-      "aku berpuasa",
+      "aku bepergian",
       "(pada) hari",
-      "Senin"
+      "Jumat"
     ],
     "e2": [
       "duduk",
-      "burung itu",
-      "di atas",
-      "dahan"
+      "anak itu",
+      "di bawah",
+      "pohon"
     ],
     "e3": [
       "pulang",
-      "para pekerja",
+      "orang-orang",
       "(pada) sore hari"
     ],
     "e4": [
       "tidur",
-      "kucing itu",
-      "di bawah",
-      "meja"
+      "singa itu",
+      "di depan",
+      "sungai"
     ],
     "e5": [
       "duduklah",
@@ -53,48 +53,51 @@
     ]
   },
   "why": {
-    "q1": "Ia menjawab pertanyaan: kapan?",
-    "q2": "Ia menjawab pertanyaan: di mana?",
-    "q3": "Maknanya: aku bepergian pada hari Kamis.",
-    "q4": "اسم setelah ظرف adalah مضاف إليه.",
-    "q5": "«أمس» itu مبني على الكسر في محل نصب jika yang dimaksud adalah hari sebelum hari ini.",
-    "q6": "«أبدًا» adalah ظرف yang mencakup seluruh masa mendatang.",
-    "q7": "ظرف ini menjawab pertanyaan: di mana?",
-    "q8": "Jika makna itu tidak bisa dikira-kirakan, ia bukan ظرف.",
-    "q9": "Ia ظرف مكان yang منصوب dengan فتحة.",
-    "q10": "Ia ظرف زمان yang منصوب.",
-    "q11": "Karena فعل terjadi di dalamnya."
+    "q12": "Bulan terbit pada malam hari di atas laut. لَيْلًا menunjukkan waktu, فَوْقَ (di atas) menunjukkan tempat.",
+    "q13": "Siswa itu duduk di depan guru pada pagi hari. أَمَامَ menunjukkan tempat, صَبَاحًا menunjukkan waktu.",
+    "q3": "Aku bepergian **pada** hari Kamis. Yang lain: hari Kamis sudah dekat, aku menyukai hari Kamis, hari Kamis turun hujan. Di sana “pada” tidak cocok.",
+    "q4": "Buku itu ada pada guru. عِنْدَ berarti “pada, di sisi”. Pada siapa? المُعَلِّمِ melengkapinya, jadi di sini ia مضاف إليه. Kata عِنْدَ sendiri adalah ظرف.",
+    "q5": "أَمْسِ (kemarin) selalu berakhiran ـِ meskipun menunjukkan waktu. غَدًا (besok), صَبَاحًا (pada pagi hari), dan خَلْفَ (di belakang) menunjukkan ـَ biasa untuk نصب.",
+    "q14": "أَبَدًا berarti “selamanya” dan mencakup seluruh waktu yang akan datang. أَمْسِ berarti kemarin, sedangkan لَنْ untuk masa depan.",
+    "q7": "Di mana aku berjalan? Di belakang. “Ayahku” hanya melengkapi “di belakang”.",
+    "q8": "Jika “di” atau “pada” tidak cocok, kata itu punya fungsi lain.",
+    "q15": "تَحْتَ, di bawah. Kata ini menunjukkan tempat, jadi berakhiran ـَ.",
+    "q16": "غَدًا menunjukkan waktu, jadi منصوب dan ditulis dengan ا.",
+    "q11": "Perbuatan terjadi **di dalam** waktu atau tempat itu: فِيهِ, “di dalamnya”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk ظرف الزمان-nya"
+    "q12": {
+      "prompt": "Kapan? Ketuk kata waktunya"
     },
-    "q2": {
-      "prompt": "Ketuk ظرف المكان-nya"
+    "q13": {
+      "prompt": "Di mana? Ketuk kata tempatnya"
     },
     "q3": {
-      "prompt": "Dalam kalimat mana «يوم» menjadi ظرف زمان?"
+      "prompt": "Pada kalimat mana يوم menunjukkan **kapan** sesuatu terjadi (“pada hari Kamis”)?"
     },
     "q4": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q5": {
-      "prompt": "Kata mana yang ظرف مبني?"
+      "prompt": "Kata waktu atau tempat mana yang akhirannya tetap (مبني)?"
     },
-    "q6": {
-      "prompt": "ظرف mana yang cocok untuk mengisi bagian kosong?"
+    "q14": {
+      "prompt": "“Aku tidak akan meninggalkan salat **selamanya**.” Kata mana yang mengisi bagian kosong?"
+    },
+    "q7": {
+      "text": "مَشَيْتُ خَلْفَ أَبِي — Aku berjalan di belakang ayahku. خَلْفَ menunjukkan tempat: ظرف {مكان}, dan statusnya {منصوب}. Di belakang siapa? أَبِي adalah {مضاف إليه}."
     },
     "q8": {
-      "text": "ظرف adalah اسم waktu atau tempat yang {منصوب} dan mengandung makna «{في}»"
+      "text": "ظرف adalah kata benda waktu atau tempat yang {منصوب}, dengan makna «{في}» (di, pada) yang tersirat."
     },
-    "q9": {
-      "text": "Isi dengan ظرف مكان lawan dari «فَوْقَ»: «دَفَنَ الكَنْزَ {تحت} الأَرْضِ»"
+    "q15": {
+      "text": "Lelaki itu duduk **di bawah** langit. Kata tempat mana yang merupakan lawan فَوْقَ (di atas)?\nجَلَسَ الرَّجُلُ {تحت} السَّمَاءِ"
     },
-    "q10": {
-      "text": "Lengkapi dengan ظرف زمان untuk hari setelah hari ini: «سَنَلْتَقِي {غدا}»"
+    "q16": {
+      "text": "Aku akan bepergian **besok**. Ketik katanya:\nسَأُسَافِرُ {غدا}"
     },
     "q11": {
-      "text": "ظرف juga disebut «المفعول {فيه}»"
+      "text": "ظرف punya nama lain: “yang perbuatan terjadi **di dalamnya**”. المفعول {فيه}"
     }
   },
   "summary": [
@@ -107,33 +110,57 @@
         ],
         "rows": [
           [
-            "Pertanyaan",
+            "Menjawab",
             "Kapan?",
             "Di mana?"
           ],
           [
             "Contoh",
-            "سَافَرْتُ **لَيْلًا**",
-            "وَقَفْتُ **أَمَامَ** البَابِ"
+            "سَافَرْتُ **لَيْلًا** — Aku bepergian pada malam hari.",
+            "جَلَسْتُ **أَمَامَ** البَابِ — Aku duduk di depan pintu."
           ],
           [
             "Kata-katanya",
-            "يَوْمَ، مَسَاءً، غَدًا، أَبَدًا",
-            "فَوْقَ، تَحْتَ، أَمَامَ، عِنْدَ"
+            "يَوْمَ pada hari, مَسَاءً pada sore hari, غَدًا besok, أَبَدًا selamanya",
+            "فَوْقَ di atas, تَحْتَ di bawah, أَمَامَ di depan, عِنْدَ di sisi"
           ],
           [
-            "Yang مبني",
-            "الآنَ، أَمْسِ",
-            "هُنَا، ثَمَّ، حَيْثُ"
+            "Yang tetap (مبني)",
+            "الآنَ sekarang, أَمْسِ kemarin",
+            "هُنَا di sini, ثَمَّ di sana, حَيْثُ di tempat"
           ]
         ]
       }
     },
     {
       "points": [
-        "Ia منصوب dengan makna «**في**». Jika makna itu tidak cocok, ia bukan ظرف.",
-        "Kata setelah ظرف biasanya مضاف إليه yang مخفوض."
+        "Statusnya منصوب, dan makna “**di, pada**” tersirat. Jika tidak cocok, kata itu bukan ظرف.",
+        "Jika ada kata benda yang melengkapinya (di bawah **pohon**), kata itu مضاف إليه dan مخفوض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku bepergian **pada hari Jumat**.",
+    "e2": "Anak itu duduk **di bawah** pohon.",
+    "e3": "Orang-orang pulang **pada sore hari**.",
+    "e4": "Singa itu tidur **di depan** sungai.",
+    "e5": "Duduklah **di sini selama satu jam**.",
+    "e6": "Aku akan mengunjungimu **besok**."
+  },
+  "glossary": {
+    "ظرف زمان": "keterangan waktu: kapan",
+    "ظرف مكان": "keterangan tempat: di mana",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "منصوب": "berstatus نصب",
+    "في محل": "menempati posisi رفع, نصب, atau خفض",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فتحة": "harakat a (ـَ)",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "فعل أمر": "kata perintah, seperti “tulislah!”"
+  }
 }

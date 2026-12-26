@@ -1,42 +1,42 @@
 {
-  "goal": "Membedakan makna satu أداة sesuai tempatnya.",
+  "goal": "Lihat bagaimana satu kata kecil, مَا, أَنْ, atau إِنْ, bisa bermakna berbeda, dan cara membedakannya.",
   "cards": [
     {
-      "title": "Mengapa perlu dibedakan?",
-      "body": "Makna dan pengaruh satu أداة bisa berubah. Karena itu إعراب belum bisa benar sebelum Anda tahu apa jenisnya."
+      "title": "Maknanya dulu",
+      "body": "مَا نَامَ زَيْدٌ — Zaid **tidak** tidur.\nمَا اسْمُكَ؟ — **Siapa** namamu?\nمَا yang sama, dua makna, dan dua إعراب yang berbeda. Jadi tanyakan **maknanya** dulu sebelum menyebut fungsinya."
     },
     {
-      "title": "ما الاسمية",
-      "body": "**موصولة**: «أَعْجَبَنِي مَا قُلْتَ», artinya «الذي».\n**شرطية**: «مَا تَزْرَعْ تَحْصُدْ».\n**استفهامية**: «مَا اسْمُكَ؟».\n**تعجبية**: «مَا أَجْمَلَ السَّمَاءَ!»."
+      "title": "مَا sebagai kata benda",
+      "body": "**Apa yang** (موصولة): أَعْجَبَنِي **مَا** قُلْتَ — Aku menyukai **apa yang** kamu katakan.\n**Apa pun yang** (شرطية): **مَا** تَزْرَعْ تَأْكُلْ — **Apa pun yang** kamu tanam, akan kamu makan. Dua kata kerja dengan جزم.\n**Apa?** (استفهامية): **مَا** اسْمُكَ؟ — **Siapa** namamu? (harfiah: apa namamu?)\n**Alangkah …!** (تعجبية): **مَا** أَجْمَلَ السَّمَاءَ! — **Alangkah** indahnya langit!"
     },
     {
-      "title": "ما الحرفية",
-      "body": "**نافية**: «مَا قَامَ زَيْدٌ».\n**مصدرية**: «سَرَّنِي مَا اجْتَهَدْتَ», artinya «اجتهادك».\n**كافّة**: «إِنَّمَا زَيْدٌ قَائِمٌ», menghentikan pengaruh «إنّ».\n**زائدة**: «إِذَا مَا جِئْتَ أَكْرَمْتُكَ»."
+      "title": "مَا sebagai partikel",
+      "body": "**Tidak** (نافية): **مَا** نَامَ زَيْدٌ — Zaid **tidak** tidur.\n**Hal bahwa** (مصدرية): أَعْجَبَنِي **مَا** اجْتَهَدْتَ — Aku menyukai **kesungguhanmu**. مَا bersama kata kerjanya berarti “kesungguhanmu”.\n**Hanyalah** (كافّة): إِنَّ**مَا** زَيْدٌ طَالِبٌ — Zaid **hanyalah** seorang siswa. مَا ini menghentikan pengaruh إِنَّ, jadi زَيْدٌ tetap مرفوع.\n**Tambahan** (زائدة): إِذَا **مَا** جِئْتَ أَكْرَمْتُكَ — Jika kamu datang, aku memuliakanmu. Tanpa مَا maknanya sama."
     },
     {
-      "title": "أنْ",
-      "body": "**مصدرية** yang me-نصب-kan: «أُحِبُّ أَنْ أَقْرَأَ».\n**مخففة** dari «أنّ» setelah kata yang bermakna mengetahui: «عَلِمْتُ أَنْ سَيَقُومُ زَيْدٌ».\n**مفسِّرة** setelah kata yang bermakna berkata: «أَشَرْتُ إِلَيْهِ أَنِ اجْلِسْ»."
+      "title": "أَنْ",
+      "body": "**Untuk** (مصدرية): أُحِبُّ **أَنْ** أَقْرَأَ — Aku suka membaca. Kata kerjanya نصب.\n**Bahwa** (مخففة), setelah kata “mengetahui”: عَرَفْتُ **أَنْ** سَيَرْجِعُ زَيْدٌ — Aku tahu **bahwa** Zaid akan kembali. Ini bentuk ringan dari أَنَّ, dan kata kerjanya tetap مرفوع.\n**Yaitu** (مفسِّرة): أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ — Aku memberi isyarat kepadanya**:** duduklah. Datang setelah kata yang bermakna “berkata” tetapi bukan kata “berkata” itu sendiri."
     },
     {
-      "title": "إنْ",
-      "body": "**شرطية**: «إِنْ تَصْدُقْ تَنْجُ».\n**نافية** yang bermakna «ما»: «إِنْ هَذَا إِلَّا كِتَابٌ».\n**مخففة** dari «إنّ»: «إِنْ زَيْدٌ لَقَائِمٌ»."
+      "title": "إِنْ",
+      "body": "**Jika** (شرطية): **إِنْ** تَصْدُقْ تَنْجَحْ — **Jika** kamu jujur, kamu akan berhasil. Dua kata kerja dengan جزم.\n**Tidak** (نافية): **إِنْ** هَذَا إِلَّا كِتَابٌ — Ini **tidak lain hanyalah** buku. Cari إِلَّا setelahnya.\n**Sesungguhnya** (مخففة): **إِنْ** زَيْدٌ لَحَاضِرٌ — **Sesungguhnya** Zaid hadir. Ini bentuk ringan dari إِنَّ. Cari لَـ setelahnya."
     }
   ],
   "glosses": {
     "e1": [
       "apa (pun)",
       "kamu tanam",
-      "akan kamu tuai"
+      "akan kamu makan"
     ],
     "e2": [
       "alangkah",
       "indahnya",
-      "musim semi"
+      "langit"
     ],
     "e3": [
-      "sesungguhnya",
+      "hanyalah",
       "ilmu",
-      "(adalah) harta"
+      "harta"
     ],
     "e4": [
       "tidaklah",
@@ -48,104 +48,137 @@
       "aku tahu",
       "bahwa",
       "akan kembali",
-      "orang yang pergi itu"
+      "musafir itu"
     ]
   },
   "why": {
-    "q1": "Ia menafikan فعل, dan ia حرف.",
-    "q2": "Artinya: yang dimasak oleh ibuku.",
-    "q3": "Bentuk تعجب adalah «ما أفعلَ».",
-    "q4": "اسم itu kembali menjadi مبتدأ yang مرفوع dengan واو.",
-    "q5": "Setelahnya ada «إلا», dan maknanya: «ما أنت إلا صديق».",
-    "q6": "Dalam «ناديته» ada makna berkata tanpa lafalnya, dan setelahnya ada أمر.",
-    "q7": "Yang pertama موصولة, artinya: yang engkau inginkan.",
-    "q8": "المصدر المؤول itu menjadi فاعل bagi «يسرّ».",
-    "q9": "Yang pertama men-جزم-kan dua فعل, dan setelah yang kedua ada «إلا».",
-    "q10": "Karena ia menghentikan pengaruh «إنّ».",
-    "q11": "Ia men-جزم-kan dua فعل."
+    "q12": "Penjaga itu tidak tidur.",
+    "q13": "Aku makan apa yang dimasak ibuku: makanan **yang** dimasaknya. Jadi مَا adalah yang kumakan.",
+    "q14": "Alangkah indahnya bulan! مَا + أَجْمَلَ + kata benda dengan ـَ adalah pola untuk rasa kagum.",
+    "q4": "إِنَّ sendirian menghasilkan إِنَّ المُؤْمِنِينَ. Dengan مَا yang tersambung, المُؤْمِنُونَ kembali menjadi مبتدأ biasa.",
+    "q5": "Kamu tidak lain hanyalah teman. إِلَّا setelahnya menunjukkan bahwa إِنْ berarti “tidak”.",
+    "q15": "Aku memberi isyarat kepadanya: kemarilah! Memberi isyarat adalah cara berkata, dan yang mengikutinya adalah perintah: isi pesannya.",
+    "q16": "Aku tahu apa yang kamu minta, dan aku tidak punya uang. مَا setelah عَرَفْتُ berarti “apa yang”.",
+    "q17": "Apa yang menyenangkanku? Keberhasilanmu. Jadi “kamu berhasil” adalah pelaku “menyenangkanku”.",
+    "q18": "“Jika” menyebabkan جزم pada dua kata kerja. “Tidak” diikuti إِلَّا.",
+    "q10": "كَافَّة, dari كَفَّ, “menahan”.",
+    "q11": "Artinya “apa pun yang”, dan kedua kata kerjanya جزم: تَفْعَلْ dan تَجِدْ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis «ما»?"
+    "q12": {
+      "prompt": "Apa arti مَا di sini?",
+      "correct": "tidak (نافية)",
+      "wrong": [
+        "apa yang (موصولة)",
+        "apa? (استفهامية)",
+        "hal bahwa (مصدرية)"
+      ]
     },
-    "q2": {
-      "prompt": "Apa jenis «ما»?"
+    "q13": {
+      "prompt": "Apa arti مَا di sini?",
+      "correct": "apa yang (موصولة)",
+      "wrong": [
+        "tidak (نافية)",
+        "hanyalah (كافّة)",
+        "alangkah …! (تعجبية)"
+      ]
     },
-    "q3": {
-      "prompt": "Apa jenis «ما»?"
+    "q14": {
+      "prompt": "Apa arti مَا di sini?",
+      "correct": "alangkah …! (تعجبية)",
+      "wrong": [
+        "tidak (نافية)",
+        "apa pun yang (شرطية)",
+        "hal bahwa (مصدرية)"
+      ]
     },
     "q4": {
-      "prompt": "Mengapa «المؤمنون» مرفوع dalam «إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ»?",
-      "correct": "Karena «ما» menghentikan pengaruh «إنّ»",
+      "prompt": "إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ — Sesungguhnya orang-orang mukmin itu bersaudara. Mengapa المُؤْمِنُونَ berstatus مرفوع, padahal ada إِنَّ?",
+      "correct": "مَا menghentikan pengaruh إِنَّ",
       "wrong": [
-        "Karena «إنّ» me-رفع-kan اسم",
-        "Karena «ما» itu موصولة",
-        "Karena ia خبر مقدم"
+        "إِنَّ memberi رفع pada kata bendanya",
+        "مَا berarti “yang”",
+        "Kata itu خبر yang didahulukan"
       ]
     },
     "q5": {
-      "prompt": "Apa jenis «إنْ»?"
+      "prompt": "Apa arti إِنْ di sini?",
+      "correct": "tidak (نافية)",
+      "wrong": [
+        "jika (شرطية)",
+        "sesungguhnya: bentuk ringan إِنَّ (مخففة)",
+        "tambahan (زائدة)"
+      ]
     },
-    "q6": {
-      "prompt": "Apa jenis «أنْ»?"
+    "q15": {
+      "prompt": "Apa fungsi أَنْ di sini?",
+      "correct": "Menjelaskan, seperti titik dua (مفسِّرة)",
+      "wrong": [
+        "“untuk”, dengan نصب (مصدرية)",
+        "“bahwa”: bentuk ringan أَنَّ (مخففة)",
+        "“jika” (شرطية)"
+      ]
     },
-    "q7": {
-      "prompt": "Ketuk «ما» النافية"
+    "q16": {
+      "prompt": "Ada dua مَا. Ketuk yang berarti “tidak”"
     },
-    "q9": {
-      "text": "«إنْ» dalam «إِنْ تَدْرُسْ تَنْجَحْ» adalah {شرطية}, dan dalam «إِنْ هُوَ إِلَّا بَشَرٌ» adalah {نافية}"
+    "q17": {
+      "text": "يُعْجِبُنِي أَنْ تَنْجَحَ — Aku senang jika kamu berhasil. أَنْ ini {مصدرية}: bersama kata kerjanya ia bermakna {مصدر}. Dalam satu kata, “keberhasilanmu”: «{نجاحك}»."
+    },
+    "q18": {
+      "text": "إِنْ تَصْدُقْ تَنْجَحْ — Jika kamu jujur, kamu akan berhasil. Di sini إِنْ adalah {شرطية}.\nإِنْ هُوَ إِلَّا بَشَرٌ — Dia tidak lain hanyalah manusia. Di sini إِنْ adalah {نافية}."
     },
     "q10": {
-      "text": "«ما» dalam «إِنَّمَا» disebut {كافة/الكافة}"
+      "text": "مَا dalam إِنَّمَا **menahan** إِنَّ dari pengaruhnya. Namanya {كافة/الكافة}"
     },
     "q11": {
-      "text": "«مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ»: «ما» adalah اسم {شرط/شرط جازم}"
+      "text": "مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ — Kebaikan apa pun yang kamu lakukan, kamu akan mendapatkannya. Di sini مَا adalah اسم {شرط/شرط جازم}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الأداة",
+        "text": "Apa artinya?",
         "children": [
           {
-            "text": "«ما» yang اسم",
+            "text": "مَا sebagai kata benda",
             "children": [
               {
-                "text": "موصولة",
-                "note": "أَعْجَبَنِي **مَا** قُلْتَ"
+                "text": "apa yang (موصولة)",
+                "note": "أَعْجَبَنِي **مَا** قُلْتَ — aku menyukai apa yang kamu katakan"
               },
               {
-                "text": "شرطية",
-                "note": "**مَا** تَزْرَعْ تَحْصُدْ"
+                "text": "apa pun yang (شرطية)",
+                "note": "**مَا** تَزْرَعْ تَأْكُلْ — apa pun yang kamu tanam, akan kamu makan"
               },
               {
-                "text": "استفهامية",
-                "note": "**مَا** اسْمُكَ؟"
+                "text": "apa? (استفهامية)",
+                "note": "**مَا** اسْمُكَ؟ — siapa namamu?"
               },
               {
-                "text": "تعجبية",
-                "note": "**مَا** أَجْمَلَ السَّمَاءَ"
+                "text": "alangkah …! (تعجبية)",
+                "note": "**مَا** أَجْمَلَ السَّمَاءَ — alangkah indahnya langit"
               }
             ]
           },
           {
-            "text": "«ما» yang حرف",
+            "text": "مَا sebagai partikel",
             "children": [
               {
-                "text": "نافية",
-                "note": "**مَا** قَامَ زَيْدٌ"
+                "text": "tidak (نافية)",
+                "note": "**مَا** نَامَ زَيْدٌ — Zaid tidak tidur"
               },
               {
-                "text": "مصدرية",
-                "note": "سَرَّنِي **مَا** اجْتَهَدْتَ"
+                "text": "hal bahwa (مصدرية)",
+                "note": "أَعْجَبَنِي **مَا** اجْتَهَدْتَ — aku menyukai kesungguhanmu"
               },
               {
-                "text": "كافّة",
-                "note": "إِنَّ**مَا** زَيْدٌ قَائِمٌ"
+                "text": "hanyalah (كافّة)",
+                "note": "إِنَّ**مَا** زَيْدٌ طَالِبٌ — Zaid hanyalah seorang siswa"
               },
               {
-                "text": "زائدة",
-                "note": "إِذَا **مَا** جِئْتَ"
+                "text": "tambahan (زائدة)",
+                "note": "إِذَا **مَا** جِئْتَ — jika kamu datang"
               }
             ]
           },
@@ -153,16 +186,16 @@
             "text": "أَنْ",
             "children": [
               {
-                "text": "مصدرية",
-                "note": "أُحِبُّ **أَنْ** أَقْرَأَ"
+                "text": "untuk (مصدرية)",
+                "note": "أُحِبُّ **أَنْ** أَقْرَأَ — aku suka membaca"
               },
               {
-                "text": "مخففة",
-                "note": "عَلِمْتُ **أَنْ** سَيَقُومُ"
+                "text": "bahwa (مخففة)",
+                "note": "عَرَفْتُ **أَنْ** سَيَرْجِعُ — aku tahu bahwa dia akan kembali"
               },
               {
-                "text": "مفسِّرة",
-                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ"
+                "text": "seperti titik dua (مفسِّرة)",
+                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ — aku memberi isyarat kepadanya: duduklah"
               }
             ]
           },
@@ -170,16 +203,16 @@
             "text": "إِنْ",
             "children": [
               {
-                "text": "شرطية",
-                "note": "**إِنْ** تَصْدُقْ تَنْجُ"
+                "text": "jika (شرطية)",
+                "note": "**إِنْ** تَصْدُقْ تَنْجَحْ — jika kamu jujur, kamu akan berhasil"
               },
               {
-                "text": "نافية",
-                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ"
+                "text": "tidak (نافية)",
+                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ — ini tidak lain hanyalah buku"
               },
               {
-                "text": "مخففة",
-                "note": "**إِنْ** زَيْدٌ لَقَائِمٌ"
+                "text": "sesungguhnya (مخففة)",
+                "note": "**إِنْ** زَيْدٌ لَحَاضِرٌ — sesungguhnya Zaid hadir"
               }
             ]
           }
@@ -188,8 +221,44 @@
     },
     {
       "points": [
-        "Tentukan jenis أداة sebelum meng-إعراب, karena pengaruhnya berubah mengikuti maknanya."
+        "Tentukan makna katanya sebelum menyebut fungsinya: jika maknanya berubah, pengaruhnya pun berubah."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Apa pun yang** kamu tanam, akan kamu makan.",
+    "e2": "**Alangkah** indahnya langit!",
+    "e3": "Ilmu **tidak lain adalah** harta.",
+    "e4": "Ini **tidak lain hanyalah** berita.",
+    "e5": "Aku tahu **bahwa** musafir itu akan kembali."
+  },
+  "glossary": {
+    "موصولة": "“apa yang”",
+    "شرطية": "“jika, apa pun yang”",
+    "استفهامية": "“apa?”",
+    "تعجبية": "“alangkah …!”",
+    "نافية": "“tidak”",
+    "مصدرية": "membuat kata kerja setelahnya berfungsi sebagai kata benda",
+    "كافة": "menghentikan pengaruh إِنَّ: “hanyalah”",
+    "زائدة": "hanya menguatkan makna",
+    "مخففة": "bentuk ringan dari kata yang bertasydid",
+    "مفسرة": "menjelaskan maksud kata sebelumnya",
+    "مفعول به مقدم": "objek yang didahulukan",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)",
+    "مبتدأ": "pokok pembicaraan",
+    "فعل ماضٍ جامد": "kata kerja lampau yang hanya punya satu bentuk",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف توكيد": "partikel yang menegaskan kalimat",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "أداة حصر": "“hanya”: setelah kata “tidak”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku"
+  }
 }

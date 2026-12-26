@@ -1,20 +1,20 @@
 {
-  "goal": "Mengetahui kapan اسم menjadi منصوب dengan ألف, كسرة, atau ياء, dan kapan فعل menjadi منصوب dengan حذف النون.",
+  "goal": "Kenali نصب ketika tandanya bukan فتحة: ا, كسرة, ي, atau ن yang dibuang.",
   "cards": [
     {
-      "title": "الألف والكسرة",
-      "body": "**الألف** pada الأسماء الخمسة: «أَكْرَمْتُ أَبَاكَ».\n**الكسرة** pada جمع المؤنث السالم: «كَرَّمْتُ المُعَلِّمَاتِ»."
+      "title": "Huruf ا, dan كسرة yang bukan خفض",
+      "body": "أَكْرَمْتُ أَب**َا**كَ — Aku memuliakan **ayahmu**. Lima kata itu (الأسماء الخمسة) mengubah و menjadi **ا**: أَبُوكَ → أَبَاكَ.\nشَكَرْتُ المُعَلِّمَات**ِ** — Aku berterima kasih kepada **para guru perempuan**. Dalam bahasa Arab mereka objeknya, jadi statusnya نصب. Namun, jamak dengan ـَات tidak pernah memakai فتحة, melainkan **كسرة**."
     },
     {
-      "title": "الياء",
-      "body": "Di dua tempat, dan perbedaannya ada pada harakat:\n**المثنى**: sebelum ياء ada فتحة, dan نون setelahnya berharakat كسرة: «الطَّالِبَيْنِ»\n**جمع المذكر السالم**: sebelum ياء ada كسرة, dan نون setelahnya berharakat فتحة: «المُسْلِمِينَ»"
+      "title": "Huruf ي: dua atau lebih?",
+      "body": "رَأَيْتُ المُعَلِّم**َيْنِ** — Aku melihat **kedua guru itu**. Bentuk dua: “-ayni”.\nرَأَيْتُ المُعَلِّم**ِينَ** — Aku melihat **para guru** (tiga atau lebih). Jamak: “-īna”.\nTanpa harakat, tulisannya sama. Perhatikan harakat **sebelum** ي: ـَ untuk dua, ـِ untuk banyak."
     },
     {
-      "title": "حذف النون",
-      "body": "Pada **الأفعال الخمسة** jika didahului ناصب: «يَكْتُبُونَ» → «لَنْ يَكْتُبُوا», «تَكْتُبِينَ» → «لَنْ تَكْتُبِي»."
+      "title": "Huruf ن menghilang",
+      "body": "يَكْتُبُو**نَ** — mereka menulis\nلَنْ يَكْتُبُو**ا** — mereka tidak akan menulis\nتَكْتُبِي**نَ** — kamu (perempuan) menulis\nلَنْ تَكْتُبِي — kamu tidak akan menulis\nPada lima bentuk kata kerja, ن adalah tanda رفع. Setelah لَنْ atau أَنْ, huruf ini dibuang: **حذف النون**. Huruf ا setelah و tidak dibaca."
     }
   ],
-  "matn": "ألف menjadi tanda نصب pada الأسماء الخمسة, seperti «رَأَيْتُ أَبَاكَ وَأَخَاكَ» (saya melihat ayahmu dan saudaramu).\nكسرة menjadi tanda نصب pada جمع المؤنث السالم.\nياء menjadi tanda نصب pada مثنى dan جمع (المذكر السالم).\nحذف النون menjadi tanda نصب pada الأفعال الخمسة, yang رفع-nya dengan tetapnya نون.",
+  "matn": "ألف menjadi tanda نصب pada الأسماء الخمسة, seperti «رَأَيْتُ أَبَاكَ وَأَخَاكَ» (saya melihat ayahmu dan saudaramu).\nكسرة menjadi tanda نصب pada جمع المؤنث السالم.\nياء menjadi tanda نصب pada مثنى dan جمع (المذكر السالم).\nحذف النون menjadi tanda نصب pada الأفعال الخمسة, yang tanda رفع berupa tetapnya نون.",
   "glosses": {
     "e1": [
       "memuliakan",
@@ -24,84 +24,93 @@
     "e2": [
       "menciptakan",
       "Allah",
-      "langit-langit"
+      "langit"
     ],
     "e3": [
       "membaca",
-      "murid itu",
+      "anak kecil itu",
       "dua kisah"
     ],
     "e4": [
       "mencintai",
       "Allah",
-      "orang-orang yang berbuat baik"
+      "orang-orang mukmin"
     ],
     "e5": [
-      "orang-orang mukmin",
+      "kaum muslimin",
       "tidak akan",
-      "berputus asa"
+      "berbohong"
     ],
     "e6": [
-      "wajib atasmu",
-      "untuk",
-      "bersabar"
+      "aku ingin",
+      "(agar)",
+      "kamu (perempuan) bersabar"
     ]
   },
   "why": {
-    "q1": "Ia مفعول به yang جمع مؤنث سالم, maka منصوب dengan كسرة.",
-    "q2": "مفعول به dari الأسماء الخمسة itu منصوب dengan ألف.",
-    "q3": "Bandingkan «المُعَلِّمَيْنِ» dan «المُعَلِّمِينَ».",
-    "q4": "Asalnya «تسمعان», dan ألف adalah ضمير yang menjadi فاعل, bukan tanda إعراب.",
-    "q5": "Ia جمع مؤنث سالم, sedangkan «الجوائز» adalah جمع تكسير yang منصوب dengan فتحة.",
-    "q6": "الأسماء الخمسة: رفع-nya dengan واو, نصب-nya dengan ألف, dan خفض-nya dengan ياء.",
-    "q7": "Tiga tanda pengganti فتحة.",
-    "q8": "مفعول به yang مثنى itu منصوب dengan ياء.",
-    "q9": "نون dibuang karena نصب, dan dalam tulisan ditambahkan ألف setelah واو الجماعة.",
-    "q10": "Ia مفعول به yang منصوب dengan ياء.",
-    "q11": "نون dibuang karena نصب, dan ياء المخاطبة tetap ada sebagai فاعل."
+    "q12": "Direktur itu memuliakan para siswi. Mereka adalah objek, jadi statusnya منصوب. Jamak dengan ـَات menunjukkannya dengan ـِ, meskipun ـِ biasanya tanda خفض.",
+    "q13": "Saudaramu yang dilihat: مفعول به. Lima kata itu menunjukkan نصب dengan ا: أَخَاكَ. Dengan و, ia menjadi pelaku.",
+    "q14": "Direktur itu mengundang kedua guru. Harakat sebelum ي adalah ـَ: “-ayni” berarti dua. “-īna”, المُعَلِّمِينَ, berarti tiga atau lebih.",
+    "q15": "Aku ingin kalian berdua mendengar kisah itu. Asalnya تَسْمَعَانِ (kalian berdua mendengar). أَنْ membuang ن. Huruf ا yang tersisa berarti “kalian berdua”: pelaku, bukan tanda.",
+    "q16": "Guru itu bertanya kepada para siswi dan anak-anak laki-laki. Keduanya objek. الطَّالِبَاتِ memakai ـِ karena ـَات, sedangkan jamak yang dipecah الأَوْلَادَ memakai ـَ.",
+    "q6": "Lima kata itu memakai tiga huruf: أَبُوكَ (رفع), أَبَاكَ (نصب), أَبِيكَ (خفض).",
+    "q7": "Ketiganya menggantikan فتحة. Pengganti keempat adalah ا, untuk lima kata itu.",
+    "q17": "Apa yang dibeli siswa itu? Buku adalah objek, jadi bentuk dua memakai ي: كِتَابَيْنِ.",
+    "q18": "Buang ن lalu tulis ا yang tidak dibaca setelah و: يَرْجِعُوا.",
+    "q19": "Para guru adalah objek, jadi bukan ـُونَ melainkan ـِينَ: المُعَلِّمِينَ.",
+    "q20": "أَنْ membuang ن: تَجْلِسِي. Huruf ي tetap ada karena berarti “kamu (perempuan)”, yaitu pelakunya."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tanda نصب kata yang ditandai?",
-      "correct": "كسرة sebagai pengganti فتحة",
+    "q12": {
+      "prompt": "Apa tanda نصب pada kata yang ditandai?",
+      "correct": "كسرة yang menggantikan فتحة",
       "wrong": [
-        "الفتحة الظاهرة",
-        "ياء sebagai pengganti فتحة",
-        "Ia مخفوض, bukan منصوب"
+        "فتحة biasa",
+        "ي yang menggantikan فتحة",
+        "Tidak ada: katanya مخفوض"
       ]
     },
-    "q2": {
-      "prompt": "Mana yang harakatnya benar?"
+    "q13": {
+      "prompt": "“Aku melihat saudaramu.” Mana yang benar?"
     },
-    "q3": {
-      "prompt": "Bagaimana membedakan مثنى dan جمع المذكر السالم ketika منصوب?",
-      "correct": "Sebelum ياء pada مثنى berharakat فتحة, dan sebelum ياء pada جمع berharakat كسرة",
+    "q14": {
+      "prompt": "Berapa guru yang diundang direktur itu?",
+      "correct": "Tepat dua",
       "wrong": [
-        "Sebelum ياء pada مثنى berharakat كسرة, dan sebelum ياء pada جمع berharakat فتحة",
-        "مثنى itu منصوب dengan ألف, dan جمع itu منصوب dengan ياء",
-        "Keduanya tidak berbeda, baik dalam ucapan maupun tulisan"
+        "Satu",
+        "Tiga atau lebih",
+        "Tidak dapat ditentukan"
       ]
     },
-    "q4": {
-      "prompt": "Apa إعراب bagi فعل yang ditandai?"
+    "q15": {
+      "prompt": "Bagaimana dengan kata kerja yang ditandai?",
+      "correct": "منصوب: huruf ن dibuang",
+      "wrong": [
+        "منصوب: tandanya ا",
+        "منصوب: tandanya فتحة",
+        "مرفوع: tandanya ا"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk kata yang منصوب dengan كسرة"
+    "q16": {
+      "prompt": "Ketuk kata benda yang menunjukkan نصب dengan كسرة"
+    },
+    "q6": {
+      "text": "رَأَيْتُ أَبَاكَ — Aku melihat ayahmu. أَبَاكَ adalah objek, jadi berstatus {منصوب}. Tandanya {الألف} karena termasuk lima kata itu ({الأسماء الخمسة})."
     },
     "q7": {
-      "text": "جمع المؤنث السالم itu منصوب dengan {الكسرة}, المثنى dengan {الياء}, dan الأفعال الخمسة dengan {حذف النون}"
+      "text": "Tanda نصب: untuk jamak dengan ـَات {الكسرة}, untuk bentuk dua (المثنى) {الياء}, dan untuk lima bentuk kata kerja (الأفعال الخمسة) {حذف النون}."
     },
-    "q8": {
-      "text": "Jadikan «كِتَاب» bentuk مثنى: «اشْتَرَيْتُ {كتابين}»"
+    "q17": {
+      "text": "Siswa itu membeli **dua buku**. Ubah كِتَاب (buku) menjadi bentuk dua:\nاِشْتَرَى الطَّالِبُ {كتابين}"
     },
-    "q9": {
-      "text": "Masukkan «لن» pada «يَكْذِبُونَ»: «الصَّادِقُونَ لَنْ {يكذبوا}»"
+    "q18": {
+      "text": "Para tamu **tidak akan kembali**. Ubah يَرْجِعُونَ (mereka kembali) agar sesuai setelah لَنْ:\nالضُّيُوفُ لَنْ {يرجعوا}"
     },
-    "q10": {
-      "text": "Jadikan «المُعَلِّم» sebagai جمع مذكر سالم: «أَحْتَرِمُ {المعلمين/معلمين}»"
+    "q19": {
+      "text": "Para siswa berterima kasih kepada **para guru** (tiga atau lebih). Ubah المُعَلِّم menjadi jamak:\nشَكَرَ الطُّلَّابُ {المعلمين/معلمين}"
     },
-    "q11": {
-      "text": "Masukkan «أن» pada «تَجْلِسِينَ»: «أُحِبُّ أَنْ {تجلسي} هُنَا»"
+    "q20": {
+      "text": "Aku ingin kamu (perempuan) **duduk** di rumah. Ubah تَجْلِسِينَ (kamu duduk) agar sesuai setelah أَنْ:\nأُحِبُّ أَنْ {تجلسي} فِي البَيْتِ"
     }
   },
   "summary": [
@@ -114,37 +123,69 @@
         ],
         "rows": [
           [
-            "الألف",
+            "ا",
             "الأسماء الخمسة",
-            "أَكْرَمْتُ **أَبَاكَ**"
+            "أَكْرَمْتُ **أَبَاكَ** — Aku memuliakan ayahmu."
           ],
           [
-            "الكسرة",
-            "جمع المؤنث السالم",
-            "كَرَّمْتُ **المُعَلِّمَاتِ**"
+            "كسرة",
+            "جمع مؤنث سالم",
+            "شَكَرْتُ **المُعَلِّمَاتِ** — Aku berterima kasih kepada para guru perempuan."
           ],
           [
-            "الياء",
-            "المثنى",
-            "رَأَيْتُ **الطَّالِبَيْنِ**"
+            "ي",
+            "مثنى",
+            "رَأَيْتُ **الطَّالِبَيْنِ** — Aku melihat kedua siswa itu."
           ],
           [
-            "الياء",
-            "جمع المذكر السالم",
-            "رَأَيْتُ **المُسْلِمِينَ**"
+            "ي",
+            "جمع مذكر سالم",
+            "رَأَيْتُ **المُسْلِمِينَ** — Aku melihat kaum muslimin."
           ],
           [
-            "حذف النون",
+            "ن dibuang",
             "الأفعال الخمسة",
-            "لَنْ **يَكْتُبُوا**"
+            "لَنْ **يَكْتُبُوا** — Mereka tidak akan menulis."
           ]
         ]
       }
     },
     {
       "points": [
-        "مثنى: huruf sebelum ياء berharakat فتحة «ـَيْنِ». جمع: huruf sebelumnya berharakat كسرة «ـِينَ»."
+        "Dua: ـَ sebelum ي (ـَيْنِ, “-ayni”). Tiga atau lebih: ـِ sebelumnya (ـِينَ, “-īna”)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Zaid memuliakan **saudaramu**.",
+    "e2": "Allah menciptakan **langit**.",
+    "e3": "Anak kecil itu membaca **dua kisah**.",
+    "e4": "Allah mencintai **orang-orang mukmin**.",
+    "e5": "Kaum muslimin **tidak akan berbohong**.",
+    "e6": "Aku ingin kamu (perempuan) **bersabar**."
+  },
+  "glossary": {
+    "نيابة": "menggantikan tanda asal",
+    "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",
+    "جمع مؤنث سالم": "jamak feminin beraturan: ـَات",
+    "مثنى": "bentuk untuk dua",
+    "جمع مذكر سالم": "jamak maskulin beraturan: ـُونَ",
+    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
+    "ناصب": "kata yang membuat kata kerja berstatus نصب, seperti لَنْ",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "ألف": "huruf ا sebagai tanda",
+    "كسرة": "harakat i (ـِ)",
+    "ياء": "huruf ي sebagai tanda",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مبتدأ": "pokok pembicaraan",
+    "واو": "huruf و sebagai tanda",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "حذف النون": "huruf ن di akhir dibuang",
+    "حرف مصدري": "membuat kata kerja setelahnya berfungsi sebagai kata benda"
+  }
 }

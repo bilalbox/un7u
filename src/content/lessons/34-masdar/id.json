@@ -1,44 +1,44 @@
 {
-  "goal": "Mengenal المفعول المطلق dan tiga tujuannya.",
+  "goal": "Katakan “dia bergembira **dengan sungguh gembira**”: ulangi perbuatan sebagai kata benda, dengan salah satu dari tiga tujuan.",
   "cards": [
     {
-      "title": "المصدر",
-      "body": "Yang disebut ketiga dalam تصريف: «كَتَبَ يَكْتُبُ **كِتَابَةً**». Jika منصوب oleh فعل-nya, ia disebut **المفعول المطلق**."
+      "title": "Kata benda yang menamai perbuatan • المصدر",
+      "body": "صَبَرَ — dia bersabar. صَبْر — **kesabaran**.\nكَتَبَ — dia menulis. كِتَابَة — **penulisan**.\nKata benda seperti ini menamai perbuatannya sendiri, tanpa menyebut siapa atau kapan. Kata ini seakar dengan kata kerjanya. Jika mengikuti kata kerjanya sendiri dan berstatus منصوب, namanya **المفعول المطلق**:\nفَرِحَ **فَرَحًا** — Dia bergembira **dengan sungguh gembira**."
     },
     {
-      "title": "Tiga tujuan",
-      "body": "**توكيد الفعل** (menegaskan): «حَفِظْتُ الدَّرْسَ حِفْظًا».\n**بيان النوع** (menjelaskan jenis): «سِرْتُ سَيْرَ الصَّالِحِينَ».\n**بيان العدد** (menjelaskan jumlah): «سَجَدْتُ سَجْدَتَيْنِ»."
+      "title": "Sungguh-sungguh, dengan cara apa, berapa kali?",
+      "body": "حَفِظْتُ الدَّرْسَ **حِفْظًا** — Aku **benar-benar** menghafal pelajaran itu. Kata ini sendirian: menguatkan kata kerja.\nمَشَيْتُ **مَشْيَ الأَسَدِ** — Aku berjalan **seperti singa**. Ada kata setelahnya: menunjukkan caranya.\nسَجَدْتُ **سَجْدَتَيْنِ** — Aku sujud **dua kali**. Kata ini menunjukkan jumlah."
     },
     {
-      "title": "لفظي ومعنوي",
-      "body": "**اللفظي**: seakar dengan huruf فعل-nya: «فَرِحَ فَرَحًا».\n**المعنوي**: semakna dengan فعل-nya tetapi hurufnya berbeda: «جَلَسْتُ قُعُودًا»."
+      "title": "Huruf yang sama, atau hanya makna yang sama",
+      "body": "فَرِحَ **فَرَحًا** — huruf akarnya sama, ف ر ح: **لفظي**.\nجَلَسْتُ **قُعُودًا** — Aku duduk, **dengan duduk**. قُعُود juga berarti “duduk”, tetapi hurufnya lain: **معنوي**."
     },
     {
-      "title": "Tidak semua مصدر menjadi مفعول مطلق",
-      "body": "Pada «**العِلْمُ** نَافِعٌ» ia مبتدأ, dan pada «أُحِبُّ **الصِّدْقَ**» ia مفعول به. مفعول مطلق harus di-نصب-kan oleh فعل yang selafal atau semakna."
+      "title": "Kata yang sama bisa punya fungsi lain",
+      "body": "**الصَّبْرُ** جَمِيلٌ — **Kesabaran** itu indah. Di sini menjadi مبتدأ.\nأُحِبُّ **الصَّبْرَ** — Aku menyukai **kesabaran**. Apa yang kusukai? Ini مفعول به.\nصَبَرْتُ **صَبْرًا** — Aku **sungguh** bersabar. Hanya di sini kata itu mengulang kata kerjanya sendiri: مفعول مطلق."
     }
   ],
-  "matn": "مصدر adalah اسم yang منصوب dan datang ketiga dalam تصريف suatu فعل, seperti «ضَرَبَ يَضْرِبُ ضَرْبًا» (telah memukul, memukul, pukulan). Ia ada dua macam: لفظي dan معنوي. Jika hurufnya sesuai dengan huruf فعل-nya, ia لفظي, seperti «قَتَلْتُهُ قَتْلًا» (saya benar-benar membunuhnya). Jika sesuai dengan makna فعل-nya tetapi tidak dengan hurufnya, ia معنوي, seperti «جَلَسْتُ قُعُودًا» (saya benar-benar duduk) dan «قُمْتُ وُقُوفًا» (saya benar-benar berdiri).",
+  "matn": "مصدر adalah اسم yang منصوب dan datang ketiga dalam تصريف suatu فعل, seperti «ضَرَبَ يَضْرِبُ ضَرْبًا» (telah memukul, memukul, pukulan). Ia ada dua macam: لفظي dan معنوي. Jika hurufnya sesuai dengan huruf kata kerjanya (فعل), ia لفظي, seperti «قَتَلْتُهُ قَتْلًا» (saya benar-benar membunuhnya). Jika sesuai dengan makna kata kerjanya (فعل) tetapi tidak dengan hurufnya, ia معنوي, seperti «جَلَسْتُ قُعُودًا» (saya benar-benar duduk) dan «قُمْتُ وُقُوفًا» (saya benar-benar berdiri).",
   "glosses": {
     "e1": [
       "bergembira",
-      "orang yang lulus itu",
+      "orang yang berhasil itu",
       "dengan sungguh gembira"
     ],
     "e2": [
-      "melompat",
-      "tentara itu",
-      "(seperti) lompatan",
+      "berjalan",
+      "panglima itu",
+      "(seperti) jalan",
       "singa"
     ],
     "e3": [
-      "berdentang",
-      "jam itu",
-      "dua dentangan"
+      "bersujud",
+      "orang muslim itu",
+      "dua sujud"
     ],
     "e4": [
-      "aku berdiri",
-      "(dengan) berdiri"
+      "aku duduk",
+      "(dengan) duduk"
     ],
     "e5": [
       "bersabar",
@@ -48,82 +48,126 @@
     ]
   },
   "why": {
-    "q1": "Ia menunjukkan jumlah pukulan.",
-    "q2": "مصدر itu disifati, maka ia menjelaskan jenis kesungguhannya.",
-    "q3": "Ia datang sendiri tanpa sifat, إضافة, maupun bilangan.",
-    "q4": "«قعودًا» semakna dengan فعل-nya tetapi lafalnya berbeda.",
-    "q5": "Ia مصدر yang seakar dengan فعل-nya. Adapun «الغني» adalah مفعول به.",
-    "q6": "Ia مصدر, tetapi tidak selafal dan tidak semakna dengan «يحب». Ia justru yang dikenai rasa suka itu.",
-    "q7": "مصدر itu menjadi مضاف, maka ia menjelaskan jenisnya.",
-    "q8": "Sebagaimana dalam matan.",
-    "q9": "«أكرم يُكرم إكرامًا».",
-    "q10": "«انطلق ينطلق انطلاقًا».",
-    "q11": "Ia مفعول مطلق yang menjelaskan jumlah, منصوب dengan ياء."
+    "q12": "Lelaki itu bersujud dua kali. سَجْدَتَيْنِ berbentuk dua: dua sujud.",
+    "q13": "Siswa itu sangat gembira: “kegembiraan yang kuat”. Kata sifat شَدِيدًا menunjukkan jenisnya.",
+    "q3": "Anak kecil itu benar-benar tidur. نَوْمًا berdiri sendiri, tanpa sifat, tanpa sandaran, dan tanpa jumlah. Kata ini hanya menguatkan kata kerja.",
+    "q4": "قُعُود dan جُلُوس sama-sama berarti “duduk”. جُلُوسًا memakai huruf جَلَسَ, jadi لفظي. مَسْرُورًا (dengan gembira) menunjukkan keadaan, dan يَوْمًا (sehari) menunjukkan lamanya.",
+    "q14": "Tamu itu sungguh berterima kasih kepada orang kaya itu. شُكْرًا (terima kasih) memakai huruf شَكَرَ. الغَنِيَّ adalah orang yang diberi ucapan terima kasih: مفعول به.",
+    "q15": "Allah mencintai kesabaran. Apa yang dicintai Allah? Kesabaran: objek. Kata ini menamai perbuatan, tetapi bukan perbuatan kata kerjanya, “mencintai”.",
+    "q16": "“Kegembiraan **anak-anak**”: kata tambahannya menunjukkan jenis kegembiraan.",
+    "q8": "فَرِحَ فَرَحًا memakai huruf yang sama. جَلَسْتُ قُعُودًا hanya sama maknanya, “duduk”.",
+    "q9": "أَكْرَمَ → إِكْرَام, “pemuliaan”. Setelah kata kerjanya sendiri, statusnya منصوب: إِكْرَامًا.",
+    "q17": "فَهِمَ → فَهْم, “pemahaman”. منصوب: فَهْمًا, ditulis dengan ا.",
+    "q18": "Statusnya منصوب, jadi bentuk dua memakai ي: سَجْدَتَيْنِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tujuan المفعول المطلق di sini?"
+    "q12": {
+      "prompt": "Apa yang ditunjukkan kata yang ditandai?",
+      "correct": "Berapa kali",
+      "wrong": [
+        "Dengan cara apa",
+        "Bahwa itu sungguh terjadi",
+        "Karena alasan apa"
+      ]
     },
-    "q2": {
-      "prompt": "Apa tujuan المفعول المطلق di sini?"
+    "q13": {
+      "prompt": "Apa yang ditunjukkan kata-kata yang ditandai?",
+      "correct": "Kegembiraan yang seperti apa",
+      "wrong": [
+        "Berapa kali",
+        "Hanya bahwa itu sungguh terjadi",
+        "Kapan terjadinya"
+      ]
     },
     "q3": {
-      "prompt": "Apa tujuan المفعول المطلق di sini?"
+      "prompt": "Apa yang ditunjukkan kata yang ditandai?",
+      "correct": "Bahwa itu sungguh terjadi",
+      "wrong": [
+        "Dengan cara apa",
+        "Berapa kali",
+        "Di mana"
+      ]
     },
     "q4": {
-      "prompt": "Kalimat mana yang mengandung مفعول مطلق معنوي?"
+      "prompt": "Pada kalimat mana kata benda tambahannya semakna dengan kata kerja, tetapi hurufnya berbeda (معنوي)?"
     },
-    "q5": {
-      "prompt": "Ketuk المفعول المطلق-nya"
+    "q14": {
+      "prompt": "Ketuk kata benda yang mengulang kata kerjanya sendiri"
     },
-    "q6": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q15": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+    },
+    "q16": {
+      "text": "فَرِحَ فَرَحَ الأَطْفَالِ — Dia bergembira seperti anak-anak. Kata kedua, فَرَحَ, adalah مفعول {مطلق} dan {منصوب}. Kata ini menunjukkan caranya: بيان {النوع}."
     },
     "q8": {
-      "text": "Jika مصدر sama dengan {لفظ} فعل-nya, ia لفظي. Jika sama dengan {معناه} saja, ia {معنوي}"
+      "text": "Jika kata bendanya sama dengan {لفظ} (huruf) kata kerjanya, namanya لفظي. Jika hanya sama dengan {معناه} (maknanya), namanya {معنوي}."
     },
     "q9": {
-      "text": "Tuliskan مصدر dari فعل ini: «أَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}»"
+      "text": "Zaid **sungguh** memuliakan tamunya. Tambahkan kata benda yang menamai perbuatan itu. Petunjuk: kata kerja seperti أَكْرَمَ berpola إِفْعَال:\nأَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}"
     },
-    "q10": {
-      "text": "Tuliskan مصدر dari فعل ini: «انْطَلَقَ العَدَّاءُ {انطلاقا}»"
+    "q17": {
+      "text": "Anak itu **benar-benar** memahami pelajaran. Tambahkan kata benda yang menamai perbuatan itu. Petunjuk: pakai tiga huruf فَهِمَ dengan pola صَبْر:\nفَهِمَ الوَلَدُ الدَّرْسَ {فهما}"
     },
-    "q11": {
-      "text": "Jadikan «سَجْدَة» bentuk مثنى: «سَجَدَ المُصَلِّي {سجدتين}»"
+    "q18": {
+      "text": "Imam itu bersujud **dua kali**. Ubah سَجْدَة (satu sujud) menjadi bentuk dua:\nسَجَدَ الإِمَامُ {سجدتين}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Tujuan",
-          "Cirinya",
+          "Maknanya",
+          "Cara mengenalinya",
           "Contoh"
         ],
         "rows": [
           [
-            "توكيد الفعل",
-            "مصدر sendirian",
-            "حَفِظْتُ **حِفْظًا**"
+            "“sungguh”",
+            "berdiri sendiri",
+            "حَفِظْتُ **حِفْظًا** — Aku benar-benar menghafalnya."
           ],
           [
-            "بيان النوع",
-            "disifati atau مضاف",
-            "سِرْتُ **سَيْرَ** الصَّالِحِينَ"
+            "dengan cara apa",
+            "diikuti sifat atau sandaran",
+            "مَشَيْتُ **مَشْيَ** الأَسَدِ — Aku berjalan seperti singa."
           ],
           [
-            "بيان العدد",
+            "berapa kali",
             "menunjukkan jumlah",
-            "سَجَدْتُ **سَجْدَتَيْنِ**"
+            "سَجَدْتُ **سَجْدَتَيْنِ** — Aku bersujud dua kali."
           ]
         ]
       }
     },
     {
       "points": [
-        "**لفظي**: seakar dengan فعل-nya. **معنوي**: hanya semakna: «جَلَسْتُ **قُعُودًا**».",
-        "Tidak semua مصدر menjadi مفعول مطلق: «أُحِبُّ **الصِّدْقَ**» adalah مفعول به."
+        "**لفظي** memakai huruf kata kerjanya. **معنوي** hanya semakna: جَلَسْتُ **قُعُودًا** — aku duduk dengan duduk.",
+        "Kata benda yang menamai perbuatan bisa punya fungsi lain: pada أُحِبُّ **الصَّبْرَ** (aku menyukai kesabaran) kata ini adalah objek."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Orang yang berhasil itu bergembira **dengan sungguh gembira**.",
+    "e2": "Panglima itu berjalan **seperti singa**.",
+    "e3": "Orang muslim itu bersujud **dua kali**.",
+    "e4": "Aku **benar-benar duduk**.",
+    "e5": "Orang sakit itu bersabar **dengan kesabaran yang indah**."
+  },
+  "glossary": {
+    "مصدر": "kata benda yang menamai perbuatan: “kesabaran”, “penulisan”",
+    "مفعول مطلق": "nama perbuatan kata kerjanya sendiri: “dengan sungguh gembira”",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فتحة": "harakat a (ـَ)",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "ياء": "huruf ي sebagai tanda",
+    "نعت": "kata sifat yang menerangkan kata benda"
+  }
 }

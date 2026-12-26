@@ -1,27 +1,27 @@
 {
-  "goal": "Mengetahui pengaruh «كان» pada مبتدأ dan خبر, serta makna أخوات-nya.",
+  "goal": "Lihat pengaruh “dahulu”, “menjadi”, dan “bukan/tidak” pada kalimat.",
   "cards": [
     {
-      "title": "Pengaruhnya",
-      "body": "Masuk pada مبتدأ dan خبر, lalu **me-رفع-kan** مبتدأ yang disebut اسم-nya, dan **me-نصب-kan** خبر yang disebut خبر-nya:\n«الجَوُّ بَارِدٌ»\n«كَانَ الجَوُّ **بَارِدًا**»"
+      "title": "“Cuaca dingin” → “dahulu dingin”",
+      "body": "الجَوُّ بَارِد**ٌ** — Cuaca dingin.\nكَانَ الجَوُّ بَارِد**ًا** — **Tadi** cuaca dingin.\nKita masih berbicara tentang cuaca: ـُ. Namun, keterangannya kini memakai ـً.\nمبتدأ kini disebut **اسم كَانَ** dan tetap مرفوع. خبر disebut **خبر كَانَ** dan menjadi منصوب."
     },
     {
-      "title": "Maknanya",
-      "body": "«**كان**» untuk masa lampau.\n«**أصبح، أضحى، ظلّ، أمسى، بات**» untuk waktu-waktu dalam sehari.\n«**صار**» untuk perubahan.\n«**ليس**» untuk نفي.\n«**ما زال، ما انفك، ما فتئ، ما برح**» untuk kelangsungan.\n«**ما دام**» untuk menjelaskan jangka waktu."
+      "title": "كَانَ dan saudara-saudaranya",
+      "body": "**كَانَ** — dahulu, tadinya\n**صَارَ** — menjadi, berubah menjadi\n**لَيْسَ** — bukan, tidak\n**مَا زَالَ** — masih (juga مَا انْفَكَّ, مَا فَتِئَ, مَا بَرِحَ)\n**مَا دَامَ** — selama\nWaktu dalam sehari: **أَصْبَحَ** pada pagi hari, **أَضْحَى** saat matahari naik, **ظَلَّ** sepanjang hari, **أَمْسَى** pada sore hari, **بَاتَ** pada malam hari. أَصْبَحَ sering dipakai dengan arti “menjadi” saja."
     },
     {
-      "title": "Bentuk turunannya",
-      "body": "Bentuk مضارع dan أمر berpengaruh sama seperti ماضٍ: «يَكُونُ الجَوُّ بَارِدًا», «كُنْ صَادِقًا». Adapun «**ليس**» dan «**ما دام**» hanya ada bentuk ماضٍ-nya."
+      "title": "Bentuk waktu lain juga begitu",
+      "body": "يَكُونُ الجَوُّ بَارِدًا — Cuaca **(kadang) menjadi** dingin.\nكُنْ صَادِقًا — **Jadilah** orang jujur!\nHanya لَيْسَ (bukan, tidak) dan مَا دَامَ (selama) yang punya satu bentuk saja."
     },
     {
-      "title": "Bentuk اسم dan خبر",
-      "body": "اسم-nya bisa berupa ضمير: «كُنْتُ مَرِيضًا».\nخبر-nya bisa berupa جملة atau شبه جملة في محل نصب: «كَانَ زَيْدٌ يَقْرَأُ»."
+      "title": "Kata ganti, frasa, kalimat",
+      "body": "كُنْ**تُ** مَرِيضًا — **Aku** tadinya sakit. Akhiran تُ adalah اسم كَانَ.\nكَانَ زَيْدٌ **يَقْرَأُ** — Zaid tadi **sedang membaca**. Seluruh kalimat kata kerja menjadi خبر.\nكَانَ زَيْدٌ **فِي البَيْتِ** — Zaid tadi **di rumah**. Frasa juga bisa.\nAkhirannya tidak berubah, jadi kita mengatakan: في محل نصب, menempati posisi نصب."
     }
   ],
-  "matn": "Adapun «كَانَ» dan saudara-saudaranya, mereka me-رفع-kan اسم dan me-نصب-kan خبر. Mereka adalah «كَانَ، أَمْسَى، أَصْبَحَ، أَضْحَى، ظَلَّ، بَاتَ، صَارَ، لَيْسَ، مَا زَالَ، مَا انْفَكَّ، مَا فَتِئَ، مَا بَرِحَ، مَا دَامَ», serta bentuk-bentuk lain yang berasal darinya.",
+  "matn": "Adapun «كَانَ» dan saudara-saudaranya, mereka memberi رفع pada اسم dan memberi نصب pada خبر. Mereka adalah «كَانَ، أَمْسَى، أَصْبَحَ، أَضْحَى، ظَلَّ، بَاتَ، صَارَ، لَيْسَ، مَا زَالَ، مَا انْفَكَّ، مَا فَتِئَ، مَا بَرِحَ، مَا دَامَ», serta bentuk-bentuk lain yang berasal darinya.",
   "glosses": {
     "e1": [
-      "(dahulu) adalah",
+      "dahulu (adalah)",
       "Umar",
       "orang yang adil"
     ],
@@ -31,14 +31,14 @@
       "dua sahabat"
     ],
     "e3": [
-      "tidaklah",
-      "kesuksesan",
+      "tidak",
+      "pelajaran itu",
       "mudah"
     ],
     "e4": [
       "menjadi",
-      "air itu",
-      "es"
+      "cuaca",
+      "dingin"
     ],
     "e5": [
       "jadilah kalian",
@@ -52,97 +52,156 @@
     ]
   },
   "why": {
-    "q1": "اسم-nya tetap مرفوع dengan واو, dan خبر-nya منصوب dengan ياء.",
-    "q2": "«صَارَ الطِّينُ خَزَفًا», artinya tanah liat itu berubah menjadi tembikar.",
-    "q3": "Kita mengatakan «يكون», «يصبح», dan «يصير», tetapi «ليس» tidak punya مضارع.",
-    "q4": "اسم-nya diakhirkan, dan خبر yang شبه جملة didahulukan.",
-    "q5": "Ia خبر «ظل» yang منصوب dengan فتحة.",
-    "q6": "التاء adalah ضمير متصل في محل رفع اسم «كان».",
-    "q7": "الأسماء الخمسة itu مرفوع dengan واو.",
-    "q8": "Artinya ia me-رفع-kan اسم dan me-نصب-kan خبر. Karena itu, bersama «إنّ» dan «ظن», ia disebut نواسخ.",
-    "q9": "خبر «ليس» itu منصوب dengan فتحة.",
-    "q10": "خبر «ما زال» itu منصوب dengan ياء karena ia جمع مذكر سالم.",
-    "q11": "خبر-nya termasuk الأسماء الخمسة, maka منصوب dengan ألف.",
-    "q12": "الجملة الفعلية menempati kedudukan خبر yang منصوب."
+    "q13": "Para guru tetap ـُونَ. Keterangannya berubah menjadi ـِينَ.",
+    "q14": "المُدِيرُ berharakat ـُ: kalimat ini tentang direktur. صَدِيقَ berharakat ـَ: itulah keterangannya, “teman dokter”.",
+    "q15": "Ayahmu dahulu guru Zaid. أَبُوكَ memakai و, jadi kalimat ini tentang ayahmu meskipun disebut terakhir. مُعَلِّمَ berharakat ـَ: inilah خبر yang didahulukan.",
+    "q2": "صَارَ المَاءُ بَارِدًا — Air itu menjadi dingin. لَيْسَ berarti “tidak/bukan”, بَاتَ “bermalam”, مَا دَامَ “selama”.",
+    "q3": "Ada يَكُونُ, يُصْبِحُ, dan يَصِيرُ, tetapi لَيْسَ (tidak, bukan) hanya punya satu bentuk.",
+    "q16": "Ayahmu tadi di kamar. Frasa “di kamar” adalah خبر yang didahulukan. أَبُوكَ tetap memakai و.",
+    "q17": "Anak kecil itu sedih semalaman di rumah. حَزِينًا adalah keterangan tentang anak itu: ـً.",
+    "q18": "Siapa yang sibuk? Aku: ـتُ. مَشْغُولًا adalah keterangannya, jadi خبر: ـً.",
+    "q19": "Kalimat ini tentang ayahmu: و. Keadaan barunya berstatus نصب.",
+    "q8": "ترفع berarti “membuat berstatus رفع”, تنصب “membuat berstatus نصب”. Dua pelajaran berikutnya membahas إِنَّ dan kata kerja “mengira” yang bekerja berbeda.",
+    "q20": "لَيْسَ mengubah خبر dari ـٌ menjadi ـً yang ditulis dengan ا: مُفِيدًا.",
+    "q10": "Jamak seperti para siswa, dan منصوب sebagai خبر: مُجْتَهِدِينَ.",
+    "q11": "ذُو termasuk lima kata khusus. Sebagai خبر كَانَ statusnya منصوب: ذَا.",
+    "q21": "Dahulu manusia berjalan ke pasar. “Berjalan ke pasar” adalah keterangannya, jadi inilah خبر كَانَ, dan posisinya منصوب."
   },
   "questions": {
-    "q1": {
-      "prompt": "Pilih yang benar setelah «كان» masuk pada «المُعَلِّمُونَ حَاضِرُونَ»:"
+    "q13": {
+      "prompt": "المُعَلِّمُونَ مَشْغُولُونَ — Para guru sibuk. Bagaimana mengatakan “Para guru **tadi** sibuk”?"
     },
-    "q2": {
-      "prompt": "فعل mana yang bermakna perubahan?"
-    },
-    "q3": {
-      "prompt": "فعل mana yang hanya ada bentuk ماضٍ-nya?"
-    },
-    "q4": {
-      "prompt": "Ketuk اسم «كان»"
-    },
-    "q5": {
-      "prompt": "Ketuk خبر-nya"
-    },
-    "q6": {
-      "prompt": "Mana اسم «كان» dalam «كُنْتُ نَائِمًا»?",
-      "correct": "التاء",
+    "q14": {
+      "prompt": "Apa arti kalimat ini?",
+      "correct": "Direktur itu dahulu teman dokter",
       "wrong": [
-        "نَائِمًا",
-        "ضمير مستتر",
-        "Dibuang (محذوف)"
+        "Dokter itulah yang disebut teman, bukan direktur",
+        "Direktur itu dahulu seorang dokter",
+        "Teman direktur sekarang adalah dokter"
       ]
     },
-    "q9": {
-      "text": "Masukkan «ليس» pada «الكَسَلُ مُفِيدٌ»: «لَيْسَ الكَسَلُ {مفيدا}»"
+    "q15": {
+      "prompt": "Siapa yang dahulu menjadi guru?",
+      "correct": "Ayahmu",
+      "wrong": [
+        "Zaid",
+        "Guru lain",
+        "Tidak dapat ditentukan"
+      ]
+    },
+    "q2": {
+      "prompt": "Kata kerja mana yang menunjukkan perubahan dari satu keadaan ke keadaan lain?"
+    },
+    "q3": {
+      "prompt": "Mana yang tidak memiliki bentuk kini?"
+    },
+    "q16": {
+      "prompt": "Siapa yang tadi di kamar? Ketuk اسم كَانَ"
+    },
+    "q17": {
+      "prompt": "Ketuk خبر: keterangan tentang anak itu"
+    },
+    "q18": {
+      "prompt": "كُنْتُ مَشْغُولًا — Aku tadi sibuk. Di mana اسم كَانَ?",
+      "correct": "Akhiran ـتُ, “aku”",
+      "wrong": [
+        "مَشْغُولًا, sibuk",
+        "Kata ganti tersembunyi",
+        "Tidak disebutkan"
+      ]
+    },
+    "q19": {
+      "text": "أَصْبَحَ أَبُوكَ مَشْغُولًا — Ayahmu menjadi sibuk. أَبُوكَ adalah {اسم} dari أَصْبَحَ dan menunjukkan رفع dengan {الواو}. مَشْغُولًا adalah {خبرها}, منصوب."
+    },
+    "q8": {
+      "text": "كَانَ dan saudara-saudaranya {ترفع} kata bendanya (الاسم) dan {تنصب} خبر."
+    },
+    "q20": {
+      "text": "الدَّرْسُ مُفِيدٌ — Pelajaran itu bermanfaat. Sekarang katakan bahwa pelajaran itu **tidak bermanfaat**:\nلَيْسَ الدَّرْسُ {مفيدا}"
     },
     "q10": {
-      "text": "Lengkapi dari «مُجْتَهِد»: «مَا زَالَ الطُّلَّابُ {مجتهدين}»"
+      "text": "Para siswa masih **rajin**. Sesuaikan مُجْتَهِد:\nمَا زَالَ الطُّلَّابُ {مجتهدين}"
     },
     "q11": {
-      "text": "Masukkan «كان» pada «أَخُوكَ ذُو عِلْمٍ»: «كَانَ أَخُوكَ {ذا} عِلْمٍ»"
+      "text": "أَخُوكَ ذُو عِلْمٍ — Saudaramu orang berilmu. Sekarang katakan bahwa ia **dahulu** begitu. Bagaimana ذُو berubah?\nكَانَ أَخُوكَ {ذا} عِلْمٍ"
     },
-    "q12": {
-      "prompt": "Apa محل kalimat yang ditandai?"
+    "q21": {
+      "prompt": "Posisi apa yang ditempati kalimat kata kerja yang ditandai?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "فعل",
+          "Kata kerja",
           "Makna"
         ],
         "rows": [
           [
-            "كان",
-            "masa lampau"
+            "كَانَ",
+            "dahulu, tadinya"
           ],
           [
-            "أصبح، أضحى، ظلّ، أمسى، بات",
-            "waktu dalam sehari"
+            "أَصْبَحَ, أَضْحَى, ظَلَّ, أَمْسَى, بَاتَ",
+            "pada pagi, saat matahari naik, sepanjang hari, sore, malam"
           ],
           [
-            "صار",
-            "perubahan"
+            "صَارَ",
+            "menjadi"
           ],
           [
-            "ليس",
-            "نفي"
+            "لَيْسَ",
+            "bukan, tidak"
           ],
           [
-            "ما زال، ما انفك، ما فتئ، ما برح",
-            "kelangsungan"
+            "مَا زَالَ, مَا انْفَكَّ, مَا فَتِئَ, مَا بَرِحَ",
+            "masih"
           ],
           [
-            "ما دام",
-            "jangka waktu"
+            "مَا دَامَ",
+            "selama"
           ]
         ]
       }
     },
     {
       "points": [
-        "**Me-رفع-kan** اسم dan **me-نصب-kan** خبر: «كَانَ الجَوُّ بَارِدًا».",
-        "مضارع dan أمر berpengaruh sama. «ليس» dan «ما دام» hanya ada bentuk ماضٍ-nya."
+        "Kata bendanya tetap **مرفوع**, خبر menjadi **منصوب**: كَانَ الجَوُّ بَارِدًا — tadi cuaca dingin.",
+        "يَكُونُ (adalah, akan) dan كُنْ (jadilah!) bekerja sama. لَيْسَ dan مَا دَامَ hanya punya satu bentuk."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Umar **dahulu orang yang adil**.",
+    "e2": "Kedua siswa itu **menjadi sahabat**.",
+    "e3": "Pelajaran itu **tidak mudah**.",
+    "e4": "Cuaca **menjadi dingin**.",
+    "e5": "**Jadilah** kalian **orang-orang yang jujur**.",
+    "e6": "Hujan **masih turun**."
+  },
+  "glossary": {
+    "ناسخ": "mengubah status i‘rab مبتدأ dan خبر",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "مرفوع": "berstatus رفع",
+    "منصوب": "berstatus نصب",
+    "فعل ماضٍ": "kata kerja lampau",
+    "اسم «كان»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "ضمة": "harakat u (ـُ)",
+    "خبر «كان»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "فتحة": "harakat a (ـَ)",
+    "اسم «أصبح»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "ألف": "huruf ا sebagai tanda",
+    "خبر «أصبح»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "ياء": "huruf ي sebagai tanda",
+    "اسم «ليس»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "خبر «ليس»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "اسم «صار»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "خبر «صار»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "خبر «كونوا»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "اسم «ما زال»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan"
+  }
 }

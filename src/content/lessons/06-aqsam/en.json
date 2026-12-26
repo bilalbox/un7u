@@ -1,100 +1,100 @@
 {
-  "goal": "Tell apart اسم, فعل, and حرف in any sentence.",
+  "goal": "Sort any Arabic word into one of three kinds: اسم, فعل or حرف.",
   "cards": [
     {
-      "title": "الاسم",
-      "body": "A word that has a meaning in itself and is **not tied to a time**, such as «مُحَمَّد، شَجَرَة، صِدْق»."
+      "title": "Names a person, place, thing or idea • الاسم",
+      "body": "**طَالِب** (student), **مَدِينَة** (city), **عِلْم** (knowledge).\nEach word means something by itself, and none of them tells you **when**. That is an **اسم**. The group is wider than English nouns: adjectives such as جَدِيد (new) and words such as هُوَ (he) also belong to it."
     },
     {
-      "title": "الفعل",
-      "body": "A word that has a meaning in itself and is **tied to a time**:\nماضٍ: «كَتَبَ»\nمضارع: «يَكْتُبُ»\nأمر: «اُكْتُبْ»"
+      "title": "An action with a time • الفعل",
+      "body": "The same action at three times:\n**كَتَبَ** — he wrote. It is over: **فعل ماضٍ**.\n**يَكْتُبُ** — he writes, is writing, or will write: **فعل مضارع**.\n**اُكْتُبْ** — write! A command: **فعل أمر**.\nA word that means something by itself **and** carries a time is a **فعل**."
     },
     {
-      "title": "الحرف",
-      "body": "A word whose meaning appears only **with another word**, such as «مِنْ، هَلْ، لَمْ». The letters that words are built from, such as الزاي in «زيد», are not what is meant here."
+      "title": "Needs another word • الحرف",
+      "body": "**مِنْ** (from) … from where? مِنَ البَيْتِ — from the house. Now it makes sense.\n**هَلْ** turns a sentence into a question, and **لَمْ** means “did not”. Words like these are **حرف**: their meaning only shows next to another word.\nحرف can also mean a letter of the alphabet, but not here."
     }
   ],
   "matn": "Its parts are three: اسم, فعل, and a حرف that comes for a meaning.",
   "glosses": {
     "e1": [
       "travelled",
-      "Khalid",
+      "the man",
       "to",
-      "Makkah"
+      "the city"
     ],
     "e2": [
-      "play",
-      "the children",
+      "is playing",
+      "the child",
       "in",
-      "the garden"
+      "the house"
     ],
     "e3": [
-      "did",
+      "did …?",
       "succeed",
-      "Umar"
+      "the boy"
     ],
     "e4": [
-      "write",
+      "write!",
       "the lesson"
     ],
     "e5": [
       "did not",
-      "attend",
+      "go out",
       "Zayd"
     ]
   },
   "why": {
-    "q1": "«يُحِبُّ» shows a meaning and a time, and it is مضارع.",
-    "q2": "The meaning of «إلى» appears only with another word.",
-    "q3": "«الطفل» names a being, with no time.",
-    "q4": "Both have a meaning in themselves. The difference is that a فعل is tied to one of the three times.",
-    "q5": "«أمانة» is an اسم معنى, «فاطمة» is an اسم علم, and «بيت» is an اسم ذات.",
-    "q6": "It asks for listening to take place in the future.",
-    "q7": "This is the division given by the author of the matn.",
-    "q8": "Every word has its kind.",
-    "q9": "Its meaning of being \"on\" appears only with another word.",
-    "q10": "It shows a meaning that is not tied to a time.",
-    "q11": "They are «من» and «إلى»."
+    "q12": "The child is playing in the house. يَلْعَبُ is an action, and it tells you it is happening now or later. That makes it a فعل.",
+    "q13": "The man travelled to the city. إِلَى means “to”, and we ask at once: to where? Its meaning shows only with المَدِينَةِ.",
+    "q14": "The child did not go out. الطِّفْلُ (the child) names someone and says nothing about when. لَمْ is a حرف and يَخْرُجْ is a فعل.",
+    "q4": "كِتَاب (book) and كَتَبَ (he wrote) both mean something by themselves. Only كَتَبَ tells you when.",
+    "q15": "A thing (house), an idea (knowledge) and a description (beautiful) are all اسم. The other groups hide خَرَجَ (he went out), عَنْ (about) and يَقْرَأُ (he reads).",
+    "q16": "It asks someone to do something, so it is a command: فعل أمر. “He sat” is جَلَسَ, and “he sits” is يَجْلِسُ.",
+    "q7": "This is the author’s division, and every Arabic word fits into it.",
+    "q17": "قَدْ says little until a verb follows it. خَرَجَ is an action in the past. الطِّفْلُ names someone.",
+    "q18": "“In” what? Only السُّوقِ (the market) makes it clear. A word that needs another word is a حرف.",
+    "q19": "You cannot touch knowledge, but the word still names something and carries no time. So it is an اسم.",
+    "q20": "مِنَ (from) and إِلَى (to) each need the noun after them. خَرَجَ is a فعل, and the people, the house and the market are اسم."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the فعل"
+    "q12": {
+      "prompt": "Tap the فعل: which word is an action with a time?"
     },
-    "q2": {
-      "prompt": "Tap the حرف"
+    "q13": {
+      "prompt": "Tap the حرف: which word needs another word to make sense?"
     },
-    "q3": {
-      "prompt": "Tap the اسم"
+    "q14": {
+      "prompt": "Tap the اسم: which word names someone, with no time in it?"
     },
     "q4": {
       "prompt": "What is the difference between an اسم and a فعل?",
-      "correct": "A فعل is tied to a time and an اسم is not",
+      "correct": "A فعل carries a time, an اسم does not",
       "wrong": [
-        "A فعل has a meaning and an اسم does not",
-        "An اسم is only understood with another word",
-        "An اسم is tied to a time and a فعل is not"
+        "Only a فعل has a meaning",
+        "An اسم makes sense only next to another word",
+        "An اسم carries a time, a فعل does not"
       ]
     },
-    "q5": {
+    "q15": {
       "prompt": "In which group is every word an اسم?"
     },
-    "q6": {
-      "prompt": "What kind of word is «اِسْمَعْ»?"
+    "q16": {
+      "prompt": "اِجْلِسْ — Sit! What kind of word is it?"
     },
     "q7": {
-      "text": "Words are of three kinds: اسم, {فعل}, and {حرف} that comes for a meaning"
+      "text": "There are three kinds of word: اسم, the kind with a time ({فعل}), and the kind that shows its meaning with another word ({حرف})."
     },
-    "q8": {
-      "text": "«قَدْ خَرَجَ سَعِيدٌ»: «قد» is a {حرف}, «خرج» is a {فعل}, and «سعيد» is an {اسم}"
+    "q17": {
+      "text": "قَدْ خَرَجَ الطِّفْلُ — The child has gone out. قَدْ (has already) is a {حرف}, خَرَجَ is a {فعل}, and الطِّفْلُ is an {اسم}."
     },
-    "q9": {
-      "text": "The word «عَلَى» in «جَلَسْتُ عَلَى الكُرْسِيِّ» is of the kind {حرف/حرف خفض/حرف جر}"
+    "q18": {
+      "text": "لَعِبَ الأَطْفَالُ فِي السُّوقِ — The children played in the market. What kind of word is فِي (in)? Type it in Arabic: {حرف/حرف خفض/حرف جر}"
     },
-    "q10": {
-      "text": "The word «الصَّبْر» in «الصَّبْرُ جَمِيلٌ» is of the kind {اسم/الاسم}"
+    "q19": {
+      "text": "العِلْمُ نُورٌ — Knowledge is light. What kind of word is العِلْمُ (knowledge)? Type it in Arabic: {اسم/الاسم}"
     },
-    "q11": {
-      "prompt": "How many حرف خفض are there in «خَرَجْنَا مِنَ البَيْتِ إِلَى المَسْجِدِ»?",
+    "q20": {
+      "prompt": "خَرَجَ النَّاسُ مِنَ البَيْتِ إِلَى السُّوقِ — The people went out of the house to the market. How many حرف are there?",
       "correct": "Two",
       "wrong": [
         "One",
@@ -106,41 +106,41 @@
   "summary": [
     {
       "diagram": {
-        "text": "الكلمة",
+        "text": "Word • الكلمة",
         "children": [
           {
-            "text": "الاسم",
-            "note": "a meaning without a time",
+            "text": "اسم",
+            "note": "a meaning, no time",
             "children": [
               {
-                "text": "مُحَمَّد، شَجَرَة، صِدْق"
+                "text": "طَالِب student, مَدِينَة city, عِلْم knowledge"
               }
             ]
           },
           {
-            "text": "الفعل",
+            "text": "فعل",
             "note": "a meaning with a time",
             "children": [
               {
-                "text": "ماضٍ",
-                "note": "كَتَبَ"
+                "text": "فعل ماضٍ",
+                "note": "كَتَبَ — he wrote"
               },
               {
-                "text": "مضارع",
-                "note": "يَكْتُبُ"
+                "text": "فعل مضارع",
+                "note": "يَكْتُبُ — he writes"
               },
               {
-                "text": "أمر",
-                "note": "اُكْتُبْ"
+                "text": "فعل أمر",
+                "note": "اُكْتُبْ — write!"
               }
             ]
           },
           {
-            "text": "الحرف",
-            "note": "a meaning with another word",
+            "text": "حرف",
+            "note": "needs another word",
             "children": [
               {
-                "text": "مِنْ، هَلْ، لَمْ"
+                "text": "مِنْ from, هَلْ …?, لَمْ did not"
               }
             ]
           }
@@ -149,9 +149,38 @@
     },
     {
       "points": [
-        "First ask: does it have a meaning in itself? If not, it is a حرف.",
-        "Then ask: is it tied to a time? If so, it is a فعل. If not, it is an اسم."
+        "Ask first: does it mean something by itself? If not, it is a حرف.",
+        "Then ask: does it tell you when? If so, it is a فعل. If not, it is an اسم."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The man **travelled to** the city.",
+    "e2": "The child **is playing in** the house.",
+    "e3": "**Did** the boy succeed?",
+    "e4": "**Write** the lesson!",
+    "e5": "Zayd **did not** go out."
+  },
+  "glossary": {
+    "اسم": "noun, name, pronoun or adjective",
+    "فعل": "verb",
+    "حرف": "particle, such as “in” or “not”",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فعل مضارع": "verb for the present or future",
+    "حرف استفهام": "question particle",
+    "فعل أمر": "command, such as “write!”",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)"
+  }
 }

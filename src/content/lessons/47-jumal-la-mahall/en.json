@@ -1,25 +1,25 @@
 {
-  "goal": "Know the seven places where a جملة has no محل.",
+  "goal": "Learn the seven sentences that **don’t** stand in for a word.",
   "cards": [
     {
-      "title": "Why does it have no محل?",
-      "body": "Because it does not take the place of a single word. By default a جملة **has no محل**."
+      "title": "Why has it no place?",
+      "body": "وَصَلَ زَيْدٌ — Zayd arrived. Which single word could replace this? None. It says something of its own.\nSo it has **no محل**. That is how most sentences are. The seven in the last lesson are the exceptions."
     },
     {
-      "title": "الابتدائية والصلة",
-      "body": "**الابتدائية**: at the beginning of speech, or starting again after a break: «جَاءَ زَيْدٌ».\n**صلة الموصول**: in «جَاءَ الَّذِي **أَكْرَمَنِي**» only الموصول has a محل."
+      "title": "Opening, and completing “the one who”",
+      "body": "**ابتدائية**: **وَصَلَ زَيْدٌ** — Zayd arrived. It opens the talk, or starts something new after a stop.\n**صلة الموصول**: جَاءَ الَّذِي **أَكْرَمَنِي** — The one who **honoured me** came. Who came? الَّذِي, “the one who”. That word is the doer and has the place. The clause after it only tells us who is meant."
     },
     {
-      "title": "المعترضة والمفسِّرة",
-      "body": "**المعترضة**: between two things that belong together: «كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا».\n**المفسِّرة**: it explains what comes before it: «أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**»."
+      "title": "A remark, and an explanation",
+      "body": "**معترضة**: كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا — My father, **may Allah have mercy on him**, was generous. Take the remark out and the sentence is still whole.\n**مفسِّرة**: أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ** — I signalled to him: **sit down**. It tells us what the signal meant."
     },
     {
-      "title": "جواب القسم والشرط",
-      "body": "**جواب القسم**: «وَاللهِ **لَأَجْتَهِدَنَّ**».\n**جواب شرط غير جازم**: «إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**», or a شرط جازم whose جواب comes without الفاء and without «إذا»."
+      "title": "What is sworn, and most “then” parts",
+      "body": "**جواب القسم**: وَاللهِ **لَأَصْبِرَنَّ** — By Allah, **I will surely be patient**!\n**جواب الشرط**, when the word for “if, when” gives no جزم: إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ** — When Zayd comes, **I honour him**. Or when it gives جزم, but the answer begins with neither فَـ nor إِذَا."
     },
     {
-      "title": "التابعة",
-      "body": "**التابعة لجملة لا محل لها**: «قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**»."
+      "title": "The one that follows",
+      "body": "ضَحِكَ زَيْدٌ **وَبَكَى عَمْرٌو** — Zayd laughed **and Amr cried**. The first sentence has no محل, so the one joined to it has none."
     }
   ],
   "matn": "On explaining the kinds of جملة that have no محل in إعراب. They are also seven.",
@@ -30,7 +30,7 @@
       "al-Kawthar"
     ],
     "e2": [
-      "passed",
+      "succeeded",
       "the one who",
       "worked hard"
     ],
@@ -44,7 +44,7 @@
     "e4": [
       "by Allah",
       "I will surely help",
-      "the one in need"
+      "the poor man"
     ],
     "e5": [
       "if",
@@ -53,105 +53,166 @@
     ]
   },
   "why": {
-    "q1": "«من» is an اسم موصول, and it alone is the مفعول به.",
-    "q2": "It lies between the مبتدأ and its خبر.",
-    "q3": "«إذا» is a شرط غير جازم, while what is مضاف إليها is the جملة «طلع الفجر».",
-    "q4": "The جزم already shows on the فعل itself, so its جملة has no محل.",
-    "q5": "«قام زيد» is ابتدائية. As for «قام أبوه», it is a خبر, «يضحك» is a نعت, and «أنا صائم» is a مفعول به.",
-    "q6": "The صلة comes after the موصول «الذين».",
-    "q7": "If it takes the place of a مفرد, it takes its إعراب.",
-    "q8": "None of them has a محل.",
-    "q9": "It is a prayer that has no محل من الإعراب.",
-    "q10": "It is also called المستأنفة."
+    "q11": "I love whoever helps the poor. Whom do I love? مَنْ, “the one who”: that word alone is the object. The clause only tells us which person.",
+    "q12": "My friend, may Allah have mercy on him, is generous. The خبر is كَرِيمٌ. The prayer stands between the two and can be taken out.",
+    "q3": "When dawn breaks, we pray. إِذَا gives no جزم. The sentence that completes إِذَا is “dawn breaks”, not the marked one.",
+    "q4": "The verb itself shows the جزم: يَنْجَحْ. So nothing is left for the sentence to stand in for. With فَـ, as in “then he is successful”, the sentence would take the place of جزم.",
+    "q13": "Zayd laughed, and Amr cried. “Zayd laughed” opens the talk. The others fill a place: Zayd’s father **travelled** (خبر), a man **who was laughing** (نعت), he said **“I am fasting”** (object).",
+    "q15": "I signalled to the boy: sit down. How do we know what my signal meant? This sentence explains it. أَنْ before it works like a colon.",
+    "q14": "Those who had travelled came back, and their families rejoiced. سَافَرُوا comes right after الَّذِينَ, “those who”, and completes it.",
+    "q7": "When a sentence does replace a word, it takes that word’s إعراب.",
+    "q8": "None of the three stands in for a word.",
+    "q9": "It is a remark put in the middle: معترضة. Without it the sentence is still whole.",
+    "q10": "ابتدائية. It is also called مستأنفة, “starting afresh”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of جملة is marked?"
+    "q11": {
+      "prompt": "What does the marked sentence do here?",
+      "correct": "It completes “the one who”: no محل",
+      "wrong": [
+        "It is a حال: نصب",
+        "It is a نعت: نصب",
+        "It is the object: نصب"
+      ]
     },
-    "q2": {
-      "prompt": "Which kind of جملة is marked?"
+    "q12": {
+      "prompt": "What does the marked sentence do here?",
+      "correct": "It is a remark in the middle: no محل",
+      "wrong": [
+        "It is the خبر: رفع",
+        "It is a حال: نصب",
+        "It is what is sworn: no محل"
+      ]
     },
     "q3": {
-      "prompt": "Which kind of جملة is marked?"
+      "prompt": "What does the marked sentence do here?",
+      "correct": "It is the “then” part after a word without جزم: no محل",
+      "wrong": [
+        "It is the “then” part after a word with جزم: جزم",
+        "It completes “when”: خفض",
+        "It is a حال: نصب"
+      ]
     },
     "q4": {
-      "prompt": "Why does the جملة «يَنْجَحْ» in «إِنْ يَجْتَهِدْ يَنْجَحْ» have no محل?",
-      "correct": "Because it is a جواب شرط جازم that comes without الفاء",
+      "prompt": "إِنْ يَجْتَهِدْ يَنْجَحْ — If he works hard, he will succeed. Why has the sentence يَنْجَحْ no محل?",
+      "correct": "It is a “then” part that doesn’t begin with فَـ",
       "wrong": [
-        "Because it is a صلة موصول",
-        "Because it is ابتدائية",
-        "Because it is معترضة"
+        "It completes “the one who”",
+        "It opens the talk",
+        "It is a remark in the middle"
       ]
     },
-    "q5": {
-      "prompt": "Which جملة has no محل من الإعراب?",
-      "correct": "«قَامَ زَيْدٌ» in «قَامَ زَيْدٌ وَقَعَدَ عَمْرٌو»",
+    "q13": {
+      "prompt": "Which sentence does **not** stand in for a word?",
+      "correct": "ضَحِكَ زَيْدٌ in: ضَحِكَ زَيْدٌ وَبَكَى عَمْرٌو",
       "wrong": [
-        "«قَامَ أَبُوهُ» in «زَيْدٌ قَامَ أَبُوهُ»",
-        "«يَضْحَكُ» in «جَاءَ رَجُلٌ يَضْحَكُ»",
-        "«أَنَا صَائِمٌ» in «قَالَ: أَنَا صَائِمٌ»"
+        "سَافَرَ أَبُوهُ in: زَيْدٌ سَافَرَ أَبُوهُ",
+        "يَضْحَكُ in: جَاءَ رَجُلٌ يَضْحَكُ",
+        "أَنَا صَائِمٌ in: قَالَ: أَنَا صَائِمٌ"
       ]
     },
-    "q6": {
-      "prompt": "Tap the فعل whose جملة is the صلة of الموصول"
+    "q15": {
+      "prompt": "What does the marked sentence do here?",
+      "correct": "It says what the signal meant: no محل",
+      "wrong": [
+        "It is a حال: نصب",
+        "It completes “the one who”: no محل",
+        "It is the خبر: رفع"
+      ]
+    },
+    "q14": {
+      "prompt": "Which verb tells us **who** came back? Tap it"
     },
     "q7": {
-      "text": "By default a جملة has no {محل}, because it does not take the place of a {مفرد}"
+      "text": "Most sentences have no {محل} (place), because they don’t stand in for a {مفرد} (a single word)."
     },
     "q8": {
-      "text": "The جملة of {الصلة} comes after الموصول, the جملة of {جواب القسم} after an oath, and {المعترضة} between two things that belong together"
+      "text": "The one that completes “the one who” is {الصلة}. The one that says what is sworn is {جواب القسم}. The one between two parts that belong together is {المعترضة}."
     },
     "q9": {
-      "text": "«قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ»: the جملة «رضي الله عنه» is a جملة {معترضة/اعتراضية/دعائية}"
+      "text": "قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ — Umar, may Allah be pleased with him, said … What is the prayer in the middle called?\nجملة {معترضة/اعتراضية/دعائية}"
     },
     "q10": {
-      "text": "A جملة at the beginning of speech is called {ابتدائية/مستأنفة/استئنافية/الابتدائية}"
+      "text": "The sentence that opens the talk is called {ابتدائية/مستأنفة/استئنافية/الابتدائية}. Think of ابتداء, “beginning”."
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "جملة",
+          "The sentence …",
           "Example"
         ],
         "rows": [
           [
-            "الابتدائية",
-            "**جَاءَ زَيْدٌ**"
+            "opens the talk (ابتدائية)",
+            "**وَصَلَ زَيْدٌ** — Zayd arrived."
           ],
           [
-            "صلة الموصول",
-            "جَاءَ الَّذِي **أَكْرَمَنِي**"
+            "completes “the one who” (صلة)",
+            "جَاءَ الَّذِي **أَكْرَمَنِي** — The one who honoured me came."
           ],
           [
-            "المعترضة",
-            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا"
+            "is a remark in the middle (معترضة)",
+            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا — My father, may Allah have mercy on him, was generous."
           ],
           [
-            "المفسِّرة",
-            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**"
+            "explains (مفسِّرة)",
+            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ** — I signalled to him: sit down."
           ],
           [
-            "جواب القسم",
-            "وَاللهِ **لَأَجْتَهِدَنَّ**"
+            "is what is sworn (جواب القسم)",
+            "وَاللهِ **لَأَصْبِرَنَّ** — By Allah, I will surely be patient!"
           ],
           [
-            "جواب شرط غير جازم",
-            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**"
+            "is a “then” without جزم (جواب الشرط)",
+            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ** — When Zayd comes, I honour him."
           ],
           [
-            "التابعة لما لا محل له",
-            "قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**"
+            "follows one of these",
+            "ضَحِكَ زَيْدٌ **وَبَكَى عَمْرٌو** — Zayd laughed and Amr cried."
           ]
         ]
       }
     },
     {
       "points": [
-        "By default a جملة has no محل, because it does not take the place of a مفرد.",
-        "With a صلة, only الموصول has a محل."
+        "Most sentences have no محل, because no single word could replace them.",
+        "After “the one who”, only الَّذِي itself has a place in the sentence."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Indeed We** have given you al-Kawthar.",
+    "e2": "The one who **worked hard** succeeded.",
+    "e3": "My grandfather, **may Allah have mercy on him**, was a scholar.",
+    "e4": "By Allah, **I will surely help** the poor man!",
+    "e5": "If you had visited me, **I would have honoured you**."
+  },
+  "glossary": {
+    "لا محل لها": "no single word could stand in its place",
+    "ابتدائية": "begins the talk",
+    "صلة الموصول": "the clause that completes “the one who …”",
+    "معترضة": "a remark put in the middle",
+    "مفسرة": "says what the word before it meant",
+    "جواب القسم": "what is sworn: “by Allah, **I will …**”",
+    "جواب الشرط": "the “then” verb: the result",
+    "حرف توكيد": "particle that stresses the sentence",
+    "فعل ماضٍ": "past-tense verb",
+    "مفعول به ثان": "the second object: what is said about the first",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "فاعل": "doer",
+    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it",
+    "مرفوع": "in the state of رفع",
+    "ضمة مقدرة": "an implied u vowel, not heard",
+    "ضمة": "u vowel (ـُ)",
+    "خبر «كان»": "what is said about it, after كَانَ or a word like it",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فعل مضارع": "verb for the present or future",
+    "مفعول به": "direct object",
+    "حرف شرط": "conditional particle: “if”"
+  }
 }

@@ -1,25 +1,25 @@
 {
-  "goal": "Decide between نعت and حال with one rule.",
+  "goal": "One rule for “**a** bird that sings” and “**the** bird, singing”.",
   "cards": [
     {
       "title": "The rule",
-      "body": "A جملة after a **نكرة is a نعت**, and after a **معرفة it is a حال**:\n«رَأَيْتُ طَائِرًا **يُغَرِّدُ**»: a نعت.\n«رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**»: a حال."
+      "body": "رَأَيْتُ طَائِرًا **يُغَرِّدُ** — I saw a bird **that sings**. Which bird? The sentence describes it: **نعت**.\nرَأَيْتُ الطَّائِرَ **يُغَرِّدُ** — I saw the bird **singing**. You know which bird. The sentence tells how it was when I saw it: **حال**.\nAfter a نكرة: نعت. After a معرفة: حال."
     },
     {
-      "title": "The first condition",
-      "body": "The جملة must be **خبرية**, meaning that it can be true or false. So an أمر or an استفهام cannot be a نعت or a حال."
+      "title": "First condition: a statement",
+      "body": "The sentence must be a statement, something that can be true or false: “it sings”.\nA command (“Sing!”) or a question (“Does it sing?”) can’t describe a bird."
     },
     {
-      "title": "The second condition",
-      "body": "The word before it must not require it, as it does with a خبر and a صلة: in «زَيْدٌ يَقْرَأُ» it is a خبر, not a حال, and in «الَّذِي يَقْرَأُ» it is a صلة, not a حال."
+      "title": "Second condition: nothing needs it",
+      "body": "زَيْدٌ **يَقْرَأُ** — Zayd **is reading**. زَيْدٌ is a معرفة, but this is not a حال. زَيْدٌ is a مبتدأ waiting for its خبر, and the sentence is that خبر.\nالَّذِي **يَقْرَأُ** — the one who **is reading**. الَّذِي always needs its صلة.\nUse the rule only when the words before are complete without the sentence."
     },
     {
-      "title": "غير المحضة",
-      "body": "If the نكرة is **described**, it comes close to a معرفة, so both are allowed: in «مَرَرْتُ بِرَجُلٍ صَالِحٍ **يُصَلِّي**» it may be a نعت or a حال.\nThe same goes for a word with «ال» **الجنسية**, because it comes close to a نكرة."
+      "title": "In between",
+      "body": "رَأَيْتُ رَجُلًا كَرِيمًا **يُصَلِّي** — I saw a generous man **who was praying**, or I saw a generous man, **praying**. A نكرة that is already described is almost known, so both are right.\nThe same is true of ال when it means a whole kind, “the lion” for any lion: it looks like a معرفة but means almost a نكرة."
     },
     {
-      "title": "واو الحال",
-      "body": "If **واو الحال** comes before the جملة, it is a حال: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+      "title": "The وَ that means “while”",
+      "body": "خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ** — I went out **while the sun was rising**.\nThis وَ does not add a second thing I did. It paints the scene. It is called **واو الحال**, and the sentence after it is always a حال."
     }
   ],
   "matn": "When a جملة is خبرية and nothing before it requires it, it is a نعت after a pure نكرة (محضة) and a حال after a pure معرفة. After one that is not pure (غير محضة), it may be either.",
@@ -31,15 +31,15 @@
     ],
     "e2": [
       "I heard",
-      "the preacher",
-      "exhorting",
-      "the people"
+      "the teacher",
+      "explaining",
+      "the lesson"
     ],
     "e3": [
       "came back",
       "my father",
-      "while the people",
-      "(were) asleep"
+      "while the child",
+      "(was) asleep"
     ],
     "e4": [
       "I have",
@@ -48,46 +48,46 @@
       "the village"
     ],
     "e5": [
-      "I met",
+      "I saw",
       "a man",
       "(who is) generous",
-      "(and) feeds",
+      "helping",
       "the poor"
     ]
   },
   "why": {
-    "q1": "«الضيف» is a معرفة, and a جملة after a معرفة is a حال.",
-    "q2": "«ضيف» is a نكرة that is مرفوع, so its نعت is في محل رفع.",
-    "q3": "It follows its منعوت, which is مخفوض.",
-    "q4": "The rule has a condition: the word before the جملة must not require it.",
-    "q5": "A نكرة that is described comes close to a معرفة.",
-    "q6": "A جملة after a نكرة is its نعت.",
-    "q7": "The well-known rule of Ibn Hisham.",
-    "q8": "It means: I arrived while the train was standing.",
-    "q9": "After a نكرة the جملة becomes a نعت.",
-    "q10": "It comes after a نكرة that is مرفوع."
+    "q1": "The guest came forward smiling. الضَّيْفُ is a معرفة, and “he came forward” is already complete. The sentence tells how he came: حال.",
+    "q2": "A smiling guest came forward: “a guest **who was smiling**”. ضَيْفٌ is a نكرة, so the sentence describes it, and it takes the same state: رفع.",
+    "q11": "I sat with a man who loves knowledge. It describes رَجُلٍ, which is مخفوض, so the sentence is in the place of خفض.",
+    "q4": "“The teacher …” is not complete. What about him? “He is explaining”: that is the خبر.",
+    "q5": "I saw a small child **who was crying**, or a small child, **crying**. “A small child” is nearly known, so both are right.",
+    "q12": "At school I read a story that I liked. قِصَّةً is a نكرة, and the sentence after it describes it. المَدْرَسَةِ is a معرفة: a sentence can’t be its نعت.",
+    "q7": "أخبار is the plural of خبر, and صلات the plural of صلة. Those complete a word that is waiting for them.",
+    "q13": "وَ here means “while”: it shows how things were when I arrived.",
+    "q14": "Take ال away and add تنوين: طَائِرًا. Now the listener needs to know which bird.",
+    "q15": "طَرِيقٌ is a نكرة. The sentence tells us which kind of road it is."
   },
   "questions": {
     "q1": {
-      "prompt": "What is the إعراب of the marked جملة?"
+      "prompt": "What does the marked sentence do here?"
     },
     "q2": {
-      "prompt": "What is the إعراب of the marked جملة?"
+      "prompt": "ال is gone. What does the marked sentence do now?"
     },
-    "q3": {
-      "prompt": "What is the إعراب of the marked جملة?"
+    "q11": {
+      "prompt": "What does the marked sentence do here?"
     },
     "q4": {
-      "prompt": "Why is the جملة «يَشْرَحُ» not a حال in «المُعَلِّمُ يَشْرَحُ»?",
-      "correct": "Because the مبتدأ requires it as its خبر",
+      "prompt": "المُعَلِّمُ يَشْرَحُ — The teacher is explaining. المُعَلِّمُ is a معرفة. Why is يَشْرَحُ still not a حال?",
+      "correct": "The مبتدأ is still waiting for its خبر",
       "wrong": [
-        "Because «المعلم» is a نكرة",
-        "Because it is a جملة إنشائية",
-        "Because it is a جملة فعلية"
+        "المُعَلِّمُ is a نكرة",
+        "It is a command or a question",
+        "It begins with a verb"
       ]
     },
     "q5": {
-      "prompt": "Which two possibilities are allowed for the marked جملة?",
+      "prompt": "طِفْلًا is a نكرة, but it is already described. Which two readings of the marked sentence are right?",
       "correct": "نعت or حال",
       "wrong": [
         "خبر or حال",
@@ -95,33 +95,33 @@
         "حال or مفعول به"
       ]
     },
-    "q6": {
-      "prompt": "Tap the اسم that is described by a جملة"
+    "q12": {
+      "prompt": "What did I like? Tap the noun that the last sentence describes"
     },
     "q7": {
-      "text": "After a نكرة, جملة are {صفات}, and after a معرفة they are {أحوال}"
+      "text": "The famous rule: sentences after a نكرة are {صفات} (descriptions, the same as نعت). After a معرفة they are {أحوال} (the plural of حال)."
     },
-    "q8": {
-      "text": "«وَصَلْتُ وَالقِطَارُ وَاقِفٌ»: the واو is واو {الحال}, and the جملة after it is in the محل of {نصب}"
+    "q13": {
+      "text": "وَصَلْتُ وَالبَابُ مَفْتُوحٌ — I arrived while the door was open. This وَ is واو {الحال}, and the sentence after it is في محل {نصب}."
     },
-    "q9": {
-      "text": "Turn the معرفة into a نكرة so that the جملة becomes a نعت: «شَاهَدْتُ {ولدا} يَرْكُضُ» instead of «الوَلَدَ»"
+    "q14": {
+      "text": "رَأَيْتُ الطَّائِرَ يُغَرِّدُ — I saw the bird singing. Now say “I saw **a bird** that was singing”, so that the sentence becomes a نعت:\nرَأَيْتُ {طائرا} يُغَرِّدُ"
     },
-    "q10": {
-      "text": "«هَذَا طَرِيقٌ يُوصِلُ إِلَى الجَبَلِ»: the جملة «يوصل» is في محل رفع, as a {نعت/صفة}"
+    "q15": {
+      "text": "هَذَا طَرِيقٌ يَصِلُ إِلَى الجَبَلِ — This is a road that reaches the mountain. The sentence يَصِلُ is في محل رفع {نعت/صفة}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "A جملة after an اسم",
+        "text": "A sentence after a noun",
         "children": [
           {
             "text": "after a نكرة",
             "note": "نعت",
             "children": [
               {
-                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ**"
+                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ** — I saw a bird that sings"
               }
             ]
           },
@@ -130,16 +130,16 @@
             "note": "حال",
             "children": [
               {
-                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**"
+                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ** — I saw the bird singing"
               }
             ]
           },
           {
             "text": "after a نكرة that is described",
-            "note": "both are allowed",
+            "note": "either",
             "children": [
               {
-                "text": "بِرَجُلٍ صَالِحٍ **يُصَلِّي**"
+                "text": "رَجُلًا كَرِيمًا **يُصَلِّي** — a generous man (who is) praying"
               }
             ]
           }
@@ -148,9 +148,37 @@
     },
     {
       "points": [
-        "Its condition: a جملة **خبرية** that the word before it does not require. If it is required, it is a خبر or a صلة.",
-        "After واو الحال comes a جملة حالية: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+        "The rule is for a **statement** that nothing before it is waiting for. If something is, it is a خبر or a صلة.",
+        "After the وَ that means “while”, the sentence is a حال: خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ** — I went out while the sun was rising."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I heard a voice **that I like**.",
+    "e2": "I heard the teacher **explaining the lesson**.",
+    "e3": "My father came back **while the child was asleep**.",
+    "e4": "I have a friend **who lives in the village**.",
+    "e5": "I saw a generous man **helping the poor**."
+  },
+  "glossary": {
+    "نعت": "adjective describing a noun",
+    "حال": "how someone was at the time of the action",
+    "نكرة": "indefinite, like “a boy”",
+    "معرفة": "definite, like “the boy”",
+    "واو الحال": "the وَ that means “while”",
+    "خبر": "what we say about it",
+    "فعل ماضٍ": "past-tense verb",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "فعل مضارع": "verb for the present or future",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فاعل": "doer",
+    "ضمة مقدرة": "an implied u vowel, not heard",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "خبر مقدم": "a خبر placed before its مبتدأ",
+    "مبتدأ مؤخر": "a مبتدأ placed after its خبر"
+  }
 }

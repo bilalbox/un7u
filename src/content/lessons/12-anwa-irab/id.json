@@ -1,132 +1,134 @@
 {
-  "goal": "Mengenal empat jenis إعراب, mana yang khusus untuk اسم dan mana yang khusus untuk فعل.",
+  "goal": "Kenali empat status إعراب dan ketahui mana yang untuk kata benda, kata kerja, atau keduanya.",
   "cards": [
     {
-      "title": "Empat jenis",
-      "body": "Setiap jenis punya tanda asal:\n**رفع** tandanya ضمة\n**نصب** tandanya فتحة\n**خفض** tandanya كسرة\n**جزم** tandanya سكون"
+      "title": "Empat status, empat tanda asal",
+      "body": "**رفع** — ضمة: وَصَلَ الطَّبِيبُ — **Dokter itu** tiba.\n**نصب** — فتحة: رَأَيْتُ الطَّبِيبَ — Aku melihat **dokter itu**.\n**خفض** — كسرة: ذَهَبْتُ إِلَى الطَّبِيبِ — Aku pergi **kepada dokter itu**.\n**جزم** — سكون: لَمْ يَكْذِبْ — Dia **tidak berbohong**."
     },
     {
-      "title": "Yang bersama dan yang khusus",
-      "body": "**رفع** dan **نصب** dimiliki اسم dan فعل. **خفض** khusus untuk اسم, dan **جزم** khusus untuk فعل مضارع."
+      "title": "Siapa bisa punya yang mana?",
+      "body": "**رفع** dan **نصب** dimiliki bersama: kata benda dan فعل مضارع bisa memilikinya.\n**خفض** hanya untuk kata benda: إِلَى البَيْتِ — ke rumah itu.\n**جزم** hanya untuk فعل مضارع: لَمْ يَفْهَمْ — dia tidak memahami.\nJika sebuah kata مخفوض, pasti termasuk اسم. Jika مجزوم, pasti termasuk فعل."
     },
     {
-      "title": "Satu titik untuk setiap jenis",
-      "body": "Pada contoh-contoh ada titik berwarna di akhir kata: **رفع** di depannya, **نصب** di atasnya, **خفض** di bawahnya, dan **جزم** berupa lingkaran di atasnya.\nIni mirip dengan titik yang dipakai Abul Aswad ad-Du'ali ketika menandai akhir kata dalam mushaf."
+      "title": "Satu titik untuk setiap status",
+      "body": "Mulai sekarang, titik berwarna di akhir kata menunjukkan statusnya:\n**رفع** — di depan huruf terakhir\n**نصب** — di atasnya\n**خفض** — di bawahnya\n**جزم** — lingkaran kecil di atasnya\nDahulu Abū al-Aswad al-Duʾalī menandai akhir kata dalam Al-Qur’an dengan titik secara serupa."
     }
   ],
   "matn": "Jenisnya ada empat: رفع, نصب, خفض, dan جزم. Dari semua itu, اسم memiliki رفع, نصب, dan خفض, dan tidak ada جزم padanya. فعل memiliki رفع, نصب, dan جزم, dan tidak ada خفض padanya.",
   "glosses": {
     "e1": [
-      "menulis",
+      "sedang menulis",
       "siswa itu",
       "pelajaran itu"
     ],
     "e2": [
       "tidak akan",
-      "menyesal",
-      "orang yang jujur"
+      "berbohong",
+      "hakim itu"
     ],
     "e3": [
       "tidak",
-      "absen",
-      "seorang pun"
+      "memahami",
+      "anak laki-laki itu",
+      "pelajaran itu"
     ],
     "e4": [
-      "aku memandang",
+      "pergi",
+      "orang-orang",
       "ke",
-      "bintang-bintang"
+      "masjid"
     ],
     "e5": [
-      "zakat",
-      "ilmu",
-      "(adalah) menyebarkannya"
+      "buku",
+      "guru itu",
+      "bermanfaat"
     ],
     "e6": [
-      "menjelaskan",
+      "sedang menjelaskan",
       "guru itu",
-      "kaidah itu",
+      "pelajaran itu",
       "kepada para siswa"
     ]
   },
   "why": {
-    "q1": "Tidak ada خفض pada فعل.",
-    "q2": "Tidak ada جزم pada اسم.",
-    "q3": "Didahului «لم» yang men-جزم-kan, maka akhirnya bersukun.",
-    "q4": "Ia yang diminum, maka ia مفعول به yang منصوب.",
-    "q5": "Didahului حرف خفض, yaitu «على».",
-    "q6": "Akhirnya ضمة, dan ia فاعل.",
-    "q7": "Inilah tanda-tanda asal. Tanda-tanda penggantinya akan dipelajari nanti.",
-    "q8": "Sebagaimana dalam matan.",
-    "q9": "«لن» adalah حرف نصب, dan tandanya فتحة.",
-    "q10": "Didahului حرف خفض, yaitu «في».",
-    "q11": "جزم khusus untuk فعل مضارع, sedangkan ماضٍ itu مبني."
+    "q1": "خفض muncul setelah kata seperti “ke” dan dalam “X **milik** Y”. Kita bisa pergi ke rumah, tetapi tidak “ke dia-pergi”. Jadi, kata kerja tidak memilikinya.",
+    "q2": "جزم muncul setelah kata seperti لَمْ (tidak, lampau): لَمْ يَكْتُبْ — dia tidak menulis. Kata benda tidak memilikinya.",
+    "q12": "Siswa itu tidak berbohong. لَمْ (tidak) datang sebelum kata kerja dan membuatnya berstatus جزم. Tandanya adalah سكون: ـْ.",
+    "q13": "Anak kecil itu makan makanan itu. Makanan adalah yang dimakan (مفعول به). Akhiran ـَ adalah tanda نصب.",
+    "q14": "Orang tua itu duduk di masjid. فِي (di) adalah حرف خفض, jadi kata setelahnya berakhiran ـِ.",
+    "q15": "Tamu itu mendengar direktur. Kata benda pertama berakhiran ـَ, jadi dialah yang didengar. الضَّيْفُ berakhiran ـُ: berstatus مرفوع dan menjadi pelaku meskipun letaknya terakhir.",
+    "q7": "Inilah tanda asalnya. Di unit berikutnya ada tanda lain yang menggantikannya.",
+    "q8": "Seperti dalam matn. Untuk kata kerja sebaliknya: ada جزم dan tidak pernah خفض.",
+    "q16": "Akhiran barunya ـَ adalah فتحة, tanda نصب. لَنْ selalu berpengaruh seperti ini pada فعل مضارع.",
+    "q17": "فِي (di) adalah حرف خفض. مجرور adalah nama lain untuk status yang sama.",
+    "q18": "يَفْهَمُ (dia memahami) adalah فعل مضارع: لَمْ يَفْهَمْ. فَهِمَ (dia telah memahami) adalah bentuk lampau dan مبني. Buku dan makanan adalah kata benda."
   },
   "questions": {
     "q1": {
-      "prompt": "Jenis إعراب mana yang khusus untuk اسم?"
+      "prompt": "Status mana yang hanya dimiliki kata benda?"
     },
     "q2": {
-      "prompt": "Jenis إعراب mana yang khusus untuk فعل?"
+      "prompt": "Status mana yang hanya dimiliki kata kerja?"
     },
-    "q3": {
-      "prompt": "Apa jenis إعراب kata yang ditandai?"
+    "q12": {
+      "prompt": "Apa status i‘rab kata yang ditandai?"
     },
-    "q4": {
-      "prompt": "Apa jenis إعراب kata yang ditandai?"
+    "q13": {
+      "prompt": "Apa status i‘rab kata yang ditandai?"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang مخفوض"
+    "q14": {
+      "prompt": "Ketuk kata benda yang مخفوض"
     },
-    "q6": {
-      "prompt": "Ketuk اسم yang مرفوع"
+    "q15": {
+      "prompt": "Siapa mendengar siapa? Ketuk kata benda yang مرفوع"
     },
     "q7": {
-      "text": "Tanda-tanda asal: ضمة untuk {الرفع}, فتحة untuk {النصب}, كسرة untuk {الخفض}, dan سكون untuk {الجزم}"
+      "text": "Tanda asalnya: ضمة (ـُ) untuk {الرفع}, فتحة (ـَ) untuk {النصب}, كسرة (ـِ) untuk {الخفض}, dan سكون (ـْ) untuk {الجزم}."
     },
     "q8": {
-      "text": "اسم memiliki الرفع, النصب, dan {الخفض}, dan tidak memiliki {جزم}"
+      "text": "Kata benda bisa berstatus رفع, نصب, dan {الخفض}. Kata benda tidak pernah berstatus {جزم}."
     },
-    "q9": {
-      "text": "«لَنْ يَكْسَلَ المُجْتَهِدُ»: فعل «يكسل» itu {منصوب} oleh «لن»"
+    "q16": {
+      "text": "لَنْ يَرْجِعَ الضَّيْفُ — Tamu itu tidak akan kembali. لَنْ mengubah يَرْجِعُ menjadi يَرْجِعَ. Kata kerja ini sekarang berstatus {منصوب}."
     },
-    "q10": {
-      "text": "«فِي البَيْتِ رَجُلٌ»: kata «البيت» adalah اسم yang {مخفوض/مجرور}"
+    "q17": {
+      "text": "فِي البَيْتِ رَجُلٌ — Di rumah itu ada seorang lelaki. البَيْتِ terletak setelah فِي dan berakhiran ـِ. Statusnya {مخفوض/مجرور}."
     },
-    "q11": {
-      "prompt": "Kata mana yang bisa menjadi مجزوم?"
+    "q18": {
+      "prompt": "Kata mana yang bisa berstatus مجزوم?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Jenis",
-          "Tanda",
-          "الاسم",
-          "الفعل"
+          "Status",
+          "Tanda asal",
+          "Kata benda",
+          "Kata kerja"
         ],
         "rows": [
           [
-            "الرفع",
-            "الضمة",
+            "رفع",
+            "ضمة (ـُ)",
             "✓",
             "✓"
           ],
           [
-            "النصب",
-            "الفتحة",
+            "نصب",
+            "فتحة (ـَ)",
             "✓",
             "✓"
           ],
           [
-            "الخفض",
-            "الكسرة",
+            "خفض",
+            "كسرة (ـِ)",
             "✓",
             "—"
           ],
           [
-            "الجزم",
-            "السكون",
+            "جزم",
+            "سكون (ـْ)",
             "—",
             "✓"
           ]
@@ -135,9 +137,43 @@
     },
     {
       "points": [
-        "خفض khusus untuk اسم, dan جزم khusus untuk فعل مضارع.",
-        "ماضٍ dan أمر itu مبني, maka tidak termasuk dalam tabel ini."
+        "خفض hanya untuk kata benda, dan جزم hanya untuk فعل مضارع.",
+        "Kata kerja lampau dan perintah adalah مبني, jadi tidak termasuk dalam tabel ini."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Siswa itu **sedang menulis pelajaran itu**.",
+    "e2": "Hakim itu **tidak akan berbohong**.",
+    "e3": "Anak laki-laki itu **tidak memahami** pelajaran itu.",
+    "e4": "Orang-orang pergi **ke masjid**.",
+    "e5": "Buku **guru itu** bermanfaat.",
+    "e6": "**Guru itu sedang menjelaskan pelajaran** kepada para siswa."
+  },
+  "glossary": {
+    "رفع": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ",
+    "نصب": "status objek; tanda asalnya ـَ",
+    "خفض": "status setelah kata depan; tanda asalnya ـِ",
+    "جزم": "status فعل مضارع; tanda asalnya ـْ",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فاعل": "pelaku",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)",
+    "فعل ماضٍ": "kata kerja lampau",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مبتدأ": "pokok pembicaraan",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "خبر المبتدأ": "keterangan tentang مبتدأ"
+  }
 }

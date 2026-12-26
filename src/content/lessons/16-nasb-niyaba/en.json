@@ -1,17 +1,17 @@
 {
-  "goal": "Know when an اسم is منصوب with ألف, كسرة, or ياء, and when a فعل is منصوب with حذف النون.",
+  "goal": "Recognise نصب when the sign is not a فتحة: ا, a كسرة, ي, or a missing ن.",
   "cards": [
     {
-      "title": "الألف والكسرة",
-      "body": "**الألف** in الأسماء الخمسة: «أَكْرَمْتُ أَبَاكَ».\n**الكسرة** in جمع المؤنث السالم: «كَرَّمْتُ المُعَلِّمَاتِ»."
+      "title": "ا, and a كسرة that isn’t خفض",
+      "body": "أَكْرَمْتُ أَب**َا**كَ — I honoured **your father**. The five nouns (الأسماء الخمسة) change و to **ا**: أَبُوكَ → أَبَاكَ.\nشَكَرْتُ المُعَلِّمَات**ِ** — I thanked **the (female) teachers**. They were thanked, so this is نصب. But a plural in ـَات never takes a فتحة; it uses a **كسرة** instead."
     },
     {
-      "title": "الياء",
-      "body": "In two places, and what separates them is the vowel marks:\n**المثنى**: a فتحة before the ياء, and a كسرة on the نون after it: «الطَّالِبَيْنِ»\n**جمع المذكر السالم**: a كسرة before the ياء, and a فتحة on the نون after it: «المُسْلِمِينَ»"
+      "title": "ي: two, or more than two?",
+      "body": "رَأَيْتُ المُعَلِّم**َيْنِ** — I saw **the two teachers**. Dual: “-ayni”.\nرَأَيْتُ المُعَلِّم**ِينَ** — I saw **the teachers** (three or more). Plural: “-īna”.\nWithout vowel marks they are written the same. Listen to the vowel **before** the ي: ـَ for two, ـِ for many."
     },
     {
-      "title": "حذف النون",
-      "body": "In **الأفعال الخمسة** when a ناصب comes before them: «يَكْتُبُونَ» → «لَنْ يَكْتُبُوا», «تَكْتُبِينَ» → «لَنْ تَكْتُبِي»."
+      "title": "The ن disappears",
+      "body": "يَكْتُبُو**نَ** — they write\nلَنْ يَكْتُبُو**ا** — they will not write\nتَكْتُبِي**نَ** — you (a woman) write\nلَنْ تَكْتُبِي — you will not write\nIn the five verb forms the ن was the sign of رفع. After لَنْ or أَنْ it is dropped: **حذف النون**. The ا written after و is silent."
     }
   ],
   "matn": "The ألف is a sign of نصب in الأسماء الخمسة, such as «رَأَيْتُ أَبَاكَ وَأَخَاكَ» (I saw your father and your brother).\nThe كسرة is a sign of نصب in جمع المؤنث السالم.\nThe ياء is a sign of نصب in the مثنى and in the جمع (المذكر السالم).\nحذف النون is a sign of نصب in الأفعال الخمسة, whose رفع is shown by keeping the نون.",
@@ -28,80 +28,89 @@
     ],
     "e3": [
       "read",
-      "the pupil",
+      "the child",
       "two stories"
     ],
     "e4": [
       "loves",
       "Allah",
-      "those who do good"
+      "the believers"
     ],
     "e5": [
-      "the believers",
-      "will never",
-      "despair"
+      "the Muslims",
+      "will not",
+      "lie"
     ],
     "e6": [
-      "it is upon you",
-      "to",
-      "be patient"
+      "I want",
+      "(that)",
+      "you (female) be patient"
     ]
   },
   "why": {
-    "q1": "It is a مفعول به that is a جمع مؤنث سالم, so it is منصوب with a كسرة.",
-    "q2": "A مفعول به from الأسماء الخمسة is منصوب with ألف.",
-    "q3": "Compare «المُعَلِّمَيْنِ» and «المُعَلِّمِينَ».",
-    "q4": "It was «تسمعان», and the ألف is a ضمير that is the فاعل, not a sign of إعراب.",
-    "q5": "It is a جمع مؤنث سالم, while «الجوائز» is a جمع تكسير, منصوب with a فتحة.",
-    "q6": "الأسماء الخمسة: their رفع is with واو, their نصب with ألف, and their خفض with ياء.",
-    "q7": "Three signs that stand in for the فتحة.",
-    "q8": "A مفعول به that is مثنى is منصوب with ياء.",
-    "q9": "The نون is dropped because of نصب, and in writing an ألف is added after واو الجماعة.",
-    "q10": "It is a مفعول به, منصوب with ياء.",
-    "q11": "The نون is dropped because of نصب, and ياء المخاطبة stays as the فاعل."
+    "q12": "The manager honoured the female students. They are the object, so the word is منصوب. A plural in ـَات shows that with ـِ, although ـِ usually means خفض.",
+    "q13": "Your brother was seen: مفعول به. The five nouns show نصب with ا: أَخَاكَ. With و he would be the doer.",
+    "q14": "The manager invited the two teachers. The vowel before ي is ـَ: “-ayni” means two. “-īna”, المُعَلِّمِينَ, would mean three or more.",
+    "q15": "I want you two to hear the story. It was تَسْمَعَانِ (you two hear). أَنْ takes the ن away. The ا that is left means “you two”: it is the doer, not a sign.",
+    "q16": "The teacher asked the girls and the boys. Both were asked. الطَّالِبَاتِ takes ـِ because of its ـَات, and the broken plural الأَوْلَادَ takes ـَ.",
+    "q6": "The five nouns use three letters: أَبُوكَ (رفع), أَبَاكَ (نصب), أَبِيكَ (خفض).",
+    "q7": "All three stand in for the فتحة. The fourth stand-in is ا, for the five nouns.",
+    "q17": "What did the student buy? The books are the object, so the dual takes ي: كِتَابَيْنِ.",
+    "q18": "Drop the ن and write a silent ا after the و: يَرْجِعُوا.",
+    "q19": "The teachers are thanked, so it is not ـُونَ but ـِينَ: المُعَلِّمِينَ.",
+    "q20": "أَنْ drops the ن: تَجْلِسِي. The ي stays: it means “you (a woman)”, the doer."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the sign of نصب of the marked word?",
-      "correct": "A كسرة in place of the فتحة",
+    "q12": {
+      "prompt": "What is the sign of نصب in the marked word?",
+      "correct": "A كسرة standing in for the فتحة",
       "wrong": [
-        "الفتحة الظاهرة",
-        "A ياء in place of the فتحة",
-        "It is مخفوض, not منصوب"
+        "An ordinary فتحة",
+        "ي standing in for the فتحة",
+        "None: the word is مخفوض"
       ]
     },
-    "q2": {
-      "prompt": "Which one has the correct vowel marks?"
+    "q13": {
+      "prompt": "“I saw your brother.” Which one is correct?"
     },
-    "q3": {
-      "prompt": "How do we tell the مثنى from جمع المذكر السالم when they are منصوب?",
-      "correct": "The letter before the ياء has a فتحة in the مثنى and a كسرة in the جمع",
+    "q14": {
+      "prompt": "How many teachers did the manager invite?",
+      "correct": "Exactly two",
       "wrong": [
-        "The letter before the ياء has a كسرة in the مثنى and a فتحة in the جمع",
-        "The مثنى is منصوب with ألف and the جمع with ياء",
-        "There is no difference between them in speech or in writing"
+        "One",
+        "Three or more",
+        "We can’t tell"
       ]
     },
-    "q4": {
-      "prompt": "What is the إعراب of the marked فعل?"
+    "q15": {
+      "prompt": "What about the marked verb?",
+      "correct": "منصوب: the ن has been dropped",
+      "wrong": [
+        "منصوب: its sign is ا",
+        "منصوب: its sign is a فتحة",
+        "مرفوع: its sign is ا"
+      ]
     },
-    "q5": {
-      "prompt": "Tap the word that is منصوب with a كسرة"
+    "q16": {
+      "prompt": "Tap the noun that shows نصب with a كسرة"
+    },
+    "q6": {
+      "text": "رَأَيْتُ أَبَاكَ — I saw your father. أَبَاكَ is the object, so it is {منصوب}. Its sign is {الألف}, because it is one of the five nouns ({الأسماء الخمسة})."
     },
     "q7": {
-      "text": "جمع المؤنث السالم is منصوب with {الكسرة}, المثنى with {الياء}, and الأفعال الخمسة with {حذف النون}"
+      "text": "The signs of نصب: for plurals in ـَات {الكسرة}, for the dual (المثنى) {الياء}, and for the five verb forms (الأفعال الخمسة) {حذف النون}."
     },
-    "q8": {
-      "text": "Make «كِتَاب» مثنى: «اشْتَرَيْتُ {كتابين}»"
+    "q17": {
+      "text": "The student bought **two books**. Make كِتَاب (book) dual:\nاِشْتَرَى الطَّالِبُ {كتابين}"
     },
-    "q9": {
-      "text": "Put «لن» before «يَكْذِبُونَ»: «الصَّادِقُونَ لَنْ {يكذبوا}»"
+    "q18": {
+      "text": "The guests **will not come back**. Change يَرْجِعُونَ (they come back) to follow لَنْ:\nالضُّيُوفُ لَنْ {يرجعوا}"
     },
-    "q10": {
-      "text": "Turn «المُعَلِّم» into a جمع مذكر سالم: «أَحْتَرِمُ {المعلمين/معلمين}»"
+    "q19": {
+      "text": "The students thanked **the teachers** (three or more). Make المُعَلِّم plural:\nشَكَرَ الطُّلَّابُ {المعلمين/معلمين}"
     },
-    "q11": {
-      "text": "Put «أن» before «تَجْلِسِينَ»: «أُحِبُّ أَنْ {تجلسي} هُنَا»"
+    "q20": {
+      "text": "I would like you (a woman) **to sit** in the house. Change تَجْلِسِينَ (you sit) to follow أَنْ:\nأُحِبُّ أَنْ {تجلسي} فِي البَيْتِ"
     }
   },
   "summary": [
@@ -109,42 +118,74 @@
       "table": {
         "head": [
           "Sign",
-          "Place",
+          "Where",
           "Example"
         ],
         "rows": [
           [
-            "الألف",
+            "ا",
             "الأسماء الخمسة",
-            "أَكْرَمْتُ **أَبَاكَ**"
+            "أَكْرَمْتُ **أَبَاكَ** — I honoured your father."
           ],
           [
-            "الكسرة",
-            "جمع المؤنث السالم",
-            "كَرَّمْتُ **المُعَلِّمَاتِ**"
+            "كسرة",
+            "جمع مؤنث سالم",
+            "شَكَرْتُ **المُعَلِّمَاتِ** — I thanked the (female) teachers."
           ],
           [
-            "الياء",
-            "المثنى",
-            "رَأَيْتُ **الطَّالِبَيْنِ**"
+            "ي",
+            "مثنى",
+            "رَأَيْتُ **الطَّالِبَيْنِ** — I saw the two students."
           ],
           [
-            "الياء",
-            "جمع المذكر السالم",
-            "رَأَيْتُ **المُسْلِمِينَ**"
+            "ي",
+            "جمع مذكر سالم",
+            "رَأَيْتُ **المُسْلِمِينَ** — I saw the Muslims."
           ],
           [
-            "حذف النون",
+            "ن dropped",
             "الأفعال الخمسة",
-            "لَنْ **يَكْتُبُوا**"
+            "لَنْ **يَكْتُبُوا** — They will not write."
           ]
         ]
       }
     },
     {
       "points": [
-        "مثنى: the letter before the ياء has a فتحة «ـَيْنِ». جمع: the letter before it has a كسرة «ـِينَ»."
+        "Two: ـَ before the ي (ـَيْنِ, “-ayni”). Three or more: ـِ before it (ـِينَ, “-īna”)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Zayd honoured **your brother**.",
+    "e2": "Allah created **the heavens**.",
+    "e3": "The child read **two stories**.",
+    "e4": "Allah loves **the believers**.",
+    "e5": "The Muslims **will not lie**.",
+    "e6": "I want you (a woman) **to be patient**."
+  },
+  "glossary": {
+    "نيابة": "standing in for the basic sign",
+    "الأسماء الخمسة": "five nouns, such as أَب and أَخ, that take letters as signs",
+    "جمع مؤنث سالم": "regular feminine plural: ـَات",
+    "مثنى": "dual: exactly two",
+    "جمع مذكر سالم": "regular masculine plural: ـُونَ",
+    "الأفعال الخمسة": "five verb forms that end in ن, such as يَكْتُبُونَ",
+    "ناصب": "a word that puts the verb in نصب, such as لَنْ",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "ألف": "the letter ا as a sign",
+    "كسرة": "i vowel (ـِ)",
+    "ياء": "the letter ي as a sign",
+    "فعل مضارع": "verb for the present or future",
+    "مبتدأ": "what we’re talking about",
+    "واو": "the letter و as a sign",
+    "حرف نفي": "negative particle: “not”",
+    "حذف النون": "the final ن is dropped",
+    "حرف مصدري": "makes the verb after it act as a noun"
+  }
 }

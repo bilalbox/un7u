@@ -1,38 +1,38 @@
 {
-  "goal": "Mengenal تابع yang menyifati kata sebelumnya, dan dalam hal apa ia mengikutinya.",
+  "goal": "Gunakan kata sifat (نعت) dan sesuaikan dengan kata bendanya.",
   "cards": [
     {
-      "title": "التوابع",
-      "body": "Empat hal yang mengikuti إعراب kata sebelumnya: **النعت**, **العطف**, **التوكيد**, dan **البدل**. Semuanya menutup bab المرفوعات, المنصوبات, dan المخفوضات."
+      "title": "Kata yang mengikuti kata sebelumnya • التوابع",
+      "body": "Ada kata yang tidak punya akhiran sendiri. Kata ini meniru kata benda sebelumnya: jika ـُ, ia juga ـُ. Ada empat jenis, satu untuk setiap pelajaran di unit ini:\n**نعت** — menerangkan: rumah **baru**\n**عطف** — menyambung: ayah **dan anak**\n**توكيد** — menegaskan: raja itu **sendiri**\n**بدل** — menyebut ulang: saudaramu, **Zaid**"
     },
     {
-      "title": "النعت",
-      "body": "Yaitu sifat. Ia menjelaskan معرفة dan mengkhususkan نكرة. Kata sebelumnya disebut **المنعوت**: «هَذَا كِتَابٌ **مُفِيدٌ**»."
+      "title": "Yang mana? Yang seperti apa? • النعت",
+      "body": "هَذَا كِتَابٌ **مُفِيدٌ** — Ini buku yang **bermanfaat**.\nBuku yang seperti apa? Yang bermanfaat. Kata sifat berada **setelah** kata bendanya, seperti dalam bahasa Indonesia. مُفِيدٌ adalah **نعت**, dan kata yang diterangkan, كِتَابٌ, adalah **منعوت**."
     },
     {
-      "title": "Dalam hal apa ia mengikuti?",
-      "body": "Ia selalu mengikuti dalam **الإعراب** serta dalam **التعريف والتنكير**.\nAdapun نعت **حقيقي** juga mengikuti dalam jenis dan bilangan: «طَالِبَتَانِ مُجْتَهِدَتَانِ»."
+      "title": "Apa yang harus sesuai?",
+      "body": "**Status i‘rab**: فِي بَيْت**ٍ** جَدِيد**ٍ** — di rumah baru\n**Dengan atau tanpa ال**: **ال**بَيْتُ **ال**جَدِيدُ — rumah baru itu\n**Maskulin atau feminin, satu, dua, atau banyak**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — dua siswi yang rajin"
     },
     {
-      "title": "النعت السببي",
-      "body": "Menyifati اسم **setelahnya** yang berhubungan dengan منعوت: «جَاءَ رَجُلٌ **كَرِيمَةٌ** أُمُّهُ». Ia mengikuti kata sebelumnya dalam الإعراب dan التعريف, mengikuti kata setelahnya dalam التذكير dan التأنيث, dan selalu berbentuk مفرد."
+      "title": "Lelaki **yang ibunya** dermawan",
+      "body": "جَاءَ رَجُلٌ **كَرِيمَةٌ أُمُّهُ** — Datang seorang lelaki **yang ibunya dermawan**.\nكَرِيمَةٌ berada setelah lelaki itu, tetapi menerangkan ibunya. Jadi, status i‘rab mengikuti رَجُلٌ (ـٌ), dan bentuknya feminin karena أُمُّهُ (ibunya). Kata ini selalu tunggal. Jenis ini disebut **نعت سببي**; jenis biasa disebut **نعت حقيقي**."
     },
     {
-      "title": "نعت atau خبر?",
-      "body": "«الطَّالِبُ **المُجْتَهِدُ**»: keduanya sama dalam التعريف, maka ini نعت, dan pendengar masih menunggu خبر.\n«الطَّالِبُ **مُجْتَهِدٌ**»: keduanya berbeda, maka ini خبر."
+      "title": "“Siswa yang rajin” atau “siswa itu rajin”?",
+      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — siswa yang rajin itu … Keduanya memakai ال: نعت. Kita masih menunggu keterangannya.\nالطَّالِبُ مُجْتَهِدٌ — Siswa itu rajin. Hanya yang pertama memakai ال: خبر. Kalimatnya sudah lengkap."
     }
   ],
-  "matn": "نعت mengikuti منعوت dalam رفع, نصب, dan خفض-nya, serta dalam keadaan معرفة atau نكرة-nya. Kamu berkata «قَامَ زَيْدٌ العَاقِلُ» (Zaid yang bijak berdiri), «رَأَيْتُ زَيْدًا العَاقِلَ» (saya melihat Zaid yang bijak), dan «مَرَرْتُ بِزَيْدٍ العَاقِلِ» (saya melewati Zaid yang bijak).",
+  "matn": "نعت mengikuti منعوت dalam رفع, نصب, dan خفض, serta dalam keadaan معرفة atau نكرة. Kamu berkata «قَامَ زَيْدٌ العَاقِلُ» (Zaid yang bijak berdiri), «رَأَيْتُ زَيْدًا العَاقِلَ» (saya melihat Zaid yang bijak), dan «مَرَرْتُ بِزَيْدٍ العَاقِلِ» (saya melewati Zaid yang bijak).",
   "glosses": {
     "e1": [
       "ini",
       "hari",
-      "yang bahagia"
+      "yang indah"
     ],
     "e2": [
       "aku menyukai",
       "siswa itu",
-      "yang sopan"
+      "yang rajin"
     ],
     "e3": [
       "kami tinggal",
@@ -41,66 +41,89 @@
       "yang luas"
     ],
     "e4": [
-      "menang",
-      "kedua pemain itu",
-      "yang mahir"
+      "tiba",
+      "kedua guru",
+      "yang baru"
     ],
     "e5": [
-      "memberi penghargaan",
-      "sekolah itu",
-      "para siswi",
-      "yang berprestasi"
+      "berterima kasih kepada",
+      "ibu itu",
+      "para guru perempuan",
+      "yang rajin"
     ],
     "e6": [
       "mengunjungi kami",
       "seorang lelaki",
-      "(yang) alim",
+      "(yang) kaya",
       "ayahnya"
     ]
   },
   "why": {
-    "q1": "Ia menyifati «ثوبًا» dan sama dengannya dalam النصب dan التنكير.",
-    "q2": "Yang disifati disebut منعوت.",
-    "q3": "Ia sama dengan «الولد» dalam التعريف, dan خبر-nya adalah «نائم».",
-    "q4": "Ia نكرة setelah معرفة, dan dengannya makna menjadi sempurna.",
-    "q5": "نعت mengikuti منعوت-nya dalam الخفض dan التنكير.",
-    "q6": "Ia menyifati kamar-kamarnya, bukan rumahnya, maka ia mengikutinya dalam التأنيث.",
-    "q7": "Adapun نعت سببي selalu berbentuk مفرد.",
-    "q8": "نعت mengikuti منعوت dalam نصب.",
-    "q9": "Ia معرفة dan مرفوع dengan واو seperti منعوت-nya.",
-    "q10": "Ia نكرة, مؤنث, dan مثنى yang منصوب dengan ياء.",
-    "q11": "منعوت-nya معرفة, maka نعت-nya juga معرفة."
+    "q12": "Anak itu membeli pakaian baru dari pasar. جَدِيدًا menerangkan ثَوْبًا dan meniru ـً padanya.",
+    "q2": "Aku membaca kisah pendek itu. القَصِيرَةَ (pendek) menerangkan kisah itu.",
+    "q13": "Apel kecil itu untuk anak kecil. Kedua kata memakai ال: “apel kecil itu” adalah satu frasa. Keterangannya adalah “untuk anak kecil”.",
+    "q14": "Apel itu kecil. صَغِيرَةٌ tidak memakai ال, jadi bukan bagian dari frasa “apel itu”. Kata ini melengkapi kalimat.",
+    "q15": "Aku bertanya kepada pemilik baru rumah itu. الجَدِيدَ berharakat ـَ seperti صَاحِبَ (pemilik), bukan ـِ seperti البَيْتِ (rumah).",
+    "q16": "Aku bertanya kepada pemilik rumah baru itu. الجَدِيدِ berharakat ـِ seperti البَيْتِ, jadi menerangkan rumah.",
+    "q17": "Akhirannya sama, dan keduanya tanpa ال: مَدِينَةٍ جَمِيلَةٍ.",
+    "q18": "وَاسِعَةٌ berbentuk feminin karena menerangkan kamar-kamarnya (غُرَفُهُ), bukan rumahnya. Harakat ـٌ mengikuti بَيْتٌ. Yang lain mengatakan bahwa rumah itu sendiri yang luas.",
+    "q7": "Jenis lainnya, نعت سببي, selalu tunggal dan jenis kelaminnya mengikuti kata setelahnya.",
+    "q8": "Kedua kata tanpa ال, jadi keduanya satu frasa: “lelaki dermawan”.",
+    "q19": "Tiga hal sesuai: ال, jamak, dan مرفوع: المُجْتَهِدُونَ. Tanpa ال, kata ini tidak menerangkan mereka.",
+    "q20": "Tanpa ال, feminin, bentuk dua, dan منصوب: كَبِيرَتَيْنِ.",
+    "q11": "Kata bendanya memakai ال, jadi kata sifatnya juga: البَارِدَ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk نعت-nya"
+    "q12": {
+      "prompt": "Pakaian yang seperti apa? Ketuk نعت"
     },
     "q2": {
-      "prompt": "Ketuk منعوت-nya"
+      "prompt": "Apa yang diterangkan? Ketuk منعوت"
     },
-    "q3": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q13": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q4": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q14": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q5": {
-      "prompt": "Kalimat mana yang benar?"
+    "q15": {
+      "prompt": "Apa yang baru?",
+      "correct": "Pemiliknya",
+      "wrong": [
+        "Rumahnya",
+        "Pemilik dan rumahnya",
+        "Tidak dapat ditentukan"
+      ]
     },
-    "q6": {
-      "prompt": "Kalimat mana yang mengandung نعت سببي?"
+    "q16": {
+      "prompt": "Sekarang satu harakat berubah. Apa yang baru?",
+      "correct": "Rumahnya",
+      "wrong": [
+        "Pemiliknya",
+        "Pemilik dan rumahnya",
+        "Tidak dapat ditentukan"
+      ]
+    },
+    "q17": {
+      "prompt": "“Aku pergi ke kota yang indah.” Mana yang benar?"
+    },
+    "q18": {
+      "prompt": "Mana yang berarti “rumah **yang kamar-kamarnya** luas” (نعت سببي)?"
     },
     "q7": {
-      "text": "نعت mengikuti منعوت dalam {الإعراب}, dalam {التعريف} dan التنكير, sedangkan نعت حقيقي juga mengikuti dalam jenis dan {العدد}"
+      "text": "نعت mengikuti kata bendanya dalam status i‘rab ({الإعراب}), dan dalam memakai ال atau tidak ({التعريف} والتنكير). Jenis biasa juga mengikuti jenis kelamin (النوع) dan jumlah ({العدد})."
     },
-    "q9": {
-      "text": "Lengkapi dengan نعت dari «مُخْلِص»: «جَاءَ العَامِلُونَ {المخلصون}»"
+    "q8": {
+      "text": "أَكْرَمْتُ رَجُلًا كَرِيمًا — Aku memuliakan seorang lelaki dermawan. رَجُلًا adalah yang kumuliakan: {مفعول به}. كَرِيمًا menerangkan lelaki yang seperti apa: {نعت}. Kata ini meniru رَجُلًا, jadi berstatus {منصوب}."
     },
-    "q10": {
-      "text": "Lengkapi dengan نعت dari «نَاضِج»: «أَكَلْتُ تُفَّاحَتَيْنِ {ناضجتين}»"
+    "q19": {
+      "text": "Para siswa yang **rajin** berhasil. Sesuaikan مُجْتَهِد dengan الطُّلَّابُ:\nنَجَحَ الطُّلَّابُ {المجتهدون}"
+    },
+    "q20": {
+      "text": "Aku makan dua apel **besar**. Sesuaikan كَبِير dengan تُفَّاحَتَيْنِ:\nأَكَلْتُ تُفَّاحَتَيْنِ {كبيرتين}"
     },
     "q11": {
-      "text": "Lengkapi dengan نعت dari «بَارِد»: «شَرِبْتُ المَاءَ {البارد}»"
+      "text": "Aku minum air **dingin** itu. Sesuaikan بَارِد dengan المَاءَ:\nشَرِبْتُ المَاءَ {البارد}"
     }
   },
   "summary": [
@@ -108,48 +131,81 @@
       "table": {
         "head": [
           "",
-          "النعت الحقيقي",
-          "النعت السببي"
+          "Biasa (حقيقي)",
+          "“yang …-nya” (سببي)"
         ],
         "rows": [
           [
-            "Menyifati",
+            "Menerangkan",
             "kata sebelumnya",
             "kata setelahnya"
           ],
           [
-            "الإعراب",
-            "ikut sebelumnya",
-            "ikut sebelumnya"
+            "Status i‘rab",
+            "ikut kata sebelumnya",
+            "ikut kata sebelumnya"
           ],
           [
-            "التعريف, التنكير",
-            "ikut sebelumnya",
-            "ikut sebelumnya"
+            "Dengan atau tanpa ال",
+            "ikut kata sebelumnya",
+            "ikut kata sebelumnya"
           ],
           [
-            "التذكير, التأنيث",
-            "ikut sebelumnya",
-            "ikut setelahnya"
+            "Jenis kelamin",
+            "ikut kata sebelumnya",
+            "ikut kata setelahnya"
           ],
           [
-            "العدد",
-            "ikut sebelumnya",
-            "selalu مفرد"
+            "Jumlah",
+            "ikut kata sebelumnya",
+            "selalu tunggal"
           ],
           [
             "Contoh",
-            "رَجُلٌ **كَرِيمٌ**",
-            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ"
+            "رَجُلٌ **كَرِيمٌ** — lelaki dermawan",
+            "رَجُلٌ **كَرِيمَةٌ** أُمُّهُ — lelaki yang ibunya dermawan"
           ]
         ]
       }
     },
     {
       "points": [
-        "التوابع ada empat: النعت, العطف, التوكيد, dan البدل.",
-        "«الطَّالِبُ **المُجْتَهِدُ**» adalah نعت, sedangkan «الطَّالِبُ **مُجْتَهِدٌ**» adalah خبر."
+        "Empat jenis kata mengikuti status i‘rab kata sebelumnya: نعت, عطف, توكيد, بدل.",
+        "الطَّالِبُ **المُجْتَهِدُ** — siswa yang rajin itu (نعت). الطَّالِبُ **مُجْتَهِدٌ** — siswa itu rajin (خبر)."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Ini hari yang **indah**.",
+    "e2": "Aku menyukai siswa yang **rajin** itu.",
+    "e3": "Kami tinggal di rumah yang **luas**.",
+    "e4": "Kedua guru **baru** itu tiba.",
+    "e5": "Ibu itu berterima kasih kepada para guru perempuan yang **rajin**.",
+    "e6": "Seorang lelaki **yang ayahnya kaya** mengunjungi kami."
+  },
+  "glossary": {
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "منعوت": "kata benda yang diterangkan",
+    "تابع": "kata yang mengikuti status i‘rab kata sebelumnya",
+    "نعت حقيقي": "menerangkan kata benda sebelumnya",
+    "نعت سببي": "menerangkan sesuatu yang terkait dengan kata sebelumnya, seperti ayahnya",
+    "معرفة": "tentu, seperti “anak itu”",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "فعل ماضٍ": "kata kerja lampau",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فاعل": "pelaku",
+    "ألف": "huruf ا sebagai tanda",
+    "واو": "huruf و sebagai tanda"
+  }
 }

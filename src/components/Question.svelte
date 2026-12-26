@@ -88,7 +88,7 @@
 {#snippet blanksIn(slot: Snippet<[number]>)}
   <p class="blanks" dir={dirOf(text)}>
     {#each groups as g}<bdi dir={g.arabic ? 'rtl' : 'ltr'}
-        >{#each g.parts as part}{#if 'text' in part}{term(part.text)}{:else}{@render slot(part.blank)}{/if}{/each}</bdi
+        >{#each g.parts as part}{#if 'text' in part}{#if part.bold}<b>{term(part.text)}</b>{:else}{term(part.text)}{/if}{:else}{@render slot(part.blank)}{/if}{/each}</bdi
       >{/each}
   </p>
 {/snippet}
@@ -181,6 +181,7 @@
 
 <style>
   h2 {
+    white-space: pre-line;
     font-size: 1.1875rem;
     font-weight: 600;
     line-height: 1.8;
@@ -235,6 +236,7 @@
   .blanks {
     font-size: 1.3125rem;
     line-height: 2.5;
+    white-space: pre-line;
   }
   .blank {
     display: inline-block;

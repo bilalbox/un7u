@@ -1,25 +1,25 @@
 {
-  "goal": "Merangkum yang telah lalu: yang ber-إعراب dengan harakat dan yang ber-إعراب dengan huruf.",
+  "goal": "Rangkum semuanya: kata mana yang bertanda harakat dan kata mana yang bertanda huruf.",
   "cards": [
     {
-      "title": "المعرب بالحركات",
-      "body": "Ada empat: المفرد, جمع التكسير, جمع المؤنث السالم, dan المضارع yang akhirnya tidak bersambung dengan apa pun.\nمرفوع dengan ضمة, منصوب dengan فتحة, مخفوض dengan كسرة, dan مجزوم dengan سكون."
+      "title": "Tanda berupa harakat",
+      "body": "Empat jenis kata memakai ـُ ـَ ـِ ـْ:\nTunggal: **الوَلَدُ** — anak laki-laki itu\nJamak yang dipecah: **الأَوْلَادُ** — anak-anak laki-laki itu\nJamak dengan ـَات: **الطَّالِبَاتُ** — para siswi\nمضارع tanpa tambahan: **يَكْتُبُ** — dia menulis"
     },
     {
-      "title": "Tiga yang keluar dari asal",
-      "body": "جمع المؤنث السالم itu **منصوب dengan كسرة**.\nالاسم الذي لا ينصرف itu **مخفوض dengan فتحة**.\nالمضارع المعتل الآخر itu **مجزوم dengan membuang akhirnya**."
+      "title": "Tiga pengecualian di antaranya",
+      "body": "رَأَيْتُ البَنَات**ِ** — Aku melihat anak-anak perempuan itu. نصب dengan **كسرة**: jamak dengan ـَات.\nإِلَى إِبْرَاهِيم**َ** — kepada Ibrahim. خفض dengan **فتحة**: kata tanpa تنوين.\nلَمْ يَنْس**َ** — Dia tidak lupa. جزم dengan **huruf akhir dibuang**: kata kerja yang berakhir dengan ا و ي."
     },
     {
-      "title": "المعرب بالحروف",
-      "body": "المثنى: رفع dengan ألف, نصب dan خفض dengan ياء.\nجمع المذكر السالم: رفع dengan واو, نصب dan خفض dengan ياء.\nالأسماء الخمسة: رفع dengan واو, نصب dengan ألف, خفض dengan ياء.\nالأفعال الخمسة: رفع dengan نون, نصب dan جزم dengan membuangnya."
+      "title": "Tanda berupa huruf",
+      "body": "Bentuk dua: الوَلَد**َانِ** → الوَلَد**َيْنِ** — kedua anak laki-laki itu\nJamak maskulin: المُسْلِم**ُونَ** → المُسْلِم**ِينَ** — kaum muslimin\nLima kata khusus: أَب**ُو**كَ, أَب**َا**كَ, أَب**ِي**كَ — ayahmu\nLima bentuk kata kerja: يَكْتُبُو**نَ** → لَمْ يَكْتُبُوا — mereka menulis, mereka tidak menulis\nBentuk pertama adalah رفع. Yang lain نصب dan خفض, atau جزم untuk kata kerja."
     }
   ],
   "matn": "Kata-kata yang معرب ada dua macam: yang di-إعراب dengan harakat (حركات) dan yang di-إعراب dengan huruf (حروف).\nYang di-إعراب dengan harakat ada empat: الاسم المفرد, جمع التكسير, جمع المؤنث السالم, dan فعل مضارع yang akhirnya tidak bersambung dengan apa pun.\nYang di-إعراب dengan huruf ada empat: مثنى, جمع المذكر السالم, الأسماء الخمسة, dan الأفعال الخمسة.",
   "glosses": {
     "e1": [
-      "memberi penghargaan",
+      "memuliakan",
       "direktur itu",
-      "para siswi berprestasi"
+      "para guru perempuan"
     ],
     "e2": [
       "membeli",
@@ -27,8 +27,8 @@
       "dua mobil"
     ],
     "e3": [
-      "para pekerja",
-      "menekuni dengan baik",
+      "orang-orang mukmin",
+      "mencintai",
       "pekerjaan mereka"
     ],
     "e4": [
@@ -38,144 +38,181 @@
       "kaum muslimin"
     ],
     "e5": [
-      "kedua sahabat itu",
+      "kedua teman itu",
       "tidak",
-      "berpisah"
+      "berbohong"
     ]
   },
   "why": {
-    "q1": "Ia جمع مذكر سالم: رفع dengan واو, serta نصب dan خفض dengan ياء.",
-    "q2": "Ia جمع تكسير, ber-إعراب dengan tiga harakat.",
-    "q3": "مثنى itu منصوب dan مخفوض dengan ياء.",
-    "q4": "اسم «إنّ» itu منصوب dengan ياء, dan خبر-nya مرفوع dengan ضمة.",
-    "q5": "Ia مثنى yang مرفوع dengan ألف.",
-    "q6": "ألف menggantikan فتحة karena ia termasuk الأسماء الخمسة.",
-    "q7": "مثنى dan جمع sama-sama memakai ياء untuk نصب dan خفض.",
-    "q8": "Tiga huruf untuk tiga keadaan.",
-    "q9": "Tiga inilah yang dikecualikan penulis matan dari yang ber-إعراب dengan harakat.",
-    "q10": "مفعول به dari الأسماء الخمسة itu منصوب dengan ألف.",
-    "q11": "Ia مخفوض oleh الباء, dan tanda خفض-nya ياء karena ia مثنى.",
-    "q12": "Ia مفعول به yang منصوب dengan كسرة sebagai pengganti فتحة."
+    "q13": "المُؤْمِنُونَ (orang-orang mukmin) memakai و, serta ي dalam نصب dan خفض. Para siswi, pintu-pintu, dan pena memakai harakat.",
+    "q14": "الأَوْلَادُ (anak-anak laki-laki itu) adalah jamak yang dipecah: ـُ ـَ ـِ. “Ayahmu” memakai و, “dua buku” ا, dan “mereka mendengar” ن.",
+    "q15": "Kedua guru: رَأَيْتُ المُعَلِّمَيْنِ dan إِلَى المُعَلِّمَيْنِ, sama-sama dengan ي. أَخُوكَ (saudaramu) berubah dua kali: أَخَاكَ, أَخِيكَ.",
+    "q16": "Anak itu yang bertanya: ـُ. Kedua guru yang ditanya: ـَيْنِ. Dengan الوَلَدَ dan المُعَلِّمَانِ maknanya terbalik: kedua guru bertanya kepada anak itu.",
+    "q17": "Kedua tamu itu makan makanan itu. الضَّيْفَانِ adalah bentuk dua, jadi tandanya ا. الطَّعَامَ memakai ـَ biasa.",
+    "q18": "Anak itu berterima kasih kepada saudaranya. Sebagai objek, أَخ memakai ا sebagai ganti ـَ: أَخَاهُ.",
+    "q7": "ـَانِ untuk dua, ـُونَ untuk banyak. Dalam نصب dan خفض keduanya memakai ي: ـَيْنِ dan ـِينَ.",
+    "q8": "أَبُوكَ, أَبَاكَ, أَبِيكَ (ayahmu): setiap vokal panjang sesuai dengan harakat yang digantikannya.",
+    "q9": "البَنَاتِ (anak-anak perempuan), إِلَى إِبْرَاهِيمَ (kepada Ibrahim), لَمْ يَنْسَ (dia tidak lupa).",
+    "q19": "Ayahnya yang dibantu, jadi ia objek: ا, أَبَاهُ.",
+    "q20": "ة menjadi ت, lalu tambahkan ـَيْنِ karena hadiah adalah objek: الهَدِيَّتَيْنِ.",
+    "q21": "Mereka adalah objek, tetapi jamak dengan ـَات memakai ـِ: المُؤْمِنَاتِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Kata mana yang ber-إعراب dengan huruf?"
+    "q13": {
+      "prompt": "Kata mana yang bertanda huruf?"
     },
-    "q2": {
-      "prompt": "Kata mana yang ber-إعراب dengan harakat?"
+    "q14": {
+      "prompt": "Kata mana yang bertanda harakat?"
     },
-    "q3": {
-      "prompt": "Kata mana yang tanda نصب-nya sama dengan tanda خفض-nya?"
+    "q15": {
+      "prompt": "Kata mana yang bentuknya sama dalam نصب dan خفض?"
     },
-    "q4": {
-      "prompt": "Pilih yang seluruh harakatnya benar:"
+    "q16": {
+      "prompt": "“Anak itu bertanya kepada kedua guru.” Pilih yang semua akhirannya benar."
     },
-    "q5": {
-      "prompt": "Ketuk kata yang ber-إعراب dengan huruf"
+    "q17": {
+      "prompt": "Ketuk kata yang bertanda huruf"
     },
-    "q6": {
-      "prompt": "Ketuk اسم yang hurufnya menggantikan harakat"
+    "q18": {
+      "prompt": "Pada kata benda mana sebuah huruf menggantikan harakat? Ketuk katanya"
     },
     "q7": {
-      "text": "المثنى: رفع dengan {الألف}, serta نصب dan خفض dengan {الياء}. جمع المذكر السالم: رفع dengan {الواو}"
+      "text": "Bentuk dua (المثنى): رفع dengan {الألف}, نصب dan خفض dengan {الياء}. Jamak maskulin (جمع المذكر السالم): رفع dengan {الواو}."
     },
     "q8": {
-      "text": "الأسماء الخمسة: رفع dengan {الواو}, نصب dengan {الألف}, dan خفض dengan {الياء}"
+      "text": "Lima kata khusus (الأسماء الخمسة): رفع dengan {الواو}, نصب dengan {الألف}, خفض dengan {الياء}."
     },
     "q9": {
-      "text": "Yang keluar dari asal: جمع المؤنث السالم itu منصوب dengan {الكسرة}, الممنوع من الصرف itu مخفوض dengan {الفتحة}, dan المعتل الآخر itu مجزوم dengan {حذف آخره}"
+      "text": "Tiga pengecualian. Jamak dengan ـَات menunjukkan نصب dengan {الكسرة}. Kata tanpa تنوين menunjukkan خفض dengan {الفتحة}. Kata kerja dengan huruf akhir lemah menunjukkan جزم dengan membuangnya: {حذف آخره}."
     },
-    "q10": {
-      "text": "Masukkan kata «أَب» sebagai مضاف kepada الهاء: «بَرَّ الوَلَدُ {أباه/بأبيه}»"
+    "q19": {
+      "text": "Suatu hari anak itu membantu **ayahnya**. Gabungkan أَب (ayah) dengan ـهُ (-nya):\nسَاعَدَ الِابْنُ {أباه} يَوْمًا"
     },
-    "q11": {
-      "text": "Jadikan «العَيْن» bentuk مثنى: «نَظَرْتُ بِـ{العينين/عينين}»"
+    "q20": {
+      "text": "Anak perempuan itu mengambil **kedua hadiah**. Ubah الهَدِيَّة (hadiah itu) menjadi bentuk dua:\nأَخَذَتِ البِنْتُ {الهديتين/هديتين}"
     },
-    "q12": {
-      "text": "Jadikan «المُجَاهِدَة» sebagai جمع مؤنث سالم: «أَكْرَمْتُ {المجاهدات/مجاهدات}»"
+    "q21": {
+      "text": "Aku memuliakan **para mukminah**. Ubah المُؤْمِنَة (mukminah itu) menjadi jamak:\nأَكْرَمْتُ {المؤمنات/مؤمنات}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Yang معرب",
-          "الرفع",
-          "النصب",
-          "الخفض",
-          "الجزم"
+          "Kata",
+          "رفع",
+          "نصب",
+          "خفض",
+          "جزم"
         ],
         "rows": [
           [
-            "المفرد, جمع التكسير",
-            "ضمة",
-            "فتحة",
-            "كسرة",
+            "Tunggal, jamak yang dipecah",
+            "ـُ",
+            "ـَ",
+            "ـِ",
             "—"
           ],
           [
-            "جمع المؤنث السالم",
-            "ضمة",
-            "**كسرة**",
-            "كسرة",
+            "Jamak dengan ـَات",
+            "ـُ",
+            "**ـِ**",
+            "ـِ",
             "—"
           ],
           [
-            "ما لا ينصرف",
-            "ضمة",
-            "فتحة",
-            "**فتحة**",
+            "Tanpa تنوين (لا ينصرف)",
+            "ـُ",
+            "ـَ",
+            "**ـَ**",
             "—"
           ],
           [
-            "المثنى",
-            "ألف",
-            "ياء",
-            "ياء",
+            "Bentuk dua",
+            "ا",
+            "ي",
+            "ي",
             "—"
           ],
           [
-            "جمع المذكر السالم",
-            "واو",
-            "ياء",
-            "ياء",
+            "Jamak maskulin",
+            "و",
+            "ي",
+            "ي",
             "—"
           ],
           [
-            "الأسماء الخمسة",
-            "واو",
-            "ألف",
-            "ياء",
+            "Lima kata khusus",
+            "و",
+            "ا",
+            "ي",
             "—"
           ],
           [
-            "المضارع الصحيح",
-            "ضمة",
-            "فتحة",
+            "مضارع, akhir biasa",
+            "ـُ",
+            "ـَ",
             "—",
-            "سكون"
+            "ـْ"
           ],
           [
-            "المضارع المعتل",
-            "ضمة",
-            "فتحة",
+            "مضارع, akhir lemah",
+            "ـُ",
+            "ـَ",
             "—",
-            "**حذف آخره**"
+            "**huruf dibuang**"
           ],
           [
-            "الأفعال الخمسة",
-            "النون",
-            "حذفها",
+            "Lima bentuk kata kerja",
+            "ن",
+            "ن dibuang",
             "—",
-            "حذفها"
+            "ن dibuang"
           ]
         ]
       }
     },
     {
       "points": [
-        "Yang dicetak tebal adalah yang keluar dari asal."
+        "Huruf tebal menandai tiga pengecualian."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Direktur itu** memuliakan **para guru perempuan**.",
+    "e2": "**Ayahmu** membeli **dua mobil**.",
+    "e3": "**Orang-orang mukmin mencintai** pekerjaan mereka.",
+    "e4": "**Ibrahim** salat bersama **kaum muslimin**.",
+    "e5": "**Kedua teman itu** tidak **berbohong**."
+  },
+  "glossary": {
+    "نيابة": "menggantikan tanda asal",
+    "لا ينصرف": "tidak memiliki تنوين dan memakai ـَ untuk خفض",
+    "معتل الآخر": "berakhir dengan huruf lemah: ا و ي",
+    "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",
+    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
+    "مثنى": "bentuk untuk dua",
+    "جمع مذكر سالم": "jamak maskulin beraturan: ـُونَ",
+    "جمع مؤنث سالم": "jamak feminin beraturan: ـَات",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "كسرة": "harakat i (ـِ)",
+    "واو": "huruf و sebagai tanda",
+    "ياء": "huruf ي sebagai tanda",
+    "مبتدأ": "pokok pembicaraan",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ثبوت النون": "huruf ن di akhir tetap ada",
+    "فتحة": "harakat a (ـَ)",
+    "ظرف مكان": "keterangan tempat: di mana",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "ألف": "huruf ا sebagai tanda",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "مجزوم": "berstatus جزم",
+    "حذف النون": "huruf ن di akhir dibuang"
+  }
 }

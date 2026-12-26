@@ -1,21 +1,21 @@
 {
-  "goal": "Mengenal اسم yang menjelaskan sebab terjadinya فعل.",
+  "goal": "Katakan **mengapa** seseorang berbuat: “dia lari **karena takut**”.",
   "cards": [
     {
-      "title": "المفعول من أجله",
-      "body": "مصدر yang منصوب dan menjelaskan **sebab** فعل. Ia menjawab pertanyaan **mengapa?** dan disebut juga المفعول له dan المفعول لأجله."
+      "title": "Mengapa? • المفعول لأجله",
+      "body": "هَرَبَ السَّارِقُ **خَوْفًا** — Pencuri itu lari **karena takut**.\n**Mengapa** dia lari? Karena takut. Bahasa Indonesia memakai “karena” atau “demi”. Bahasa Arab cukup memberi نصب pada alasannya.\nTiga nama ini artinya sama: المفعول **من أجله**, المفعول **لأجله**, dan المفعول **له**."
     },
     {
-      "title": "Syaratnya",
-      "body": "Harus **مصدر**.\n**قلبي**, yaitu perbuatan hati: ingin, takut, cinta, hormat.\nMenjadi **sebab** bagi yang sebelumnya.\nSama dengan فعل-nya dalam **waktu** dan **فاعل**."
+      "title": "Empat syarat",
+      "body": "1. Berupa **مصدر**, kata benda yang menamai perbuatan atau perasaan.\n2. Terjadi **di dalam hati**: رَغْبَة keinginan, خَوْف rasa takut, حُبّ cinta, إِجْلَال rasa hormat.\n3. Menjadi **alasan** bagi kata kerja.\n4. **Orang yang sama** melakukan keduanya, pada **waktu yang sama**. Pencuri itu yang lari dan pencuri itu pula yang takut, dan dia takut ketika lari."
     },
     {
-      "title": "Bentuk-bentuknya",
-      "body": "**Tanpa «ال» dan إضافة**, umumnya نصب: «قُمْتُ إِجْلَالًا لَهُ».\n**مضاف**, boleh نصب dan boleh خفض dengan حرف: «ابْتِغَاءَ الأَجْرِ».\n**Dengan «ال»**, umumnya خفض: «قُمْتُ لِلْإِجْلَالِ»."
+      "title": "Tiga bentuk",
+      "body": "**Sendirian**: وَقَفْتُ **إِجْلَالًا** لَهُ — Aku berdiri karena hormat kepadanya. Biasanya منصوب.\n**مضاف**: سَافَرْتُ **طَلَبَ** الخَيْرِ atau **لِطَلَبِ** الخَيْرِ — Aku bepergian demi mencari kebaikan. Keduanya lazim.\n**Dengan ال**: وَقَفْتُ **لِلْإِجْلَالِ** — Aku berdiri untuk menghormati. Biasanya dengan لِـ dan خفض."
     },
     {
-      "title": "مطلق atau لأجله?",
-      "body": "«خَافَ **خَوْفًا**»: seakar dengan فعل-nya, maka ia مفعول **مطلق**.\n«هَرَبَ **خَوْفًا**»: menjelaskan sebab lari, maka ia مفعول **لأجله**."
+      "title": "Kata yang sama, dua fungsi",
+      "body": "خَافَ **خَوْفًا** — Dia **sungguh** takut. خَوْفًا mengulang kata kerjanya sendiri dan menguatkannya: مفعول **مطلق**.\nهَرَبَ **خَوْفًا** — Dia lari **karena takut**. Lari dan takut adalah dua hal berbeda, dan takut adalah alasannya: مفعول **لأجله**."
     }
   ],
   "matn": "Ia adalah اسم yang منصوب dan disebutkan untuk menjelaskan sebab terjadinya فعل, seperti ucapanmu «قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو» (Zaid berdiri karena menghormati Amr) dan «قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ» (saya mendatangimu karena mengharap kebaikanmu).",
@@ -26,24 +26,24 @@
       "karena takut"
     ],
     "e2": [
-      "aku bersedekah",
-      "demi mengharap",
-      "pahala"
+      "aku bersabar",
+      "demi mencari",
+      "kebaikan"
     ],
     "e3": [
-      "berdiri",
-      "para murid",
-      "karena hormat",
-      "kepada guru"
+      "diam",
+      "para siswa",
+      "demi memuliakan",
+      "guru itu"
     ],
     "e4": [
       "bepergian",
-      "para pemuda",
+      "orang-orang",
       "demi mencari",
       "ilmu"
     ],
     "e5": [
-      "diam",
+      "menangis",
       "anak itu",
       "karena malu",
       "kepada",
@@ -51,31 +51,31 @@
     ]
   },
   "why": {
-    "q1": "Ia menjawab: mengapa Anda menjenguknya?",
-    "q2": "Rasa takut adalah sebab menangis.",
-    "q3": "Ia seakar dengan فعل-nya dan menjelaskan jenisnya.",
-    "q4": "Ia menjelaskan sebab terjadinya فعل.",
-    "q5": "الحرص (kepedulian) adalah sebab mendidiknya. Adapun «تأديبًا» adalah مفعول مطلق, «صباحًا» adalah ظرف, dan «صغيرًا» adalah حال.",
-    "q6": "المفعول لأجله adalah مصدر قلبي. Yang benar: «جئتك لكتابٍ».",
-    "q7": "Dan harus menjadi sebab bagi yang sebelumnya.",
-    "q8": "Ia menjawab: mengapa Anda berpuasa?",
-    "q9": "Ia مفعول لأجله tanpa «ال» dan إضافة, dan منصوب.",
-    "q10": "Cinta adalah sebab pengabdiannya.",
-    "q11": "Ia مفعول لأجله yang menjadi مضاف.",
-    "q12": "Yang tanpa «ال» dan إضافة umumnya منصوب dengan تنوين."
+    "q13": "Aku menjenguk orang sakit itu karena menginginkan kebaikan. Mengapa aku menjenguknya? رَغْبَةً. Orang sakit itu, المَرِيضَ, adalah yang kujenguk: objek.",
+    "q2": "Anak kecil itu menangis karena takut. Menangis dan takut adalah dua hal berbeda, dan takut adalah alasan tangisnya.",
+    "q3": "Anak kecil itu sangat takut: “ia takut **dengan ketakutan yang kuat**”. خَوْفًا mengulang kata kerjanya sendiri, خَافَ. Kata ini bukan alasannya.",
+    "q4": "Kata ini menunjukkan alasan. “Bagaimana?” dijawab حال, “kapan?” dijawab ظرف.",
+    "q14": "Karena malu: itulah alasannya. Yang lain: **sungguh** memuliakan (مفعول مطلق), pada **pagi hari** (kapan? ظرف), **dengan gembira** (bagaimana? حال).",
+    "q6": "Hanya perasaan di hati, seperti takut atau cinta, yang bisa dipakai begini. Untuk benda, bahasa Arab memakai لِـ: جِئْتُكَ لِكِتَابٍ — aku datang kepadamu untuk sebuah buku.",
+    "q7": "Satu orang melakukan keduanya pada satu waktu: dia lari sekaligus takut.",
+    "q15": "Mengapa aku bersabar? Karena taat.",
+    "q9": "Mengapa aku berdiri? إِكْرَامًا. Dalam “dia memuliakan tamunya إِكْرَامًا”, kata yang sama hanya menguatkan kata kerjanya sendiri.",
+    "q16": "Cinta adalah alasan dia membantu, jadi منصوب: حُبًّا.",
+    "q11": "اِبْتِغَاءَ, “mengharap”. Kata ini مضاف, jadi berharakat ـَ tanpa تنوين.",
+    "q17": "Kata ini menunjukkan alasan, jadi منصوب. Tanpa ال dan bukan مضاف, jadi memakai تنوين: ـً."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk المفعول لأجله-nya"
+    "q13": {
+      "prompt": "Mengapa? Ketuk kata yang menunjukkan alasannya"
     },
     "q2": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q3": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q4": {
-      "prompt": "Pertanyaan mana yang dijawab oleh المفعول لأجله?",
+      "prompt": "Pertanyaan mana yang dijawab المفعول لأجله?",
       "correct": "Mengapa?",
       "wrong": [
         "Bagaimana?",
@@ -83,32 +83,35 @@
         "Berapa?"
       ]
     },
-    "q5": {
-      "prompt": "Kalimat mana yang mengandung مفعول لأجله?"
+    "q14": {
+      "prompt": "Pada kalimat mana kata terakhir menunjukkan **mengapa** aku memuliakan tamu itu?"
     },
     "q6": {
-      "prompt": "Mengapa «كتابًا» tidak bisa di-إعراب sebagai مفعول لأجله dalam «جِئْتُكَ كِتَابًا»?",
-      "correct": "Karena ia bukan مصدر",
+      "prompt": "Kamu ingin berkata “aku datang kepadamu **untuk sebuah buku**”. Mengapa كِتَابًا (sebuah buku) tidak bisa menjadi alasan di sini?\nجِئْتُكَ كِتَابًا ✗",
+      "correct": "“Sebuah buku” adalah benda, bukan perbuatan atau perasaan (مصدر)",
       "wrong": [
-        "Karena ia نكرة",
-        "Karena ia منصوب",
-        "Karena ia مفرد"
+        "Tidak memakai ال",
+        "Statusnya منصوب",
+        "Bentuknya tunggal"
       ]
     },
     "q7": {
-      "text": "Syarat المفعول لأجله: harus {^مصدرًا} dan {^قلبيًّا}, serta sama dengan فعل-nya dalam waktu dan {الفاعل}"
+      "text": "Kata alasan harus menamai perbuatan atau perasaan, dan perasaan itu ada di dalam hati: {^مصدرًا} {^قلبيًّا}. Waktunya sama dengan kata kerjanya, begitu pula pelakunya, {الفاعل}."
+    },
+    "q15": {
+      "text": "صَبَرْتُ طَاعَةً لِلهِ — Aku bersabar karena taat kepada Allah. طَاعَةً adalah مفعول {لأجله}, dan statusnya {منصوب}. Kata ini menunjukkan {سبب} (alasan) kesabaran itu."
     },
     "q9": {
-      "text": "Lengkapi dengan مصدر dari «أَكْرَمَ»: «وَقَفْتُ {إكراما} لِلضَّيْفِ»"
+      "text": "Aku berdiri **demi memuliakan** tamu itu. Pakai kata benda dari أَكْرَمَ (memuliakan), berpola إِفْعَال:\nوَقَفْتُ {إكراما} لِلضَّيْفِ"
     },
-    "q10": {
-      "text": "Lengkapi dengan مصدر dari «حَبَّ»: «يَخْدُمُ الجُنْدِيُّ وَطَنَهُ {حبا} لَهُ»"
+    "q16": {
+      "text": "Anak perempuan itu membantu ibunya **karena cinta** kepadanya. Kata bendanya حُبّ (cinta). Sesuaikan:\nتُسَاعِدُ البِنْتُ أُمَّهَا {حبا} لَهَا"
     },
     "q11": {
-      "text": "Penulis matan berkata: «قَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ»"
+      "text": "Contoh dalam matn: aku mendatangimu **demi mengharap** kebaikanmu. Ketik kata yang menunjukkan alasannya:\nقَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ"
     },
-    "q12": {
-      "prompt": "Harakat mana yang paling umum?"
+    "q17": {
+      "prompt": "“Aku berdiri karena hormat kepada guru itu.” Bentuk mana yang lazim?"
     }
   },
   "summary": [
@@ -121,28 +124,53 @@
         ],
         "rows": [
           [
-            "Pertanyaan",
+            "Menjawab",
             "Mengapa?",
             "Bagaimana? Berapa kali?"
           ],
           [
-            "Hubungan dengan فعل",
-            "sebabnya",
-            "selafal atau semakna"
+            "Hubungannya dengan kata kerja",
+            "alasannya",
+            "perbuatan kata kerja itu sendiri"
           ],
           [
             "Contoh",
-            "هَرَبَ **خَوْفًا**",
-            "خَافَ **خَوْفًا**"
+            "هَرَبَ **خَوْفًا** — Dia lari karena takut.",
+            "خَافَ **خَوْفًا** — Dia sungguh takut."
           ]
         ]
       }
     },
     {
       "points": [
-        "Syaratnya: مصدر, قلبي, menjadi sebab, serta sama dengan فعل-nya dalam waktu dan فاعل.",
-        "Yang tanpa «ال» dan إضافة umumnya منصوب, dan yang diberi «ال» umumnya مخفوض."
+        "Kata ini menamai perasaan di hati, menjadi alasan, dan orang yang sama berbuat sekaligus merasakan pada waktu yang sama.",
+        "Jika sendirian biasanya منصوب. Jika memakai ال biasanya didahului لِـ dan مخفوض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Pencuri itu lari **karena takut**.",
+    "e2": "Aku bersabar **demi mencari** kebaikan.",
+    "e3": "Para siswa diam **demi memuliakan** guru itu.",
+    "e4": "Orang-orang bepergian **demi mencari** ilmu.",
+    "e5": "Anak itu menangis **karena malu** kepada ayahnya."
+  },
+  "glossary": {
+    "مفعول لأجله": "alasan: “karena takut”",
+    "مفعول مطلق": "nama perbuatan kata kerjanya sendiri: “dengan sungguh gembira”",
+    "مصدر": "kata benda yang menamai perbuatan: “kesabaran”, “penulisan”",
+    "منصوب": "berstatus نصب",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فتحة": "harakat a (ـَ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "ياء": "huruf ي sebagai tanda"
+  }
 }

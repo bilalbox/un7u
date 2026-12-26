@@ -1,38 +1,39 @@
 {
-  "goal": "Mengetahui kapan خفض memakai كسرة, ياء, atau فتحة.",
+  "goal": "Kenali خفض melalui tiga tandanya: كسرة, ي, atau فتحة.",
   "cards": [
     {
-      "title": "الكسرة",
-      "body": "Inilah tanda asal, dan terdapat pada:\nمفرد yang **منصرف**: «فِي بَيْتٍ»\nجمع التكسير yang **منصرف**: «فِي بُيُوتٍ»\nجمع المؤنث السالم: «فِي سَاحَاتٍ»"
+      "title": "Tanda asal: كسرة",
+      "body": "فِي بَيْت**ٍ** — di **sebuah rumah**\nفِي بُيُوت**ٍ** — di **rumah-rumah**\nإِلَى طَالِبَات**ٍ** — kepada **para siswi**\nKebanyakan kata tunggal, jamak yang dipecah, dan semua jamak dengan ـَات menunjukkan خفض dengan ـِ atau ـٍ. Kata yang bisa menerima تنوين seperti ini disebut منصرف."
     },
     {
-      "title": "الياء",
-      "body": "Menggantikan كسرة pada:\nالأسماء الخمسة: «إِلَى أَبِيكَ»\nالمثنى: «مِنَ الرَّجُلَيْنِ»\nجمع المذكر السالم: «عَلَى المُؤْمِنِينَ»"
+      "title": "Huruf ي",
+      "body": "إِلَى أَب**ِي**كَ — kepada **ayahmu**: lima kata khusus\nمِنَ الرَّجُل**َيْ**نِ — dari **kedua lelaki itu**: bentuk dua\nعَلَى المُؤْمِن**ِي**نَ — atas **orang-orang mukmin**: jamak maskulin\nBentuk dua dan jamak maskulin tampak sama dalam نصب dan خفض. Kata sebelumnya menunjukkan yang mana."
     },
     {
-      "title": "الفتحة",
-      "body": "Menggantikan كسرة pada **الاسم الذي لا ينصرف**, yaitu yang tidak menerima تنوين: «سَلَّمْتُ عَلَى إِبْرَاهِيمَ»."
+      "title": "فتحة yang berarti خفض",
+      "body": "سَلَّمْتُ عَلَى إِبْرَاهِيم**َ** — Aku memberi salam kepada **Ibrahim**.\nعَلَى seharusnya memberi ـِ, tetapi nama ini memakai ـَ. Ada kata benda yang tidak pernah menerima تنوين, dan tidak memakai ـِ ketika berdiri sendiri. Kata seperti ini disebut **لا ينصرف**."
     },
     {
-      "title": "الاسم الذي لا ينصرف yang paling dikenal",
-      "body": "علم yang مؤنث «فَاطِمَة», nama non-Arab «يُوسُف», yang berakhiran tambahan ألف dan نون «عُثْمَان», yang mengikuti وزن الفعل «أَحْمَد», dan «عُمَر».\nSelain علم: صيغة منتهى الجموع «مَسَاجِد», sifat dengan pola «أَفْعَل» seperti «أَحْسَن», dan yang berakhiran ألف التأنيث «صَحْرَاء»."
+      "title": "Kata apa saja itu?",
+      "body": "**Nama**: nama perempuan (فَاطِمَة), nama dari bahasa lain (يُوسُف), yang berakhir dengan tambahan ـَان (عُثْمَان), yang berbentuk seperti kata kerja (أَحْمَد), dan عُمَر.\n**Kata lain**: jamak berpola seperti مَسَاجِد (masjid-masjid) dan مَدَارِس (sekolah-sekolah), kata sifat seperti أَحْسَن (lebih baik), dan kata berakhiran feminin ـَاء seperti صَحْرَاء (gurun).\nDaftarnya tidak perlu dihafal hari ini. Perhatikan saja jika ada ـَ yang tidak terduga."
     },
     {
-      "title": "Kapan kembali memakai كسرة?",
-      "body": "Jika kemasukan **ال** atau menjadi **مضاف**, ia مخفوض dengan كسرة: «فِي المَسَاجِدِ», «فِي مَسَاجِدِ المَدِينَةِ»."
+      "title": "Kapan كسرة kembali?",
+      "body": "فِي مَسَاجِد**َ** — di masjid-masjid\nفِي **الـ**مَسَاجِد**ِ** — di masjid-masjid **itu**\nفِي مَسَاجِد**ِ** المَدِينَةِ — di masjid-masjid **kota itu**\nDengan ال, atau jika disandarkan pada kata setelahnya, kata itu kembali memakai ـِ biasa."
     }
   ],
   "matn": "خفض memiliki tiga tanda: كسرة, ياء, dan فتحة.\nكسرة menjadi tanda خفض di tiga tempat: pada الاسم المفرد yang منصرف, جمع التكسير yang منصرف, dan جمع المؤنث السالم.\nياء menjadi tanda خفض di tiga tempat: pada الأسماء الخمسة, مثنى, dan جمع (المذكر السالم).\nفتحة menjadi tanda خفض pada الاسم الذي لا ينصرف.",
   "glosses": {
     "e1": [
       "aku bepergian",
-      "dari",
-      "Baghdad"
+      "ke",
+      "Makkah"
     ],
     "e2": [
-      "dengarkanlah",
-      "(kepada)",
-      "ayahmu"
+      "pergi",
+      "anak laki-laki itu",
+      "kepada",
+      "ayahnya"
     ],
     "e3": [
       "aku membaca",
@@ -40,10 +41,11 @@
       "dua buku"
     ],
     "e4": [
-      "telah rida",
-      "Allah",
-      "kepada",
-      "orang-orang mukmin"
+      "mengambil",
+      "anak kecil itu",
+      "makanan itu",
+      "dari",
+      "kaum muslimin"
     ],
     "e5": [
       "aku salat",
@@ -57,61 +59,64 @@
       "masjid-masjid itu"
     ],
     "e7": [
-      "duduk",
-      "orang-orang",
-      "di",
-      "halaman-halaman"
+      "memberi salam",
+      "direktur itu",
+      "kepada",
+      "para siswi"
     ]
   },
   "why": {
-    "q1": "Ia علم yang مؤنث, maka لا ينصرف.",
-    "q2": "الممنوع من الصرف yang menjadi مضاف itu مخفوض dengan كسرة.",
-    "q3": "Akhirnya adalah tambahan ألف dan نون, maka لا ينصرف.",
-    "q4": "«محمد» menerima تنوين dan كسرة.",
-    "q5": "Ia termasuk الأسماء الخمسة, dan di sini menjadi مضاف إليه.",
-    "q6": "Ia علم yang مؤنث dan tidak kemasukan تنوين.",
-    "q7": "Ia علم yang mengikuti وزن الفعل.",
-    "q8": "Tiga tempat bagi ياء.",
-    "q9": "مثنى itu مخفوض dengan ياء.",
-    "q10": "الأسماء الخمسة itu مخفوض dengan ياء.",
-    "q11": "ألف adalah tanda رفع pada مثنى dan tanda نصب pada الأسماء الخمسة."
+    "q12": "Ibu itu pergi kepada Fatimah. Setelah إِلَى nama ini pasti مخفوض, tetapi nama perempuan tidak memakai تنوين maupun ـِ. Tandanya ـَ.",
+    "q13": "Sekolah-sekolah **kota itu**: jika kata seperti ini disandarkan pada kata lain atau memakai ال, tandanya kembali ـِ.",
+    "q14": "Nama dengan tambahan ـَان tidak memakai تنوين dan menunjukkan خفض dengan ـَ: عُثْمَانَ.",
+    "q4": "Kita mengatakan إِلَى مُحَمَّدٍ (kepada Muhammad). أَحْمَد berbentuk seperti kata kerja, زَيْنَب nama perempuan, dan إِبْرَاهِيم berasal dari bahasa lain.",
+    "q15": "Siswi itu mengambil surat dari saudaranya. Setelah مِنْ, kata أَخ (saudara) menunjukkan خفض dengan ي: أَخِيهَا.",
+    "q16": "Muhammad mengunjungi Mesir ketika masih anak-anak. مِصْرَ adalah nama negeri dan dianggap feminin. مُحَمَّدٌ dan وَلَدٌ sama-sama memiliki تنوين.",
+    "q17": "أَحْمَد berbentuk seperti kata kerja (“aku memuji”). Nama seperti ini tidak menerima تنوين.",
+    "q8": "أَبِيكَ (ayahmu), الرَّجُلَيْنِ (kedua lelaki itu), المُؤْمِنِينَ (orang-orang mukmin).",
+    "q18": "Setelah عَلَى bentuk dua memakai ي, bukan ا: الرَّجُلَيْنِ.",
+    "q19": "Setelah مِنْ, lima kata itu memakai ي: أَخِيكَ.",
+    "q20": "ا menunjukkan رفع pada bentuk dua (الرَّجُلَانِ, kedua lelaki) dan نصب pada lima kata khusus (أَبَاكَ, ayahmu), tetapi tidak pernah خفض."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tanda خفض kata yang ditandai?"
+    "q12": {
+      "prompt": "Apa tanda خفض pada kata yang ditandai?"
     },
-    "q2": {
-      "prompt": "Mengapa «مَدَارِس» di sini مخفوض dengan كسرة?",
-      "correct": "Karena ia مضاف",
+    "q13": {
+      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — Aku membaca di sekolah-sekolah kota itu. مَدَارِس biasanya memakai ـَ. Mengapa di sini ـِ?",
+      "correct": "Karena disandarkan pada “kota itu” (مضاف)",
       "wrong": [
-        "Karena pada asalnya منصرف",
-        "Karena ia جمع مؤنث سالم",
-        "Karena diberi «ال»"
+        "Karena bisa menerima تنوين",
+        "Karena jamak dengan ـَات",
+        "Karena memakai ال"
       ]
     },
-    "q3": {
-      "prompt": "Mana yang harakatnya benar?"
+    "q14": {
+      "prompt": "“Aku memberi salam kepada Usman.” Mana yang akhirannya benar?"
     },
     "q4": {
-      "prompt": "Kata mana yang منصرف?"
+      "prompt": "Nama mana yang bisa menerima تنوين dan ـِ?"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang مخفوض dengan ياء"
+    "q15": {
+      "prompt": "Ketuk kata benda yang menunjukkan خفض dengan ي"
     },
-    "q6": {
-      "prompt": "Ketuk اسم yang لا ينصرف"
+    "q16": {
+      "prompt": "Ketuk kata benda yang tidak menerima تنوين (لا ينصرف)"
+    },
+    "q17": {
+      "text": "ذَهَبْتُ إِلَى أَحْمَدَ — Aku pergi kepada Ahmad. Nama ini مخفوض karena {إلى}. Tandanya {الفتحة} yang menggantikan {الكسرة} karena لا {ينصرف}."
     },
     "q8": {
-      "text": "Yang مخفوض dengan ياء: «الأسماء {الخمسة}», {المثنى}, dan «جمع {المذكر} السالم»"
+      "text": "Yang menunjukkan خفض dengan ي: lima kata khusus (الأسماء {الخمسة}), bentuk dua ({المثنى}), dan jamak maskulin (جمع {المذكر} السالم)."
     },
-    "q9": {
-      "text": "Jadikan «الرَّجُل» bentuk مثنى: «سَلَّمْتُ عَلَى {الرجلين/رجلين}»"
+    "q18": {
+      "text": "Anak kecil itu memberi salam kepada **kedua lelaki itu**. Ubah الرَّجُل menjadi bentuk dua:\nسَلَّمَ الطِّفْلُ عَلَى {الرجلين/رجلين}"
     },
-    "q10": {
-      "text": "Masukkan kata «أَخ» sebagai مضاف kepada الكاف: «أَخَذْتُ الكِتَابَ مِنْ {أخيك}»"
+    "q19": {
+      "text": "Aku mengambil pena itu dari **saudaramu**. Gabungkan أَخ dengan ـكَ (-mu):\nأَخَذْتُ القَلَمَ مِنْ {أخيك}"
     },
-    "q11": {
-      "prompt": "Mana yang bukan tanda خفض?"
+    "q20": {
+      "prompt": "Mana yang **bukan** tanda خفض?"
     }
   },
   "summary": [
@@ -124,37 +129,68 @@
         ],
         "rows": [
           [
-            "الكسرة",
-            "مفرد dan جمع التكسير yang منصرف",
-            "فِي **بَيْتٍ**، فِي **بُيُوتٍ**"
+            "كسرة",
+            "Kebanyakan kata tunggal dan jamak yang dipecah",
+            "فِي **بَيْتٍ** — di sebuah rumah; فِي **بُيُوتٍ** — di rumah-rumah"
           ],
           [
-            "الكسرة",
-            "جمع المؤنث السالم",
-            "فِي **سَاحَاتٍ**"
+            "كسرة",
+            "Jamak dengan ـَات",
+            "إِلَى **طَالِبَاتٍ** — kepada para siswi"
           ],
           [
-            "الياء",
+            "ي",
             "الأسماء الخمسة",
-            "إِلَى **أَبِيكَ**"
+            "إِلَى **أَبِيكَ** — kepada ayahmu"
           ],
           [
-            "الياء",
-            "المثنى dan جمع المذكر السالم",
-            "مِنَ **الرَّجُلَيْنِ**"
+            "ي",
+            "Bentuk dua dan jamak maskulin",
+            "مِنَ **الرَّجُلَيْنِ** — dari kedua lelaki itu"
           ],
           [
-            "الفتحة",
-            "الاسم الذي لا ينصرف",
-            "عَلَى **إِبْرَاهِيمَ**"
+            "فتحة",
+            "Kata tanpa تنوين (لا ينصرف)",
+            "عَلَى **إِبْرَاهِيمَ** — kepada Ibrahim"
           ]
         ]
       }
     },
     {
       "points": [
-        "الاسم الذي لا ينصرف kembali memakai كسرة jika kemasukan «ال» atau menjadi مضاف: «فِي **المَسَاجِدِ**»."
+        "Dengan ال atau jika disandarkan pada kata lain, kata ini kembali memakai ـِ: فِي **المَسَاجِدِ** — di masjid-masjid itu."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku bepergian **ke Makkah**.",
+    "e2": "Anak laki-laki itu pergi **kepada ayahnya**.",
+    "e3": "Aku membaca **dalam dua buku**.",
+    "e4": "Anak kecil itu mengambil makanan **dari kaum muslimin**.",
+    "e5": "Aku salat **di banyak masjid**.",
+    "e6": "Aku salat **di masjid-masjid itu**.",
+    "e7": "Direktur itu memberi salam **kepada para siswi**."
+  },
+  "glossary": {
+    "خفض": "status setelah kata depan; tanda asalnya ـِ",
+    "نيابة": "menggantikan tanda asal",
+    "لا ينصرف": "tidak memiliki تنوين dan memakai ـَ untuk خفض",
+    "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",
+    "مثنى": "bentuk untuk dua",
+    "جمع مذكر سالم": "jamak maskulin beraturan: ـُونَ",
+    "جمع مؤنث سالم": "jamak feminin beraturan: ـَات",
+    "فعل ماضٍ": "kata kerja lampau",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "فتحة": "harakat a (ـَ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "ياء": "huruf ي sebagai tanda",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

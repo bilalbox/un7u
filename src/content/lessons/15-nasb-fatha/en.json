@@ -1,21 +1,21 @@
 {
-  "goal": "Know the three places where the فتحة is the sign of نصب.",
+  "goal": "Know the three kinds of word that show نصب with a فتحة.",
   "cards": [
     {
-      "title": "Five signs",
-      "body": "The فتحة is the original sign, and four others stand in for it: **الألف**, **الكسرة**, **الياء**, and **حذف النون**."
+      "title": "Five signs of نصب",
+      "body": "كَتَبَ الطَّالِبُ **الرِّسَالَةَ** — The student wrote **the letter**. What did the student write? The letter: مفعول به, منصوب.\nThe basic sign is the **فتحة** (ـَ). Four others can stand in for it: ا, a كسرة, ي, and dropping the ن. This lesson is about the فتحة. The others come next."
     },
     {
-      "title": "The places of the فتحة",
-      "body": "There are three:\n**الاسم المفرد**: «رَأَيْتُ القَمَرَ»\n**جمع التكسير**: «رَأَيْتُ النُّجُومَ»\n**المضارع** when a ناصب comes before it and nothing is attached to its end: «لَنْ يَنَامَ»"
+      "title": "Three kinds of word",
+      "body": "رَأَيْتُ **البَيْتَ** — I saw **the house**. Singular: مفرد.\nرَأَيْتُ **البُيُوتَ** — I saw **the houses**. Broken plural: جمع تكسير.\nلَنْ **يَكْذِبَ** — He will not **lie**. A مضارع with nothing added, after a word such as لَنْ (will not) or أَنْ (to)."
     },
     {
-      "title": "Compare it with the ضمة",
-      "body": "The places of the فتحة are the same as the places of the ضمة, except for **جمع المؤنث السالم**, which is منصوب with a كسرة, as you will see later."
+      "title": "The same places as the ضمة, but one",
+      "body": "The ضمة had four places. The فتحة has three of them. The missing one is the plural in ـَات (**جمع المؤنث السالم**): it shows نصب with a كسرة, as the next lesson explains."
     },
     {
-      "title": "When it appears and when it is understood",
-      "body": "The فتحة appears on ياء and واو because it is light: «لَنْ يَدْعُوَ، رَأَيْتُ الدَّاعِيَ», and it is understood (مقدَّر) on ألف: «لَنْ يَرْضَى»."
+      "title": "Light enough to hear",
+      "body": "رَأَيْتُ القَاضِ**يَ** — I saw the judge.\nلَنْ يَدْعُ**وَ** — He will not invite.\nA فتحة is easy to say on ي and و, so you hear it. Only ا cannot carry it:\nلَنْ يَنْسَى — He will not forget. Here the فتحة is implied."
     }
   ],
   "matn": "نصب has five signs: the فتحة, the ألف, the كسرة, the ياء, and حذف النون. The فتحة is a sign of نصب in three places: in الاسم المفرد, in جمع التكسير, and in the فعل مضارع when a ناصب comes before it and nothing is attached to its end.",
@@ -26,123 +26,143 @@
       "the letter"
     ],
     "e2": [
-      "I read",
+      "read",
+      "the boy",
       "the stories"
     ],
     "e3": [
       "will not",
-      "I neglect",
-      "my duty"
+      "I forget",
+      "my friend"
     ],
     "e4": [
-      "I like",
+      "I want",
       "to",
       "invite",
       "my friends"
     ],
     "e5": [
-      "heard",
-      "those present",
-      "the caller"
+      "thanked",
+      "the believers",
+      "the judge"
     ],
     "e6": [
-      "will never",
-      "accept",
-      "the sensible person",
+      "will not",
+      "love",
+      "people",
       "injustice"
     ]
   },
   "why": {
-    "q1": "Its مفرد is «زهرة», and its form changed in the plural.",
-    "q2": "جمع المؤنث السالم is منصوب with a كسرة.",
-    "q3": "«لن» gives the مضارع its نصب, and «الحق» is the فاعل and is مرفوع.",
-    "q4": "It ends in ألف, which cannot carry a vowel mark.",
-    "q5": "It is a مفعول به that is مفرد.",
-    "q6": "«أن» comes before it and gives it نصب.",
-    "q7": "There is a ناصب, and nothing is attached to its end.",
-    "q8": "The فتحة is the original sign, and the other four stand in for it.",
-    "q9": "It is an اسم مفرد that is منصوب.",
-    "q10": "Its مفرد is «جبل», and its form changed.",
-    "q11": "The فتحة is light, so it appears on واو, but it is impossible on ألف."
+    "q12": "The manager opened the doors. بَاب (door) changed its shape to أَبْوَاب, so it is a جمع تكسير. As the object it takes ـَ.",
+    "q2": "The plural in ـَات: وَصَلَتِ الطَّالِبَاتُ (the female students arrived) has ـُ, but رَأَيْتُ الطَّالِبَاتِ (I saw them) has ـِ.",
+    "q13": "لَنْ puts the verb in نصب: يَرْجِعَ. The guest is still the one who comes back or not, so الضَّيْفُ keeps ـُ.",
+    "q14": "yansā ends in a long ā. Nothing changes in how it sounds, but after لَنْ the verb is منصوب.",
+    "q15": "The boys visited the old man. الشَّيْخَ comes first but ends in ـَ: he was visited. الأَوْلَادُ ends in ـُ: they did the visiting.",
+    "q16": "I want to understand the lesson. أَنْ (to) puts the next verb in نصب: أَفْهَمَ. أُرِيدُ (I want) has nothing before it and keeps ـُ.",
+    "q17": "Two things are needed: a word like لَنْ before it, and no added ending for “they”, “they two” or “you (a woman)”.",
+    "q8": "و and the ن that stays belong to رفع, and سكون to جزم. The next lesson shows where each of the four is used.",
+    "q18": "The manager was invited: مفعول به. A singular noun shows نصب with ـَ.",
+    "q19": "بَيْت → بُيُوت: the shape is “broken”. That is why it takes a فتحة, like a singular noun.",
+    "q20": "لَنْ يَدْعُوَ — He will not invite. و can carry a فتحة. The ا at the end of يَنْسَى (he forgets) and الفَتَى (the young man) can’t, and in أَخِي (my brother) the كسرة before “my” takes its place."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the sign of نصب of the marked word?",
-      "correct": "A فتحة, because it is a جمع تكسير",
-      "wrong": [
-        "A كسرة, because it is a جمع مؤنث سالم",
-        "A ياء, because it is a جمع مذكر سالم",
-        "An ألف, because it is one of الأسماء الخمسة"
-      ]
+    "q12": {
+      "prompt": "What is the sign of نصب in the marked word, and why?"
     },
     "q2": {
-      "prompt": "In which place is the ضمة the sign of رفع, but the فتحة not the sign of نصب?",
-      "correct": "جمع المؤنث السالم",
+      "prompt": "Which kind of word shows رفع with a ضمة, but does not show نصب with a فتحة?"
+    },
+    "q13": {
+      "prompt": "“The guest will not come back.” Which has the right endings?"
+    },
+    "q14": {
+      "prompt": "لَنْ يَنْسَى — He will not forget. How does the verb show نصب?",
+      "correct": "An implied فتحة: ا can’t carry it (تعذر)",
       "wrong": [
-        "الاسم المفرد",
-        "جمع التكسير",
-        "المضارع with nothing attached to its end"
+        "A فتحة you can hear",
+        "An implied فتحة: it would be heavy (ثقل)",
+        "The final letter is dropped"
       ]
     },
-    "q3": {
-      "prompt": "Which one has the correct vowel marks?"
+    "q15": {
+      "prompt": "Who was visited? Tap the noun that is منصوب"
     },
-    "q4": {
-      "prompt": "With what is the فعل in «لَنْ يَنْهَى» منصوب?"
+    "q16": {
+      "prompt": "Tap the verb that is منصوب"
     },
-    "q5": {
-      "prompt": "Tap the اسم that is منصوب with a فتحة"
-    },
-    "q6": {
-      "prompt": "Tap the فعل that is منصوب"
+    "q17": {
+      "text": "لَنْ يَكْذِبَ المُؤْمِنُ — The believer will not lie. After لَنْ the verb يَكْذِبَ is {منصوب}. Its sign is {الفتحة}, because it has nothing ({شيء}) added at its end."
     },
     "q8": {
-      "text": "نصب has five signs: الفتحة, {^الألف}, {^الكسرة}, {^الياء}, and {^حذف النون}"
+      "text": "نصب has five signs: الفتحة, and the four that stand in for it: {^الألف}, {^الكسرة}, {^الياء}, {^حذف النون}."
     },
-    "q9": {
-      "text": "«قَابَلْتُ المُدِيرَ»: the sign of نصب of «المدير» is {الفتحة/الفتحة الظاهرة}"
+    "q18": {
+      "text": "دَعَوْتُ المُدِيرَ — I invited the manager. What is the sign of نصب in المُدِيرَ? Type its name: {الفتحة/الفتحة الظاهرة}"
     },
-    "q10": {
-      "text": "«رَأَيْتُ الجِبَالَ»: the word «الجبال» is a جمع {تكسير/التكسير}"
+    "q19": {
+      "text": "رَأَيْتُ البُيُوتَ — I saw the houses. What kind of plural is بُيُوت (houses)? جمع {تكسير/التكسير}"
     },
-    "q11": {
-      "prompt": "On which letter does the فتحة appear?",
-      "correct": "the واو in «لَنْ يَدْنُوَ»",
-      "wrong": [
-        "the ألف in «لَنْ يَسْعَى»",
-        "the ألف in «رَأَيْتُ الفَتَى»",
-        "the ياء in «أَكْرَمْتُ أَخِي»"
-      ]
+    "q20": {
+      "prompt": "On which letter can you hear the فتحة?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Place",
+          "Kind of word",
           "Example"
         ],
         "rows": [
           [
-            "الاسم المفرد",
-            "رَأَيْتُ **القَمَرَ**"
+            "مفرد (singular)",
+            "رَأَيْتُ **البَيْتَ** — I saw the house."
           ],
           [
-            "جمع التكسير",
-            "رَأَيْتُ **النُّجُومَ**"
+            "جمع تكسير",
+            "رَأَيْتُ **البُيُوتَ** — I saw the houses."
           ],
           [
-            "المضارع after a ناصب",
-            "لَنْ **يَنَامَ**"
+            "مضارع after لَنْ, أَنْ …",
+            "لَنْ **يَكْذِبَ** — He will not lie."
           ]
         ]
       }
     },
     {
       "points": [
-        "The places of the فتحة are the places of the ضمة, except for جمع المؤنث السالم.",
-        "It appears on واو and ياء, and is مقدَّر on ألف."
+        "The فتحة has the same places as the ضمة, except the plural in ـَات.",
+        "You hear it on و and ي. On ا it is implied."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The student wrote **the letter**.",
+    "e2": "The boy read **the stories**.",
+    "e3": "I will not **forget** my friend.",
+    "e4": "I want **to invite** my friends.",
+    "e5": "The believers thanked **the judge**.",
+    "e6": "People **will never love injustice**."
+  },
+  "glossary": {
+    "نصب": "the state of objects; basic sign ـَ",
+    "مفرد": "a single word, or singular",
+    "جمع تكسير": "plural that changes the word’s shape",
+    "مضارع": "the form for the present or future",
+    "ناصب": "a word that puts the verb in نصب, such as لَنْ",
+    "تعذر": "the ا cannot carry a vowel",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف نفي": "negative particle: “not”",
+    "فعل مضارع": "verb for the present or future",
+    "فتحة مقدرة": "an implied a vowel, not heard",
+    "حرف مصدري": "makes the verb after it act as a noun",
+    "واو": "the letter و as a sign"
+  }
 }

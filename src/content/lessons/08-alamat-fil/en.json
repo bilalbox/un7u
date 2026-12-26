@@ -2,32 +2,32 @@
   "goal": "Recognise a فعل by its signs, and a حرف by having none.",
   "cards": [
     {
-      "title": "قد",
-      "body": "It comes before two kinds of فعل:\nماضٍ, with the meaning of **تحقيق** (certainty) or تقريب (nearness in time): «قَدْ نَجَحَ»\nمضارع, usually with the meaning of **تقليل** (seldom): «قَدْ يَصْدُقُ الكَذُوبُ»"
+      "title": "“Has” or “sometimes” • قَدْ",
+      "body": "قَدْ **نَجَحَ** الوَلَدُ — The boy **has** succeeded. Before a فعل ماضٍ, قَدْ confirms it (تحقيق): it really happened.\nقَدْ **يَصْدُقُ** الكَذُوبُ — A liar **sometimes** tells the truth. Before a فعل مضارع, it usually means “sometimes, rarely” (تقليل).\nEither way, a word after قَدْ is a **فعل**."
     },
     {
-      "title": "السين وسوف",
-      "body": "Both come only before a **مضارع** and turn it to the future. السين is for the near future, and «سوف» for what is further away: «سَأَقْرَأُ، سَوْفَ أَقْرَأُ»."
+      "title": "“Will” • سَـ and سَوْفَ",
+      "body": "يَرْجِعُ — he comes back\n**سَـ**يَرْجِعُ — he **will** come back (soon)\n**سَوْفَ** يَرْجِعُ — he **will** come back (later)\nBoth come only before a **فعل مضارع** and move it to the future. سَـ is written as part of the word."
     },
     {
-      "title": "تاء التأنيث الساكنة",
-      "body": "It is attached only to the end of a **ماضٍ**: «كَتَبَتْ». If the التاء carries a vowel, it is not the one meant here, as in «فَاطِمَةٌ»."
+      "title": "“She” did it • the quiet تْ",
+      "body": "كَتَبَ — **he** wrote\nكَتَبَ**تْ** — **she** wrote\nThis تْ has no vowel of its own. It comes only at the end of a **فعل ماضٍ** and shows that the doer is feminine.\nCompare كَتَبْتُ (**I** wrote), where ت has a vowel and is the doer itself, and طَالِبَةٌ, where ة belongs to a noun."
     },
     {
-      "title": "علامة الحرف",
-      "body": "Its sign is that it **accepts none** of the signs of the اسم or the فعل. So its sign is to have no sign."
+      "title": "No sign is also a sign • الحرف",
+      "body": "Try فِي (in). You cannot say “the in”, give it تنوين, or put قَدْ before it. No sign of an اسم or a فعل fits, so it is a **حرف**."
     }
   ],
   "matn": "The فعل is recognised by «قَدْ», السين, «سَوْفَ», and تاء التأنيث الساكنة. The حرف is what accepts neither the sign of the اسم nor the sign of the فعل.",
   "glosses": {
     "e1": [
-      "indeed",
-      "has begun",
-      "the prayer"
+      "has (really)",
+      "come back",
+      "the teacher"
     ],
     "e2": [
-      "will return",
-      "the traveller"
+      "will go out",
+      "the people"
     ],
     "e3": [
       "will",
@@ -36,66 +36,84 @@
     ],
     "e4": [
       "memorised",
-      "Maryam",
-      "the Qur'an"
+      "the (female) student",
+      "the Qur’an"
     ],
     "e5": [
       "sometimes",
-      "is generous",
-      "the miser"
+      "tells the truth",
+      "the liar"
     ],
     "e6": [
-      "did",
-      "return",
+      "did …?",
+      "come back",
       "your brother"
     ]
   },
   "why": {
-    "q1": "«قد» is used with both ماضٍ and مضارع, while السين and سوف are for the مضارع.",
-    "q2": "السين and سوف come only before a مضارع.",
-    "q3": "It comes before a ماضٍ, so it means that the thing certainly happened.",
-    "q4": "It has a سكون at the end of a فعل ماضٍ, while the التاء of «كتبتُ» is a ضمير that carries a vowel.",
-    "q5": "التاء with a سكون at the end of a ماضٍ shows that its فاعل is مؤنث.",
-    "q6": "«في» is a حرف, and its sign is that it accepts no sign.",
-    "q7": "السين comes only before a مضارع.",
-    "q8": "This is the rule of the حرف in the matn.",
-    "q9": "The time of «سوف» is further away than that of السين.",
-    "q10": "«قد» is one of the signs of the فعل.",
-    "q11": "It comes before a مضارع, and the meaning is that he seldom tells the truth."
+    "q1": "كَتَبَتْ (she wrote) is always past. سَـ and سَوْفَ (will) go only with the مضارع, and قَدْ goes with both.",
+    "q12": "سَوْفَ and سَـ need a فعل مضارع: يَنْجَحُ (he succeeds). نَجَحَ is already past, and الطَّالِبُ is not a verb at all.",
+    "q13": "The students have succeeded. نَجَحَ is a فعل ماضٍ, so قَدْ confirms it: it really happened.",
+    "q14": "جَلَسَتْ — she sat. The تْ has no vowel and follows a past verb. In كَتَبْتُ (I wrote) the ت has a vowel and means “I”. مَدِينَةٌ (city) and بَيْتٌ (house) are nouns.",
+    "q15": "Maryam opened the door. فَتَحَ is “he opened”, and فَتَحَتْ is “she opened”. The تْ also proves that the word is a فعل.",
+    "q16": "The boy is playing in the market. فِي (in) takes neither ال nor قَدْ. Having no sign is how you know a حرف.",
+    "q17": "Take سَـ away and أُسَافِرُ (I travel) is left, a فعل مضارع. سَـ never comes before anything else.",
+    "q8": "This is the rule in the matn: when no sign fits, the word is a حرف.",
+    "q18": "سَوْفَ is a word of its own and points to a later future. سَـ is joined to the verb: سَيَرْجِعُ.",
+    "q10": "قَدْ comes only before a فعل. نَجَحَ means “succeeded”.",
+    "q19": "يَصْدُقُ is a فعل مضارع, and before a مضارع قَدْ usually means “sometimes”. With the past, قَدْ صَدَقَ, it would mean “he has told the truth”."
   },
   "questions": {
     "q1": {
-      "prompt": "Which sign belongs only to the فعل ماضٍ?"
+      "prompt": "Which sign belongs only to the فعل ماضٍ?",
+      "correct": "the quiet تْ for “she”",
+      "wrong": [
+        "سَـ",
+        "سَوْفَ",
+        "قَدْ"
+      ]
     },
-    "q2": {
-      "prompt": "Which expression is correct?"
+    "q12": {
+      "prompt": "“The student will succeed.” Which one is correct?"
     },
-    "q3": {
-      "prompt": "What does «قد» mean here?"
+    "q13": {
+      "prompt": "What does قَدْ add here?",
+      "correct": "It confirms that it happened (تحقيق)",
+      "wrong": [
+        "It means “sometimes” (تقليل)",
+        "It asks a question",
+        "It means “not”"
+      ]
     },
-    "q4": {
-      "prompt": "In which word is التاء the تاء التأنيث الساكنة?"
+    "q14": {
+      "prompt": "Which word ends in the quiet تْ that means “she”?"
     },
-    "q5": {
-      "prompt": "Tap the word we know to be a فعل by its تاء التأنيث"
+    "q15": {
+      "prompt": "Tap the verb whose تْ tells us that a girl or woman did it"
     },
-    "q6": {
-      "prompt": "Tap the word that accepts no sign of the اسم or the فعل"
+    "q16": {
+      "prompt": "Tap the word that takes no sign of an اسم or a فعل"
     },
-    "q7": {
-      "text": "«سَأُسَافِرُ غَدًا»: السين is a حرف {استقبال}, and its presence proves that the word is a {فعل} {مضارع}"
+    "q17": {
+      "text": "سَأُسَافِرُ غَدًا — I will travel tomorrow. سَـ is a particle for the future (حرف {استقبال}). It shows that the word is a verb ({فعل}) of the present/future form ({مضارع})."
     },
     "q8": {
-      "text": "A حرف is a word that accepts neither the sign of {^الاسم} nor the sign of {^الفعل}"
+      "text": "A حرف is a word that takes no sign of an اسم ({^الاسم}) and no sign of a فعل ({^الفعل})."
     },
-    "q9": {
-      "text": "Make it the distant future: «{سوف} أَزُورُ البَيْتَ الحَرَامَ»"
+    "q18": {
+      "text": "“My brother **will** come back (one day, later on).” Type the separate word for “will”.\n{سوف} يَرْجِعُ أَخِي"
     },
     "q10": {
-      "text": "«قد» can come before the word «نَجَحَ», so that word is a {فعل/فعل ماض}"
+      "text": "You see قَدْ before نَجَحَ. What kind of word must نَجَحَ be? Type it in Arabic: {فعل/فعل ماض}"
     },
-    "q11": {
-      "prompt": "«قَدْ يَصْدُقُ الكَذُوبُ»: what does «قد» mean?"
+    "q19": {
+      "prompt": "قَدْ يَصْدُقُ الكَذُوبُ — What does this say about the liar?",
+      "correct": "He sometimes tells the truth (تقليل)",
+      "wrong": [
+        "He has told the truth (تحقيق)",
+        "He will tell the truth",
+        "He must tell the truth"
+      ]
     }
   },
   "summary": [
@@ -103,33 +121,59 @@
       "table": {
         "head": [
           "Sign",
-          "Comes with",
+          "Goes with",
           "Example"
         ],
         "rows": [
           [
-            "قد",
+            "قَدْ",
             "ماضٍ and مضارع",
-            "قَدْ نَجَحَ، قَدْ يَصْدُقُ"
+            "قَدْ نَجَحَ — he has succeeded; قَدْ يَصْدُقُ — he sometimes tells the truth"
           ],
           [
-            "السين and سوف",
-            "المضارع",
-            "سَأَقْرَأُ، سَوْفَ أَقْرَأُ"
+            "سَـ, سَوْفَ",
+            "مضارع only",
+            "سَيَرْجِعُ, سَوْفَ يَرْجِعُ — he will come back"
           ],
           [
-            "تاء التأنيث الساكنة",
-            "الماضي",
-            "كَتَبَتْ"
+            "quiet تْ",
+            "ماضٍ only",
+            "كَتَبَتْ — she wrote"
           ]
         ]
       }
     },
     {
       "points": [
-        "«قد» with a ماضٍ is for تحقيق or تقريب, and with a مضارع usually for تقليل.",
-        "The sign of the **حرف** is that it accepts no sign of the اسم or the فعل."
+        "قَدْ with a past verb confirms: “has”. With a مضارع it usually means “sometimes”.",
+        "A **حرف** takes no sign of an اسم or a فعل. That is its sign."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The teacher **has come back**.",
+    "e2": "The people **will go out**.",
+    "e3": "The sun **will rise**.",
+    "e4": "The student **(she) memorised** the Qur’an.",
+    "e5": "A liar **sometimes tells the truth**.",
+    "e6": "**Did** your brother come back?"
+  },
+  "glossary": {
+    "فعل": "verb",
+    "حرف": "particle, such as “in” or “not”",
+    "فعل ماضٍ": "past-tense verb",
+    "فعل مضارع": "verb for the present or future",
+    "مضارع": "the form for the present or future",
+    "حرف تحقيق": "particle that confirms: “indeed”",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "حرف استقبال": "future particle: “will”",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف تقليل": "particle for “sometimes”",
+    "حرف استفهام": "question particle",
+    "واو": "the letter و as a sign"
+  }
 }

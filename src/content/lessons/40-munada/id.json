@@ -1,21 +1,21 @@
 {
-  "goal": "Mengenal lima jenis منادى, mana yang مبني dan mana yang منصوب.",
+  "goal": "Panggil seseorang: “Wahai Zaid!”, “Wahai penuntut ilmu!”, dan ketahui kapan akhirannya tetap dan kapan ـَ.",
   "cards": [
     {
-      "title": "النداء",
-      "body": "Meminta yang dipanggil agar menghadap, dengan حرف seperti **يَا**, **أَيَا**, **هَيَا**, **أَيْ**, dan الهمزة: «يَا زَيْدُ»."
+      "title": "Memanggil seseorang",
+      "body": "**يَا** زَيْد**ُ** — **Wahai** Zaid!\nيَا adalah kata panggil yang paling sering dipakai. Yang lebih lama: أَيَا, هَيَا, أَيْ, dan huruf أَ. Orang yang dipanggil disebut **منادى**.\nMemanggil itu seperti berkata “aku memanggil Zaid”, maka setiap منادى menempati posisi نصب. Tetapi tidak semuanya menampakkannya."
     },
     {
-      "title": "مبني dengan tanda رفع-nya",
-      "body": "**المفرد العلم**: «يَا زَيْدُ، يَا زَيْدَانِ، يَا زَيْدُونَ».\n**النكرة المقصودة**: memanggil orang tertentu di hadapan Anda, «يَا رَجُلُ».\nKeduanya في محل نصب."
+      "title": "مفرد di sini berarti “satu kata saja”",
+      "body": "Seperti dalam pelajaran sebelumnya, مفرد di sini **bukan** berarti “tunggal”. Artinya: **tidak dilengkapi kata lain**.\nيَا **مُسْلِمُونَ** — Wahai kaum muslimin! Orangnya banyak, tetapi hanya satu kata tanpa pelengkap: مفرد.\nيَا **طَالِبَ العِلْمِ** — Wahai penuntut ilmu! Orangnya satu, tetapi العِلْمِ melengkapi katanya: bukan مفرد."
     },
     {
-      "title": "Hanya منصوب",
-      "body": "**النكرة غير المقصودة**: seperti ucapan orang buta «يَا رَجُلًا خُذْ بِيَدِي».\n**المضاف**: «يَا طَالِبَ العِلْمِ».\n**الشبيه بالمضاف**: yang bersambung dengan sesuatu yang menyempurnakan maknanya, «يَا طَالِعًا جَبَلًا»."
+      "title": "Akhiran tetap, seperti saat رفع",
+      "body": "**Nama** (المفرد العلم): يَا زَيْد**ُ** — Wahai Zaid! يَا زَيْد**َانِ** — Wahai dua Zaid! يَا زَيْد**ُونَ** — Wahai para Zaid!\n**Orang tertentu di depanmu** (النكرة المقصودة): يَا رَجُل**ُ** — Hai, Pak! Kamu melihatnya dan memang dia yang kamu maksud.\nTanpa تنوين. Akhirannya tetap, menempati posisi نصب."
     },
     {
-      "title": "Makna مفرد di sini",
-      "body": "Yang bukan مضاف dan bukan شبيه بالمضاف. Jadi مثنى dan جمع termasuk di dalamnya."
+      "title": "Benar-benar منصوب",
+      "body": "**Siapa saja yang bisa menolong** (النكرة غير المقصودة): seorang tunanetra memanggil يَا رَجُل**ًا** خُذْ بِيَدِي — **Siapa saja**, tolong pegang tanganku! Dia tidak menunjuk orang tertentu. Bandingkan dengan يَا رَجُل**ُ**, untuk lelaki yang kamu lihat.\n**مضاف**: يَا طَالِب**َ** العِلْمِ — Wahai penuntut ilmu!\n**Mirip مضاف** (الشبيه بالمضاف): يَا طَالِع**ًا** جَبَلًا — Wahai orang yang mendaki gunung! جَبَلًا melengkapinya, tanpa إضافة."
     }
   ],
   "matn": "منادى ada lima macam: المفرد العلم, النكرة المقصودة, النكرة غير المقصودة, المضاف, dan المشبه بالمضاف. المفرد العلم dan النكرة المقصودة menjadi مبني dengan ضمة tanpa تنوين, seperti «يَا زَيْدُ» (wahai Zaid) dan «يَا رَجُلُ» (wahai laki-laki). Tiga lainnya منصوب, tidak ada kemungkinan lain.",
@@ -23,97 +23,119 @@
     "e1": [
       "wahai",
       "Khalid",
-      "menghadaplah"
+      "kemarilah"
     ],
     "e2": [
       "wahai",
-      "ahli",
-      "Kitab"
+      "penuntut",
+      "ilmu",
+      "bersabarlah"
     ],
     "e3": [
-      "wahai",
+      "hai",
       "anak muda",
-      "sebutlah nama",
-      "Allah"
+      "berwudulah"
     ],
     "e4": [
       "wahai",
-      "orang yang lalai",
-      "sadarlah"
+      "(siapa saja yang) malas",
+      "berhati-hatilah"
     ],
     "e5": [
       "wahai",
-      "penghafal",
-      "Al-Qur'an",
-      "bergembiralah"
+      "(orang) yang membaca",
+      "buku",
+      "kemarilah"
     ],
     "e6": [
       "wahai",
       "kaum muslimin",
-      "bersatulah"
+      "bersabarlah"
     ]
   },
   "why": {
-    "q1": "Setelahnya ada مضاف إليه yang مخفوض.",
-    "q2": "Ia me-نصب-kan «كتبًا», jadi ia bersambung dengan penyempurna maknanya tanpa إضافة.",
-    "q3": "Ia نكرة مقصودة, maka مبني على الضم tanpa تنوين.",
-    "q4": "Ia مبني dengan tanda رفع-nya, dan مثنى itu مرفوع dengan ألف.",
-    "q5": "مضاف itu منصوب.",
-    "q6": "Ia مفرد علم yang مبني على الضم في محل نصب.",
-    "q7": "Asal منادى adalah نصب, maka lafalnya مبني dan محل-nya نصب.",
-    "q8": "Lima jenis: yang مبني adalah المفرد العلم dan النكرة المقصودة, sedangkan tiga lainnya منصوب.",
-    "q9": "Ia منادى مضاف dari الأسماء الخمسة, maka منصوب dengan ألف.",
-    "q10": "منصوب dengan ياء karena ia جمع مذكر سالم, dan نون-nya dibuang karena إضافة.",
-    "q11": "«يا» adalah induk حروف النداء.",
-    "q12": "منادى-nya adalah «عبد» yang menjadi مضاف, dan لفظ الجلالة adalah مضاف إليه."
+    "q13": "Wahai pemilik mobil itu! السَّيَّارَةِ melengkapi صَاحِبَ dan berharakat ـِ: ini إضافة.",
+    "q14": "عِلْمًا melengkapi maknanya, mencari **apa?**, tetapi berharakat ـً, bukan ـٍ. Jadi ini bukan إضافة, hanya mirip.",
+    "q3": "Yang kamu maksud adalah orang itu, jadi akhirannya tetap: ـُ, tanpa تنوين. يَا شُرْطِيًّا berarti memanggil polisi mana saja yang mendengar.",
+    "q15": "“Wahai orang, **siapa pun**, tolonglah aku!” Tidak ada orang tertentu yang dimaksud, jadi benar-benar منصوب: ـً. Dengan ـُ berarti kamu memanggil orang yang kamu lihat.",
+    "q4": "Wahai dua Muhammad, bersungguh-sungguhlah! منادى yang hanya satu kata tetap dengan tanda رفع. Untuk bentuk dua tandanya ا.",
+    "q5": "العِلْمِ melengkapi طَالِبَ, jadi ia مضاف: منصوب, dan tanpa تنوين.",
+    "q6": "Fatimah, bacalah pelajaran itu! Dia dipanggil dengan namanya, jadi akhirannya tetap: ـُ.",
+    "q7": "Yang terdengar adalah ـُ. Tetapi memanggil itu seperti “aku memanggil Zaid”, jadi posisinya نصب.",
+    "q8": "Semuanya lima jenis: dua tetap, tiga منصوب.",
+    "q9": "بَكْرٍ melengkapinya: مضاف, jadi نصب. Salah satu dari lima kata khusus menunjukkan نصب dengan ا: أَبَا.",
+    "q10": "مضاف berstatus منصوب, jadi و berubah menjadi ي: مُعَلِّمِينَ. Sebelum الخَيْرِ huruf ن dihapus: مُعَلِّمِي.",
+    "q11": "يَا dipakai untuk memanggil siapa saja, dekat atau jauh.",
+    "q12": "“Wahai hamba **Allah**!” Yang dipanggil adalah hamba: عَبْدَ. اللهِ melengkapinya, jadi مضاف إليه."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis منادى-nya?"
+    "q13": {
+      "prompt": "“Wahai pemilik **mobil itu**!” Jenis منادى apakah ini?",
+      "correct": "مضاف, dilengkapi kata berharakat ـِ",
+      "wrong": [
+        "mirip مضاف (شبيه بالمضاف)",
+        "nama (مفرد علم)",
+        "orang tertentu di depanmu (نكرة مقصودة)"
+      ]
     },
-    "q2": {
-      "prompt": "Apa jenis منادى-nya?"
+    "q14": {
+      "prompt": "“Wahai orang yang mencari ilmu!” Jenis منادى apakah ini?",
+      "correct": "mirip مضاف (شبيه بالمضاف)",
+      "wrong": [
+        "مضاف",
+        "orang tertentu di depanmu (نكرة مقصودة)",
+        "nama (مفرد علم)"
+      ]
     },
     "q3": {
-      "prompt": "Anda melihat seorang polisi di depan Anda, lalu memanggilnya secara khusus. Harakat mana yang Anda pilih?"
+      "prompt": "Kamu melihat seorang polisi di depanmu dan memanggil **dia**. Mana yang kamu ucapkan?"
+    },
+    "q15": {
+      "prompt": "Kamu tersesat dan tidak melihat siapa pun. Kamu memanggil **siapa saja** yang mungkin mendengar. Mana yang kamu ucapkan?"
     },
     "q4": {
-      "prompt": "منادى-nya مبني dengan apa?"
+      "prompt": "“Wahai dua Muhammad!” Kata yang ditandai berakhiran tetap. Apa tanda tetapnya?"
     },
     "q5": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "“Wahai penuntut ilmu, bersabarlah!” Mana yang benar?"
     },
     "q6": {
-      "prompt": "Ketuk منادى-nya"
+      "prompt": "Siapa yang dipanggil? Ketuk منادى"
+    },
+    "q7": {
+      "text": "يَا زَيْدُ — Wahai Zaid! Dia dipanggil dengan namanya: {مفرد علم}. Akhirannya tetap: مبني على {الضم}. Posisinya في محل {نصب}."
+    },
+    "q8": {
+      "text": "Dua jenis berakhiran tetap: nama, dan kata umum untuk orang tertentu yang dimaksud, النكرة {المقصودة}. Tiga jenis منصوب: kata umum untuk siapa saja, kata yang disandarkan dengan إضافة, dan kata yang dilengkapi tanpa إضافة. Dua yang terakhir adalah {^المضاف} dan {^الشبيه بالمضاف}."
     },
     "q9": {
-      "text": "Masukkan kata «أَب» sebagai مضاف kepada «بكر»: «يَا {أبا} بَكْرٍ»"
+      "text": "Panggil Abu Bakar: “Wahai **ayah** Bakr!” Bentuk أَب mana yang tepat?\nيَا {أبا} بَكْرٍ"
     },
     "q10": {
-      "text": "Panggil «مُعَلِّمُونَ» sebagai مضاف kepada «الخير»: «يَا {معلمي} الخَيْرِ»"
+      "text": "Serukan: “Wahai **para guru kebaikan**!” Ubah مُعَلِّمُونَ (para guru) agar tepat sebelum الخَيْرِ:\nيَا {معلمي} الخَيْرِ"
     },
     "q11": {
-      "text": "Lengkapi dengan حرف النداء yang paling dikenal: «{يا} عَبْدَ اللهِ»"
+      "text": "**Wahai** Abdullah! Ketik kata panggil yang paling sering dipakai:\n{يا} عَبْدَ اللهِ"
     },
     "q12": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المنادى",
+        "text": "المنادى: yang dipanggil",
         "children": [
           {
-            "text": "مبني dengan tanda رفع-nya",
+            "text": "akhiran tetap, seperti saat رفع",
             "children": [
               {
-                "text": "المفرد العلم",
-                "note": "يَا **زَيْدُ**"
+                "text": "nama (المفرد العلم)",
+                "note": "يَا **زَيْدُ** — Wahai Zaid!"
               },
               {
-                "text": "النكرة المقصودة",
-                "note": "يَا **رَجُلُ**"
+                "text": "orang yang kamu maksud (النكرة المقصودة)",
+                "note": "يَا **رَجُلُ** — Hai, Pak!"
               }
             ]
           },
@@ -121,16 +143,16 @@
             "text": "منصوب",
             "children": [
               {
-                "text": "النكرة غير المقصودة",
-                "note": "يَا **رَجُلًا**"
+                "text": "siapa saja (النكرة غير المقصودة)",
+                "note": "يَا **رَجُلًا** — Siapa saja!"
               },
               {
                 "text": "المضاف",
-                "note": "يَا **طَالِبَ** العِلْمِ"
+                "note": "يَا **طَالِبَ** العِلْمِ — Wahai penuntut ilmu!"
               },
               {
                 "text": "الشبيه بالمضاف",
-                "note": "يَا **طَالِعًا** جَبَلًا"
+                "note": "يَا **طَالِعًا** جَبَلًا — Wahai orang yang mendaki gunung!"
               }
             ]
           }
@@ -139,9 +161,34 @@
     },
     {
       "points": [
-        "منادى yang مبني itu في محل نصب.",
-        "مثنى itu مبني على الألف, dan جمع المذكر السالم itu مبني على الواو: «يَا مُسْلِمُونَ»."
+        "Meskipun akhirannya tetap, posisinya نصب: في محل نصب.",
+        "Bentuk dua tetap dengan ا, jamak dengan ـُونَ tetap dengan و: يَا مُسْلِمُونَ — Wahai kaum muslimin!"
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Wahai Khalid**, kemarilah!",
+    "e2": "**Wahai penuntut** ilmu, bersabarlah!",
+    "e3": "**Hai anak muda**, berwudulah!",
+    "e4": "**Wahai siapa saja yang malas**, berhati-hatilah!",
+    "e5": "**Wahai orang yang membaca** buku, kemarilah!",
+    "e6": "**Wahai kaum muslimin**, bersabarlah!"
+  },
+  "glossary": {
+    "منادى": "orang yang dipanggil: “Wahai **Zaid**!”",
+    "حرف نداء": "partikel panggilan: “wahai …”",
+    "علم": "nama, seperti “Zaid”",
+    "نكرة مقصودة": "kata benda umum untuk orang tertentu yang dimaksud",
+    "شبيه بالمضاف": "kata yang maknanya dilengkapi kata setelahnya, tanpa إضافة",
+    "مضاف": "kata pertama dalam “X milik Y”",
+    "مبني": "kata yang akhirnya tetap",
+    "في محل": "menempati posisi رفع, نصب, atau خفض",
+    "منصوب": "berstatus نصب",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "فتحة": "harakat a (ـَ)",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مفعول به": "objek langsung"
+  }
 }

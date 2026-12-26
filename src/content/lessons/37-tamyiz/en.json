@@ -1,29 +1,29 @@
 {
-  "goal": "Know the اسم that clears up what is vague in the words before it.",
+  "goal": "Answer “Twenty **what**?” and “Better **in what respect**?”",
   "cards": [
     {
-      "title": "التمييز",
-      "body": "An اسم that is a نكرة and منصوب, and shows **what is meant** by something vague before it: «اشْتَرَيْتُ عِشْرِينَ **كِتَابًا**». Twenty what?"
+      "title": "Twenty what?",
+      "body": "اِشْتَرَيْتُ عِشْرِينَ — I bought twenty … **Twenty what?**\nاِشْتَرَيْتُ عِشْرِينَ **كِتَابًا** — I bought twenty **books**.\nكِتَابًا clears up what was unclear. This noun is called **تمييز**. It is منصوب and has no ال."
     },
     {
-      "title": "تمييز الذات",
-      "body": "It comes after:\n**the numbers** 11 to 99: «أَحَدَ عَشَرَ كَوْكَبًا»\n**weights, measures, and areas**: «رِطْلٌ زَيْتًا», «فَدَّانٌ أَرْضًا»"
+      "title": "After a number or a measure • تمييز الذات",
+      "body": "**Numbers from 11 to 99**: ثَلَاثُونَ **يَوْمًا** — thirty **days**. Arabic uses the singular here: “thirty day”.\n**Weight, volume, area**: لِتْرٌ **لَبَنًا** — a litre **of milk**. A litre of what?\nIt makes one word clear, a thing (ذات)."
     },
     {
-      "title": "تمييز النسبة",
-      "body": "It clears up what is vague in a whole sentence, and usually it was **moved** (محوّل) from another position:\n«طَابَ مُحَمَّدٌ **نَفْسًا**» was «طابت نفسُ محمد».\n«أَنَا أَكْثَرُ مِنْكَ **مَالًا**» was «مالي أكثر من مالك»."
+      "title": "In what respect? • تمييز النسبة",
+      "body": "أَنَا أَكْثَرُ مِنْكَ — I have more than you … **In what respect?**\nأَنَا أَكْثَرُ مِنْكَ **مَالًا** — I have more **money** than you.\nطَابَ مُحَمَّدٌ **نَفْسًا** — Muhammad was content **in his heart**. It comes from “Muhammad’s heart was content”.\nHere it makes a whole sentence clear."
     },
     {
       "title": "تمييز or حال?",
-      "body": "**الحال** shows the state and answers the question how.\n**التمييز** shows what a thing is or a relation (نسبة), and «**مِنْ**» or «من جهة» can be understood before it."
+      "body": "Both are منصوب and without ال. Ask the question:\nجَاءَ الطِّفْلُ مَسْرُورًا — The child came happy. **How** was he? حال.\nثَلَاثُونَ طَالِبًا — thirty students. **Thirty what?** تمييز.\nاِزْدَادَ عِلْمًا — He grew in knowledge. **In what respect?** تمييز."
     }
   ],
   "matn": "The تمييز is the اسم that is منصوب and makes clear what was unclear about the things themselves, such as «تَصَبَّبَ زَيْدٌ عَرَقًا» (Zayd dripped with sweat), «تَفَقَّأَ بَكْرٌ شَحْمًا» (Bakr was bursting with fat), «طَابَ مُحَمَّدٌ نَفْسًا» (Muhammad was content at heart), «اشْتَرَيْتُ عِشْرِينَ غُلَامًا» (I bought twenty slave boys), «مَلَكْتُ تِسْعِينَ نَعْجَةً» (I owned ninety ewes), and «زَيْدٌ أَكْرَمُ مِنْكَ أَبًا، وَأَجْمَلُ مِنْكَ وَجْهًا» (Zayd has a nobler father than you and a more handsome face). It is only ever نكرة, and it comes only after the sentence is complete.",
   "glosses": {
     "e1": [
       "in",
-      "the class",
-      "(are) thirty",
+      "the school",
+      "(there are) thirty",
       "students"
     ],
     "e2": [
@@ -40,67 +40,67 @@
       "Zayd",
       "(is) better",
       "than you",
-      "(in) character"
+      "(in) manners"
     ],
     "e5": [
-      "made gush",
-      "Allah",
-      "the earth",
-      "(with) springs"
+      "planted",
+      "the man",
+      "the land",
+      "(with) trees"
     ]
   },
   "why": {
-    "q1": "It clears up what is vague in the number «عشرين».",
-    "q2": "It shows what filled the vessel.",
-    "q3": "It shows what the number refers to.",
-    "q4": "It was «طاب هواءُ المكان», so it is محوّل from the فاعل.",
-    "q5": "Here «علمًا» is a تمييز محوّل. As for «مسرعًا», it is a حال, «علمًا» after «طلب» is a مفعول به, and after «علم» it is a مفعول مطلق.",
-    "q6": "The تمييز for 11 to 99 is مفرد, a نكرة, and منصوب.",
-    "q7": "This is the difference between them.",
-    "q8": "It was «اشتعل شيبُ الرأس».",
-    "q9": "It is a تمييز that is مفرد and منصوب.",
-    "q10": "It is a تمييز for a weight, and it is منصوب.",
-    "q11": "This is where a تمييز that is محوّل comes from."
+    "q12": "The father bought twenty books in one day. كِتَابًا tells us twenty **what**.",
+    "q13": "The student’s manners improved at school. أَدَبًا says in what respect he grew.",
+    "q14": "I have thirty apples. Thirty what? Apples. No verb acts on them, and they do not say how someone was.",
+    "q15": "Zayd has more money than you. Without مَالًا we would ask: more what? It comes from “Zayd’s money is more than yours”.",
+    "q16": "Zayd has more **knowledge** than you. In the others: he came **happy** (how? حال), he sought **knowledge** (what? object), he rejoiced **with real joy** (his own action repeated: مفعول مطلق).",
+    "q6": "After 11 to 99 Arabic says “eleven book”: singular, without ال, and منصوب.",
+    "q7": "الذوات means “things, what something is”: twenty **books**. الهيئات means “states, how someone looks or is”: he came **happy**.",
+    "q17": "محوّل عن means “changed from”. The doer of the older sentence became the تمييز.",
+    "q18": "Singular after 11 to 99, and منصوب: يَوْمًا.",
+    "q19": "A litre of what? Water: منصوب, مَاءً. After اء no extra ا is written.",
+    "q20": "Zayd becomes the doer, and the knowledge says in what respect: عِلْمًا."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the تمييز"
+    "q12": {
+      "prompt": "Twenty what? Tap the word that answers"
     },
-    "q2": {
-      "prompt": "Tap the تمييز"
+    "q13": {
+      "prompt": "Grew in what respect? Tap the word that answers"
     },
-    "q3": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q14": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q4": {
-      "prompt": "What does the marked word show?",
-      "correct": "In what respect the place is pleasant",
+    "q15": {
+      "prompt": "What does the marked word tell us?",
+      "correct": "In what respect Zayd has more",
       "wrong": [
-        "The state of the place",
-        "The time it was pleasant",
-        "The reason it was pleasant"
+        "How Zayd looked",
+        "When Zayd got more",
+        "Why Zayd has more"
       ]
     },
-    "q5": {
-      "prompt": "Which sentence has a تمييز?"
+    "q16": {
+      "prompt": "In which one does the last word answer “in what respect?”"
     },
     "q6": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "“I read eleven books.” Which one is correct?"
     },
     "q7": {
-      "text": "A تمييز is an اسم that is {منصوب} and a {نكرة}, and it explains what is vague in {الذوات}, while the حال explains what is vague in {الهيئات}"
+      "text": "A تمييز is a noun that is {منصوب} and {نكرة}. It clears up **what thing** is meant: {الذوات}. A حال clears up **how someone was**: {الهيئات}."
     },
-    "q8": {
-      "text": "«اشْتَعَلَ الرَّأْسُ شَيْبًا»: «الرأس» is the {فاعل}, and «شيبًا» is a {تمييز} that is محوّل from {الفاعل}"
+    "q17": {
+      "text": "طَابَ زَيْدٌ نَفْسًا — Zayd was content in his heart. زَيْدٌ is the {فاعل}. نَفْسًا says in what respect: {تمييز}. It comes from “Zayd’s heart was content”, where the heart was the doer: محوّل عن {الفاعل}."
     },
-    "q9": {
-      "text": "Complete from «يَوْم»: «صُمْتُ ثَلَاثِينَ {يوما}»"
+    "q18": {
+      "text": "I travelled for thirty **days**. Make يَوْم fit after ثَلَاثِينَ:\nسَافَرْتُ ثَلَاثِينَ {يوما}"
     },
-    "q10": {
-      "text": "Complete from «ذَهَب»: «اشْتَرَتْ مِثْقَالًا {ذهبا}»"
+    "q19": {
+      "text": "The boy drank a litre **of water**. Make مَاء fit:\nشَرِبَ الوَلَدُ لِتْرًا {ماء/ماءا}"
     },
-    "q11": {
-      "text": "Turn the فاعل into a تمييز: «حَسُنَ خُلُقُ زَيْدٍ» → «حَسُنَ زَيْدٌ {خلقا}»"
+    "q20": {
+      "text": "Zayd’s knowledge increased → Zayd increased **in knowledge**.\nاِزْدَادَ عِلْمُ زَيْدٍ → اِزْدَادَ زَيْدٌ {علما}"
     }
   },
   "summary": [
@@ -109,34 +109,34 @@
         "text": "التمييز",
         "children": [
           {
-            "text": "تمييز الذات",
-            "note": "explains one word",
+            "text": "“twenty what?”",
+            "note": "makes one word clear (تمييز الذات)",
             "children": [
               {
                 "text": "after a number",
-                "note": "عِشْرُونَ **كِتَابًا**"
+                "note": "عِشْرُونَ **كِتَابًا** — twenty books"
               },
               {
                 "text": "after a measure",
-                "note": "لِتْرٌ **لَبَنًا**"
+                "note": "لِتْرٌ **لَبَنًا** — a litre of milk"
               }
             ]
           },
           {
-            "text": "تمييز النسبة",
-            "note": "explains a sentence",
+            "text": "“in what respect?”",
+            "note": "makes a sentence clear (تمييز النسبة)",
             "children": [
               {
-                "text": "from a فاعل",
-                "note": "طَابَ زَيْدٌ **نَفْسًا**"
+                "text": "was the doer",
+                "note": "طَابَ زَيْدٌ **نَفْسًا** — Zayd was content in his heart"
               },
               {
-                "text": "from a مفعول",
-                "note": "فَجَّرَ الأَرْضَ **عُيُونًا**"
+                "text": "was the object",
+                "note": "زَرَعَ الأَرْضَ **شَجَرًا** — he planted the land with trees"
               },
               {
-                "text": "from a مبتدأ",
-                "note": "أَنَا أَكْثَرُ **مَالًا**"
+                "text": "was the مبتدأ",
+                "note": "أَنَا أَكْثَرُ **مَالًا** — I have more money"
               }
             ]
           }
@@ -145,9 +145,38 @@
     },
     {
       "points": [
-        "It is a نكرة and منصوب, and it is مفرد after the numbers 11 to 99.",
-        "The حال shows a **state**, while the تمييز shows **what a thing is or a relation (نسبة)**."
+        "It is منصوب and without ال, and singular after 11 to 99.",
+        "حال answers **“how was he?”**. تمييز answers **“what?”** or **“in what respect?”**"
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "There are thirty **students** in the school.",
+    "e2": "The believer grew **in faith**.",
+    "e3": "I drank a litre **of milk**.",
+    "e4": "Zayd has better **manners** than you.",
+    "e5": "The man planted the land **with trees**."
+  },
+  "glossary": {
+    "تمييز": "says what or in what respect: “twenty **books**”",
+    "تمييز الذات": "makes a word clear: twenty what?",
+    "تمييز النسبة": "makes a sentence clear: in what respect?",
+    "حال": "how someone was at the time of the action",
+    "نكرة": "indefinite, like “a boy”",
+    "منصوب": "in the state of نصب",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
+    "مرفوع": "in the state of رفع",
+    "واو": "the letter و as a sign",
+    "فتحة": "a vowel (ـَ)",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ"
+  }
 }

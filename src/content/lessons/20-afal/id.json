@@ -1,25 +1,25 @@
 {
-  "goal": "Mengetahui hukum akhir فعل ماضٍ, مضارع, dan أمر.",
+  "goal": "Ketahui akhiran kata kerja lampau, kata kerja kini/nanti, dan kata perintah.",
   "cards": [
     {
-      "title": "الماضي",
-      "body": "Ia مبني, dan asalnya dengan **فتحة**: «كَتَبَ».\nAkhirnya ضمة bersama واو الجماعة: «كَتَبُوا».\nAkhirnya سكون bersama ضمير رفع yang berharakat: «كَتَبْتُ، كَتَبْنَا، كَتَبْنَ»."
+      "title": "Lampau: sudah terjadi • الماضي",
+      "body": "كَتَب**َ** — dia menulis. Akhiran asalnya ـَ.\nكَتَب**ُ**وا — mereka menulis. Sebelum و yang berarti “mereka”: ـُ.\nكَتَب**ْ**تُ، كَتَب**ْ**نَا — aku menulis, kami menulis. Sebelum “aku”, “kami”, dan “kamu”: ـْ.\nKata seperti لَمْ atau لَنْ tidak mengubah akhiran ini. Kata kerja lampau berstatus **مبني**."
     },
     {
-      "title": "مفتوح الآخر أبدًا",
-      "body": "Menurut penulis matan, فتحة tidak pernah lepas dari ماضٍ. Jika tidak tampak pada «كَتَبُوا» dan «كَتَبْتُ», ia dikira-kirakan (مقدَّر). Dalam إعراب di sini kita mengikuti cara yang umum: «**مبني على الضم**» atau «**مبني على السكون**», dan maksudnya sama."
+      "title": "“Selalu berakhiran فتحة”",
+      "body": "Matn mengatakan bahwa kata kerja lampau selalu berakhiran ـَ. Pada كَتَبُوا (mereka menulis) dan كَتَبْتُ (aku menulis), penulis matn menganggap فتحة itu diperkirakan.\nAplikasi ini memakai istilah yang lebih umum: **مبني على الضم** dan **مبني على السكون**, tetap dengan ـُ dan tetap dengan ـْ. Keduanya menjelaskan kata kerja yang sama."
     },
     {
-      "title": "الأمر",
-      "body": "Ia مبني dengan tanda yang dipakai untuk men-جزم-kan مضارع-nya:\nالسكون: «اُكْتُبْ»\nحذف حرف العلة: «اُدْعُ»\nحذف النون: «اُكْتُبُوا»\nKarena kemiripan inilah penulis matan berkata: «مجزوم أبدًا»."
+      "title": "Perintah: lakukan! • الأمر",
+      "body": "Buang awal مضارع dan pakai akhirannya seperti setelah لَمْ:\nلَمْ يَكْتُبْ → اُكْتُب**ْ** — Tulislah!\nلَمْ يَدْعُ → اُدْع**ُ** — Panggillah!\nلَمْ يَكْتُبُوا → اُكْتُبُ**وا** — Tulislah, kalian semua!\nKarena mirip جزم, matn mengatakan “selalu مجزوم”. Namun tidak ada kata di depan yang menyebabkannya: kata perintah berstatus **مبني**."
     },
     {
-      "title": "المضارع",
-      "body": "Diawali salah satu huruf «**أَنَيْتُ**»: الهمزة pada «أَكْتُبُ», النون pada «نَكْتُبُ», الياء pada «يَكْتُبُ», dan التاء pada «تَكْتُبُ».\nIa **مرفوع** selama tidak didahului ناصب atau جازم."
+      "title": "Kini dan nanti • المضارع",
+      "body": "Huruf pertamanya adalah satu dari empat huruf yang dirangkum dalam kata **أَنَيْتُ**:\n**أَ**كْتُبُ — aku menulis\n**نَ**كْتُبُ — kami menulis\n**يَ**كْتُبُ — dia menulis\n**تَ**كْتُبُ — kamu menulis, atau dia (perempuan) menulis\nJika tidak didahului kata seperti لَنْ atau لَمْ, statusnya **مرفوع**."
     },
     {
-      "title": "Kapan مضارع menjadi مبني?",
-      "body": "Bersama نون النسوة ia مبني dengan سكون: «يَكْتُبْنَ».\nBersama نون التوكيد yang langsung bersambung ia مبني dengan فتحة: «لَيَكْتُبَنَّ»."
+      "title": "Dua akhiran yang membuatnya tetap",
+      "body": "Hanya مضارع yang akhirannya berubah. Namun, dengan dua akhiran ini ia menjadi tetap:\nيَكْتُب**ْنَ** — mereka (perempuan) menulis. Tetap dengan ـْ.\nلَيَكْتُب**َنَّ** — dia pasti akan menulis. Tetap dengan ـَ."
     }
   ],
   "matn": "فعل ada tiga: ماضٍ, مضارع, dan أمر, seperti «ضَرَبَ» (dia telah memukul), «يَضْرِبُ» (dia memukul), dan «اضْرِبْ» (pukullah!). ماضٍ akhirnya selalu فتحة. أمر selalu مجزوم. مضارع adalah yang di awalnya ada salah satu dari empat huruf tambahan yang terkumpul dalam ucapanmu «أَنَيْتُ». Ia selalu مرفوع sampai didahului ناصب atau جازم.",
@@ -27,8 +27,8 @@
   "glosses": {
     "e1": [
       "membangun",
-      "para pekerja",
-      "jembatan itu"
+      "para lelaki itu",
+      "masjid itu"
     ],
     "e2": [
       "mereka pergi",
@@ -45,7 +45,7 @@
     ],
     "e5": [
       "para ibu",
-      "mendidik",
+      "mencintai",
       "anak-anak mereka"
     ],
     "e6": [
@@ -54,102 +54,141 @@
     ]
   },
   "why": {
-    "q1": "Ia bersambung dengan ضمير رفع yang berharakat, yaitu «نا» yang menjadi فاعل.",
-    "q2": "نون-nya adalah tambahan dari huruf «أنيت», sedangkan نون pada «ندم» itu asli. «أكرم» dan «تعلّم» adalah ماضٍ.",
-    "q3": "Bebasnya dari ناصب dan جازم itulah yang menyebabkan رفع-nya.",
-    "q4": "مضارع-nya «يرمي», dan ia مجزوم dengan membuang ياء.",
-    "q5": "Diawali همزة untuk المتكلم, salah satu huruf «أنيت».",
-    "q6": "Ia ماضٍ yang bersambung dengan واو الجماعة.",
-    "q7": "ضمير رفع yang berharakat membuat akhir ماضٍ bersukun.",
-    "q8": "الهمزة, النون, الياء, dan التاء.",
-    "q9": "Ia فعل أمر yang مبني على السكون.",
-    "q10": "Ia مبني على حذف حرف العلة, yaitu ألف.",
-    "q11": "مضارع untuk الغائب diawali ياء.",
-    "q12": "نون النسوة menjadikan مضارع itu مبني على السكون, dan ia bukan نون pada الأفعال الخمسة."
+    "q1": "Kami mendengar kabar itu. Sebelum نَا (kami), huruf ع berharakat ـْ: kata kerja lampau ini tetap dengan سكون.",
+    "q13": "نَفْهَمُ — kami memahami: huruf ن berarti “kami” dan ditambahkan pada فَهِمَ. Pada نَزَلَ (turun) dan نَجَحَ (berhasil), ن adalah huruf asal. أَكْرَمَ (memuliakan) adalah bentuk lampau.",
+    "q3": "Tidak ada yang memengaruhinya, jadi statusnya مرفوع. خفض hanya untuk kata benda.",
+    "q14": "Berjalanlah ke masjid! Dari يَمْشِي (dia berjalan): setelah لَمْ menjadi يَمْشِ, dan kata perintah berakhir sama. Harakat ـِ hanya menunjukkan bahwa ي hilang.",
+    "q15": "Aku menghafal Al-Qur’an yang kudengar. أَحْفَظُ diawali أَ untuk “aku”. سَمِعْتُهُ (aku mendengarnya) adalah bentuk lampau.",
+    "q16": "Para tamu pulang dan hujan turun. رَجَعُوا memiliki و untuk “mereka”, jadi huruf sebelumnya berharakat ـُ.",
+    "q7": "Membacanya sudah terjadi, jadi kata kerjanya lampau. Huruf ت “aku” membuat huruf sebelumnya mati.",
+    "q8": "Lampau, kini/nanti, perintah. أ untuk “aku”, ن “kami”, ي “dia” atau “mereka”, ت “kamu” atau “dia (perempuan)”.",
+    "q17": "Buang يَـ, awali dengan اِ, dan akhiri dengan ـْ: اِجْلِسْ.",
+    "q18": "Buang و di akhir, seperti setelah لَمْ: اُدْعُ.",
+    "q11": "Awali dengan يَـ untuk “dia”, dan akhiri dengan ـُ karena tidak ada kata yang memengaruhinya: يَكْتُبُ.",
+    "q12": "Para siswi menulis pelajaran itu. Huruf ن ini berarti “mereka (perempuan)”: pelakunya, bukan tanda رفع. Kata kerjanya menjadi tetap dengan ـْ."
   },
   "questions": {
     "q1": {
-      "prompt": "فعل yang ditandai itu مبني dengan apa?"
+      "prompt": "Kata kerja yang ditandai berstatus مبني. Tetap dengan apa?"
     },
-    "q2": {
-      "prompt": "Mana yang merupakan فعل مضارع?"
+    "q13": {
+      "prompt": "Kata kerja mana yang menunjukkan kini atau nanti (مضارع)?"
     },
     "q3": {
-      "prompt": "Apa hukum فعل مضارع jika tidak didahului ناصب maupun جازم?"
+      "prompt": "يَكْتُبُ — dia menulis. Jika tidak didahului kata seperti لَنْ atau لَمْ, apa status مضارع?"
     },
-    "q4": {
-      "prompt": "فعل أمر yang ditandai itu مبني dengan apa?"
+    "q14": {
+      "prompt": "Tetap dengan apa kata perintah ini?",
+      "correct": "Membuang huruf lemah",
+      "wrong": [
+        "سكون",
+        "كسرة",
+        "Membuang ن"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk فعل مضارع-nya"
+    "q15": {
+      "prompt": "Ketuk kata kerja kini (مضارع)"
     },
-    "q6": {
-      "prompt": "Ketuk فعل yang مبني على الضم"
+    "q16": {
+      "prompt": "Ketuk kata kerja yang tetap dengan ـُ"
+    },
+    "q7": {
+      "text": "قَرَأْتُ — Aku membaca. Ini kata kerja lampau (فعل {ماضٍ}) yang tetap dengan {السكون}. Huruf ت berarti “aku”: pelakunya, في محل رفع {فاعل}."
     },
     "q8": {
-      "text": "فعل ada tiga: ماضٍ, {^مضارع}, dan {^أمر}. مضارع dikenali dengan huruf «{أنيت}»"
+      "text": "Ada tiga jenis kata kerja: ماضٍ (lampau), {^مضارع}, dan {^أمر}. مضارع diawali salah satu huruf «{أنيت}»."
     },
-    "q9": {
-      "text": "Ubah «يَجْلِسُ» menjadi أمر untuk المخاطب المفرد: «{اجلس} هُنَا»"
+    "q17": {
+      "text": "**Duduklah** di rumah! Ubah يَجْلِسُ (dia duduk) menjadi perintah untuk satu laki-laki:\n{اجلس} فِي البَيْتِ"
     },
-    "q10": {
-      "text": "Ubah «يَسْعَى» menjadi أمر untuk المخاطب المفرد: «{اسع} فِي الخَيْرِ»"
+    "q18": {
+      "text": "**Undanglah** temanmu! Ubah يَدْعُو (dia mengundang) menjadi perintah untuk satu laki-laki:\n{ادع} صَدِيقَكَ"
     },
     "q11": {
-      "text": "Ubah «كَتَبَ» menjadi مضارع: «{يكتب} الطَّالِبُ دَرْسَهُ»"
+      "text": "Siswa itu **sedang menulis** pelajarannya. Ubah كَتَبَ (dia menulis, lampau) menjadi bentuk kini:\n{يكتب} الطَّالِبُ دَرْسَهُ"
     },
     "q12": {
-      "prompt": "Apa إعراب bagi فعل yang ditandai?"
+      "prompt": "Bagaimana dengan kata kerja yang ditandai?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "الفعل",
-          "Hukum",
-          "Tanda",
+          "Kata kerja",
+          "Berubah?",
+          "Akhiran",
           "Contoh"
         ],
         "rows": [
           [
-            "الماضي",
-            "مبني",
-            "الفتح",
-            "كَتَبَ"
+            "Lampau (ماضٍ)",
+            "Tidak: مبني",
+            "ـَ",
+            "كَتَبَ — dia menulis"
           ],
           [
             "",
             "",
-            "الضم bersama الواو",
-            "كَتَبُوا"
+            "ـُ sebelum و “mereka”",
+            "كَتَبُوا — mereka menulis"
           ],
           [
             "",
             "",
-            "السكون bersama ضمير رفع berharakat",
-            "كَتَبْتُ"
+            "ـْ sebelum “aku, kami, kamu”",
+            "كَتَبْتُ — aku menulis"
           ],
           [
-            "الأمر",
-            "مبني",
-            "tanda جزم مضارع-nya",
-            "اُكْتُبْ، اُدْعُ"
+            "Perintah (أمر)",
+            "Tidak: مبني",
+            "Seperti setelah لَمْ",
+            "اُكْتُبْ — tulislah! اُدْعُ — panggillah!"
           ],
           [
-            "المضارع",
-            "معرب",
-            "مرفوع jika tanpa عامل",
-            "يَكْتُبُ"
+            "Kini/nanti (مضارع)",
+            "Ya: معرب",
+            "ـُ jika tidak ada yang memengaruhinya",
+            "يَكْتُبُ — dia menulis"
           ]
         ]
       }
     },
     {
       "points": [
-        "مضارع diawali salah satu huruf «أَنَيْتُ».",
-        "مضارع menjadi مبني على السكون bersama نون النسوة, dan مبني على الفتح bersama نون التوكيد yang langsung bersambung."
+        "مضارع diawali أ, ن, ي, atau ت.",
+        "Dengan ن untuk perempuan ia tetap dengan ـْ, dan dengan ـَنَّ penegas ia tetap dengan ـَ."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Para lelaki itu **membangun** masjid.",
+    "e2": "**Mereka pergi** ke pasar.",
+    "e3": "**Berdoalah** kepada Tuhanmu.",
+    "e4": "**Kami menyembah** Allah.",
+    "e5": "Para ibu **mencintai** anak-anak mereka.",
+    "e6": "**Jujurlah kalian** selalu."
+  },
+  "glossary": {
+    "فعل ماضٍ": "kata kerja lampau",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "مبني": "kata yang akhirnya tetap",
+    "معرب": "kata yang akhirnya berubah",
+    "واو الجماعة": "huruf و yang berarti “mereka” atau “kalian”",
+    "نون النسوة": "huruf ن yang berarti “mereka” atau “kalian” untuk perempuan",
+    "أنيت": "huruf أ ن ي ت di awal مضارع",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مبتدأ": "pokok pembicaraan",
+    "ظرف زمان": "keterangan waktu: kapan"
+  }
 }

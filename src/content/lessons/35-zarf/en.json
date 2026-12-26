@@ -1,46 +1,46 @@
 {
-  "goal": "Know المفعول فيه: when and where the فعل happened.",
+  "goal": "Say when and where something happened.",
   "cards": [
     {
-      "title": "ظرف الزمان",
-      "body": "It answers the question **when?** Its meaning contains «في»: «سَافَرْتُ **لَيْلًا**», meaning «في الليل»."
+      "title": "When? • ظرف الزمان",
+      "body": "سَافَرْتُ **لَيْلًا** — I travelled **at night**.\nEnglish needs “at”, “in” or “on”: **at** night, **in** the evening, **on** Friday. Arabic just puts the time word in نصب. The meaning of فِي (in, at, on) is there without being said."
     },
     {
-      "title": "ظرف المكان",
-      "body": "It answers the question **where?**: «وَقَفْتُ **أَمَامَ** البَابِ». The اسم after it is usually a **مضاف إليه** that is مخفوض."
+      "title": "Where? • ظرف المكان",
+      "body": "جَلَسْتُ **أَمَامَ** البَابِ — I sat **in front of** the door.\nأَمَامَ (in front), خَلْفَ (behind), فَوْقَ (above), تَحْتَ (under), عِنْدَ (at, with) all end in ـَ.\nIn front of **what**? The noun that completes it, البَابِ, is its مضاف إليه, so it takes ـِ. Not every time or place word has such a noun: in سَافَرْتُ لَيْلًا nothing follows."
     },
     {
-      "title": "It needs the meaning of «في»",
-      "body": "If its meaning does not contain «في», it is not a ظرف: in «**يَوْمُ** الجُمُعَةِ مُبَارَكٌ» it is a مبتدأ, and in «أُحِبُّ **يَوْمَ** الجُمُعَةِ» it is a مفعول به."
+      "title": "Can you add “on” or “in”?",
+      "body": "سَافَرْتُ **يَوْمَ** الجُمُعَةِ — I travelled **on** Friday. Yes: ظرف.\n**يَوْمُ** الجُمُعَةِ قَرِيبٌ — **Friday** is near. Not “on Friday”: we are talking about Friday, so it is the مبتدأ.\nأُحِبُّ **يَوْمَ** الجُمُعَةِ — I love **Friday**. What do I love? It is the object."
     },
     {
-      "title": "A ظرف that is مبني",
-      "body": "Some ظرف words are مبني في محل نصب, such as «**هُنَا، ثَمَّ، حَيْثُ، الآنَ، أَمْسِ**»."
+      "title": "Time and place words that never change",
+      "body": "**هُنَا** — here, **ثَمَّ** — there, **حَيْثُ** — where\n**الآنَ** — now, **أَمْسِ** — yesterday\nTheir last vowel is fixed, whatever it is. We say they are في محل نصب, in the place of نصب."
     }
   ],
   "matn": "ظرف الزمان is the اسم of time that is منصوب with «فِي» (in) understood, such as «اليَوْمَ» (today), «اللَّيْلَةَ» (tonight), «غُدْوَةً» (at early morning), «بُكْرَةً» (at daybreak), «سَحَرًا» (before dawn), «غَدًا» (tomorrow), «عَتَمَةً» (after nightfall), «صَبَاحًا» (in the morning), «مَسَاءً» (in the evening), «أَبَدًا» (for ever), «أَمَدًا» (for a period), and «حِينًا» (for a while).\nظرف المكان is the اسم of place that is منصوب with «فِي» understood, such as «أَمَامَ» (in front of), «خَلْفَ» (behind), «قُدَّامَ» (ahead of), «وَرَاءَ» (behind), «فَوْقَ» (above), «تَحْتَ» (under), «عِنْدَ» (at), «مَعَ» (with), «إِزَاءَ» (facing), «حِذَاءَ» (next to), «تِلْقَاءَ» (opposite), «ثَمَّ» (there), and «هُنَا» (here).",
   "glosses": {
     "e1": [
-      "I fasted",
+      "I travelled",
       "(on the) day",
-      "(of) Monday"
+      "(of) Friday"
     ],
     "e2": [
       "sat",
-      "the bird",
-      "on top of",
-      "the branch"
+      "the boy",
+      "under",
+      "the tree"
     ],
     "e3": [
-      "return",
-      "the workers",
+      "come home",
+      "people",
       "(in the) evening"
     ],
     "e4": [
       "slept",
-      "the cat",
-      "under",
-      "the table"
+      "the lion",
+      "in front of",
+      "the river"
     ],
     "e5": [
       "sit",
@@ -53,48 +53,51 @@
     ]
   },
   "why": {
-    "q1": "It answers the question: when?",
-    "q2": "It answers the question: where?",
-    "q3": "It means: I travelled on Thursday.",
-    "q4": "The اسم after a ظرف is a مضاف إليه.",
-    "q5": "«أمس» is مبني على الكسر في محل نصب when it means the day before today.",
-    "q6": "«أبدًا» is a ظرف that covers all of the future.",
-    "q7": "This ظرف answers the question: where?",
-    "q8": "If that meaning cannot be understood in it, it is not a ظرف.",
-    "q9": "It is a ظرف مكان, منصوب with a فتحة.",
-    "q10": "It is a ظرف زمان that is منصوب.",
-    "q11": "Because the فعل happens in it."
+    "q12": "The moon rises at night over the sea. لَيْلًا tells when, فَوْقَ (over) tells where.",
+    "q13": "The student sat in front of the teacher in the morning. أَمَامَ tells where, صَبَاحًا tells when.",
+    "q3": "I travelled **on** Thursday. The others say: Thursday is near, I loved Thursday, Thursday was rainy. There “on” does not fit.",
+    "q4": "The book is with the teacher. عِنْدَ means “at, with”. With whom? المُعَلِّمِ completes it, so here it is the مضاف إليه. عِنْدَ itself is the ظرف.",
+    "q5": "أَمْسِ (yesterday) always ends in ـِ, although it says when. غَدًا (tomorrow), صَبَاحًا (in the morning) and خَلْفَ (behind) show the ordinary ـَ of نصب.",
+    "q14": "أَبَدًا means “ever” and covers all the time to come. أَمْسِ is yesterday, and لَنْ is about the future.",
+    "q7": "Where did I walk? Behind. “My father” only completes “behind”.",
+    "q8": "If “in”, “at” or “on” does not fit, the word has another role.",
+    "q15": "تَحْتَ, under. It says where, so it ends in ـَ.",
+    "q16": "غَدًا says when, so it is منصوب and is written with ا.",
+    "q11": "The action takes place **in** that time or place: فِيهِ, “in it”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the ظرف الزمان"
+    "q12": {
+      "prompt": "When? Tap the time word"
     },
-    "q2": {
-      "prompt": "Tap the ظرف المكان"
+    "q13": {
+      "prompt": "Where? Tap the place word"
     },
     "q3": {
-      "prompt": "In which sentence is «يوم» a ظرف زمان?"
+      "prompt": "In which sentence does يوم tell **when** something happened (“on Thursday”)?"
     },
     "q4": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     },
     "q5": {
-      "prompt": "Which word is a ظرف that is مبني?"
+      "prompt": "Which time or place word has a fixed ending (مبني)?"
     },
-    "q6": {
-      "prompt": "Which ظرف fits the gap?"
+    "q14": {
+      "prompt": "“I will **never** leave the prayer.” Which word goes in the gap?"
+    },
+    "q7": {
+      "text": "مَشَيْتُ خَلْفَ أَبِي — I walked behind my father. خَلْفَ says where: ظرف {مكان}, and it is {منصوب}. Behind whom? أَبِي is the {مضاف إليه}."
     },
     "q8": {
-      "text": "A ظرف is an اسم of time or place that is {منصوب} and contains the meaning of «{في}»"
+      "text": "A ظرف is a noun of time or place that is {منصوب}, with the meaning of «{في}» (in, at, on) understood."
     },
-    "q9": {
-      "text": "Fill in the ظرف مكان that is the opposite of «فَوْقَ»: «دَفَنَ الكَنْزَ {تحت} الأَرْضِ»"
+    "q15": {
+      "text": "The man sat **under** the sky. Which place word is the opposite of فَوْقَ (above)?\nجَلَسَ الرَّجُلُ {تحت} السَّمَاءِ"
     },
-    "q10": {
-      "text": "Complete with a ظرف زمان for the day after today: «سَنَلْتَقِي {غدا}»"
+    "q16": {
+      "text": "I will travel **tomorrow**. Type the word:\nسَأُسَافِرُ {غدا}"
     },
     "q11": {
-      "text": "The ظرف is also called «المفعول {فيه}»"
+      "text": "The ظرف has another name: “the one **in which** it is done”. المفعول {فيه}"
     }
   },
   "summary": [
@@ -107,33 +110,57 @@
         ],
         "rows": [
           [
-            "Question",
+            "It answers",
             "When?",
             "Where?"
           ],
           [
             "Example",
-            "سَافَرْتُ **لَيْلًا**",
-            "وَقَفْتُ **أَمَامَ** البَابِ"
+            "سَافَرْتُ **لَيْلًا** — I travelled at night.",
+            "جَلَسْتُ **أَمَامَ** البَابِ — I sat in front of the door."
           ],
           [
-            "Its words",
-            "يَوْمَ، مَسَاءً، غَدًا، أَبَدًا",
-            "فَوْقَ، تَحْتَ، أَمَامَ، عِنْدَ"
+            "Words",
+            "يَوْمَ on the day, مَسَاءً in the evening, غَدًا tomorrow, أَبَدًا ever",
+            "فَوْقَ above, تَحْتَ under, أَمَامَ in front of, عِنْدَ at"
           ],
           [
-            "What is مبني",
-            "الآنَ، أَمْسِ",
-            "هُنَا، ثَمَّ، حَيْثُ"
+            "Fixed (مبني)",
+            "الآنَ now, أَمْسِ yesterday",
+            "هُنَا here, ثَمَّ there, حَيْثُ where"
           ]
         ]
       }
     },
     {
       "points": [
-        "It is منصوب with the meaning of «**في**». If that meaning does not fit, it is not a ظرف.",
-        "The word after a ظرف is usually a مضاف إليه that is مخفوض."
+        "It is منصوب, and “**in, at, on**” is understood. If that doesn’t fit, it is not a ظرف.",
+        "When a noun completes it (under **the tree**), that noun is مضاف إليه and مخفوض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I travelled **on Friday**.",
+    "e2": "The boy sat **under** the tree.",
+    "e3": "People come home **in the evening**.",
+    "e4": "The lion slept **in front of** the river.",
+    "e5": "Sit **here for an hour**.",
+    "e6": "I will visit you **tomorrow**."
+  },
+  "glossary": {
+    "ظرف زمان": "word that says when",
+    "ظرف مكان": "word that says where",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "منصوب": "in the state of نصب",
+    "في محل": "in the place of a رفع, نصب or خفض word",
+    "فعل ماضٍ": "past-tense verb",
+    "فتحة": "a vowel (ـَ)",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فعل مضارع": "verb for the present or future",
+    "فعل أمر": "command, such as “write!”"
+  }
 }

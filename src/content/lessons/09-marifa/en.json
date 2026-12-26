@@ -1,21 +1,21 @@
 {
-  "goal": "Tell apart the اسم that points to something specific and the اسم that is general to its kind.",
+  "goal": "Tell “the one we both know” (معرفة) from “any one of them” (نكرة).",
   "cards": [
     {
-      "title": "النكرة والمعرفة",
-      "body": "**نكرة**: a general اسم that does not point to anything specific: «رَجُلٌ، مَدِينَةٌ».\n**معرفة**: an اسم that points to something specific: «زَيْدٌ، المَدِينَةُ»."
+      "title": "Which man? • نكرة and معرفة",
+      "body": "رَأَيْتُ **رَجُلًا** — I saw **a man**. Which man? You can’t tell. The word is **نكرة** (indefinite).\nفَعَرَفَنِي **الرَّجُلُ** — and **the man** recognised me. Now you know which one: the man I just mentioned. The word is **معرفة** (definite)."
     },
     {
-      "title": "Five kinds of معرفة",
-      "body": "**ضمير**: «أَنَا، هُوَ».\n**علم**: «زَيْد، مَكَّة».\n**مبهم**: the اسم إشارة «هَذَا» and the اسم موصول «الَّذِي».\n**What has «ال»**: «الرَّجُلُ».\n**What is مضاف to one of these**, meaning an اسم joined to the اسم after it: «كِتَابُ زَيْدٍ»."
+      "title": "Five ways to be definite • المعارف",
+      "body": "**ضمير** — pronouns: أَنَا (I), هُوَ (he)\n**علم** — names: زَيْد (Zayd), مَكَّة (Makkah)\n**مبهم** — words that point or connect: هَذَا (this), الَّذِي (the one who)\n**ال** — الرَّجُلُ (the man)\n**مضاف** — a noun joined to one of these: كِتَابُ زَيْدٍ (Zayd’s book). We know whose book it is."
     },
     {
-      "title": "How do you recognise a نكرة?",
-      "body": "Try adding **ال**: «كِتَابٌ» → «الكِتَابُ», so it is a نكرة. We do not say «الأنا» or «الهذا»."
+      "title": "A quick test for نكرة",
+      "body": "Try adding **ال** (the):\nكِتَابٌ (a book) → **الـ**كِتَابُ (the book). It works, so كِتَابٌ is نكرة.\nYou can’t say “the he” or “the this”: هُوَ and هَذَا are already معرفة."
     },
     {
-      "title": "مضاف to a نكرة",
-      "body": "«كِتَابُ **طَالِبٍ**» stays a نكرة because it is joined to a نكرة, while «كِتَابُ **الطَّالِبِ**» is a معرفة."
+      "title": "Whose book? • مضاف",
+      "body": "كِتَابُ **طَالِبٍ** — **a student’s** book. Which student? Unknown, so the book is still نكرة.\nكِتَابُ **الطَّالِبِ** — **the student’s** book. We know the student, so we know the book: معرفة.\nThe second noun decides for both."
     }
   ],
   "matn": "The معرفة is five things: the اسم that is مضمر, such as «أَنَا» (I) and «أَنْتَ» (you); the اسم that is a علم, such as «زَيْدٍ» (Zayd) and «مَكَّةَ» (Mecca); the اسم that is مبهم, such as «هَذَا» (this), «هَذِهِ» (this, feminine), and «هَؤُلَاءِ» (these); the اسم that has الألف واللام in it, such as «الرَّجُلِ» (the man) and «الغُلَامِ» (the boy); and what is مضاف to one of these four.\nThe نكرة is every اسم that is common to its whole kind and does not single out one over another. To put it simply, it is every word that الألف واللام can come before, such as «الرَّجُلِ» (the man) and «الفَرَسِ» (the horse).",
@@ -23,12 +23,12 @@
     "e1": [
       "you",
       "(are) a friend",
-      "loyal"
+      "generous"
     ],
     "e2": [
       "Makkah",
       "(is) a city",
-      "blessed"
+      "beautiful"
     ],
     "e3": [
       "this",
@@ -41,113 +41,113 @@
       "succeeded"
     ],
     "e5": [
-      "I met",
+      "I saw",
       "a man",
       "and recognised me",
       "the man"
     ]
   },
   "why": {
-    "q1": "مبهم covers أسماء الإشارة and الأسماء الموصولة.",
-    "q2": "It is general and accepts «ال».",
-    "q3": "It is joined to a معرفة, so it becomes a معرفة.",
-    "q4": "What is مضاف to a نكرة does not become a معرفة.",
-    "q5": "It points to a specific person by name, while «بلد» and «بعيد» are نكرة.",
-    "q6": "It accepts «ال», while «حديقتنا» became a معرفة by being joined to a ضمير.",
-    "q7": "The ضمير is one of the kinds of معرفة.",
-    "q8": "مبهم means the اسم إشارة and the اسم موصول.",
-    "q9": "This is how the author of the matn makes it easy for beginners.",
-    "q10": "Adding «ال» turns a نكرة into a معرفة.",
-    "q11": "The author of the matn counts them all as مبهم.",
-    "q12": "The ضمير, the علم, and the اسم إشارة are all معرفة, even when the علم has تنوين."
+    "q13": "“These are students.” هَؤُلَاءِ (these) points at particular people, so we know who is meant. The author puts pointing words under المبهم.",
+    "q14": "مَدِينَةٌ is “a city”, and you can add ال to it. مَكَّةُ is a name, المَدِينَةُ is “the city”, and مَدِينَتُنَا is “our city”: all particular ones.",
+    "q15": "بَابُ المَسْجِدِ — the door of **the** mosque. We know which mosque, so we know which door. In بَابُ مَسْجِدٍ (the door of **a** mosque) we don’t. البَابُ is definite because of its own ال.",
+    "q16": "Whose pen? Some student’s, we don’t know which. A noun joined to a نكرة does not become معرفة.",
+    "q17": "Ali travelled to a faraway city. عَلِيٌّ is a particular person, although it has تنوين: with names, تنوين does not mean “a”.",
+    "q18": "In our house there is a guest. Which guest? We aren’t told, and we could add ال: الضَّيْفُ. بَيْتِنَا (our house) is معرفة because it is joined to “our”.",
+    "q19": "We are the manager’s friends. نَحْنُ (we) is a pronoun, and every ضمير is معرفة.",
+    "q8": "Pronoun, name, pointing or connecting word, ال, and joined to one of these.",
+    "q9": "شائع means “spread among all of its kind”: رَجُلٌ could be any man. This is the author’s simple test for beginners.",
+    "q10": "ال makes the word معرفة, and the تنوين goes away: الكِتَابُ.",
+    "q20": "جَاءَ الرَّجُلُ — **The** man came. In the others it is “a man” or “a generous man”: describing him does not tell us who he is.",
+    "q11": "موصول means “connected”: “the one who …” needs the rest of the clause. All of them are معرفة."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of معرفة is the marked word?",
-      "correct": "مبهم, namely an اسم إشارة",
+    "q13": {
+      "prompt": "What makes the marked word definite (معرفة)?",
+      "correct": "It points: اسم إشارة",
       "wrong": [
-        "علم",
-        "ضمير",
-        "معرفة by إضافة"
+        "It is a name: علم",
+        "It is a pronoun: ضمير",
+        "It is joined to another noun: مضاف"
       ]
     },
-    "q2": {
-      "prompt": "Which اسم is a نكرة?"
+    "q14": {
+      "prompt": "Which word is نكرة: any one, not a particular one?"
     },
-    "q3": {
-      "prompt": "Which اسم became a معرفة by إضافة?"
+    "q15": {
+      "prompt": "Which noun is معرفة because of the noun after it?"
     },
-    "q4": {
-      "prompt": "Why does «قَلَم» stay a نكرة in «قَلَمُ طَالِبٍ»?",
-      "correct": "Because it is joined to a نكرة",
+    "q16": {
+      "prompt": "قَلَمُ طَالِبٍ — a student’s pen. Why is قَلَمُ still نكرة?",
+      "correct": "“A student” is itself نكرة",
       "wrong": [
-        "Because it has no تنوين",
-        "Because it is مرفوع",
-        "Because it is a علم"
+        "It has no تنوين",
+        "It is مرفوع",
+        "It is a name"
       ]
     },
-    "q5": {
-      "prompt": "Tap the علم"
+    "q17": {
+      "prompt": "Tap the name (علم)"
     },
-    "q6": {
+    "q18": {
       "prompt": "Tap the نكرة"
     },
-    "q7": {
-      "prompt": "Tap the ضمير منفصل"
+    "q19": {
+      "prompt": "Tap the pronoun (ضمير)"
     },
     "q8": {
-      "text": "There are five kinds of معرفة: ضمير, {^العلم}, {^المبهم}, what has «ال», and what is مضاف to a {معرفة}"
+      "text": "Five kinds are definite: the pronoun (الضمير), the name ({^العلم}), words like “this” and “who” ({^المبهم}), a noun with ال, and a noun joined to a {معرفة}."
     },
     "q9": {
-      "text": "A نكرة is every اسم that is {شائع} within its kind, and it is known by accepting {الألف واللام}"
+      "text": "A نكرة could be any one of its kind ({شائع}). The test: it accepts “the” ({الألف واللام})."
     },
     "q10": {
-      "text": "Make it a معرفة: «كِتَابٌ» → {الكتاب}"
+      "text": "Turn “a book” into “the book”: كِتَابٌ → {الكتاب}"
+    },
+    "q20": {
+      "prompt": "Which sentence is about a man we already know?"
     },
     "q11": {
-      "text": "«الَّذِي», «الَّتِي», and «الَّذِينَ» are among the أسماء {موصولة/موصول}"
-    },
-    "q12": {
-      "prompt": "From معرفة to نكرة: which pair is in the right order?"
+      "text": "الَّذِي (he who), الَّتِي (she who) and الَّذِينَ (those who) each connect to a clause. Complete their name: أسماء {موصولة/موصول}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الاسم",
+        "text": "اسم",
         "children": [
           {
-            "text": "النكرة",
-            "note": "general, accepts «ال»",
+            "text": "نكرة",
+            "note": "any one; accepts ال",
             "children": [
               {
-                "text": "رَجُلٌ، مَدِينَةٌ"
+                "text": "رَجُلٌ a man, مَدِينَةٌ a city"
               }
             ]
           },
           {
-            "text": "المعرفة",
-            "note": "specific",
+            "text": "معرفة",
+            "note": "a particular one",
             "children": [
               {
-                "text": "الضمير",
-                "note": "أَنَا، هُوَ"
+                "text": "ضمير",
+                "note": "أَنَا I, هُوَ he"
               },
               {
-                "text": "العلم",
-                "note": "زَيْد، مَكَّة"
+                "text": "علم",
+                "note": "زَيْد Zayd, مَكَّة Makkah"
               },
               {
-                "text": "المبهم",
-                "note": "هَذَا، الَّذِي"
+                "text": "مبهم",
+                "note": "هَذَا this, الَّذِي the one who"
               },
               {
-                "text": "المعرّف بـ«ال»",
-                "note": "الرَّجُلُ"
+                "text": "ال",
+                "note": "الرَّجُلُ — the man"
               },
               {
-                "text": "المضاف إلى معرفة",
-                "note": "كِتَابُ زَيْدٍ"
+                "text": "مضاف to a معرفة",
+                "note": "كِتَابُ زَيْدٍ — Zayd’s book"
               }
             ]
           }
@@ -156,9 +156,39 @@
     },
     {
       "points": [
-        "What is مضاف to a نكرة stays a نكرة: «كِتَابُ طَالِبٍ».",
-        "تنوين does not always mean نكرة: «زَيْدٌ» is a معرفة."
+        "Joined to a نكرة, a noun stays نكرة: كِتَابُ طَالِبٍ — a student’s book.",
+        "تنوين does not always mean “a”: زَيْدٌ has it, but a name is معرفة."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**You** are **a generous friend**.",
+    "e2": "**Makkah** is **a beautiful city**.",
+    "e3": "**This** is **the manager’s car**.",
+    "e4": "**The one who** succeeded came.",
+    "e5": "I saw **a man**, and **the man** recognised me."
+  },
+  "glossary": {
+    "معرفة": "definite, like “the boy”",
+    "نكرة": "indefinite, like “a boy”",
+    "ضمير": "pronoun: “he”, “you”, “me”",
+    "علم": "a name, such as “Zayd”",
+    "مبهم": "needs what follows to be clear: “this”, “who”",
+    "اسم إشارة": "pointing word: “this”, “these”",
+    "اسم موصول": "“the one who, what”",
+    "مضاف": "the first noun in “X of Y”",
+    "مبتدأ": "what we’re talking about",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "نعت": "adjective describing a noun",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)"
+  }
 }

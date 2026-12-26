@@ -1,17 +1,17 @@
 {
-  "goal": "Know when what we say is called «كلام» by the scholars of نحو.",
+  "goal": "Tell when words make a complete sentence that grammarians call كلام.",
   "cards": [
     {
-      "title": "What is كلام?",
-      "body": "For the scholars of نحو, كلام is what meets four conditions: **لفظ**, **تركيب**, **إفادة**, and **وضع**. If even one is missing, it is not كلام."
+      "title": "Which one is finished?",
+      "body": "البَيْتُ **جَدِيدٌ** — The house **is new**. You can stop here: the thought is complete.\nالبَيْتُ **الجَدِيدُ** — The **new** house … What about it? You are still waiting.\nGrammarians call the first one **كلام**: speech that is complete. The second is not كلام."
     },
     {
-      "title": "اللفظ والمركب",
-      "body": "**لفظ**: a sound that contains some of the letters of the alphabet. So gestures and writing are not لفظ.\n**مركب**: what is made up of two words or more, even if one of them is understood and not said (مقدَّر), as in «اِجْلِسْ», which means: «اجلس أنت»."
+      "title": "Spoken, and more than one word",
+      "body": "**لفظ** — it is spoken aloud, with the sounds of letters. A wave of the hand is not لفظ, even if we understand it.\n**مركب** — it is put together from two words or more. One of them may be understood: اِجْلِسْ (Sit!) looks like one word, but it means “sit, **you**”. The hidden word is أَنْتَ (you)."
     },
     {
-      "title": "المفيد بالوضع",
-      "body": "**مفيد**: what you can properly stop at, so that the listener is not waiting for anything more.\n**بالوضع**: its words are among those the Arabs assigned to a meaning."
+      "title": "Complete, and in Arabic",
+      "body": "**مفيد** — it gives a complete meaning, so the listener is not left waiting. إِذَا جَاءَ المُعَلِّمُ — When the teacher comes … Not مفيد yet: then what?\n**بالوضع** — its words are ones the Arabs gave these meanings to.\nAll four conditions together make كلام."
     }
   ],
   "matn": "كلام is speech (لفظ) that is put together (مركب) and gives a complete meaning (مفيد), with words assigned to their meanings (بالوضع).",
@@ -21,7 +21,7 @@
       "(is) light"
     ],
     "e2": [
-      "arrived",
+      "sat down",
       "the teacher"
     ],
     "e3": [
@@ -30,8 +30,8 @@
       "the book"
     ],
     "e4": [
-      "the sky",
-      "(is) clear"
+      "the house",
+      "(is) new"
     ],
     "e5": [
       "sit!"
@@ -40,76 +40,71 @@
       "when",
       "has risen",
       "the sun",
-      "goes away",
-      "the night"
+      "goes out",
+      "the people"
     ]
   },
   "why": {
-    "q1": "It is مركب and مفيد, and you can stop at it. With the others, the listener is waiting for the rest.",
-    "q2": "It is an Arabic لفظ and it is مركب, but the listener is waiting for the جواب الشرط.",
-    "q3": "The gesture did give a meaning, but it is not a sound that contains letters.",
-    "q4": "The تركيب may be spoken or understood (مقدَّر). In full it is: «قم أنت».",
-    "q5": "This is the definition given by the author of الآجرومية, with its four conditions.",
-    "q6": "The opposite of مركب is مفرد, and مفيد is what leaves the listener waiting for nothing more.",
-    "q7": "This is the first of the conditions of كلام.",
-    "q8": "The listener is waiting for the جواب الشرط, for example: «ذهب الليل».",
-    "q9": "You cannot stop at «الطالب المجتهد» alone. Once we add «ناجح», the meaning is complete.",
-    "q10": "اللفظ, التركيب, الإفادة, and الوضع.",
-    "q11": "«باب المسجد» is two words, but you cannot stop at it, while «مسجد» is مفرد, not مركب."
+    "q12": "“The lesson is easy.” Nothing is missing, so it is مفيد. The others leave us waiting: “When the teacher comes …”, “the student’s book …”, “the new house …”.",
+    "q13": "It is spoken Arabic and has several words, but the listener is still asking: “Then what?” So it is not مفيد.",
+    "q3": "You understood the wave, so it does have a meaning. But it is not a sound made of letters, and كلام must be spoken.",
+    "q14": "Who should sit? You. The doer أَنْتَ is understood but not said, so the sentence has two words: “sit” and “you”.",
+    "q5": "These are the author’s conditions. The fourth one, already in the sentence, is that it is made of more than one word (المركب).",
+    "q6": "مركب means “put together”, the opposite of مفرد (single). مفيد means the listener is not left waiting for anything.",
+    "q7": "لفظ is what the mouth says. A gesture or a picture may have a meaning, but it is not لفظ.",
+    "q15": "Something like “people go out” has to follow. Until then the meaning is not complete: غير مفيد.",
+    "q16": "الطَّالِبُ الجَدِيدُ — the new student … What about him? نَاجِحٌ (is successful) answers that and completes the sentence.",
+    "q10": "It is spoken (لفظ), has more than one word (مركب), is complete (مفيد), and uses words as the Arabs meant them (بالوضع).",
+    "q17": "بَابُ البَيْتِ is only “the door of the house …”: two words, no full thought. “The house is big” and “The boy opened the door” are complete. بَيْتٌ (a house) is one word."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which of these is كلام for the scholars of نحو?"
+    "q12": {
+      "prompt": "Which of these is a complete thought (كلام)?"
     },
-    "q2": {
-      "prompt": "Why is «إِنْ حَضَرَ المُعَلِّمُ» not counted as كلام?",
-      "correct": "Because it is not مفيد",
+    "q13": {
+      "prompt": "إِذَا جَاءَ المُعَلِّمُ — When the teacher comes … Why is this not كلام?",
+      "correct": "The meaning is not complete (غير مفيد)",
       "wrong": [
-        "Because it is not مركب",
-        "Because it is not لفظ",
-        "Because it is not Arabic"
+        "It is only one word",
+        "It is not spoken",
+        "It is not Arabic"
       ]
     },
     "q3": {
-      "prompt": "Your friend waves to you, meaning «تعال». Why is the gesture not كلام in نحو?",
-      "correct": "Because it is not لفظ",
+      "prompt": "A friend waves at you to come. Why is the wave not كلام in grammar?",
+      "correct": "It is not spoken (لفظ)",
       "wrong": [
-        "Because it gave no meaning",
-        "Because it cannot be understood",
-        "Because it is made of two words"
+        "It has no meaning",
+        "Nobody can understand it",
+        "It is made of two words"
       ]
     },
-    "q4": {
-      "prompt": "The word «قُمْ» is complete كلام. So where is its تركيب?",
-      "correct": "In the فعل and the hidden فاعل, which is «أنت»",
+    "q14": {
+      "prompt": "اِجْلِسْ — Sit! This is already كلام. What is the second word in it?",
+      "correct": "The hidden doer أَنْتَ (you)",
       "wrong": [
-        "In the two letters القاف and الميم",
-        "In the فعل and an omitted مفعول",
-        "There is no تركيب in it, so it is not كلام"
+        "The letter ج",
+        "A hidden object",
+        "There is none, so it is not كلام"
       ]
     },
     "q5": {
-      "text": "كلام is the {اللفظ} that is مركب and {المفيد} by {الوضع}",
-      "extra": [
-        "الإشارة",
-        "الطويل",
-        "الكتابة"
-      ]
+      "text": "The author’s definition: كلام is what is spoken ({اللفظ}), made of more than one word, complete in meaning ({المفيد}), in words the Arabs gave these meanings to ({الوضع})."
     },
     "q6": {
-      "text": "What is made up of two words or more is called {مركبًا}, and what you can properly stop at is called {مفيدًا}"
+      "text": "What is made of two words or more is called {مركبًا}. What is complete enough to stop at is called {مفيدًا}."
     },
     "q7": {
-      "text": "A sound that contains some of the letters of the alphabet is called {لفظ/لفظا/اللفظ}"
+      "text": "A sound made of letters is the first condition of كلام. Type its Arabic name: {لفظ/لفظا/اللفظ}"
     },
-    "q8": {
-      "text": "You cannot stop at «إِذَا أَشْرَقَتِ الشَّمْسُ», so it is a لفظ that is مركب but not {مفيد}"
+    "q15": {
+      "text": "إِذَا طَلَعَتِ الشَّمْسُ — When the sun rises … We are still waiting. It is spoken and has several words, but it is not {مفيد}."
     },
-    "q9": {
-      "prompt": "Tap the word that completes the meaning and makes the sentence مفيد"
+    "q16": {
+      "prompt": "Tap the word that completes the thought"
     },
     "q10": {
-      "prompt": "How many conditions does كلام have for the scholars of نحو?",
+      "prompt": "How many conditions must كلام meet?",
       "correct": "Four",
       "wrong": [
         "Two",
@@ -117,8 +112,8 @@
         "Five"
       ]
     },
-    "q11": {
-      "prompt": "Which of these is مركب but not مفيد?"
+    "q17": {
+      "prompt": "Which one has more than one word but is not complete?"
     }
   },
   "summary": [
@@ -126,38 +121,65 @@
       "table": {
         "head": [
           "Condition",
-          "Its meaning",
-          "What it leaves out"
+          "Meaning",
+          "What fails it"
         ],
         "rows": [
           [
-            "اللفظ",
-            "a sound with letters",
-            "gestures and writing"
+            "لفظ",
+            "Spoken, with letters",
+            "A gesture"
           ],
           [
-            "التركيب",
-            "two words or more",
-            "زَيْدٌ"
+            "مركب",
+            "Two words or more",
+            "بَيْتٌ — a house"
           ],
           [
-            "الإفادة",
-            "you can stop at it",
-            "إِنْ حَضَرَ زَيْدٌ"
+            "مفيد",
+            "Complete: nothing left to wait for",
+            "إِذَا جَاءَ المُعَلِّمُ — When the teacher comes …"
           ],
           [
-            "الوضع",
-            "assigned by the Arabs",
-            "what is not Arabic"
+            "بالوضع",
+            "Words the Arabs gave these meanings to",
+            "Words that are not Arabic"
           ]
         ]
       }
     },
     {
       "points": [
-        "If one condition is missing, it is not كلام for the scholars of نحو.",
-        "One of the words may be hidden: «قُمْ», meaning «قم أنت»."
+        "If one condition is missing, it is not كلام.",
+        "One of the words may be hidden: اِجْلِسْ (Sit!) means “sit, you”."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Knowledge **is light**.",
+    "e2": "**The teacher** sat down.",
+    "e3": "The student **read the book**.",
+    "e4": "The house **is new**.",
+    "e5": "**Sit down!** (you)",
+    "e6": "When the sun rises, **people go out**."
+  },
+  "glossary": {
+    "كلام": "in grammar: speech that is complete and makes sense",
+    "لفظ": "something spoken, made of letters’ sounds",
+    "مركب": "made of two words or more",
+    "مفرد": "a single word, or singular",
+    "مفيد": "gives a complete meaning",
+    "وضع": "words the Arabs gave a meaning to",
+    "مبتدأ": "what we’re talking about",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "فعل أمر": "command, such as “write!”",
+    "ظرف": "word for time or place, such as “when”"
+  }
 }

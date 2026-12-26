@@ -1,27 +1,27 @@
 {
-  "goal": "Mengetahui tiga tanda yang menggantikan ضمة.",
+  "goal": "Kenali tiga huruf yang bisa menggantikan ضمة sebagai tanda رفع: و, ا, dan ن.",
   "cards": [
     {
-      "title": "الواو",
-      "body": "Menggantikan ضمة di dua tempat:\n**جمع المذكر السالم**: «فَازَ المُجْتَهِدُونَ»\n**الأسماء الخمسة**: «أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ»"
+      "title": "Huruf و menandai رفع",
+      "body": "نَجَحَ المُؤْمِن**ُو**نَ — **Orang-orang mukmin** berhasil. Pada jamak maskulin (جمع مذكر سالم) tandanya **و**.\nرَجَعَ أَخ**ُو**كَ — **Saudaramu** kembali. Beberapa kata pendek juga begitu. Namanya **الأسماء الخمسة**, lima kata: أَب (ayah), أَخ (saudara), حَم (ipar atau mertua), فُو (mulut), ذُو (pemilik)."
     },
     {
-      "title": "Syarat الأسماء الخمسة",
-      "body": "Ia مرفوع dengan واو jika **مفرد, bukan bentuk تصغير, dan menjadi مضاف kepada selain ياء المتكلم**. Pada «جَاءَ أَبٌ» tandanya ضمة karena ia tidak menjadi مضاف, dan pada «أَبِي» tandanya ضمة مقدرة."
+      "title": "Kapan kelima kata itu memakai و?",
+      "body": "جَاءَ أَب**ُو**كَ — **Ayahmu** datang. Ayah seseorang: و.\nجَاءَ أَبٌ — **Seorang ayah** datang. Tidak disebut milik siapa: ضمة biasa.\nجَاءَ أَبِي — **Ayahku** datang. Dengan “-ku”, ضمة hanya diperkirakan.\nJadi, kata itu harus tunggal, bukan bentuk “kecil”, dan disandarkan pada kata selain “-ku”."
     },
     {
-      "title": "الألف",
-      "body": "Menggantikan ضمة khusus pada **مثنى**: «حَضَرَ الطَّالِبَانِ»."
+      "title": "Huruf ا menandai رفع: tepat dua",
+      "body": "وَصَلَ الطَّالِبُ — Siswa itu tiba.\nوَصَلَ الطَّالِبَ**ا**نِ — **Kedua siswa itu** tiba.\n**مثنى** (bentuk dua) mendapat tambahan ـَانِ. Huruf **ا** adalah tanda رفع. Huruf ن hanya akhiran."
     },
     {
-      "title": "ثبوت النون",
-      "body": "نون menggantikan ضمة pada **الأفعال الخمسة**, yaitu setiap مضارع yang bersambung dengan ألف الاثنين, واو الجماعة, atau ياء المخاطبة: «يَكْتُبَانِ، تَكْتُبَانِ، يَكْتُبُونَ، تَكْتُبُونَ، تَكْتُبِينَ»."
+      "title": "Huruf ن yang tetap ada • الأفعال الخمسة",
+      "body": "يَكْتُبَا**نِ** — mereka berdua menulis\nتَكْتُبَا**نِ** — kalian berdua menulis\nيَكْتُبُو**نَ** — mereka menulis\nتَكْتُبُو**نَ** — kalian menulis\nتَكْتُبِي**نَ** — kamu (perempuan) menulis\nPada lima bentuk ini, ا, و, dan ي **adalah pelakunya**. Tanda رفع adalah **huruf ن tetap ada**: ثبوت النون."
     }
   ],
   "matn": "واو menjadi tanda رفع di dua tempat: pada جمع المذكر السالم dan pada الأسماء الخمسة, yaitu «أَبُوكَ» (ayahmu), «أَخُوكَ» (saudaramu), «حَمُوكَ» (mertuamu), «فُوكَ» (mulutmu), dan «ذُو مَالٍ» (orang yang berharta).\nألف menjadi tanda رفع khusus pada مثنى dari اسم.\nنون menjadi tanda رفع pada فعل مضارع jika bersambung dengan ضمير untuk dua orang, ضمير untuk jamak, atau ضمير untuk seorang perempuan yang diajak bicara.",
   "glosses": {
     "e1": [
-      "telah beruntung",
+      "berhasil",
       "orang-orang mukmin"
     ],
     "e2": [
@@ -30,77 +30,79 @@
     ],
     "e3": [
       "kedua anak laki-laki itu",
-      "sopan"
+      "rajin"
     ],
     "e4": [
-      "para tentara",
-      "melindungi",
-      "tanah air"
+      "para siswa",
+      "sedang menulis",
+      "pelajaran itu"
     ],
     "e5": [
       "kamu (perempuan)",
-      "bagus dalam",
-      "membaca"
+      "mengatakan",
+      "kebenaran"
     ],
     "e6": [
       "Muhammad",
       "(adalah) pemilik",
-      "akhlak",
-      "yang mulia"
+      "ilmu"
     ]
   },
   "why": {
-    "q1": "Ia جمع مذكر سالم. نون-nya adalah pengganti تنوين, bukan tanda رفع.",
-    "q2": "Ia termasuk الأفعال الخمسة, dan واو padanya adalah فاعل, bukan tanda إعراب.",
-    "q3": "«أب» tidak menjadi مضاف, maka salah satu syarat الأسماء الخمسة tidak terpenuhi.",
-    "q4": "Ia bersambung dengan ياء المخاطبة. «يسمعن» bersambung dengan نون النسوة sehingga مبني, dan «سمعوا» itu ماضٍ.",
-    "q5": "Ia مثنى, maka tanda رفع-nya ألف.",
-    "q6": "Ia مفرد, bukan bentuk تصغير, dan menjadi مضاف kepada selain ياء المتكلم.",
-    "q7": "Setiap tanda menggantikan ضمة di tempatnya masing-masing.",
-    "q8": "فاعل yang مثنى itu مرفوع dengan ألف.",
-    "q9": "Ia فاعل dari الأسماء الخمسة, maka مرفوع dengan واو.",
-    "q10": "فاعل yang جمع مذكر سالم itu مرفوع dengan واو.",
-    "q11": "Ia bersambung dengan ياء المخاطبة, maka مرفوع dengan ثبوت النون.",
-    "q12": "Maka ia مرفوع dengan ضمة مقدرة pada huruf sebelum ياء."
+    "q13": "Para guru tiba. Pada jamak maskulin ـُونَ, tandanya adalah **و**. Huruf ن menggantikan تنوين bentuk tunggal, bukan tanda رفع.",
+    "q14": "Para siswa duduk. Ini kata kerja, jadi huruf و berarti “mereka” dan menjadi pelakunya. Tandanya adalah huruf ن yang tetap ada.",
+    "q3": "Seorang ayah yang dermawan datang. Ayah siapa? Tidak disebutkan, jadi أَبٌ memakai ضمة biasa. Dengan “-mu” menjadi أَبُوكَ.",
+    "q4": "تَسْمَعِينَ — kamu (perempuan) mendengar: مضارع dengan ي sebagai pelaku lalu ن. Pada يَسْمَعْنَ (mereka, perempuan, mendengar) huruf ن itulah pelakunya. نَسْمَعُ berarti “kami mendengar”, dan سَمِعُوا (mereka telah mendengar) adalah bentuk lampau.",
+    "q15": "Kedua teman itu bermain di rumah. ـَانِ berarti tepat dua, dan huruf ا adalah tanda رفع.",
+    "q16": "Satu ayah, bentuk biasa, disandarkan pada “-mu”: semua syarat terpenuhi.",
+    "q7": "Masing-masing menggantikan ضمة. Jamak yang dipecah, jamak dengan ـَات, dan bentuk tunggal tetap memakai ضمة.",
+    "q17": "Tambahkan ـَانِ. Keduanya pelaku, jadi bentuk dua memakai ا: المُعَلِّمَانِ.",
+    "q18": "أَخ termasuk lima kata itu. Sebagai pelaku, tanda رفع berupa و: أَخُوكَ.",
+    "q19": "Mereka adalah pelaku, jadi jamak maskulinnya berakhiran ـُونَ: المُسْلِمُونَ.",
+    "q11": "Awali dengan تَـ untuk “kamu” dan akhiri dengan ي untuk perempuan. Huruf ن setelahnya adalah tanda رفع: تَكْتُبِينَ.",
+    "q12": "Huruf ي “-ku” menuntut كسرة sebelumnya, jadi tidak ada tempat untuk و. ضمة hanya diperkirakan."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tanda رفع kata yang ditandai?"
+    "q13": {
+      "prompt": "Apa tanda رفع pada kata yang ditandai?"
     },
-    "q2": {
-      "prompt": "Apa tanda رفع kata yang ditandai?"
+    "q14": {
+      "prompt": "Apa tanda رفع pada kata yang ditandai?"
     },
     "q3": {
-      "prompt": "Apa tanda رفع kata yang ditandai?"
+      "prompt": "Apa tanda رفع pada kata yang ditandai?"
     },
     "q4": {
-      "prompt": "فعل mana yang termasuk الأفعال الخمسة?"
+      "prompt": "Kata kerja mana yang termasuk الأفعال الخمسة?"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang مرفوع dengan ألف"
+    "q15": {
+      "prompt": "Ketuk kata benda yang tanda رفع berupa huruf ا"
+    },
+    "q16": {
+      "text": "ضَحِكَ أَبُوكَ — Ayahmu tertawa. أَبُوكَ adalah pelaku, jadi berstatus {مرفوع}. Tandanya {الواو} yang menggantikan {الضمة} karena termasuk الأسماء {الخمسة}."
     },
     "q7": {
-      "text": "الواو untuk «جمع {المذكر} السالم», الألف untuk {المثنى}, dan ثبوت النون untuk {الأفعال الخمسة}"
+      "text": "الواو adalah tanda untuk jamak maskulin (جمع {المذكر} السالم), الألف untuk bentuk dua ({المثنى}), dan ثبوت النون untuk lima bentuk kata kerja ({الأفعال الخمسة})."
     },
-    "q8": {
-      "text": "Jadikan «المُعَلِّم» bentuk مثنى: «حَضَرَ {المعلمان/معلمان} مُبَكِّرَيْنِ»"
+    "q17": {
+      "text": "**Kedua** guru itu kembali dari kota. Ubah المُعَلِّم menjadi bentuk dua:\nرَجَعَ {المعلمان/معلمان} مِنَ المَدِينَةِ"
     },
-    "q9": {
-      "text": "Masukkan kata «أَخ» sebagai مضاف kepada الكاف: «نَجَحَ {أخوك} فِي الِامْتِحَانِ»"
+    "q18": {
+      "text": "**Saudaramu** berhasil dalam pelajaran itu. Gabungkan أَخ (saudara) dengan ـكَ (-mu):\nنَجَحَ {أخوك} فِي الدَّرْسِ"
     },
-    "q10": {
-      "text": "Jadikan «المُسْلِم» sebagai جمع مذكر سالم: «صَامَ {المسلمون/مسلمون} رَمَضَانَ»"
+    "q19": {
+      "text": "**Kaum muslimin** pergi ke masjid. Ubah المُسْلِم menjadi jamak:\nذَهَبَ {المسلمون/مسلمون} إِلَى المَسْجِدِ"
     },
     "q11": {
-      "text": "Ubah «يَكْتُبُ» untuk مخاطبة: «أَنْتِ {تكتبين} الرِّسَالَةَ»"
+      "text": "Kamu (perempuan) sedang menulis surat itu. Ubah يَكْتُبُ (dia menulis) agar sesuai dengan أَنْتِ:\nأَنْتِ {تكتبين} الرِّسَالَةَ"
     },
     "q12": {
-      "prompt": "Mengapa «أَبِي» dalam «جَاءَ أَبِي» tidak ber-إعراب dengan واو?",
-      "correct": "Karena menjadi مضاف kepada ياء المتكلم",
+      "prompt": "جَاءَ أَبِي — Ayahku datang. Mengapa tidak ada و seperti pada أَبُوكَ?",
+      "correct": "Karena disandarkan pada “-ku”",
       "wrong": [
-        "Karena ia مؤنث",
-        "Karena ia جمع",
-        "Karena ia bentuk تصغير"
+        "Karena feminin",
+        "Karena jamak",
+        "Karena bentuk “kecil”"
       ]
     }
   },
@@ -114,34 +116,65 @@
         ],
         "rows": [
           [
-            "الواو",
-            "جمع المذكر السالم",
-            "**المُجْتَهِدُونَ**"
+            "و",
+            "جمع مذكر سالم",
+            "**المُؤْمِنُونَ** — orang-orang mukmin"
           ],
           [
-            "الواو",
+            "و",
             "الأسماء الخمسة",
-            "**أَبُوكَ**"
+            "**أَبُوكَ** — ayahmu"
           ],
           [
-            "الألف",
-            "المثنى",
-            "**الطَّالِبَانِ**"
+            "ا",
+            "مثنى (tepat dua)",
+            "**الطَّالِبَانِ** — kedua siswa itu"
           ],
           [
-            "ثبوت النون",
+            "ن tetap ada",
             "الأفعال الخمسة",
-            "**يَكْتُبُونَ**"
+            "**يَكْتُبُونَ** — mereka menulis"
           ]
         ]
       }
     },
     {
       "points": [
-        "الأسماء الخمسة: «أَب، أَخ، حَم، فُو، ذُو».",
-        "Syaratnya: مفرد, bukan تصغير, dan menjadi مضاف kepada selain ياء المتكلم.",
-        "الواو, الألف, dan الياء pada الأفعال الخمسة adalah **فاعل**, sedangkan tandanya adalah النون."
+        "Lima kata itu: أَب ayah, أَخ saudara, حَم ipar atau mertua, فُو mulut, ذُو pemilik.",
+        "Kelimanya memakai و hanya jika tunggal, bukan bentuk kecil, dan disandarkan pada kata selain “-ku”.",
+        "Pada lima bentuk kata kerja, و, ا, dan ي adalah **pelaku**. Tandanya adalah ن."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Orang-orang mukmin** berhasil.",
+    "e2": "**Saudaramu** bepergian.",
+    "e3": "**Kedua anak laki-laki itu** **rajin**.",
+    "e4": "Para siswa **sedang menulis** pelajaran itu.",
+    "e5": "Kamu (perempuan) **mengatakan** kebenaran.",
+    "e6": "Muhammad **adalah orang yang memiliki** ilmu."
+  },
+  "glossary": {
+    "نيابة": "menggantikan tanda asal",
+    "جمع مذكر سالم": "jamak maskulin beraturan: ـُونَ",
+    "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",
+    "مثنى": "bentuk untuk dua",
+    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "واو": "huruf و sebagai tanda",
+    "مبتدأ": "pokok pembicaraan",
+    "ألف": "huruf ا sebagai tanda",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "ضمة": "harakat u (ـُ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ثبوت النون": "huruf ن di akhir tetap ada",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

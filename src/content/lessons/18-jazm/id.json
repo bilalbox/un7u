@@ -1,29 +1,29 @@
 {
-  "goal": "Mengetahui kapan مضارع menjadi مجزوم dengan سكون dan kapan dengan حذف.",
+  "goal": "Ketahui kapan kata kerja menunjukkan جزم dengan سكون dan kapan dengan huruf yang dibuang.",
   "cards": [
     {
-      "title": "السكون",
-      "body": "Tanda جزم bagi مضارع yang **صحيح الآخر**, yaitu yang akhirnya bukan ألف, واو, atau ياء: «لَمْ يَكْتُبْ»."
+      "title": "Tanpa harakat di akhir • السكون",
+      "body": "يَكْتُب**ُ** — dia menulis\n**لَمْ** يَكْتُب**ْ** — dia **tidak** menulis (lampau)\n**لَا** تَكْذِب**ْ** — **jangan** berbohong!\nلَمْ (tidak, lampau) dan لَا (jangan!) membuat kata kerja berstatus **جزم**. Jika huruf terakhirnya huruf biasa, harakatnya hilang: ـْ."
     },
     {
-      "title": "حذف حرف العلة",
-      "body": "Tanda جزم bagi مضارع yang **معتل الآخر**, sedangkan harakat sebelumnya tetap sebagai petunjuk:\n«يَخْشَى» → «لَمْ يَخْشَ»\n«يَدْعُو» → «لَمْ يَدْعُ»\n«يَرْمِي» → «لَمْ يَرْمِ»"
+      "title": "Huruf lemah dibuang • حذف حرف العلة",
+      "body": "Kata kerja yang berakhir dengan ا, و, atau ي kehilangan huruf itu. Harakat pendek sebelumnya tetap ada dan menunjukkan huruf yang hilang:\nيَنْسَى — dia lupa → لَمْ يَنْس**َ** — dia tidak lupa\nيَدْعُو — dia mengundang → لَمْ يَدْع**ُ** — dia tidak mengundang\nيَمْشِي — dia berjalan → لَمْ يَمْش**ِ** — dia tidak berjalan"
     },
     {
-      "title": "حذف النون",
-      "body": "Tanda جزم bagi **الأفعال الخمسة**, sama seperti tanda نصب-nya: «يَكْتُبَانِ» → «لَمْ يَكْتُبَا»."
+      "title": "Huruf ن dibuang • حذف النون",
+      "body": "يَكْتُبَا**نِ** — mereka berdua menulis\nلَمْ يَكْتُبَا — mereka berdua tidak menulis\nLima bentuk kata kerja berlaku sama seperti dalam نصب: huruf ن dibuang."
     },
     {
-      "title": "Satu kaidah untuk semuanya",
-      "body": "الأفعال الخمسة: مرفوع dengan ثبوت النون, serta منصوب dan مجزوم dengan حذف النون."
+      "title": "Satu kaidah untuk lima bentuk kata kerja",
+      "body": "رفع: huruf ن **tetap** — يَكْتُبُو**نَ** (mereka menulis)\nنصب: huruf ن **dibuang** — لَنْ يَكْتُبُوا (mereka tidak akan menulis)\nجزم: huruf ن **dibuang** — لَمْ يَكْتُبُوا (mereka tidak menulis)\nKata di depannya membedakan نصب dan جزم."
     }
   ],
-  "matn": "جزم memiliki dua tanda: سكون dan pembuangan huruf (حذف). سكون menjadi tanda جزم pada فعل مضارع yang صحيح الآخر. حذف menjadi tanda جزم pada فعل مضارع yang معتل الآخر dan pada الأفعال الخمسة, yang رفع-nya dengan tetapnya نون.",
+  "matn": "جزم memiliki dua tanda: سكون dan pembuangan huruf (حذف). سكون menjadi tanda جزم pada فعل مضارع yang صحيح الآخر. حذف menjadi tanda جزم pada فعل مضارع yang معتل الآخر dan pada الأفعال الخمسة, yang tanda رفع berupa tetapnya نون.",
   "glosses": {
     "e1": [
       "tidak",
-      "terlambat",
-      "kereta itu"
+      "kembali",
+      "orang sakit itu"
     ],
     "e2": [
       "tidak",
@@ -33,111 +33,127 @@
     ],
     "e3": [
       "tidak",
-      "mengeluhkan",
-      "orang sakit itu",
-      "rasa sakit"
+      "mengundang",
+      "direktur itu",
+      "seorang pun"
     ],
     "e4": [
       "jangan",
       "berjalan",
-      "dengan sombong"
+      "ke",
+      "pasar"
     ],
     "e5": [
       "jangan",
-      "berputus asa"
+      "(kalian) takut"
     ],
     "e6": [
       "tidak",
-      "kamu (perempuan) berdusta"
+      "kamu (perempuan) berbohong"
     ]
   },
   "why": {
-    "q1": "Asalnya «يقضي», dan كسرة adalah petunjuk atas ياء yang dibuang.",
-    "q2": "واو dibuang karena جزم, dan ضمة tetap sebagai petunjuknya.",
-    "q3": "Akhirnya لام, dan itu bukan حرف علة. همزة juga bukan حرف علة.",
-    "q4": "«لن يكتبوا» dan «لم يكتبوا».",
-    "q5": "Didahului «لم», dan tanda جزم-nya سكون pada راء.",
-    "q6": "Asalnya «يسعى».",
-    "q7": "Ada dua tanda: سكون dan حذف, dan حذف ada dua macam.",
-    "q8": "ياء dibuang karena جزم.",
-    "q9": "نون dibuang karena جزم, dan ألف adalah فاعل.",
-    "q10": "ألف dibuang karena جزم, dan فتحة pada هاء adalah petunjuknya.",
-    "q11": "Termasuk الأفعال الخمسة, maka جزم-nya dengan حذف النون.",
-    "q12": "Akhir «ينام» adalah ميم yang صحيح. ألف di tengahnya dibuang karena dua سكون bertemu, bukan karena جزم."
+    "q13": "Anak kecil itu tidak berjalan ke sekolah. Asalnya يَمْشِي. لَمْ membuang ي, dan ـِ yang tersisa menunjukkan huruf yang hilang.",
+    "q2": "يَدْعُو (dia mengundang) berakhir dengan و. Setelah لَمْ huruf و dibuang dan ـُ tetap: يَدْعُ.",
+    "q14": "يَسْأَلُ (dia bertanya) berakhir dengan ل. Hamzah di tengahnya bukan huruf lemah. Yang lain berakhir dengan ا (lupa), ي (berjalan), dan و (mengundang).",
+    "q4": "لَنْ يَكْتُبُوا (mereka tidak akan menulis) dan لَمْ يَكْتُبُوا (mereka tidak menulis): akhirannya sama, kata di depannya berbeda.",
+    "q15": "Anak itu menuntut ilmu dan tidak takut. لَمْ datang sebelum يَخَفْ, dan huruf terakhirnya ـْ. Sebelum يَطْلُبُ tidak ada apa-apa: ـُ.",
+    "q16": "Asalnya يَنْسَى (dia lupa) dengan ā panjang di akhir. Sekarang berakhir dengan a pendek: yansa.",
+    "q7": "Jadi, hanya ada dua tanda: سكون dan pembuangan. Yang dibuang bisa dua jenis huruf.",
+    "q17": "Buang ي: يَمْشِ. Harakat ـِ tetap ada.",
+    "q9": "Buang ن: يَلْعَبَا. Huruf ا tetap ada karena berarti “mereka berdua”.",
+    "q18": "Buang ى di akhir, yang berbunyi ا: يَنْسَ.",
+    "q19": "Kata ini termasuk lima bentuk itu, jadi ن dibuang: تَخَافِي.",
+    "q20": "لَمْ يَنَمْ — Dia tidak tidur. Huruf terakhirnya, م, adalah huruf biasa: ـْ. (Huruf ا di tengah يَنَامُ hilang hanya karena dua huruf mati akan bertemu.) لَنْ membuat نصب, bukan جزم."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tanda جزم bagi فعل yang ditandai?"
+    "q13": {
+      "prompt": "Apa tanda جزم pada kata kerja yang ditandai?",
+      "correct": "Huruf lemah dibuang",
+      "wrong": [
+        "سكون",
+        "Huruf ن dibuang",
+        "كسرة"
+      ]
     },
     "q2": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "“Zaid tidak mengundang seorang pun.” Mana yang benar?"
     },
-    "q3": {
-      "prompt": "فعل mana yang صحيح الآخر?"
+    "q14": {
+      "prompt": "Kata kerja mana yang **tidak** berakhir dengan huruf lemah (ا و ي)?"
     },
     "q4": {
-      "prompt": "Dalam hal apa نصب dan جزم sama pada الأفعال الخمسة?"
+      "prompt": "Pada lima bentuk kata kerja, tanda نصب dan جزم sama. Apa tandanya?",
+      "correct": "Huruf ن dibuang",
+      "wrong": [
+        "Huruf ن tetap ada",
+        "Huruf lemah dibuang",
+        "سكون"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk فعل yang مجزوم"
+    "q15": {
+      "prompt": "Ketuk kata kerja yang مجزوم"
+    },
+    "q16": {
+      "text": "لَمْ يَنْسَ — Dia tidak lupa. Kata kerja ini berstatus {مجزوم} karena لَمْ. Tandanya adalah huruf {الألف} dibuang, dan {الفتحة} sebelumnya menunjukkan huruf yang hilang."
     },
     "q7": {
-      "text": "Yang صحيح الآخر itu مجزوم dengan {السكون}, yang معتل الآخر dengan membuang {حرف العلة}, dan الأفعال الخمسة dengan membuang {النون}"
+      "text": "Tanda جزم: jika huruf terakhirnya biasa, {السكون}. Jika huruf terakhirnya lemah, huruf itu dibuang: حذف {حرف العلة}. Pada lima bentuk kata kerja, حذف {النون}."
     },
-    "q8": {
-      "text": "Masukkan «لم» pada «يَرْمِي»: «لَمْ {يرم} اللَّاعِبُ الكُرَةَ»"
+    "q17": {
+      "text": "Orang tua itu **tidak berjalan** ke masjid. Ubah يَمْشِي (dia berjalan) agar sesuai setelah لَمْ:\nلَمْ {يمش} الشَّيْخُ إِلَى المَسْجِدِ"
     },
     "q9": {
-      "text": "Masukkan «لم» pada «يَلْعَبَانِ»: «الوَلَدَانِ لَمْ {يلعبا}»"
+      "text": "Kedua anak itu **tidak bermain**. Ubah يَلْعَبَانِ (mereka berdua bermain) agar sesuai setelah لَمْ:\nالوَلَدَانِ لَمْ {يلعبا}"
     },
-    "q10": {
-      "text": "Masukkan «لم» pada «يَنْهَى»: «لَمْ {ينه} زَيْدٌ أَخَاهُ»"
+    "q18": {
+      "text": "Zaid **tidak melupakan** saudaranya. Ubah يَنْسَى (dia lupa) agar sesuai setelah لَمْ:\nلَمْ {ينس} زَيْدٌ أَخَاهُ"
     },
-    "q11": {
-      "text": "Masukkan «لا» الناهية pada «تُسْرِعِينَ»: «لَا {تسرعي} فِي الكَلَامِ»"
+    "q19": {
+      "text": "**Jangan takut** kepada dokter! (kepada perempuan) Ubah تَخَافِينَ (kamu takut) agar sesuai setelah لَا:\nلَا {تخافي} مِنَ الطَّبِيبِ"
     },
-    "q12": {
-      "prompt": "فعل mana yang مجزوم dengan سكون?"
+    "q20": {
+      "prompt": "Kata kerja mana yang menunjukkan جزم dengan سكون?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المضارع المجزوم",
+        "text": "Kata kerja berstatus جزم",
         "children": [
           {
-            "text": "صحيح الآخر",
-            "note": "السكون",
+            "text": "huruf terakhir biasa",
+            "note": "سكون",
             "children": [
               {
-                "text": "لَمْ يَكْتُبْ"
+                "text": "لَمْ يَكْتُبْ — dia tidak menulis"
               }
             ]
           },
           {
-            "text": "معتل الآخر",
-            "note": "حذف حرف العلة",
+            "text": "huruf terakhir lemah",
+            "note": "huruf itu dibuang",
             "children": [
               {
-                "text": "لَمْ يَخْشَ",
-                "note": "ألف dibuang"
+                "text": "لَمْ يَنْسَ",
+                "note": "dia tidak lupa: ا dibuang"
               },
               {
                 "text": "لَمْ يَدْعُ",
-                "note": "واو dibuang"
+                "note": "dia tidak mengundang: و dibuang"
               },
               {
-                "text": "لَمْ يَرْمِ",
-                "note": "ياء dibuang"
+                "text": "لَمْ يَمْشِ",
+                "note": "dia tidak berjalan: ي dibuang"
               }
             ]
           },
           {
             "text": "الأفعال الخمسة",
-            "note": "حذف النون",
+            "note": "huruf ن dibuang",
             "children": [
               {
-                "text": "لَمْ يَكْتُبُوا"
+                "text": "لَمْ يَكْتُبُوا — mereka tidak menulis"
               }
             ]
           }
@@ -146,9 +162,42 @@
     },
     {
       "points": [
-        "Harakat sebelum huruf yang dibuang tetap ada sebagai petunjuk.",
-        "Pada الأفعال الخمسة, نصب dan جزم sama: keduanya dengan حذف النون."
+        "Harakat pendek sebelum huruf yang dibuang tetap ada dan menunjukkan huruf yang hilang.",
+        "Lima bentuk kata kerja tampak sama dalam نصب dan جزم: huruf ن dibuang."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Orang sakit itu **tidak kembali**.",
+    "e2": "Siswa itu **tidak lupa** akan janjinya.",
+    "e3": "Direktur itu **tidak mengundang** seorang pun.",
+    "e4": "**Jangan berjalan** ke pasar.",
+    "e5": "**Janganlah kalian takut**.",
+    "e6": "Kamu (perempuan) **tidak berbohong**."
+  },
+  "glossary": {
+    "جزم": "status فعل مضارع; tanda asalnya ـْ",
+    "جازم": "kata yang membuat kata kerja berstatus جزم, seperti لَمْ",
+    "صحيح الآخر": "tidak berakhir dengan huruf lemah",
+    "معتل الآخر": "berakhir dengan huruf lemah: ا و ي",
+    "حرف علة": "salah satu huruf lemah ا و ي",
+    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "حذف حرف العلة": "huruf lemah di akhir dibuang",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف نهي": "“jangan …!”",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "حذف النون": "huruf ن di akhir dibuang"
+  }
 }

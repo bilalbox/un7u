@@ -1,28 +1,28 @@
 {
-  "goal": "Mengenal اسم yang menghilangkan kesamaran kata sebelumnya.",
+  "goal": "Jawablah “Dua puluh **apa**?” dan “Lebih baik **dalam hal apa**?”",
   "cards": [
     {
-      "title": "التمييز",
-      "body": "اسم نكرة yang منصوب dan menjelaskan **maksud** dari kata samar sebelumnya: «اشْتَرَيْتُ عِشْرِينَ **كِتَابًا**». Dua puluh apa?"
+      "title": "Dua puluh apa?",
+      "body": "اِشْتَرَيْتُ عِشْرِينَ — Aku membeli dua puluh … **Dua puluh apa?**\nاِشْتَرَيْتُ عِشْرِينَ **كِتَابًا** — Aku membeli dua puluh **buku**.\nكِتَابًا memperjelas hal yang belum jelas. Kata benda ini disebut **تمييز**. Statusnya منصوب dan tanpa ال."
     },
     {
-      "title": "تمييز الذات",
-      "body": "Datang setelah:\n**bilangan** 11 sampai 99: «أَحَدَ عَشَرَ كَوْكَبًا»\n**timbangan, takaran, dan luas**: «رِطْلٌ زَيْتًا», «فَدَّانٌ أَرْضًا»"
+      "title": "Setelah bilangan atau ukuran • تمييز الذات",
+      "body": "**Bilangan 11 sampai 99**: ثَلَاثُونَ **يَوْمًا** — tiga puluh **hari**. Bentuknya tunggal, seperti dalam bahasa Indonesia.\n**Berat, isi, luas**: لِتْرٌ **لَبَنًا** — satu liter **susu**. Satu liter apa?\nKata ini memperjelas satu kata, yaitu benda (ذات)."
     },
     {
-      "title": "تمييز النسبة",
-      "body": "Menghilangkan kesamaran satu kalimat penuh, dan biasanya merupakan **perubahan** (محوّل) dari kedudukan lain:\n«طَابَ مُحَمَّدٌ **نَفْسًا**» asalnya «طابت نفسُ محمد».\n«أَنَا أَكْثَرُ مِنْكَ **مَالًا**» asalnya «مالي أكثر من مالك»."
+      "title": "Dalam hal apa? • تمييز النسبة",
+      "body": "أَنَا أَكْثَرُ مِنْكَ — Aku lebih banyak daripadamu … **Dalam hal apa?**\nأَنَا أَكْثَرُ مِنْكَ **مَالًا** — **Hartaku** lebih banyak daripada hartamu.\nطَابَ مُحَمَّدٌ **نَفْسًا** — Muhammad tenang **hatinya**. Asalnya “hati Muhammad tenang”.\nDi sini yang diperjelas adalah seluruh kalimat."
     },
     {
       "title": "تمييز atau حال?",
-      "body": "**الحال** menjelaskan keadaan dan menjawab pertanyaan bagaimana.\n**التمييز** menjelaskan zat atau hubungan (نسبة), dan sebelumnya cocok dikira-kirakan «**مِنْ**» atau «من جهة»."
+      "body": "Keduanya منصوب dan tanpa ال. Ajukan pertanyaannya:\nجَاءَ الطِّفْلُ مَسْرُورًا — Anak itu datang dengan gembira. **Bagaimana** keadaannya? حال.\nثَلَاثُونَ طَالِبًا — tiga puluh siswa. **Tiga puluh apa?** تمييز.\nاِزْدَادَ عِلْمًا — Ilmunya bertambah. **Bertambah dalam hal apa?** تمييز."
     }
   ],
   "matn": "تمييز adalah اسم yang منصوب dan menjelaskan zat yang masih samar, seperti «تَصَبَّبَ زَيْدٌ عَرَقًا» (Zaid bercucuran keringat), «تَفَقَّأَ بَكْرٌ شَحْمًا» (Bakr penuh dengan lemak), «طَابَ مُحَمَّدٌ نَفْسًا» (Muhammad tenang jiwanya), «اشْتَرَيْتُ عِشْرِينَ غُلَامًا» (saya membeli dua puluh budak muda), «مَلَكْتُ تِسْعِينَ نَعْجَةً» (saya memiliki sembilan puluh domba betina), dan «زَيْدٌ أَكْرَمُ مِنْكَ أَبًا، وَأَجْمَلُ مِنْكَ وَجْهًا» (ayah Zaid lebih mulia daripada ayahmu, dan wajahnya lebih tampan daripada wajahmu). Ia pasti نكرة, dan hanya datang setelah kalimat sempurna.",
   "glosses": {
     "e1": [
       "di",
-      "kelas itu",
+      "sekolah itu",
       "(ada) tiga puluh",
       "siswa"
     ],
@@ -40,67 +40,67 @@
       "Zaid",
       "lebih baik",
       "daripada kamu",
-      "akhlaknya"
+      "adabnya"
     ],
     "e5": [
-      "memancarkan",
-      "Allah",
-      "bumi",
-      "(menjadi) mata-mata air"
+      "menanami",
+      "lelaki itu",
+      "tanah itu",
+      "(dengan) pohon"
     ]
   },
   "why": {
-    "q1": "Ia menghilangkan kesamaran bilangan «عشرين».",
-    "q2": "Ia menjelaskan apa yang memenuhi wadah itu.",
-    "q3": "Ia menjelaskan maksud dari bilangannya.",
-    "q4": "Asalnya: «طاب هواءُ المكان», jadi ia محوّل dari فاعل.",
-    "q5": "Di sini «علمًا» adalah تمييز محوّل. Adapun «مسرعًا» adalah حال, «علمًا» setelah «طلب» adalah مفعول به, dan setelah «علم» adalah مفعول مطلق.",
-    "q6": "تمييز untuk 11 sampai 99 itu مفرد, نكرة, dan منصوب.",
-    "q7": "Inilah perbedaan keduanya.",
-    "q8": "Asalnya: «اشتعل شيبُ الرأس».",
-    "q9": "Ia تمييز yang مفرد dan منصوب.",
-    "q10": "Ia تمييز untuk timbangan dan منصوب.",
-    "q11": "Inilah asal تمييز yang محوّل."
+    "q12": "Ayah itu membeli dua puluh buku dalam sehari. كِتَابًا menjelaskan dua puluh **apa**.",
+    "q13": "Adab siswa itu bertambah baik di sekolah. أَدَبًا menjelaskan dalam hal apa ia bertambah.",
+    "q14": "Aku punya tiga puluh apel. Tiga puluh apa? Apel. Tidak ada kata kerja yang mengenainya, dan kata ini tidak menunjukkan keadaan seseorang.",
+    "q15": "Harta Zaid lebih banyak daripada hartamu. Tanpa مَالًا kita akan bertanya: lebih banyak apanya? Asalnya “harta Zaid lebih banyak daripada hartamu”.",
+    "q16": "**Ilmu** Zaid lebih banyak daripada ilmumu. Pada yang lain: dia datang **dengan gembira** (bagaimana? حال), dia menuntut **ilmu** (apa? objek), dia bergembira **dengan sungguh gembira** (mengulang perbuatannya: مفعول مطلق).",
+    "q6": "Setelah 11 sampai 99, bahasa Arab memakai bentuk tunggal, tanpa ال, dan منصوب.",
+    "q7": "الذوات berarti “benda, apa sesuatu itu”: dua puluh **buku**. الهيئات berarti “keadaan, bagaimana seseorang”: dia datang **dengan gembira**.",
+    "q17": "محوّل عن berarti “diubah dari”. Pelaku dalam kalimat asal menjadi تمييز.",
+    "q18": "Tunggal setelah 11 sampai 99, dan منصوب: يَوْمًا.",
+    "q19": "Satu liter apa? Air: منصوب, مَاءً. Setelah اء tidak ditulis ا tambahan.",
+    "q20": "Zaid menjadi pelaku, dan ilmu menjelaskan dalam hal apa: عِلْمًا."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk تمييز-nya"
+    "q12": {
+      "prompt": "Dua puluh apa? Ketuk kata yang menjawabnya"
     },
-    "q2": {
-      "prompt": "Ketuk تمييز-nya"
+    "q13": {
+      "prompt": "Bertambah dalam hal apa? Ketuk kata yang menjawabnya"
     },
-    "q3": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q14": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q4": {
-      "prompt": "Apa yang dijelaskan oleh kata yang ditandai?",
-      "correct": "Dari segi apa tempat itu nyaman",
+    "q15": {
+      "prompt": "Apa yang dijelaskan kata yang ditandai?",
+      "correct": "Dalam hal apa Zaid lebih banyak",
       "wrong": [
-        "Keadaan tempat itu",
-        "Waktu nyamannya",
-        "Sebab nyamannya"
+        "Bagaimana keadaan Zaid",
+        "Kapan Zaid menjadi lebih banyak",
+        "Mengapa Zaid lebih banyak"
       ]
     },
-    "q5": {
-      "prompt": "Kalimat mana yang mengandung تمييز?"
+    "q16": {
+      "prompt": "Pada kalimat mana kata terakhir menjawab “dalam hal apa?”"
     },
     "q6": {
-      "prompt": "Kalimat mana yang benar?"
+      "prompt": "“Aku membaca sebelas buku.” Mana yang benar?"
     },
     "q7": {
-      "text": "تمييز adalah اسم yang {منصوب} dan {نكرة} yang menjelaskan kesamaran {الذوات}, sedangkan حال menjelaskan kesamaran {الهيئات}"
+      "text": "تمييز adalah kata benda yang {منصوب} dan {نكرة}. Kata ini memperjelas **benda apa** yang dimaksud: {الذوات}. Sedangkan حال memperjelas **keadaan seseorang**: {الهيئات}."
     },
-    "q8": {
-      "text": "«اشْتَعَلَ الرَّأْسُ شَيْبًا»: «الرأس» adalah {فاعل}, dan «شيبًا» adalah {تمييز} yang محوّل dari {الفاعل}"
+    "q17": {
+      "text": "طَابَ زَيْدٌ نَفْسًا — Zaid tenang hatinya. زَيْدٌ adalah {فاعل}. نَفْسًا menjelaskan dalam hal apa: {تمييز}. Asalnya “hati Zaid tenang”, dengan hati sebagai pelaku: محوّل عن {الفاعل}."
     },
-    "q9": {
-      "text": "Lengkapi dari «يَوْم»: «صُمْتُ ثَلَاثِينَ {يوما}»"
+    "q18": {
+      "text": "Aku bepergian selama tiga puluh **hari**. Sesuaikan يَوْم setelah ثَلَاثِينَ:\nسَافَرْتُ ثَلَاثِينَ {يوما}"
     },
-    "q10": {
-      "text": "Lengkapi dari «ذَهَب»: «اشْتَرَتْ مِثْقَالًا {ذهبا}»"
+    "q19": {
+      "text": "Anak itu minum satu liter **air**. Sesuaikan مَاء:\nشَرِبَ الوَلَدُ لِتْرًا {ماء/ماءا}"
     },
-    "q11": {
-      "text": "Ubah فاعل menjadi تمييز: «حَسُنَ خُلُقُ زَيْدٍ» → «حَسُنَ زَيْدٌ {خلقا}»"
+    "q20": {
+      "text": "Ilmu Zaid bertambah → Zaid bertambah **ilmunya**.\nاِزْدَادَ عِلْمُ زَيْدٍ → اِزْدَادَ زَيْدٌ {علما}"
     }
   },
   "summary": [
@@ -109,34 +109,34 @@
         "text": "التمييز",
         "children": [
           {
-            "text": "تمييز الذات",
-            "note": "menjelaskan satu kata",
+            "text": "“dua puluh apa?”",
+            "note": "memperjelas satu kata (تمييز الذات)",
             "children": [
               {
                 "text": "setelah bilangan",
-                "note": "عِشْرُونَ **كِتَابًا**"
+                "note": "عِشْرُونَ **كِتَابًا** — dua puluh buku"
               },
               {
                 "text": "setelah ukuran",
-                "note": "لِتْرٌ **لَبَنًا**"
+                "note": "لِتْرٌ **لَبَنًا** — satu liter susu"
               }
             ]
           },
           {
-            "text": "تمييز النسبة",
-            "note": "menjelaskan satu kalimat",
+            "text": "“dalam hal apa?”",
+            "note": "memperjelas kalimat (تمييز النسبة)",
             "children": [
               {
-                "text": "dari فاعل",
-                "note": "طَابَ زَيْدٌ **نَفْسًا**"
+                "text": "asalnya pelaku",
+                "note": "طَابَ زَيْدٌ **نَفْسًا** — Zaid tenang hatinya"
               },
               {
-                "text": "dari مفعول",
-                "note": "فَجَّرَ الأَرْضَ **عُيُونًا**"
+                "text": "asalnya objek",
+                "note": "زَرَعَ الأَرْضَ **شَجَرًا** — dia menanami tanah itu dengan pohon"
               },
               {
-                "text": "dari مبتدأ",
-                "note": "أَنَا أَكْثَرُ **مَالًا**"
+                "text": "asalnya مبتدأ",
+                "note": "أَنَا أَكْثَرُ **مَالًا** — hartaku lebih banyak"
               }
             ]
           }
@@ -145,9 +145,38 @@
     },
     {
       "points": [
-        "Ia نكرة dan منصوب, serta مفرد setelah bilangan 11 sampai 99.",
-        "حال menjelaskan **keadaan**, sedangkan تمييز menjelaskan **zat atau hubungan (نسبة)**."
+        "Statusnya منصوب dan tanpa ال, serta tunggal setelah 11 sampai 99.",
+        "حال menjawab **“bagaimana keadaannya?”**. تمييز menjawab **“apa?”** atau **“dalam hal apa?”**"
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Ada tiga puluh **siswa** di sekolah itu.",
+    "e2": "Orang mukmin itu bertambah **imannya**.",
+    "e3": "Aku minum satu liter **susu**.",
+    "e4": "**Adab** Zaid lebih baik daripada adabmu.",
+    "e5": "Lelaki itu menanami tanah itu **dengan pohon**."
+  },
+  "glossary": {
+    "تمييز": "menjelaskan apa atau dalam hal apa: “dua puluh **buku**”",
+    "تمييز الذات": "memperjelas satu kata: dua puluh apa?",
+    "تمييز النسبة": "memperjelas kalimat: dalam hal apa?",
+    "حال": "keadaan seseorang saat perbuatan terjadi",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "منصوب": "berstatus نصب",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مبتدأ مؤخر": "مبتدأ yang diakhirkan",
+    "مرفوع": "berstatus رفع",
+    "واو": "huruf و sebagai tanda",
+    "فتحة": "harakat a (ـَ)",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ"
+  }
 }

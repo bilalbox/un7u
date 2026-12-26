@@ -1,21 +1,21 @@
 {
-  "goal": "Membedakan اسم yang menunjuk sesuatu yang tertentu dan اسم yang umum bagi jenisnya.",
+  "goal": "Bedakan “yang sudah kita ketahui” (معرفة) dari “yang mana saja” (نكرة).",
   "cards": [
     {
-      "title": "النكرة والمعرفة",
-      "body": "**نكرة**: اسم yang umum, tidak menunjuk sesuatu yang tertentu: «رَجُلٌ، مَدِينَةٌ».\n**معرفة**: اسم yang menunjuk sesuatu yang tertentu: «زَيْدٌ، المَدِينَةُ»."
+      "title": "Lelaki yang mana? • نكرة dan معرفة",
+      "body": "رَأَيْتُ **رَجُلًا** — Aku melihat **seorang lelaki**. Lelaki yang mana? Belum diketahui. Kata ini **نكرة** (tak tentu).\nفَعَرَفَنِي **الرَّجُلُ** — lalu **lelaki itu** mengenaliku. Sekarang jelas: lelaki yang baru disebut. Kata ini **معرفة** (tentu)."
     },
     {
-      "title": "Lima jenis معرفة",
-      "body": "**ضمير**: «أَنَا، هُوَ».\n**علم**: «زَيْد، مَكَّة».\n**مبهم**: اسم إشارة «هَذَا» dan اسم موصول «الَّذِي».\n**Yang diberi «ال»**: «الرَّجُلُ».\n**Yang menjadi مضاف kepada salah satunya**, yaitu اسم yang disandarkan kepada اسم setelahnya: «كِتَابُ زَيْدٍ»."
+      "title": "Lima jenis kata yang tentu • المعارف",
+      "body": "**ضمير** — kata ganti: أَنَا (aku), هُوَ (dia)\n**علم** — nama: زَيْد (Zaid), مَكَّة (Makkah)\n**مبهم** — kata tunjuk dan penghubung: هَذَا (ini), الَّذِي (orang yang)\n**ال** — الرَّجُلُ (lelaki itu)\n**مضاف** — kata benda yang disandarkan pada salah satunya: كِتَابُ زَيْدٍ (buku Zaid). Kita tahu buku siapa."
     },
     {
-      "title": "Bagaimana mengenali نكرة?",
-      "body": "Coba masukkan **ال**: «كِتَابٌ» → «الكِتَابُ», berarti ia نكرة. Kita tidak mengatakan «الأنا» atau «الهذا»."
+      "title": "Cara cepat mengenali نكرة",
+      "body": "Coba tambahkan **ال**:\nكِتَابٌ (sebuah buku) → **الـ**كِتَابُ (buku itu). Bisa, jadi كِتَابٌ adalah نكرة.\nKita tidak bisa menambahkan ال pada هُوَ (dia) atau هَذَا (ini), karena keduanya sudah معرفة."
     },
     {
-      "title": "مضاف kepada نكرة",
-      "body": "«كِتَابُ **طَالِبٍ**» tetap نكرة karena disandarkan kepada نكرة, sedangkan «كِتَابُ **الطَّالِبِ**» adalah معرفة."
+      "title": "Buku siapa? • مضاف",
+      "body": "كِتَابُ **طَالِبٍ** — buku **seorang siswa**. Siswa yang mana? Belum diketahui, jadi buku itu tetap نكرة.\nكِتَابُ **الطَّالِبِ** — buku **siswa itu**. Siswanya diketahui, jadi bukunya juga: معرفة.\nKata kedua menentukan keduanya."
     }
   ],
   "matn": "معرفة ada lima: اسم yang مضمر, seperti «أَنَا» (saya) dan «أَنْتَ» (kamu); اسم yang berupa علم, seperti «زَيْدٍ» (Zaid) dan «مَكَّةَ» (Makkah); اسم yang مبهم, seperti «هَذَا» (ini), «هَذِهِ» (ini, muannas), dan «هَؤُلَاءِ» (mereka ini); اسم yang memiliki الألف واللام, seperti «الرَّجُلِ» (laki-laki itu) dan «الغُلَامِ» (anak muda itu); dan kata yang menjadi مضاف kepada salah satu dari keempatnya.\nنكرة adalah setiap اسم yang umum dalam jenisnya, tidak khusus untuk satu saja tanpa yang lain. Mudahnya, ia adalah setiap kata yang bisa dimasuki الألف واللام, seperti «الرَّجُلِ» (laki-laki itu) dan «الفَرَسِ» (kuda itu).",
@@ -23,12 +23,12 @@
     "e1": [
       "kamu",
       "(adalah) teman",
-      "yang setia"
+      "yang dermawan"
     ],
     "e2": [
       "Makkah",
       "(adalah) kota",
-      "yang diberkahi"
+      "yang indah"
     ],
     "e3": [
       "ini",
@@ -41,113 +41,113 @@
       "berhasil"
     ],
     "e5": [
-      "aku bertemu",
+      "aku melihat",
       "seorang lelaki",
       "lalu mengenaliku",
       "lelaki itu"
     ]
   },
   "why": {
-    "q1": "مبهم mencakup أسماء الإشارة dan الأسماء الموصولة.",
-    "q2": "Umum dan dapat menerima «ال».",
-    "q3": "Ia disandarkan kepada معرفة, maka menjadi معرفة.",
-    "q4": "Yang menjadi مضاف kepada نكرة tidak menjadi معرفة.",
-    "q5": "Menunjuk orang tertentu dengan namanya, sedangkan «بلد» dan «بعيد» adalah نكرة.",
-    "q6": "Ia dapat menerima «ال», sedangkan «حديقتنا» menjadi معرفة karena disandarkan kepada ضمير.",
-    "q7": "ضمير termasuk معرفة.",
-    "q8": "مبهم adalah اسم إشارة dan اسم موصول.",
-    "q9": "Ini cara penulis matan memudahkan pemula.",
-    "q10": "Masuknya «ال» menjadikan نكرة sebagai معرفة.",
-    "q11": "Semuanya termasuk مبهم menurut penulis matan.",
-    "q12": "ضمير, علم, dan اسم إشارة semuanya معرفة, walaupun علم-nya ber-تنوين."
+    "q13": "“Mereka ini siswa.” هَؤُلَاءِ (mereka ini) menunjuk orang tertentu, jadi kita tahu siapa yang dimaksud. Penulis memasukkan kata tunjuk ke dalam المبهم.",
+    "q14": "مَدِينَةٌ berarti “sebuah kota” dan bisa diberi ال. مَكَّةُ adalah nama, المَدِينَةُ berarti “kota itu”, dan مَدِينَتُنَا “kota kami”: semuanya tertentu.",
+    "q15": "بَابُ المَسْجِدِ — pintu masjid **itu**. Masjidnya diketahui, jadi pintunya juga. Pada بَابُ مَسْجِدٍ (pintu **sebuah** masjid) belum diketahui. البَابُ menjadi tentu karena ال miliknya sendiri.",
+    "q16": "Pena siapa? Milik seorang siswa, entah siapa. Kata yang disandarkan pada نكرة tidak menjadi معرفة.",
+    "q17": "Ali bepergian ke kota yang jauh. عَلِيٌّ adalah orang tertentu meskipun memiliki تنوين. Pada nama, تنوين tidak berarti “seorang”.",
+    "q18": "Di rumah kami ada seorang tamu. Tamu yang mana? Belum disebutkan, dan kata ini bisa diberi ال: الضَّيْفُ. بَيْتِنَا (rumah kami) adalah معرفة karena disandarkan pada “kami”.",
+    "q19": "Kami adalah teman-teman direktur itu. نَحْنُ (kami) adalah kata ganti, dan setiap ضمير termasuk معرفة.",
+    "q8": "Kata ganti, nama, kata tunjuk atau penghubung, ال, dan yang disandarkan pada salah satunya.",
+    "q9": "شائع berarti “umum bagi seluruh jenisnya”: رَجُلٌ bisa berarti lelaki mana saja. Ini cara mudah dari penulis untuk pemula.",
+    "q10": "ال membuat kata ini معرفة, dan تنوين hilang: الكِتَابُ.",
+    "q20": "جَاءَ الرَّجُلُ — Lelaki **itu** datang. Pada yang lain artinya “seorang lelaki” atau “seorang lelaki yang dermawan”: sifatnya disebut, tetapi kita belum tahu siapa dia.",
+    "q11": "موصول berarti “dihubungkan”: “orang yang …” memerlukan klausa lanjutannya. Semuanya termasuk معرفة."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis معرفة pada kata yang ditandai?",
-      "correct": "مبهم, yaitu اسم إشارة",
+    "q13": {
+      "prompt": "Mengapa kata yang ditandai termasuk معرفة?",
+      "correct": "Kata tunjuk: اسم إشارة",
       "wrong": [
-        "علم",
-        "ضمير",
-        "معرفة karena إضافة"
+        "Nama: علم",
+        "Kata ganti: ضمير",
+        "Disandarkan pada kata lain: مضاف"
       ]
     },
-    "q2": {
-      "prompt": "اسم mana yang نكرة?"
+    "q14": {
+      "prompt": "Kata mana yang نكرة, yaitu yang mana saja, bukan yang tertentu?"
     },
-    "q3": {
-      "prompt": "اسم mana yang menjadi معرفة karena إضافة?"
+    "q15": {
+      "prompt": "Kata mana yang معرفة karena kata setelahnya?"
     },
-    "q4": {
-      "prompt": "Mengapa «قَلَم» tetap نكرة dalam «قَلَمُ طَالِبٍ»?",
-      "correct": "Karena disandarkan kepada نكرة",
+    "q16": {
+      "prompt": "قَلَمُ طَالِبٍ — pena seorang siswa. Mengapa قَلَمُ tetap نكرة?",
+      "correct": "“Seorang siswa” juga نكرة",
       "wrong": [
-        "Karena tidak ber-تنوين",
-        "Karena مرفوع",
-        "Karena ia علم"
+        "Tidak memiliki تنوين",
+        "Berstatus مرفوع",
+        "Merupakan nama"
       ]
     },
-    "q5": {
-      "prompt": "Ketuk علم-nya"
+    "q17": {
+      "prompt": "Ketuk nama (علم)"
     },
-    "q6": {
-      "prompt": "Ketuk نكرة-nya"
+    "q18": {
+      "prompt": "Ketuk kata yang نكرة"
     },
-    "q7": {
-      "prompt": "Ketuk ضمير منفصل-nya"
+    "q19": {
+      "prompt": "Ketuk kata ganti (ضمير)"
     },
     "q8": {
-      "text": "معرفة ada lima: ضمير, {^العلم}, {^المبهم}, yang diberi «ال», dan yang menjadi مضاف kepada {معرفة}"
+      "text": "Ada lima jenis kata yang tentu: kata ganti (الضمير), nama ({^العلم}), kata seperti “ini” dan “yang” ({^المبهم}), kata dengan ال, dan kata yang disandarkan pada {معرفة}."
     },
     "q9": {
-      "text": "نكرة adalah setiap اسم yang {شائع} dalam jenisnya, dan dikenali karena dapat menerima {الألف واللام}"
+      "text": "نكرة bisa berarti yang mana saja dari jenisnya ({شائع}). Cirinya: bisa menerima ال ({الألف واللام})."
     },
     "q10": {
-      "text": "Jadikan معرفة: «كِتَابٌ» → {الكتاب}"
+      "text": "Ubah “sebuah buku” menjadi “buku itu”: كِتَابٌ → {الكتاب}"
+    },
+    "q20": {
+      "prompt": "Kalimat mana yang membicarakan lelaki yang sudah kita ketahui?"
     },
     "q11": {
-      "text": "«الَّذِي», «الَّتِي», dan «الَّذِينَ» termasuk أسماء {موصولة/موصول}"
-    },
-    "q12": {
-      "prompt": "Urutkan dari معرفة ke نكرة: pasangan mana yang benar?"
+      "text": "الَّذِي, الَّتِي, dan الَّذِينَ sama-sama berarti “yang” dan dihubungkan dengan klausa. Lengkapi namanya: أسماء {موصولة/موصول}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الاسم",
+        "text": "اسم",
         "children": [
           {
-            "text": "النكرة",
-            "note": "umum, menerima «ال»",
+            "text": "نكرة",
+            "note": "yang mana saja; menerima ال",
             "children": [
               {
-                "text": "رَجُلٌ، مَدِينَةٌ"
+                "text": "رَجُلٌ seorang lelaki, مَدِينَةٌ sebuah kota"
               }
             ]
           },
           {
-            "text": "المعرفة",
-            "note": "tertentu",
+            "text": "معرفة",
+            "note": "yang tertentu",
             "children": [
               {
-                "text": "الضمير",
-                "note": "أَنَا، هُوَ"
+                "text": "ضمير",
+                "note": "أَنَا aku, هُوَ dia"
               },
               {
-                "text": "العلم",
-                "note": "زَيْد، مَكَّة"
+                "text": "علم",
+                "note": "زَيْد Zaid, مَكَّة Makkah"
               },
               {
-                "text": "المبهم",
-                "note": "هَذَا، الَّذِي"
+                "text": "مبهم",
+                "note": "هَذَا ini, الَّذِي orang yang"
               },
               {
-                "text": "المعرّف بـ«ال»",
-                "note": "الرَّجُلُ"
+                "text": "ال",
+                "note": "الرَّجُلُ — lelaki itu"
               },
               {
-                "text": "المضاف إلى معرفة",
-                "note": "كِتَابُ زَيْدٍ"
+                "text": "مضاف pada معرفة",
+                "note": "كِتَابُ زَيْدٍ — buku Zaid"
               }
             ]
           }
@@ -156,9 +156,39 @@
     },
     {
       "points": [
-        "Yang menjadi مضاف kepada نكرة tetap نكرة: «كِتَابُ طَالِبٍ».",
-        "تنوين tidak selalu berarti نكرة: «زَيْدٌ» adalah معرفة."
+        "Jika disandarkan pada نكرة, kata itu tetap نكرة: كِتَابُ طَالِبٍ — buku seorang siswa.",
+        "تنوين tidak selalu berarti “seorang” atau “sebuah”: زَيْدٌ memilikinya, padahal nama adalah معرفة."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Kamu** adalah **teman yang dermawan**.",
+    "e2": "**Makkah** adalah **kota yang indah**.",
+    "e3": "**Ini** **mobil direktur itu**.",
+    "e4": "**Orang yang** berhasil telah datang.",
+    "e5": "Aku melihat **seorang lelaki**, lalu **lelaki itu** mengenaliku."
+  },
+  "glossary": {
+    "معرفة": "tentu, seperti “anak itu”",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "ضمير": "kata ganti: “dia”, “kamu”, “aku”",
+    "علم": "nama, seperti “Zaid”",
+    "مبهم": "perlu penjelas: “ini”, “yang”",
+    "اسم إشارة": "kata tunjuk: “ini”, “itu”",
+    "اسم موصول": "“orang yang, apa yang”",
+    "مضاف": "kata pertama dalam “X milik Y”",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)"
+  }
 }

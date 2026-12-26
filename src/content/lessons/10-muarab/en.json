@@ -1,25 +1,25 @@
 {
-  "goal": "Tell apart the word whose ending changes and the word whose ending always stays the same.",
+  "goal": "Tell words whose ending changes (معرب) from words whose ending never does (مبني).",
   "cards": [
     {
-      "title": "المعرب",
-      "body": "A word whose **ending changes** when its place in the sentence changes:\n«حَضَرَ **الضَّيْفُ**»\n«أَكْرَمْتُ **الضَّيْفَ**»\n«ذَهَبْتُ إِلَى **الضَّيْفِ**»"
+      "title": "The ending changes • المعرب",
+      "body": "وَصَلَ **الضَّيْفُ** — **The guest** arrived.\nرَأَيْتُ **الضَّيْفَ** — I saw **the guest**.\nذَهَبْتُ إِلَى **الضَّيْفِ** — I went to **the guest**.\nThe guest arrives, is seen, is visited: a new job each time, and a new ending ـُ ـَ ـِ. A word like this is **معرب**."
     },
     {
-      "title": "المبني",
-      "body": "A word whose **ending always stays the same**, wherever it stands:\n«حَضَرَ **هَؤُلَاءِ**»\n«أَكْرَمْتُ **هَؤُلَاءِ**»\n«ذَهَبْتُ إِلَى **هَؤُلَاءِ**»"
+      "title": "The ending stays • المبني",
+      "body": "وَصَلَ **هَؤُلَاءِ** — **These people** arrived.\nرَأَيْتُ **هَؤُلَاءِ** — I saw **these people**.\nذَهَبْتُ إِلَى **هَؤُلَاءِ** — I went to **these people**.\nThe same three jobs, but the end is always ـِ. A word like this is **مبني**: “built”, fixed like a wall."
     },
     {
-      "title": "المعربات",
-      "body": "**Most اسم**: «رَجُل، كِتَاب، مُحَمَّد».\n**The فعل مضارع**: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ», unless it is joined to نون النسوة or نون التوكيد, in which case it is مبني."
+      "title": "What changes?",
+      "body": "**Most nouns**: رَجُل (man), كِتَاب (book), مُحَمَّد (Muhammad).\n**The فعل مضارع** too:\nيَكْتُبُ — he writes\nلَنْ يَكْتُبَ — he will not write\nلَمْ يَكْتُبْ — he did not write\nThe exception is a مضارع with the ن of “they (women)” or the ن of emphasis at its end. That is مبني."
     },
     {
-      "title": "المبنيات",
-      "body": "Every **حرف**, the فعل **ماضٍ**, and the فعل **أمر**.\nFrom the اسم: the **ضمير**, the **اسم إشارة**, the **اسم موصول**, the اسم استفهام, and the اسم شرط, with a few exceptions."
+      "title": "What stays fixed?",
+      "body": "**Every حرف**: مِنْ (from), هَلْ …?\n**The past and the command**: كَتَبَ (he wrote), اُكْتُبْ (write!)\nA few groups of nouns: **pronouns** (هُوَ he), **pointing words** (هَذَا this), **connecting words** (الَّذِي who), and words for asking and for “whoever, whatever”, with few exceptions."
     },
     {
-      "title": "How do you recognise it?",
-      "body": "Put the word in three places: «حَضَرَ …», «رَأَيْتُ …», «مَرَرْتُ بِـ…», then look at its ending: does it change or stay the same?"
+      "title": "Test any word",
+      "body": "Put it in three places and listen to its end:\nوَصَلَ … — … arrived\nرَأَيْتُ … — I saw …\nذَهَبْتُ إِلَى … — I went to …\nThree different endings: معرب. Always the same: مبني."
     }
   ],
   "glosses": {
@@ -28,7 +28,7 @@
       "the guest"
     ],
     "e2": [
-      "I honoured",
+      "I saw",
       "the guest"
     ],
     "e3": [
@@ -41,7 +41,7 @@
       "these (people)"
     ],
     "e5": [
-      "I honoured",
+      "I saw",
       "these (people)"
     ],
     "e6": [
@@ -50,76 +50,76 @@
       "these (people)"
     ]
   },
-  "why": {
-    "q1": "We say «كِتَابٌ، كِتَابًا، كِتَابٍ», so its ending changes.",
-    "q2": "It is an اسم إشارة, and it always ends in a فتحة.",
-    "q3": "Its ending changes: «يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ».",
-    "q4": "The ending of a حرف does not change, wherever it stands.",
-    "q5": "First it was the فاعل, then it became the مفعول به.",
-    "q6": "The اسم إشارة is مبني. «من» is مبني too, but it is a حرف.",
-    "q7": "«من» is an اسم استفهام and «هذا» is an اسم إشارة. Both are مبني.",
-    "q8": "It is مضارع, while «جلس» is ماضٍ and مبني.",
-    "q9": "This is the first thing to look at when you give the إعراب of a word.",
-    "q10": "Most اسم are معرب.",
-    "q11": "Its opposite is معرب.",
-    "q12": "Every ضمير is مبني."
-  },
   "notice": {
-    "e1": "Look at the end of «الضيف», then compare it with its ending in the next two examples.",
-    "e2": "Is the end of «الضيف» still the same as before?",
-    "e3": "How many vowel marks have you now seen at the end of «الضيف»?",
-    "e4": "We have put «هؤلاء» in the place of «الضيف». Look at its ending.",
-    "e5": "Did the end of «هؤلاء» change as the end of «الضيف» did?",
-    "e6": "So what is the difference between «الضيف» and «هؤلاء»?"
+    "e1": "Look at the last vowel mark of الضَّيْفُ (the guest). Compare it with the next two examples.",
+    "e2": "It is the same guest. Is the ending still the same?",
+    "e3": "How many different endings has this word had so far?",
+    "e4": "Now هَؤُلَاءِ (these people) takes the guest’s place. Look at its ending.",
+    "e5": "Did هَؤُلَاءِ change, as الضَّيْفَ did in the same place?",
+    "e6": "So how do الضَّيْف and هَؤُلَاءِ differ?"
+  },
+  "why": {
+    "q1": "We say كِتَابٌ, كِتَابًا, كِتَابٍ (a book), depending on its job. هَذَا (this), الَّذِي (who) and نَحْنُ (we) look the same everywhere.",
+    "q13": "أُولَئِكَ (those people) is a pointing word and always ends in ـَ. The door, the market and Muhammad change: بَابٌ, بَابًا, بَابٍ.",
+    "q3": "The مضارع changes: يَكْتُبُ (he writes), لَنْ يَكْتُبَ (he will not write), لَمْ يَكْتُبْ (he did not write). The past (الماضي) and the command (الأمر) are مبني.",
+    "q4": "A حرف has no job like doer or object, so nothing can change its ending.",
+    "q14": "First the doctor does the action (فاعل, ـُ). Then the doctor is the one thanked (مفعول به, ـَ).",
+    "q15": "These people arrived from the city. هَؤُلَاءِ is a pointing word: always ـِ. مِنَ is مبني too, but it is a حرف, not an اسم.",
+    "q7": "Who is this man? الرَّجُلُ can become الرَّجُلَ or الرَّجُلِ. مَنْ (who?) and هَذَا (this) never change.",
+    "q8": "The old man sat reading. يَقْرَأُ (he reads) is a مضارع, so its ending can change. جَلَسَ (he sat) is past and مبني.",
+    "q9": "Ask this first about any word. معربة and مبنية are the feminine forms, because كلمة (word) is feminine.",
+    "q10": "Names of countries and of people are normally معرب, like most nouns.",
+    "q11": "مبني means “built”: its ending stands still like a building. The opposite is معرب.",
+    "q12": "They are pronouns: ضمير, plural ضمائر. Every pronoun is مبني."
   },
   "questions": {
     "q1": {
-      "prompt": "Which اسم is معرب?"
+      "prompt": "Which word changes its ending (معرب)?"
     },
-    "q2": {
-      "prompt": "Which اسم is مبني?"
+    "q13": {
+      "prompt": "Which word keeps one ending (مبني)?"
     },
     "q3": {
-      "prompt": "Which فعل is معرب?"
+      "prompt": "Which verb changes its ending (معرب)?"
     },
     "q4": {
-      "prompt": "What is the ruling for حروف such as «مِنْ» and «هَلْ»?",
-      "correct": "All of them are مبني",
+      "prompt": "Words such as مِنْ (from) and هَلْ (…?) are حرف. Do their endings change?",
+      "correct": "Never: every حرف is مبني",
       "wrong": [
-        "All of them are معرب",
-        "Some are معرب and some are مبني",
-        "They are معرب when they come after a فعل"
+        "Always: every حرف is معرب",
+        "Some do and some don’t",
+        "Only after a verb"
       ]
     },
-    "q5": {
-      "prompt": "Why do we say «حَضَرَ الطَّبِيبُ» and then «شَكَرْتُ الطَّبِيبَ»?",
-      "correct": "Because «الطبيب» is معرب, so its ending changes with its place",
+    "q14": {
+      "prompt": "وَصَلَ الطَّبِيبُ — The doctor arrived. شَكَرْتُ الطَّبِيبَ — I thanked the doctor. Why did the ending change?",
+      "correct": "The word is معرب and has a new job",
       "wrong": [
-        "Because «الطبيب» is مبني, so its ending stays the same",
-        "Because the second is a different doctor",
-        "Because the فعل in both sentences is ماضٍ"
+        "The word is مبني",
+        "It is a different doctor",
+        "Both verbs are past"
       ]
     },
-    "q6": {
+    "q15": {
       "prompt": "Tap the اسم that is مبني"
     },
     "q7": {
       "prompt": "Tap the اسم that is معرب"
     },
     "q8": {
-      "prompt": "Tap the فعل that is معرب"
+      "prompt": "Tap the verb that is معرب"
     },
     "q9": {
-      "text": "A word whose ending changes with its place is called {معربة}, and one whose ending always stays the same is called {مبنية}"
+      "text": "A word whose ending changes with its job is {معربة}. A word whose ending stays the same is {مبنية}."
     },
     "q10": {
-      "text": "Among the اسم that are مبني: {^الضمائر}, {^أسماء الإشارة}, and الأسماء الموصولة"
+      "text": "These nouns are مبني: pronouns such as “he” ({^الضمائر}), pointing words such as “this” ({^أسماء الإشارة}), and connecting words such as “who” (الأسماء الموصولة)."
     },
     "q11": {
-      "text": "An اسم whose ending always stays the same is called an اسم {مبنيا/مبني/المبني}"
+      "text": "هَؤُلَاءِ keeps the same ending everywhere. What do we call an اسم like this? {مبنيا/مبني/المبني}"
     },
     "q12": {
-      "text": "«هُوَ», «أَنْتَ», and «نَحْنُ» are مبني because they are {ضمائر/ضمير/الضمائر}"
+      "text": "هُوَ (he), أَنْتَ (you) and نَحْنُ (we) are all مبني. What kind of word are they? Type it in Arabic: {ضمائر/ضمير/الضمائر}"
     }
   },
   "summary": [
@@ -127,38 +127,63 @@
       "table": {
         "head": [
           "",
-          "المعرب",
-          "المبني"
+          "معرب",
+          "مبني"
         ],
         "rows": [
           [
-            "Its ending",
-            "changes",
-            "stays the same"
+            "Ending",
+            "Changes",
+            "Stays the same"
           ],
           [
-            "اسم",
-            "most of them",
-            "ضمير, إشارة, موصول"
+            "Nouns",
+            "Most of them",
+            "Pronouns, “this”, “who”"
           ],
           [
-            "فعل",
-            "المضارع",
-            "ماضٍ and أمر"
+            "Verbs",
+            "مضارع: يَكْتُبُ",
+            "Past and command: كَتَبَ, اُكْتُبْ"
           ],
           [
             "حرف",
-            "none",
-            "all of them"
+            "None",
+            "All of them"
           ]
         ]
       }
     },
     {
       "points": [
-        "The مضارع becomes مبني when it is joined to نون النسوة or نون التوكيد.",
-        "To check a word, put it in three places and look at its ending."
+        "A مضارع is مبني when the ن of “they (women)” or the ن of emphasis is attached.",
+        "To test a word, say it after “… arrived”, “I saw …” and “I went to …”, and watch its ending."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**The guest** arrived.",
+    "e2": "I saw **the guest**.",
+    "e3": "I went **to the guest**.",
+    "e4": "**These people** arrived.",
+    "e5": "I saw **these people**.",
+    "e6": "I went **to these people**."
+  },
+  "glossary": {
+    "معرب": "a word whose ending changes",
+    "مبني": "a word whose ending stays fixed",
+    "مضارع": "the form for the present or future",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "اسم إشارة": "pointing word: “this”, “these”"
+  }
 }

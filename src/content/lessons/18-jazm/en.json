@@ -1,29 +1,29 @@
 {
-  "goal": "Know when the مضارع is مجزوم with a سكون and when with حذف.",
+  "goal": "Know when a verb shows جزم with a سكون, and when with something missing.",
   "cards": [
     {
-      "title": "السكون",
-      "body": "The sign of جزم for a مضارع that is **صحيح الآخر**, meaning that it does not end in ألف, واو, or ياء: «لَمْ يَكْتُبْ»."
+      "title": "Silence at the end • السكون",
+      "body": "يَكْتُب**ُ** — he writes\n**لَمْ** يَكْتُب**ْ** — he **did not** write\n**لَا** تَكْذِب**ْ** — **don’t** lie!\nلَمْ (did not) and لَا (don’t!) put the verb in **جزم**. If its last letter is an ordinary one, the vowel goes away: ـْ."
     },
     {
-      "title": "حذف حرف العلة",
-      "body": "The sign of جزم for a مضارع that is **معتل الآخر**, while the vowel mark before it stays to point to it:\n«يَخْشَى» → «لَمْ يَخْشَ»\n«يَدْعُو» → «لَمْ يَدْعُ»\n«يَرْمِي» → «لَمْ يَرْمِ»"
+      "title": "A weak letter falls off • حذف حرف العلة",
+      "body": "Verbs that end in ا, و or ي lose that letter. The short vowel before it stays and tells you what is missing:\nيَنْسَى — he forgets → لَمْ يَنْس**َ** — he did not forget\nيَدْعُو — he invites → لَمْ يَدْع**ُ** — he did not invite\nيَمْشِي — he walks → لَمْ يَمْش**ِ** — he did not walk"
     },
     {
-      "title": "حذف النون",
-      "body": "The sign of جزم for **الأفعال الخمسة**, just like their sign of نصب: «يَكْتُبَانِ» → «لَمْ يَكْتُبَا»."
+      "title": "The ن falls off • حذف النون",
+      "body": "يَكْتُبَا**نِ** — they two write\nلَمْ يَكْتُبَا — they two did not write\nThe five verb forms do the same as in نصب: they lose their ن."
     },
     {
-      "title": "One rule for all of them",
-      "body": "الأفعال الخمسة: they are مرفوع with ثبوت النون, and منصوب and مجزوم with حذف النون."
+      "title": "One rule for the five verb forms",
+      "body": "رفع: the ن **stays** — يَكْتُبُو**نَ** (they write)\nنصب: the ن **goes** — لَنْ يَكْتُبُوا (they will not write)\nجزم: the ن **goes** — لَمْ يَكْتُبُوا (they did not write)\nThe word in front tells نصب and جزم apart."
     }
   ],
   "matn": "جزم has two signs: the سكون and dropping a letter (حذف). The سكون is a sign of جزم in the فعل مضارع that is صحيح الآخر. حذف is a sign of جزم in the فعل مضارع that is معتل الآخر, and in الأفعال الخمسة, whose رفع is shown by keeping the نون.",
   "glosses": {
     "e1": [
-      "was not",
-      "late",
-      "the train"
+      "did not",
+      "come back",
+      "the sick man"
     ],
     "e2": [
       "did not",
@@ -33,18 +33,19 @@
     ],
     "e3": [
       "did not",
-      "complain of",
-      "the patient",
-      "the pain"
+      "invite",
+      "the manager",
+      "anyone"
     ],
     "e4": [
       "do not",
       "walk",
-      "arrogantly"
+      "to",
+      "the market"
     ],
     "e5": [
       "do not",
-      "despair"
+      "be afraid (you all)"
     ],
     "e6": [
       "did not",
@@ -52,92 +53,107 @@
     ]
   },
   "why": {
-    "q1": "It was «يقضي», and the كسرة points to the ياء that was dropped.",
-    "q2": "The واو is dropped because of جزم, and the ضمة stays to point to it.",
-    "q3": "It ends in لام, which is not a حرف علة. The همزة is not a حرف علة either.",
-    "q4": "«لن يكتبوا» and «لم يكتبوا».",
-    "q5": "«لم» comes before it, and its sign of جزم is the سكون on the راء.",
-    "q6": "It was «يسعى».",
-    "q7": "There are two signs, سكون and حذف, and حذف is of two kinds.",
-    "q8": "The ياء is dropped because of جزم.",
-    "q9": "The نون is dropped because of جزم, and the ألف is the فاعل.",
-    "q10": "The ألف is dropped because of جزم, and the فتحة on the هاء points to it.",
-    "q11": "It is one of الأفعال الخمسة, so its جزم is with حذف النون.",
-    "q12": "«ينام» ends in a ميم, which is صحيح. The ألف in the middle was dropped because two سكون met, not because of جزم."
+    "q13": "The child did not walk to school. It was يَمْشِي. لَمْ took the ي away, and the ـِ that is left shows which letter is missing.",
+    "q2": "يَدْعُو (he invites) ends in و. After لَمْ the و goes and the ـُ stays: يَدْعُ.",
+    "q14": "يَسْأَلُ (he asks) ends in ل. The hamza in the middle is not a weak letter. The others end in ا (forgets), ي (walks) and و (invites).",
+    "q4": "لَنْ يَكْتُبُوا (they will not write) and لَمْ يَكْتُبُوا (they did not write): same ending, different word in front.",
+    "q15": "The boy seeks knowledge and was not afraid. لَمْ comes before يَخَفْ, and its last letter has ـْ. يَطْلُبُ has nothing before it: ـُ.",
+    "q16": "It was يَنْسَى (he forgets), which ends in a long ā. Now it ends in a short a: yansa.",
+    "q7": "So there are two signs in all, silence and dropping, and two kinds of letter can be dropped.",
+    "q17": "Drop the ي: يَمْشِ. The ـِ stays.",
+    "q9": "Drop the ن: يَلْعَبَا. The ا stays, because it means “they two”.",
+    "q18": "Drop the final ى, which is an ا sound: يَنْسَ.",
+    "q19": "It is one of the five verb forms, so the ن goes: تَخَافِي.",
+    "q20": "لَمْ يَنَمْ — He did not sleep. The last letter, م, is an ordinary one: ـْ. (The ا in the middle of يَنَامُ goes only because two silent letters would meet.) لَنْ gives نصب, not جزم."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the sign of جزم of the marked فعل?"
+    "q13": {
+      "prompt": "What is the sign of جزم in the marked verb?",
+      "correct": "A weak letter has been dropped",
+      "wrong": [
+        "A سكون",
+        "The ن has been dropped",
+        "A كسرة"
+      ]
     },
     "q2": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "“Zayd did not invite anyone.” Which one is correct?"
     },
-    "q3": {
-      "prompt": "Which فعل is صحيح الآخر?"
+    "q14": {
+      "prompt": "Which verb does **not** end in a weak letter (ا و ي)?"
     },
     "q4": {
-      "prompt": "In what are نصب and جزم the same for الأفعال الخمسة?"
+      "prompt": "In the five verb forms, نصب and جزم have the same sign. Which?",
+      "correct": "The ن is dropped",
+      "wrong": [
+        "The ن stays",
+        "A weak letter is dropped",
+        "A سكون"
+      ]
     },
-    "q5": {
-      "prompt": "Tap the فعل that is مجزوم"
+    "q15": {
+      "prompt": "Tap the verb that is مجزوم"
+    },
+    "q16": {
+      "text": "لَمْ يَنْسَ — He did not forget. The verb is {مجزوم} because of لَمْ. Its sign is that {الألف} is dropped, and {الفتحة} before it shows which letter is missing."
     },
     "q7": {
-      "text": "What is صحيح الآخر is مجزوم with the {السكون}, what is معتل الآخر by dropping the {حرف العلة}, and الأفعال الخمسة by dropping the {النون}"
+      "text": "Signs of جزم: with an ordinary last letter, {السكون}. With a weak last letter, that letter is dropped: حذف {حرف العلة}. In the five verb forms, حذف {النون}."
     },
-    "q8": {
-      "text": "Put «لم» before «يَرْمِي»: «لَمْ {يرم} اللَّاعِبُ الكُرَةَ»"
+    "q17": {
+      "text": "The old man **did not walk** to the mosque. Change يَمْشِي (he walks) to follow لَمْ:\nلَمْ {يمش} الشَّيْخُ إِلَى المَسْجِدِ"
     },
     "q9": {
-      "text": "Put «لم» before «يَلْعَبَانِ»: «الوَلَدَانِ لَمْ {يلعبا}»"
+      "text": "The two boys **did not play**. Change يَلْعَبَانِ (they two play) to follow لَمْ:\nالوَلَدَانِ لَمْ {يلعبا}"
     },
-    "q10": {
-      "text": "Put «لم» before «يَنْهَى»: «لَمْ {ينه} زَيْدٌ أَخَاهُ»"
+    "q18": {
+      "text": "Zayd **did not forget** his brother. Change يَنْسَى (he forgets) to follow لَمْ:\nلَمْ {ينس} زَيْدٌ أَخَاهُ"
     },
-    "q11": {
-      "text": "Put «لا» الناهية before «تُسْرِعِينَ»: «لَا {تسرعي} فِي الكَلَامِ»"
+    "q19": {
+      "text": "**Don’t be afraid** of the doctor! (to a woman) Change تَخَافِينَ (you are afraid) to follow لَا:\nلَا {تخافي} مِنَ الطَّبِيبِ"
     },
-    "q12": {
-      "prompt": "Which فعل is مجزوم with a سكون?"
+    "q20": {
+      "prompt": "Which verb shows جزم with a سكون?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المضارع المجزوم",
+        "text": "Verb in جزم",
         "children": [
           {
-            "text": "صحيح الآخر",
-            "note": "السكون",
+            "text": "ordinary last letter",
+            "note": "سكون",
             "children": [
               {
-                "text": "لَمْ يَكْتُبْ"
+                "text": "لَمْ يَكْتُبْ — he did not write"
               }
             ]
           },
           {
-            "text": "معتل الآخر",
-            "note": "حذف حرف العلة",
+            "text": "weak last letter",
+            "note": "that letter is dropped",
             "children": [
               {
-                "text": "لَمْ يَخْشَ",
-                "note": "ألف dropped"
+                "text": "لَمْ يَنْسَ",
+                "note": "he did not forget: ا dropped"
               },
               {
                 "text": "لَمْ يَدْعُ",
-                "note": "واو dropped"
+                "note": "he did not invite: و dropped"
               },
               {
-                "text": "لَمْ يَرْمِ",
-                "note": "ياء dropped"
+                "text": "لَمْ يَمْشِ",
+                "note": "he did not walk: ي dropped"
               }
             ]
           },
           {
             "text": "الأفعال الخمسة",
-            "note": "حذف النون",
+            "note": "the ن is dropped",
             "children": [
               {
-                "text": "لَمْ يَكْتُبُوا"
+                "text": "لَمْ يَكْتُبُوا — they did not write"
               }
             ]
           }
@@ -146,9 +162,42 @@
     },
     {
       "points": [
-        "The vowel mark before the dropped letter stays to point to it.",
-        "In الأفعال الخمسة, نصب and جزم are the same: both are with حذف النون."
+        "The short vowel before a dropped letter stays and shows what is missing.",
+        "The five verb forms look the same in نصب and جزم: both lose the ن."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The sick man **did not come back**.",
+    "e2": "The student **did not forget** his promise.",
+    "e3": "The manager **did not invite** anyone.",
+    "e4": "**Don’t walk** to the market.",
+    "e5": "**Don’t be afraid**, all of you.",
+    "e6": "You (a woman) **did not lie**."
+  },
+  "glossary": {
+    "جزم": "a state of the فعل مضارع; basic sign ـْ",
+    "جازم": "a word that puts the verb in جزم, such as لَمْ",
+    "صحيح الآخر": "does not end in a weak letter",
+    "معتل الآخر": "ends in a weak letter: ا و ي",
+    "حرف علة": "one of the weak letters ا و ي",
+    "الأفعال الخمسة": "five verb forms that end in ن, such as يَكْتُبُونَ",
+    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "فعل مضارع": "verb for the present or future",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "حذف حرف العلة": "the final weak letter is dropped",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف نهي": "“do not …!”",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "حذف النون": "the final ن is dropped"
+  }
 }

@@ -1,32 +1,32 @@
 {
-  "goal": "Know the ruling for the اسم after «إلا» and its sisters (أخوات).",
+  "goal": "Say “everyone **except** Zayd” with the right ending on Zayd.",
   "cards": [
     {
-      "title": "The parts of استثناء",
-      "body": "«حَضَرَ **القَوْمُ** **إِلَّا** **زَيْدًا**»:\nالقوم: **المستثنى منه**\nإلا: **أداة الاستثناء**\nزيدًا: **المستثنى**"
+      "title": "Three parts",
+      "body": "وَصَلَ **القَوْمُ** **إِلَّا** **زَيْدًا** — The people arrived **except** Zayd.\nالقَوْمُ — the group: **المستثنى منه**\nإِلَّا — “except”: **أداة الاستثناء**\nزَيْدًا — the one left out: **المستثنى**\nTo find the ending, ask two questions: **Is the group named? Is there a “not”?**"
     },
     {
-      "title": "تام موجب",
-      "body": "المستثنى منه is mentioned and there is no نفي before it, so the مستثنى **must be منصوب**: «حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا»."
+      "title": "Group named, no “not” • تام موجب",
+      "body": "وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** — The students arrived except Khalid.\nThe students are named, and the sentence is not negative. The one left out **must** be منصوب."
     },
     {
-      "title": "تام منفي",
-      "body": "المستثنى منه is mentioned and نفي comes before it, so two ways are allowed: **نصب** as استثناء, or **following** المستثنى منه as a بدل: «مَا حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا» or «إِلَّا خَالِدٌ»."
+      "title": "Group named, with “not” • تام منفي",
+      "body": "مَا وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** / خَالِد**ٌ** — The students did not arrive, except Khalid.\nTwo endings are right: نصب, or the same case as the group. The students are مرفوع, so خَالِدٌ copies them as a بدل."
     },
     {
-      "title": "ناقص منفي",
-      "body": "المستثنى منه is not mentioned, so the word after «إلا» takes its إعراب **from its عامل**, as if «إلا» were not there: in «مَا حَضَرَ إِلَّا خَالِدٌ» it is the فاعل, and in «مَا رَأَيْتُ إِلَّا خَالِدًا» it is the مفعول به."
+      "title": "Group not named, with “not” • ناقص منفي",
+      "body": "مَا وَصَلَ إِلَّا خَالِد**ٌ** — **Only** Khalid arrived.\nمَا رَأَيْتُ إِلَّا خَالِد**ًا** — I saw **only** Khalid.\n“Not … except” means “only”. Cover up مَا and إِلَّا and read what is left: وَصَلَ خَالِدٌ, “Khalid arrived”: he is the doer. رَأَيْتُ خَالِدًا, “I saw Khalid”: he is the object."
     },
     {
-      "title": "The other words of استثناء",
-      "body": "After **غير** and **سوى** the مستثنى is always مخفوض because of إضافة, while «غير» itself takes the إعراب that the مستثنى would take after «إلا».\nAfter **خلا**, **عدا**, and **حاشا** both نصب and خفض are allowed. If «**ما**» comes before «خلا» and «عدا», نصب is required."
+      "title": "Other ways to say “except”",
+      "body": "**غَيْرَ** زَيْد**ٍ**, **سِوَى** زَيْد**ٍ** — other than Zayd. The name is always مخفوض. غَيْر itself takes the ending that would come after إِلَّا.\n**خَلَا**, **عَدَا**, **حَاشَا** — except. After these both نصب and خفض are right.\n**مَا خَلَا**, **مَا عَدَا** — also “except”. Treat the two words as one. After them only نصب is right. This rule is for خَلَا and عَدَا, not for حَاشَا."
     }
   ],
   "matn": "The حروف of استثناء are eight: «إِلَّا، غَيْرُ، سِوَى، سُوَى، سَوَاءٌ، خَلَا، عَدَا، حَاشَا». The مستثنى after «إِلَّا» is منصوب when the sentence is تام and موجب, such as «قَامَ القَوْمُ إِلَّا زَيْدًا» (The people stood up, except Zayd) …",
   "matnNote": "The author calls all eight حروف as a group, but «غير» and «سوى» are each an اسم. That is why «غير» takes إعراب in the lesson.",
   "glosses": {
     "e1": [
-      "passed",
+      "succeeded",
       "the students",
       "except",
       "one student"
@@ -36,125 +36,165 @@
       "was absent",
       "anyone",
       "except",
-      "Sa'id"
+      "Sa‘id"
     ],
     "e3": [
       "did not",
       "succeed",
-      "except",
-      "the hard-working one"
+      "except (only)",
+      "the hardworking one"
     ],
     "e4": [
-      "I read",
-      "the books",
+      "I ate",
+      "the food",
       "except",
-      "one book"
+      "the bread"
     ],
     "e5": [
       "I visited",
-      "the mosques",
-      "(what is)",
-      "other than",
-      "one mosque"
+      "the schools",
+      "except",
+      "for",
+      "one school"
     ]
   },
   "why": {
-    "q1": "المستثنى منه is mentioned, and no نفي comes before it.",
-    "q2": "The sentence is ناقص, so it is like saying «قرأت كتابًا».",
-    "q3": "«ما نجح إلا المجتهدُ» is ناقص, so the word after «إلا» is the فاعل. As for «نجح القوم إلا زيدًا», it is تام موجب, where نصب is required.",
-    "q4": "The sentence is تام منفي: it may follow as a بدل, or take نصب as استثناء.",
-    "q5": "It is always مخفوض because it is a مضاف إليه.",
-    "q6": "It is the word that comes after «إلا».",
-    "q7": "It is the general word from which the مستثنى is taken out.",
-    "q8": "The first is sometimes omitted, and then the sentence is ناقص.",
-    "q9": "These are the cases of the مستثنى with «إلا».",
-    "q10": "It is a مستثنى that is مثنى, منصوب with ياء.",
-    "q11": "The word after «غير» and «سوى» is always مخفوض, and خفض is allowed after «خلا», «عدا», and «حاشا».",
-    "q12": "The sentence is ناقص, so it is a فاعل, مرفوع with واو."
+    "q13": "The soldiers came back except one. The soldiers are named, and the sentence is positive. So only نصب is right.",
+    "q14": "I ate only an apple. No group is named. Cover up مَا and إِلَّا: “I ate an apple”. What did I eat? It is the object.",
+    "q15": "Only the soldier helped the commander. الجُنْدِيُّ has ـُ: he is the doer. الأَمِيرَ has ـَ: he was helped. “Not … except” means “only”.",
+    "q3": "Only the hardworking one succeeded. He is the doer: ـُ. In “the people succeeded except Zayd” the group is named and there is no “not”, so it must be زَيْدًا.",
+    "q4": "The group (the guests) is named, and there is a “not”. So Zayd may copy الضُّيُوفُ, with ـٌ, or be منصوب, with ـً.",
+    "q16": "سِوَى means “other than”, and the noun after it is its مضاف إليه: always ـٍ.",
+    "q17": "I read the stories except one story. قِصَّةً comes after إِلَّا: it was not read.",
+    "q18": "The manager honoured the students except a lazy one. The lazy one is taken out of the group of students.",
+    "q8": "The group may be left out. Then the sentence is ناقص, “incomplete”, and means “only”.",
+    "q9": "Two questions settle it: Is the group named? Is there a “not”?",
+    "q10": "Group named, no “not”: نصب. A dual shows that with ي: مُسَافِرَيْنِ.",
+    "q11": "غَيْر and سِوَى always take خفض. After خَلَا, عَدَا and حَاشَا it is one of two choices.",
+    "q12": "Cover up مَا and إِلَّا: “your brother came”. He is the doer: أَخُوكَ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Why must the مستثنى be منصوب here?",
-      "correct": "Because the sentence is تام موجب",
+    "q13": {
+      "prompt": "Why must the marked word be منصوب?",
+      "correct": "The group is named, and there is no “not”",
       "wrong": [
-        "Because the sentence is تام منفي",
-        "Because the sentence is ناقص منفي",
-        "Because it is a مفعول به"
+        "The group is named, and there is a “not”",
+        "The group is not named, and there is a “not”",
+        "It is the object"
       ]
     },
-    "q2": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q14": {
+      "prompt": "What role and case does the marked word have?"
+    },
+    "q15": {
+      "prompt": "Who helped?",
+      "correct": "Only the soldier",
+      "wrong": [
+        "Only the commander",
+        "Everyone except the soldier",
+        "Nobody"
+      ]
     },
     "q3": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "Which sentence has the right ending after إِلَّا?"
     },
     "q4": {
-      "prompt": "Which two forms are allowed in «مَا جَاءَ الضُّيُوفُ إِلَّا ...»?",
-      "correct": "«زَيْدٌ» or «زَيْدًا»",
+      "prompt": "مَا جَاءَ الضُّيُوفُ إِلَّا … — The guests did not come, except Zayd. Which two endings are right?",
+      "correct": "زَيْدٌ or زَيْدًا",
       "wrong": [
-        "«زَيْدٌ» or «زَيْدٍ»",
-        "«زَيْدًا» or «زَيْدٍ»",
-        "«زَيْدًا» only"
+        "زَيْدٌ or زَيْدٍ",
+        "زَيْدًا or زَيْدٍ",
+        "only زَيْدًا"
       ]
     },
-    "q5": {
-      "prompt": "What vowel mark does the اسم after «سوى» take?"
+    "q16": {
+      "prompt": "“The people arrived except a man.” Which form fits after سِوَى?"
     },
-    "q6": {
-      "prompt": "Tap the مستثنى"
+    "q17": {
+      "prompt": "What was left out? Tap the مستثنى"
     },
-    "q7": {
-      "prompt": "Tap المستثنى منه"
+    "q18": {
+      "prompt": "Which word names the group? Tap the مستثنى منه"
     },
     "q8": {
-      "text": "The parts of استثناء: {^المستثنى منه}, {^أداة الاستثناء}, and {^المستثنى}"
+      "text": "The three parts are the group, the word for “except”, and the one left out. In Arabic: {^المستثنى منه}, {^أداة الاستثناء}, {^المستثنى}."
     },
     "q9": {
-      "text": "تام موجب: {النصب} is required. تام منفي: النصب or {الإتباع} is allowed. ناقص منفي: according to {العوامل}"
+      "text": "Group named, no “not” (تام موجب): always {النصب}. Group named, with “not” (تام منفي): النصب, or copying the group, {الإتباع}. Group not named (ناقص منفي): whatever the rest of the sentence calls for, بحسب {العوامل}."
     },
     "q10": {
-      "text": "Complete from «مُسَافِر»: «وَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ»"
+      "text": "The travellers arrived except **two travellers**. Make مُسَافِر dual:\nوَصَلَ المُسَافِرُونَ إِلَّا {مسافرين} اثْنَيْنِ"
     },
     "q11": {
-      "text": "Complete with an أداة استثناء after which the word is مخفوض: «جَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ»"
+      "text": "The people came **except** Zayd. زَيْدٍ is مخفوض, so إِلَّا does not fit. Which word for “except” does?\nجَاءَ النَّاسُ {غير/سوى/سواء/خلا/عدا/حاشا} زَيْدٍ"
     },
     "q12": {
-      "text": "Complete from «أَخ» as مضاف to الكاف: «مَا جَاءَ إِلَّا {أخوك}»"
+      "text": "**Only your brother** came. Join أَخ to ـكَ (your):\nمَا جَاءَ إِلَّا {أخوك}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Sentence",
-          "Ruling after «إلا»",
+          "Group named? “Not”?",
+          "After إِلَّا",
           "Example"
         ],
         "rows": [
           [
-            "تام موجب",
-            "نصب is required",
-            "حَضَرَ الطُّلَّابُ إِلَّا **خَالِدًا**"
+            "Yes, no “not” (تام موجب)",
+            "نصب only",
+            "وَصَلَ الطُّلَّابُ إِلَّا **خَالِدًا** — The students arrived except Khalid."
           ],
           [
-            "تام منفي",
-            "نصب or بدل",
-            "مَا حَضَرَ الطُّلَّابُ إِلَّا **خَالِدٌ**"
+            "Yes, with “not” (تام منفي)",
+            "نصب, or copy the group",
+            "مَا وَصَلَ الطُّلَّابُ إِلَّا **خَالِدٌ** — The students did not arrive, except Khalid."
           ],
           [
-            "ناقص منفي",
-            "according to the عامل",
-            "مَا حَضَرَ إِلَّا **خَالِدٌ**"
+            "No, with “not” (ناقص منفي)",
+            "as if مَا and إِلَّا were not there",
+            "مَا وَصَلَ إِلَّا **خَالِدٌ** — Only Khalid arrived."
           ]
         ]
       }
     },
     {
       "points": [
-        "**تام**: المستثنى منه is mentioned. **موجب**: there is no نفي.",
-        "After «غير» and «سوى»: always خفض.",
-        "After «خلا», «عدا», and «حاشا»: نصب or خفض. If «ما» comes before them, نصب is required."
+        "**تام**: the group is named. **موجب**: there is no “not”.",
+        "After غَيْر and سِوَى: always خفض.",
+        "After خَلَا, عَدَا and حَاشَا: نصب or خفض. After مَا خَلَا and مَا عَدَا: only نصب."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The students succeeded **except one**.",
+    "e2": "No one was absent **except Sa‘id**.",
+    "e3": "**Only the hardworking one** succeeded.",
+    "e4": "I ate the food **except the bread**.",
+    "e5": "I visited the schools **except one**."
+  },
+  "glossary": {
+    "مستثنى": "the one left out: “except **Zayd**”",
+    "مستثنى منه": "the group from which one is left out",
+    "تام": "the group is mentioned",
+    "موجب": "there is no “not”",
+    "منفي": "there is a “not”",
+    "حرف استثناء": "“except”",
+    "أداة حصر": "“only”: with a “not” before it",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف نفي": "negative particle: “not”",
+    "بدل": "names the same person or thing as the word before",
+    "مفعول به": "direct object",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "حرف مصدري": "makes the verb after it act as a noun",
+    "فعل ماضٍ جامد": "a past verb with only one form"
+  }
 }

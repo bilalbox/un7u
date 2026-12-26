@@ -1,25 +1,25 @@
 {
-  "goal": "Mengetahui tujuh tempat di mana جملة tidak punya محل.",
+  "goal": "Kenali tujuh kalimat yang **tidak** menggantikan satu kata.",
   "cards": [
     {
       "title": "Mengapa tidak punya محل?",
-      "body": "Karena ia tidak menggantikan satu kata. Pada asalnya جملة **tidak punya محل**."
+      "body": "وَصَلَ زَيْدٌ — Zaid tiba. Kata tunggal mana yang bisa menggantikannya? Tidak ada. Kalimat ini berdiri sendiri.\nJadi ia **tidak punya محل**. Begitulah kebanyakan kalimat. Tujuh kalimat dalam pelajaran sebelumnya adalah pengecualian."
     },
     {
-      "title": "الابتدائية والصلة",
-      "body": "**الابتدائية**: di awal ucapan atau memulai lagi setelah terputus: «جَاءَ زَيْدٌ».\n**صلة الموصول**: «جَاءَ الَّذِي **أَكْرَمَنِي**», yang punya محل hanyalah الموصول."
+      "title": "Pembuka, dan pelengkap “orang yang”",
+      "body": "**ابتدائية**: **وَصَلَ زَيْدٌ** — Zaid tiba. Kalimat ini membuka pembicaraan, atau memulai hal baru setelah jeda.\n**صلة الموصول**: جَاءَ الَّذِي **أَكْرَمَنِي** — Orang yang **memuliakanku** datang. Siapa yang datang? الَّذِي, “orang yang”. Kata itulah pelakunya dan punya محل. Klausa setelahnya hanya menjelaskan siapa yang dimaksud."
     },
     {
-      "title": "المعترضة والمفسِّرة",
-      "body": "**المعترضة**: di antara dua hal yang berkaitan erat: «كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا».\n**المفسِّرة**: menjelaskan yang sebelumnya: «أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**»."
+      "title": "Sisipan, dan penjelasan",
+      "body": "**معترضة**: كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا — Ayahku, **semoga Allah merahmatinya**, orang yang dermawan. Tanpa sisipan itu, kalimatnya tetap utuh.\n**مفسِّرة**: أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ** — Aku memberi isyarat kepadanya: **duduklah**. Kalimat ini menjelaskan maksud isyarat itu."
     },
     {
-      "title": "جواب القسم والشرط",
-      "body": "**جواب القسم**: «وَاللهِ **لَأَجْتَهِدَنَّ**».\n**جواب شرط غير جازم**: «إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**», atau شرط جازم yang جواب-nya tidak disertai الفاء maupun «إذا»."
+      "title": "Isi sumpah, dan kebanyakan bagian “maka”",
+      "body": "**جواب القسم**: وَاللهِ **لَأَصْبِرَنَّ** — Demi Allah, **sungguh aku akan bersabar**!\n**جواب الشرط**, jika kata “jika, ketika” tidak menyebabkan جزم: إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ** — Jika Zaid datang, **aku memuliakannya**. Atau jika kata itu menyebabkan جزم, tetapi jawabannya tidak diawali فَـ maupun إِذَا."
     },
     {
-      "title": "التابعة",
-      "body": "**التابعة لجملة لا محل لها**: «قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**»."
+      "title": "Yang mengikuti",
+      "body": "ضَحِكَ زَيْدٌ **وَبَكَى عَمْرٌو** — Zaid tertawa **dan Amr menangis**. Kalimat pertama tidak punya محل, jadi yang disambungkan dengannya juga tidak."
     }
   ],
   "matn": "Penjelasan tentang macam-macam جملة yang tidak memiliki محل dalam إعراب. Jumlahnya juga tujuh.",
@@ -30,7 +30,7 @@
       "Al-Kautsar"
     ],
     "e2": [
-      "lulus",
+      "berhasil",
       "orang yang",
       "bersungguh-sungguh"
     ],
@@ -44,7 +44,7 @@
     "e4": [
       "demi Allah",
       "sungguh aku akan membantu",
-      "orang yang membutuhkan"
+      "orang miskin itu"
     ],
     "e5": [
       "seandainya",
@@ -53,105 +53,166 @@
     ]
   },
   "why": {
-    "q1": "«من» adalah اسم موصول, dan hanya ia yang menjadi مفعول به.",
-    "q2": "Ia terletak di antara مبتدأ dan خبر-nya.",
-    "q3": "«إذا» adalah شرط غير جازم, sedangkan yang menjadi مضاف إليها adalah جملة «طلع الفجر».",
-    "q4": "جزم sudah tampak pada فعل-nya sendiri, maka جملة-nya tidak punya محل.",
-    "q5": "«قام زيد» adalah ابتدائية. Adapun «قام أبوه» adalah خبر, «يضحك» adalah نعت, dan «أنا صائم» adalah مفعول به.",
-    "q6": "صلة datang setelah موصول «الذين».",
-    "q7": "Jika menggantikan مفرد, ia mengambil إعراب-nya.",
-    "q8": "Semuanya tidak punya محل.",
-    "q9": "Ia doa yang tidak punya محل من الإعراب.",
-    "q10": "Disebut juga المستأنفة."
+    "q11": "Aku menyukai orang yang membantu orang miskin. Siapa yang kusukai? مَنْ, “orang yang”: hanya kata itu objeknya. Klausanya hanya menjelaskan orang yang mana.",
+    "q12": "Temanku, semoga Allah merahmatinya, orang yang dermawan. Yang menjadi خبر adalah كَرِيمٌ. Doa itu berada di antara keduanya dan bisa dihilangkan.",
+    "q3": "Jika fajar terbit, kami salat. إِذَا tidak menyebabkan جزم. Kalimat yang melengkapi إِذَا adalah “fajar terbit”, bukan yang ditandai.",
+    "q4": "Kata kerjanya sendiri sudah menampakkan جزم: يَنْجَحْ. Jadi kalimatnya tidak perlu menggantikan apa pun. Dengan فَـ, seperti “maka dia orang yang berhasil”, kalimatnya menempati posisi جزم.",
+    "q13": "Zaid tertawa dan Amr menangis. “Zaid tertawa” membuka pembicaraan. Yang lain mengisi tempat: Zaid, **ayahnya bepergian** (خبر), seorang lelaki **yang tertawa** (نعت), dia berkata **“aku berpuasa”** (objek).",
+    "q15": "Aku memberi isyarat kepada anak itu: duduklah. Dari mana kita tahu maksud isyaratku? Kalimat inilah yang menjelaskannya. أَنْ sebelumnya berfungsi seperti titik dua.",
+    "q14": "Orang-orang yang bepergian telah kembali, dan keluarga mereka bergembira. سَافَرُوا tepat setelah الَّذِينَ, “orang-orang yang”, dan melengkapinya.",
+    "q7": "Jika kalimat menggantikan satu kata, kalimat itu memakai إعراب kata tersebut.",
+    "q8": "Ketiganya tidak menggantikan satu kata.",
+    "q9": "Doa itu sisipan di tengah: معترضة. Tanpanya kalimat tetap utuh.",
+    "q10": "ابتدائية. Disebut juga مستأنفة, “memulai lagi”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis جملة yang ditandai?"
+    "q11": {
+      "prompt": "Apa tugas kalimat yang ditandai?",
+      "correct": "Melengkapi “orang yang”: tanpa محل",
+      "wrong": [
+        "Menjadi حال: نصب",
+        "Menjadi نعت: نصب",
+        "Menjadi objek: نصب"
+      ]
     },
-    "q2": {
-      "prompt": "Apa jenis جملة yang ditandai?"
+    "q12": {
+      "prompt": "Apa tugas kalimat yang ditandai?",
+      "correct": "Menjadi sisipan di tengah: tanpa محل",
+      "wrong": [
+        "Menjadi خبر: رفع",
+        "Menjadi حال: نصب",
+        "Menjadi isi sumpah: tanpa محل"
+      ]
     },
     "q3": {
-      "prompt": "Apa jenis جملة yang ditandai?"
+      "prompt": "Apa tugas kalimat yang ditandai?",
+      "correct": "Menjadi bagian “maka” setelah kata tanpa جزم: tanpa محل",
+      "wrong": [
+        "Menjadi bagian “maka” setelah kata dengan جزم: جزم",
+        "Melengkapi “ketika”: خفض",
+        "Menjadi حال: نصب"
+      ]
     },
     "q4": {
-      "prompt": "Mengapa جملة «يَنْجَحْ» dalam «إِنْ يَجْتَهِدْ يَنْجَحْ» tidak punya محل?",
-      "correct": "Karena ia جواب شرط جازم yang tidak disertai الفاء",
+      "prompt": "إِنْ يَجْتَهِدْ يَنْجَحْ — Jika dia bersungguh-sungguh, dia akan berhasil. Mengapa kalimat يَنْجَحْ tidak punya محل?",
+      "correct": "Kalimat ini bagian “maka” yang tidak diawali فَـ",
       "wrong": [
-        "Karena ia صلة موصول",
-        "Karena ia ابتدائية",
-        "Karena ia معترضة"
+        "Kalimat ini melengkapi “orang yang”",
+        "Kalimat ini membuka pembicaraan",
+        "Kalimat ini sisipan di tengah"
       ]
     },
-    "q5": {
-      "prompt": "جملة mana yang tidak punya محل من الإعراب?",
-      "correct": "«قَامَ زَيْدٌ» dalam «قَامَ زَيْدٌ وَقَعَدَ عَمْرٌو»",
+    "q13": {
+      "prompt": "Kalimat mana yang **tidak** menggantikan satu kata?",
+      "correct": "ضَحِكَ زَيْدٌ dalam: ضَحِكَ زَيْدٌ وَبَكَى عَمْرٌو",
       "wrong": [
-        "«قَامَ أَبُوهُ» dalam «زَيْدٌ قَامَ أَبُوهُ»",
-        "«يَضْحَكُ» dalam «جَاءَ رَجُلٌ يَضْحَكُ»",
-        "«أَنَا صَائِمٌ» dalam «قَالَ: أَنَا صَائِمٌ»"
+        "سَافَرَ أَبُوهُ dalam: زَيْدٌ سَافَرَ أَبُوهُ",
+        "يَضْحَكُ dalam: جَاءَ رَجُلٌ يَضْحَكُ",
+        "أَنَا صَائِمٌ dalam: قَالَ: أَنَا صَائِمٌ"
       ]
     },
-    "q6": {
-      "prompt": "Ketuk فعل yang جملة-nya menjadi صلة bagi الموصول"
+    "q15": {
+      "prompt": "Apa tugas kalimat yang ditandai?",
+      "correct": "Menjelaskan maksud isyarat itu: tanpa محل",
+      "wrong": [
+        "Menjadi حال: نصب",
+        "Melengkapi “orang yang”: tanpa محل",
+        "Menjadi خبر: رفع"
+      ]
+    },
+    "q14": {
+      "prompt": "Kata kerja mana yang menjelaskan **siapa** yang kembali? Ketuk"
     },
     "q7": {
-      "text": "Pada asalnya جملة tidak punya {محل}, karena ia tidak menggantikan {مفرد}"
+      "text": "Kebanyakan kalimat tidak punya {محل} (tempat), karena tidak menggantikan {مفرد} (satu kata)."
     },
     "q8": {
-      "text": "جملة {الصلة} datang setelah الموصول, جملة {جواب القسم} setelah sumpah, dan {المعترضة} di antara dua hal yang berkaitan erat"
+      "text": "Yang melengkapi “orang yang” adalah {الصلة}. Yang menyebut isi sumpah adalah {جواب القسم}. Yang berada di antara dua bagian yang berpasangan adalah {المعترضة}."
     },
     "q9": {
-      "text": "«قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ»: جملة «رضي الله عنه» adalah جملة {معترضة/اعتراضية/دعائية}"
+      "text": "قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ — Umar, semoga Allah meridainya, berkata … Apa sebutan untuk doa di tengah itu?\nجملة {معترضة/اعتراضية/دعائية}"
     },
     "q10": {
-      "text": "جملة di awal ucapan disebut {ابتدائية/مستأنفة/استئنافية/الابتدائية}"
+      "text": "Kalimat yang membuka pembicaraan disebut {ابتدائية/مستأنفة/استئنافية/الابتدائية}. Ingat ابتداء, “permulaan”."
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "جملة",
+          "Kalimatnya …",
           "Contoh"
         ],
         "rows": [
           [
-            "الابتدائية",
-            "**جَاءَ زَيْدٌ**"
+            "membuka pembicaraan (ابتدائية)",
+            "**وَصَلَ زَيْدٌ** — Zaid tiba."
           ],
           [
-            "صلة الموصول",
-            "جَاءَ الَّذِي **أَكْرَمَنِي**"
+            "melengkapi “orang yang” (صلة)",
+            "جَاءَ الَّذِي **أَكْرَمَنِي** — Orang yang memuliakanku datang."
           ],
           [
-            "المعترضة",
-            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا"
+            "sisipan di tengah (معترضة)",
+            "كَانَ أَبِي **رَحِمَهُ اللهُ** كَرِيمًا — Ayahku, semoga Allah merahmatinya, orang yang dermawan."
           ],
           [
-            "المفسِّرة",
-            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ**"
+            "menjelaskan (مفسِّرة)",
+            "أَشَرْتُ إِلَيْهِ أَنِ **اجْلِسْ** — Aku memberi isyarat kepadanya: duduklah."
           ],
           [
-            "جواب القسم",
-            "وَاللهِ **لَأَجْتَهِدَنَّ**"
+            "isi sumpah (جواب القسم)",
+            "وَاللهِ **لَأَصْبِرَنَّ** — Demi Allah, sungguh aku akan bersabar!"
           ],
           [
-            "جواب شرط غير جازم",
-            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ**"
+            "“maka” tanpa جزم (جواب الشرط)",
+            "إِذَا جَاءَ زَيْدٌ **أَكْرَمْتُهُ** — Jika Zaid datang, aku memuliakannya."
           ],
           [
-            "التابعة لما لا محل له",
-            "قَامَ زَيْدٌ **وَقَعَدَ عَمْرٌو**"
+            "mengikuti salah satunya",
+            "ضَحِكَ زَيْدٌ **وَبَكَى عَمْرٌو** — Zaid tertawa dan Amr menangis."
           ]
         ]
       }
     },
     {
       "points": [
-        "Pada asalnya جملة tidak punya محل, karena ia tidak menggantikan مفرد.",
-        "Pada صلة, yang punya محل hanyalah الموصول."
+        "Kebanyakan kalimat tidak punya محل, karena tidak ada satu kata yang bisa menggantikannya.",
+        "Pada “orang yang”, hanya الَّذِي sendiri yang punya tempat dalam kalimat."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Sesungguhnya Kami** telah memberimu Al-Kautsar.",
+    "e2": "Orang yang **bersungguh-sungguh** berhasil.",
+    "e3": "Kakekku, **semoga Allah merahmatinya**, adalah orang alim.",
+    "e4": "Demi Allah, **sungguh aku akan membantu** orang miskin itu!",
+    "e5": "Seandainya kamu mengunjungiku, **pasti aku memuliakanmu**."
+  },
+  "glossary": {
+    "لا محل لها": "tidak ada satu kata yang bisa menggantikannya",
+    "ابتدائية": "mengawali pembicaraan",
+    "صلة الموصول": "klausa pelengkap “orang yang …”",
+    "معترضة": "sisipan di tengah kalimat",
+    "مفسرة": "menjelaskan maksud kata sebelumnya",
+    "جواب القسم": "isi sumpah: “demi Allah, **aku akan …**”",
+    "جواب الشرط": "kata kerja jawaban: bagian “maka”",
+    "حرف توكيد": "partikel yang menegaskan kalimat",
+    "فعل ماضٍ": "kata kerja lampau",
+    "مفعول به ثان": "objek kedua: keterangan tentang objek pertama",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "فاعل": "pelaku",
+    "اسم «كان»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "مرفوع": "berstatus رفع",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "ضمة": "harakat u (ـُ)",
+    "خبر «كان»": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مفعول به": "objek langsung",
+    "حرف شرط": "partikel syarat: “jika”"
+  }
 }

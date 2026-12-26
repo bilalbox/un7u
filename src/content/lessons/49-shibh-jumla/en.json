@@ -1,50 +1,50 @@
 {
-  "goal": "Know what الجار والمجرور and الظرف are attached to (تعلّق).",
+  "goal": "Find out which word a phrase such as “in the house” belongs to.",
   "cards": [
     {
-      "title": "شبه الجملة",
-      "body": "This means **الظرف** and **الجار والمجرور**. They are called this because they often take the place of a فعل or a وصف: «زَيْدٌ فِي الدَّارِ» means «مستقر فيها»."
+      "title": "Almost a sentence • شبه الجملة",
+      "body": "زَيْدٌ **فِي البَيْتِ** — Zayd is **in the house**.\n**شبه الجملة** means “something like a sentence”. There are two kinds: a small word with its noun (**فِي البَيْتِ**, in the house), and a **ظرف** (**أَمَامَ** البَابِ, in front of the door).\nThe phrase says as much as a verb would: “Zayd **is staying** in the house”."
     },
     {
-      "title": "التعلّق",
-      "body": "The meaning of a شبه الجملة does not stand alone, so it must be attached to a **فعل** or to a **word that has the meaning of a فعل**:\n«كَتَبْتُ **بِالقَلَمِ**»: attached to «كتب».\n«أَنَا رَاغِبٌ **فِي العِلْمِ**»: attached to «راغب»."
+      "title": "Which word does it belong to? • التعلّق",
+      "body": "“With the pen” means nothing alone. **What** was done with the pen?\nكَتَبْتُ **بِالقَلَمِ** — I **wrote** with the pen. It belongs to the verb كَتَبَ.\nأَنَا صَابِرٌ **عَلَى الظُّلْمِ** — I am **patient** under injustice. It belongs to صَابِرٌ, a word with the meaning of a verb in it.\nWe say the phrase is **متعلق** to that word: tied to it."
     },
     {
-      "title": "المتعلَّق المحذوف",
-      "body": "It must be omitted when the شبه الجملة is a خبر, a نعت, a حال, or a صلة, and it is understood as «كائن» or «استقر»: «الكِتَابُ **عَلَى المَكْتَبِ**»."
+      "title": "When the word is left out",
+      "body": "الكِتَابُ **عَلَى المَكْتَبِ** — The book is **on the desk**.\nThere is no verb to tie it to. Arabic understands a word that is never said: **كَائِنٌ**, “being”, or **اِسْتَقَرَّ**, “it is found”: the book is **found** on the desk.\nThis happens when the phrase is a خبر, a نعت, a حال or a صلة."
     },
     {
-      "title": "After a نكرة and after a معرفة",
-      "body": "The rule is the same as for the جملة:\n«رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**»: a نعت.\n«رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**»: a حال."
+      "title": "The same rule as for sentences",
+      "body": "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ** — I saw a bird **that was on the branch**. After a نكرة: **نعت**.\nرَأَيْتُ القَمَرَ **بَيْنَ السَّحَابِ** — I saw the moon, **among the clouds**. After a معرفة: **حال**."
     },
     {
-      "title": "What has no متعلَّق",
-      "body": "A حرف خفض that is **زائد**, and one that is شبيه بالزائد: «كَفَى بِاللهِ شَهِيدًا», «رُبَّ رَجُلٍ لَقِيتُهُ»."
+      "title": "Some belong to nothing",
+      "body": "كَفَى **بِاللهِ** شَهِيدًا — Allah is enough as a witness. It really means كَفَى اللهُ: Allah is the doer. This بِـ is **زائد**: it adds strength, not a new link.\n**رُبَّ** رَجُلٍ رَأَيْتُهُ — many a man have I seen. رُبَّ is tied to nothing either."
     }
   ],
   "glosses": {
     "e1": [
       "travelled",
-      "the delegation",
+      "the old man",
       "to",
-      "the capital"
+      "the village"
     ],
     "e2": [
       "the water",
       "(is) in",
-      "the jug"
+      "the sea"
     ],
     "e3": [
-      "I picked",
-      "a flower",
+      "I took",
+      "an apple",
       "from",
-      "the garden"
+      "the tree"
     ],
     "e4": [
       "I",
-      "(am) careful",
-      "about",
-      "time"
+      "(am) patient",
+      "under",
+      "injustice"
     ],
     "e5": [
       "I saw",
@@ -54,111 +54,147 @@
     ]
   },
   "why": {
-    "q1": "It is the going that ends at the school.",
-    "q2": "The شبه الجملة is the خبر.",
-    "q3": "It comes after a نكرة.",
-    "q4": "It is زائدة for توكيد. The original is «كفى اللهُ».",
-    "q5": "«مشتاقة» is an اسم فاعل that has the meaning of a فعل.",
-    "q6": "It is the patience that is there in facing the trial.",
-    "q7": "Both must have a متعلَّق.",
-    "q8": "In all three the متعلَّق is omitted.",
-    "q9": "Or «استقر» for those who understand it as a فعل.",
-    "q10": "The شبه الجملة comes after a نكرة."
+    "q1": "The child went to school. What was “to school”? The going.",
+    "q15": "The desk is in front of the window. No verb is said. The phrase is what we say about the desk, so “is found” is understood.",
+    "q11": "I bought a ring **of silver**. خَاتَمًا is a نكرة, so the phrase after it describes it.",
+    "q4": "Allah is enough as a witness: كَفَى اللهُ says the same. The others tie something to a verb: wrote **with** the pen, sat **in** the house, went out **of** the house.",
+    "q12": "The mother is happy with her son. What is “with her son”? Her being happy. مَسْرُورَةٌ is not a verb, but it has a verb’s meaning in it.",
+    "q13": "The believer is patient under injustice. What is “under injustice”? The patience.",
+    "q7": "Both need a word to belong to.",
+    "q8": "In all three, the word it belongs to is left out.",
+    "q14": "كَائِنٌ, “being”. Those who prefer a verb say اِسْتَقَرَّ, “it is found”.",
+    "q10": "It describes the gift: “a gift **that is** from my brother”. نعت."
   },
   "questions": {
     "q1": {
-      "prompt": "What is الجار والمجرور attached to?",
-      "correct": "To the فعل «ذهب»",
+      "prompt": "Which word does the phrase belong to?",
+      "correct": "the verb ذَهَبَ",
       "wrong": [
-        "To «الطفل»",
-        "To an omitted خبر",
-        "It has no متعلَّق"
+        "الطِّفْلُ",
+        "a خبر that is left out",
+        "nothing"
       ]
     },
-    "q2": {
-      "prompt": "What is the ظرف attached to?",
-      "correct": "To an omitted خبر, understood as «كائن»",
+    "q15": {
+      "prompt": "Which word does the phrase belong to?",
+      "correct": "a خبر that is left out: كَائِنٌ, “being”",
       "wrong": [
-        "To «المسجد»",
-        "To «البيت»",
-        "To a فعل that is mentioned"
+        "المَكْتَبُ",
+        "النَّافِذَةِ",
+        "a verb in the sentence"
       ]
     },
-    "q3": {
-      "prompt": "What is the إعراب of the شبه الجملة?"
+    "q11": {
+      "prompt": "What does the phrase do here?",
+      "correct": "It describes خَاتَمًا: نعت",
+      "wrong": [
+        "It tells how خَاتَمًا was: حال",
+        "It is the خبر",
+        "It is a second object"
+      ]
     },
     "q4": {
-      "prompt": "Which حرف خفض is not attached to anything?",
-      "correct": "الباء in «كَفَى بِاللهِ شَهِيدًا»",
+      "prompt": "Which small word belongs to nothing, because the meaning is the same without it?",
+      "correct": "بِـ in كَفَى بِاللهِ شَهِيدًا",
       "wrong": [
-        "الباء in «كَتَبْتُ بِالقَلَمِ»",
-        "«في» in «جَلَسْتُ فِي البَيْتِ»",
-        "«من» in «خَرَجْتُ مِنَ البَيْتِ»"
+        "بِـ in كَتَبْتُ بِالقَلَمِ",
+        "فِي in جَلَسْتُ فِي البَيْتِ",
+        "مِنَ in خَرَجْتُ مِنَ البَيْتِ"
       ]
     },
-    "q5": {
-      "prompt": "What is الجار والمجرور attached to?",
-      "correct": "To «مشتاقة»",
+    "q12": {
+      "prompt": "Which word does the phrase belong to?",
+      "correct": "مَسْرُورَةٌ",
       "wrong": [
-        "To «الأم»",
-        "To an omitted خبر",
-        "It has no متعلَّق"
+        "الأُمُّ",
+        "a خبر that is left out",
+        "nothing"
       ]
     },
-    "q6": {
-      "prompt": "Tap the word that is the متعلَّق of الجار والمجرور"
+    "q13": {
+      "prompt": "Which word does عَلَى الظُّلْمِ belong to? Tap it"
     },
     "q7": {
-      "text": "There are two kinds of شبه الجملة: {^الظرف} and {^الجار والمجرور}"
+      "text": "شبه الجملة comes in two kinds: a word of time or place such as أَمَامَ, and a حرف خفض with its noun such as فِي البَيْتِ. Their names are {^الظرف} and {^الجار والمجرور}."
     },
     "q8": {
-      "text": "A شبه الجملة after a نكرة is a {نعت}, after a معرفة it is a {حال}, and after a مبتدأ it is a {خبر}"
+      "text": "After a نكرة the phrase is a {نعت} (a bird **that is** on the branch). After a معرفة it is a {حال} (the moon, among the clouds). After a مبتدأ that is waiting, it is the {خبر} (the book **is** on the desk)."
     },
-    "q9": {
-      "text": "The omitted متعلَّق in «العُصْفُورُ فَوْقَ الشَّجَرَةِ» is understood as «{كائن/مستقر/موجود/استقر/يستقر}»"
+    "q14": {
+      "text": "الطَّائِرُ عَلَى الغُصْنِ — The bird is on the branch. Which word, never said, does the phrase belong to? Type one of them:\n{كائن/مستقر/موجود/استقر/يستقر}"
     },
     "q10": {
-      "text": "«هَذِهِ هَدِيَّةٌ مِنْ أَخِي»: الجار والمجرور is attached to a محذوف that is a {نعت/صفة}"
+      "text": "هَذِهِ هَدِيَّةٌ مِنْ أَخِي — This is a gift from my brother. هَدِيَّةٌ is a نكرة. So what does the phrase after it do?\nالجار والمجرور متعلقان بمحذوف {نعت/صفة}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Its place",
-          "متعلَّق",
+          "Where it is",
+          "It belongs to",
           "Example"
         ],
         "rows": [
           [
-            "after a فعل or a وصف",
-            "mentioned",
-            "كَتَبْتُ **بِالقَلَمِ**"
+            "after a verb, or a word like صَابِر",
+            "that word",
+            "كَتَبْتُ **بِالقَلَمِ** — I wrote with the pen."
           ],
           [
-            "خبر",
-            "omitted",
-            "الكِتَابُ **عَلَى المَكْتَبِ**"
+            "as خبر",
+            "a word left out",
+            "الكِتَابُ **عَلَى المَكْتَبِ** — The book is on the desk."
           ],
           [
-            "نعت after a نكرة",
-            "omitted",
-            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**"
+            "as نعت after a نكرة",
+            "a word left out",
+            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ** — I saw a bird on the branch."
           ],
           [
-            "حال after a معرفة",
-            "omitted",
-            "رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**"
+            "as حال after a معرفة",
+            "a word left out",
+            "رَأَيْتُ القَمَرَ **بَيْنَ السَّحَابِ** — I saw the moon among the clouds."
           ]
         ]
       }
     },
     {
       "points": [
-        "شبه الجملة: **الظرف** and **الجار والمجرور**.",
-        "What is omitted is understood as «كائن» or «استقر».",
-        "A حرف الخفض that is زائد is not attached to anything: «كَفَى **بِاللهِ** شَهِيدًا»."
+        "Two kinds: a **ظرف** (in front of the door), and a **حرف خفض with its noun** (in the house).",
+        "The word left out is كَائِنٌ (being) or اِسْتَقَرَّ (is found).",
+        "A حرف that only adds strength belongs to nothing: كَفَى **بِاللهِ** شَهِيدًا — Allah is enough as a witness."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The old man travelled **to the village**.",
+    "e2": "The water is **in the sea**.",
+    "e3": "I took an apple **from the tree**.",
+    "e4": "I am patient **under injustice**.",
+    "e5": "I saw the moon **among the clouds**."
+  },
+  "glossary": {
+    "شبه جملة": "a phrase of place or time, such as “in the house”",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "ظرف": "word for time or place, such as “when”",
+    "متعلق": "the word that a phrase belongs to",
+    "خبر": "what we say about it",
+    "نعت": "adjective describing a noun",
+    "حال": "how someone was at the time of the action",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "مبتدأ": "what we’re talking about",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "ظرف مكان": "word that says where"
+  }
 }

@@ -1,25 +1,25 @@
 {
-  "goal": "Menentukan antara نعت dan حال dengan satu kaidah.",
+  "goal": "Satu kaidah untuk “**seekor** burung yang berkicau” dan “burung **itu**, sambil berkicau”.",
   "cards": [
     {
       "title": "Kaidahnya",
-      "body": "جملة setelah **نكرة adalah نعت**, dan setelah **معرفة adalah حال**:\n«رَأَيْتُ طَائِرًا **يُغَرِّدُ**»: نعت.\n«رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**»: حال."
+      "body": "رَأَيْتُ طَائِرًا **يُغَرِّدُ** — Aku melihat seekor burung **yang berkicau**. Burung yang mana? Kalimatnya menyifati burung itu: **نعت**.\nرَأَيْتُ الطَّائِرَ **يُغَرِّدُ** — Aku melihat burung itu **sedang berkicau**. Kamu sudah tahu burung yang mana. Kalimatnya menunjukkan keadaannya ketika kulihat: **حال**.\nSetelah نكرة: نعت. Setelah معرفة: حال."
     },
     {
-      "title": "Syarat pertama",
-      "body": "جملة itu harus **خبرية**, yaitu bisa benar dan bisa salah. Karena itu أمر dan استفهام tidak bisa menjadi نعت maupun حال."
+      "title": "Syarat pertama: berupa pernyataan",
+      "body": "Kalimatnya harus berupa pernyataan, sesuatu yang bisa benar atau salah: “ia berkicau”.\nPerintah (“Berkicaulah!”) atau pertanyaan (“Apakah ia berkicau?”) tidak bisa menyifati burung."
     },
     {
-      "title": "Syarat kedua",
-      "body": "Tidak dibutuhkan secara wajib oleh kata sebelumnya, seperti خبر dan صلة: «زَيْدٌ يَقْرَأُ» adalah خبر, bukan حال, dan «الَّذِي يَقْرَأُ» adalah صلة, bukan حال."
+      "title": "Syarat kedua: tidak dibutuhkan kata sebelumnya",
+      "body": "زَيْدٌ **يَقْرَأُ** — Zaid **membaca**. زَيْدٌ adalah معرفة, tetapi ini bukan حال. زَيْدٌ adalah مبتدأ yang menunggu خبر, dan kalimat itulah خبر yang ditunggu.\nالَّذِي **يَقْرَأُ** — orang yang **membaca**. الَّذِي selalu membutuhkan صلة.\nPakai kaidah ini hanya jika kata-kata sebelumnya sudah lengkap tanpa kalimat itu."
     },
     {
-      "title": "غير المحضة",
-      "body": "Jika نكرة itu **disifati**, ia mendekati معرفة, maka boleh dua-duanya: «مَرَرْتُ بِرَجُلٍ صَالِحٍ **يُصَلِّي**» bisa نعت dan bisa حال.\nBegitu juga yang diberi «ال» **الجنسية**, karena ia mendekati نكرة."
+      "title": "Di antara keduanya",
+      "body": "رَأَيْتُ رَجُلًا كَرِيمًا **يُصَلِّي** — Aku melihat seorang lelaki dermawan **yang salat**, atau aku melihat seorang lelaki dermawan **sedang salat**. نكرة yang sudah disifati hampir seperti dikenal, jadi keduanya benar.\nBegitu pula ال yang menunjuk seluruh jenis, “singa” untuk singa mana saja: bentuknya معرفة, maknanya hampir نكرة."
     },
     {
-      "title": "واو الحال",
-      "body": "Jika جملة didahului **واو الحال**, ia adalah حال: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+      "title": "وَ yang berarti “sedangkan, ketika”",
+      "body": "خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ** — Aku keluar **ketika matahari sedang terbit**.\nوَ ini tidak menambahkan perbuatan kedua. Ia menggambarkan suasananya. Namanya **واو الحال**, dan kalimat setelahnya selalu حال."
     }
   ],
   "matn": "Jika sebuah جملة itu خبرية dan tidak ada kata sebelumnya yang mengharuskannya, ia menjadi نعت setelah نكرة yang murni (محضة) dan menjadi حال setelah معرفة yang murni. Setelah yang tidak murni (غير محضة), ia bisa menjadi keduanya.",
@@ -31,14 +31,14 @@
     ],
     "e2": [
       "aku mendengar",
-      "khatib itu",
-      "menasihati",
-      "orang-orang"
+      "guru itu",
+      "menjelaskan",
+      "pelajaran"
     ],
     "e3": [
       "pulang",
       "ayahku",
-      "sedangkan orang-orang",
+      "sedangkan anak kecil itu",
       "tidur"
     ],
     "e4": [
@@ -48,46 +48,46 @@
       "desa itu"
     ],
     "e5": [
-      "aku bertemu",
+      "aku melihat",
       "seorang lelaki",
       "(yang) dermawan",
-      "(yang) memberi makan",
-      "orang-orang fakir"
+      "membantu",
+      "orang-orang miskin"
     ]
   },
   "why": {
-    "q1": "«الضيف» itu معرفة, dan جملة setelah معرفة adalah حال.",
-    "q2": "«ضيف» itu نكرة yang مرفوع, maka نعت-nya في محل رفع.",
-    "q3": "Ia mengikuti منعوت-nya yang مخفوض.",
-    "q4": "Syarat kaidah ini: جملة itu tidak dibutuhkan oleh kata sebelumnya.",
-    "q5": "نكرة yang disifati mendekati معرفة.",
-    "q6": "جملة setelah نكرة adalah نعت baginya.",
-    "q7": "Kaidah Ibnu Hisyam yang terkenal.",
-    "q8": "Artinya: aku tiba ketika kereta sedang berhenti.",
-    "q9": "Setelah نكرة, جملة itu menjadi نعت.",
-    "q10": "Ia datang setelah نكرة yang مرفوع."
+    "q1": "Tamu itu datang mendekat sambil tersenyum. الضَّيْفُ adalah معرفة, dan “tamu itu datang mendekat” sudah lengkap. Kalimatnya menunjukkan keadaannya: حال.",
+    "q2": "Seorang tamu **yang tersenyum** datang mendekat. ضَيْفٌ adalah نكرة, jadi kalimatnya menyifatinya, dengan status yang sama: رفع.",
+    "q11": "Aku duduk bersama seorang lelaki yang mencintai ilmu. Kalimat itu menyifati رَجُلٍ yang مخفوض, jadi في محل خفض.",
+    "q4": "“Guru itu …” belum lengkap. Ada apa dengannya? “Dia menjelaskan”: itulah خبر.",
+    "q5": "Aku melihat seorang anak kecil **yang menangis**, atau seorang anak kecil **sedang menangis**. “Seorang anak kecil” hampir seperti dikenal, jadi keduanya benar.",
+    "q12": "Di sekolah aku membaca sebuah kisah yang kusukai. قِصَّةً adalah نكرة, dan kalimat setelahnya menyifatinya. المَدْرَسَةِ adalah معرفة: kalimat tidak bisa menjadi نعت baginya.",
+    "q7": "أخبار adalah jamak dari خبر, dan صلات jamak dari صلة. Keduanya melengkapi kata yang menunggunya.",
+    "q13": "وَ di sini berarti “ketika”: menunjukkan keadaan saat aku tiba.",
+    "q14": "Hilangkan ال dan tambahkan تنوين: طَائِرًا. Sekarang pendengar perlu tahu burung yang mana.",
+    "q15": "طَرِيقٌ adalah نكرة. Kalimatnya menjelaskan jalan yang seperti apa."
   },
   "questions": {
     "q1": {
-      "prompt": "Apa إعراب جملة yang ditandai?"
+      "prompt": "Apa fungsi kalimat yang ditandai?"
     },
     "q2": {
-      "prompt": "Apa إعراب جملة yang ditandai?"
+      "prompt": "Sekarang tanpa ال. Apa fungsi kalimat yang ditandai?"
     },
-    "q3": {
-      "prompt": "Apa إعراب جملة yang ditandai?"
+    "q11": {
+      "prompt": "Apa fungsi kalimat yang ditandai?"
     },
     "q4": {
-      "prompt": "Mengapa جملة «يَشْرَحُ» bukan حال dalam «المُعَلِّمُ يَشْرَحُ»?",
-      "correct": "Karena مبتدأ membutuhkannya sebagai خبر",
+      "prompt": "المُعَلِّمُ يَشْرَحُ — Guru itu menjelaskan. المُعَلِّمُ adalah معرفة. Mengapa يَشْرَحُ tetap bukan حال?",
+      "correct": "مبتدأ masih menunggu خبر",
       "wrong": [
-        "Karena «المعلم» itu نكرة",
-        "Karena ia جملة إنشائية",
-        "Karena ia جملة فعلية"
+        "المُعَلِّمُ adalah نكرة",
+        "Kalimatnya perintah atau pertanyaan",
+        "Kalimatnya diawali kata kerja"
       ]
     },
     "q5": {
-      "prompt": "Dua kemungkinan apa yang boleh pada جملة yang ditandai?",
+      "prompt": "طِفْلًا adalah نكرة, tetapi sudah disifati. Dua fungsi mana yang benar untuk kalimat yang ditandai?",
       "correct": "نعت atau حال",
       "wrong": [
         "خبر atau حال",
@@ -95,33 +95,33 @@
         "حال atau مفعول به"
       ]
     },
-    "q6": {
-      "prompt": "Ketuk اسم yang disifati dengan جملة"
+    "q12": {
+      "prompt": "Apa yang kusukai? Ketuk kata benda yang disifati kalimat terakhir"
     },
     "q7": {
-      "text": "جملة setelah نكرة adalah {صفات}, dan setelah معرفة adalah {أحوال}"
+      "text": "Kaidah terkenal: kalimat setelah نكرة adalah {صفات} (sifat, sama dengan نعت). Setelah معرفة adalah {أحوال} (jamak dari حال)."
     },
-    "q8": {
-      "text": "«وَصَلْتُ وَالقِطَارُ وَاقِفٌ»: واو itu adalah واو {الحال}, dan جملة setelahnya dalam محل {نصب}"
+    "q13": {
+      "text": "وَصَلْتُ وَالبَابُ مَفْتُوحٌ — Aku tiba ketika pintu terbuka. وَ ini adalah واو {الحال}, dan kalimat setelahnya في محل {نصب}."
     },
-    "q9": {
-      "text": "Ubah معرفة menjadi نكرة agar جملة-nya menjadi نعت: «شَاهَدْتُ {ولدا} يَرْكُضُ» sebagai ganti «الوَلَدَ»"
+    "q14": {
+      "text": "رَأَيْتُ الطَّائِرَ يُغَرِّدُ — Aku melihat burung itu sedang berkicau. Sekarang katakan “aku melihat **seekor burung** yang berkicau”, agar kalimatnya menjadi نعت:\nرَأَيْتُ {طائرا} يُغَرِّدُ"
     },
-    "q10": {
-      "text": "«هَذَا طَرِيقٌ يُوصِلُ إِلَى الجَبَلِ»: جملة «يوصل» في محل رفع, menjadi {نعت/صفة}"
+    "q15": {
+      "text": "هَذَا طَرِيقٌ يَصِلُ إِلَى الجَبَلِ — Ini jalan yang sampai ke gunung. Kalimat يَصِلُ في محل رفع {نعت/صفة}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "جملة setelah اسم",
+        "text": "Kalimat setelah kata benda",
         "children": [
           {
             "text": "setelah نكرة",
             "note": "نعت",
             "children": [
               {
-                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ**"
+                "text": "رَأَيْتُ طَائِرًا **يُغَرِّدُ** — aku melihat seekor burung yang berkicau"
               }
             ]
           },
@@ -130,16 +130,16 @@
             "note": "حال",
             "children": [
               {
-                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ**"
+                "text": "رَأَيْتُ الطَّائِرَ **يُغَرِّدُ** — aku melihat burung itu sedang berkicau"
               }
             ]
           },
           {
             "text": "setelah نكرة yang disifati",
-            "note": "boleh keduanya",
+            "note": "keduanya boleh",
             "children": [
               {
-                "text": "بِرَجُلٍ صَالِحٍ **يُصَلِّي**"
+                "text": "رَجُلًا كَرِيمًا **يُصَلِّي** — seorang lelaki dermawan (yang) sedang salat"
               }
             ]
           }
@@ -148,9 +148,37 @@
     },
     {
       "points": [
-        "Syaratnya: جملة **خبرية** yang tidak dibutuhkan kata sebelumnya. Jika dibutuhkan, ia خبر atau صلة.",
-        "Setelah واو الحال adalah جملة حالية: «خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ**»."
+        "Kaidah ini untuk **pernyataan** yang tidak ditunggu kata sebelumnya. Jika ditunggu, kalimat itu خبر atau صلة.",
+        "Setelah وَ yang berarti “ketika”, kalimatnya adalah حال: خَرَجْتُ **وَالشَّمْسُ طَالِعَةٌ** — aku keluar ketika matahari sedang terbit."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku mendengar suara **yang kusukai**.",
+    "e2": "Aku mendengar guru itu **menjelaskan pelajaran**.",
+    "e3": "Ayahku pulang **ketika anak kecil itu tidur**.",
+    "e4": "Aku punya teman **yang tinggal di desa itu**.",
+    "e5": "Aku melihat seorang lelaki dermawan **membantu orang-orang miskin**."
+  },
+  "glossary": {
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "حال": "keadaan seseorang saat perbuatan terjadi",
+    "نكرة": "tak tentu, seperti “seorang anak”",
+    "معرفة": "tentu, seperti “anak itu”",
+    "واو الحال": "huruf وَ yang berarti “sedangkan, ketika”",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "فعل ماضٍ": "kata kerja lampau",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فاعل": "pelaku",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "خبر مقدم": "خبر yang didahulukan",
+    "مبتدأ مؤخر": "مبتدأ yang diakhirkan"
+  }
 }

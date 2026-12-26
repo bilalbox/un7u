@@ -1,126 +1,179 @@
 {
-  "goal": "Know the اسم that comes after واو المعية.",
+  "goal": "Tell “and” from “along with”: “I walked **along** the river”.",
   "cards": [
     {
-      "title": "المفعول معه",
-      "body": "An اسم that is منصوب after a **واو with the meaning of «مع»**: «سِرْتُ **وَالنَّهْرَ**» means along with the river, because the river does not walk."
+      "title": "Along with what? • المفعول معه",
+      "body": "سِرْتُ **وَالنَّهْرَ** — I walked **along the river**.\nThis is not “I and the river walked”: a river doesn’t walk. Here وَ does not mean “and”. It means “with, along, beside”. This وَ is called **واو المعية**, and the noun after it takes ـَ."
     },
     {
-      "title": "Three requirements",
-      "body": "It must be an **اسم**.\n**فضلة**, meaning that the sentence is complete without it.\n**After a واو** that shows being together, with a فعل or a word that has its meaning before it."
+      "title": "Three conditions",
+      "body": "1. It is a **noun**, not a verb.\n2. The sentence is complete **without** it (فضلة): سِرْتُ, “I walked”, already says enough.\n3. It comes after a **وَ that means “with”**, and there is a verb before it."
     },
     {
-      "title": "معية or عطف?",
-      "body": "**It must be معية** when the two cannot share in doing the فعل: «ذَاكَرْتُ وَالمِصْبَاحَ».\n**It must be عطف** when the فعل only happens between two sides: «تَخَاصَمَ زَيْدٌ وَعَمْرٌو».\n**Both are allowed** when sharing is possible: «جَاءَ الأَمِيرُ وَالجَيْشُ» or «وَالجَيْشَ»."
+      "title": "“With” or “and”?",
+      "body": "Ask: can the second one do the action too?\n**No → “with”**: قَرَأْتُ وَالمِصْبَاح**َ** — I read **by the lamp**. A lamp can’t read.\n**It must, because the action needs two → “and”**: تَخَاصَمَ زَيْدٌ وَعَمْر**ٌو** — Zayd **and** Amr quarrelled.\n**It can → both**: جَاءَ الأَمِيرُ وَالجَيْش**ُ** — The commander **and** the army came. جَاءَ الأَمِيرُ وَالجَيْش**َ** — The commander came **with** the army."
     },
     {
-      "title": "The end of المنصوبات",
-      "body": "What remains is the خبر of «كان», the اسم of «إنّ», and التوابع. All of them were covered with المرفوعات."
+      "title": "The end of the منصوب nouns",
+      "body": "The matn closes its list with three you already know from the units before: the خبر of كَانَ (was), the اسم of إِنَّ (indeed), and any follower of a منصوب noun."
     }
   ],
   "matn": "It is the اسم that is منصوب and is mentioned to show with whom the act was done, as when you say «جَاءَ الأَمِيرُ وَالجَيْشَ» (The commander came with the army) and «اسْتَوَى المَاءُ وَالخَشَبَةَ» (The water became level with the wooden post).",
   "glosses": {
     "e1": [
       "I walked",
-      "along the shore"
+      "along the river"
     ],
     "e2": [
       "came",
       "the commander",
-      "together with the soldiers"
+      "with the army"
     ],
     "e3": [
-      "I woke up",
+      "I arrived",
       "with the call to prayer",
       "(of) dawn"
     ],
     "e4": [
-      "stayed up",
+      "read",
       "the student",
-      "with the lamp"
+      "by the lamp"
     ],
     "e5": [
-      "helped each other",
+      "quarrelled",
       "Zayd",
       "and Amr"
     ]
   },
   "why": {
-    "q1": "The mountain does not walk, so the واو is for معية.",
-    "q2": "اشتراك only happens between two sides, so it must be عطف.",
-    "q3": "The road does not walk, so it is a مفعول معه that is منصوب.",
-    "q4": "It gives لفظ الجلالة its خفض.",
-    "q5": "The children can come just as the father comes.",
-    "q6": "Shaking hands happens between two sides, so it must be عطف to what is مرفوع.",
-    "q7": "It means: «ذاكرت مع القمر».",
-    "q8": "It shows with whom or with what the فعل was done.",
-    "q9": "The author of the matn gives this example, meaning «استوى الماء مع الخشبة».",
-    "q10": "It is a مفعول معه that is منصوب and is مضاف.",
-    "q11": "The اسم after it is منصوب."
+    "q12": "The traveller walked along the sea. The sea doesn’t walk, so وَ means “along”, and البَحْرَ has ـَ.",
+    "q13": "Muhammad and Khalid shared in the work. Sharing needs two, so both are doers: خَالِدٌ has ـٌ too.",
+    "q14": "Zayd walked along the mountain. A mountain doesn’t walk, and الجَبَلَ has ـَ.",
+    "q15": "With ـَ, وَ means “with”: the father is the one we are telling about. With ـُ, وَالأَوْلَادُ, it would mean “and”: both came.",
+    "q16": "By Allah, I will surely be patient! اللهِ has ـِ. This وَ belongs to the words that give خفض.",
+    "q5": "Children can come just as a father can, so both work. Quarrelling needs two sides: only “and”. A river doesn’t walk and the moon doesn’t sleep: only “with”.",
+    "q6": "Shaking hands needs two people, so both are doers and both have ـُ.",
+    "q17": "The moon was my companion, it did not walk with its own feet. So وَ is “with”, not “and”.",
+    "q8": "فضلة means “extra”: “I walked” is already a sentence.",
+    "q9": "The water rose until it was level **with** the post, الخَشَبَةَ. The post itself did not rise.",
+    "q18": "A call to prayer doesn’t enter a mosque, so وَ is “with”: أَذَانَ. It is a مضاف, so there is no تنوين.",
+    "q11": "المعيّة comes from مَعَ, “with”. The noun after it is منصوب."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap المفعول معه"
+    "q12": {
+      "prompt": "Along what? Tap the المفعول معه"
     },
-    "q2": {
-      "prompt": "Which kind of واو is it?"
+    "q13": {
+      "prompt": "What does وَ mean here?",
+      "correct": "“and” (واو العطف)",
+      "wrong": [
+        "“with, along” (واو المعية)",
+        "“I swear by” (واو القسم)",
+        "“they”, on a verb (واو الجماعة)"
+      ]
     },
-    "q3": {
-      "prompt": "Which kind of واو is it?"
+    "q14": {
+      "prompt": "What does وَ mean here?",
+      "correct": "“along” (واو المعية)",
+      "wrong": [
+        "“and” (واو العطف)",
+        "“I swear by” (واو القسم)",
+        "“they”, on a verb (واو الجماعة)"
+      ]
     },
-    "q4": {
-      "prompt": "Which kind of واو is it?"
+    "q15": {
+      "prompt": "Two sentences, one small mark. What does جَاءَ الأَبُ وَالأَوْلَاد**َ** say, with ـَ?",
+      "correct": "The father came **with** the children",
+      "wrong": [
+        "The father came **and** the children came: وَ is “and”",
+        "The children came to the father",
+        "The father came without the children"
+      ]
+    },
+    "q16": {
+      "prompt": "What does وَ mean here?",
+      "correct": "“I swear by” (واو القسم)",
+      "wrong": [
+        "“with, along” (واو المعية)",
+        "“and” (واو العطف)",
+        "“they”, on a verb (واو الجماعة)"
+      ]
     },
     "q5": {
-      "prompt": "In which sentence are both نصب and رفع allowed after the واو?"
+      "prompt": "In which one are both “and” and “with” possible?"
     },
     "q6": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "“The man and his neighbour shook hands.” Which one is correct?"
+    },
+    "q17": {
+      "text": "سِرْتُ وَالقَمَرَ — I walked by the light of the moon: “with the moon”. This وَ is واو {المعية}, and القَمَرَ is a مفعول {معه}, {منصوب}."
     },
     "q8": {
-      "text": "المفعول معه is an {^اسم} that is {^فضلة} and منصوب, and comes after a واو with the meaning of «{مع}»"
+      "text": "The المفعول معه is a noun, and the sentence is complete without it: {^اسم} {^فضلة}. It is منصوب, after a وَ that means «{مع}» (with). It tells who or what someone acted alongside."
     },
     "q9": {
-      "text": "The well-known example: «اسْتَوَى المَاءُ وَ{الخشبة}»"
+      "text": "The matn’s famous example: The water came level with **the wooden post**. Type the word:\nاسْتَوَى المَاءُ وَ{الخشبة}"
     },
-    "q10": {
-      "text": "Complete from «شُرُوق»: «سَافَرْتُ وَ{شروق} الشَّمْسِ»"
+    "q18": {
+      "text": "I entered the mosque with the noon **call to prayer**. Add أَذَان:\nدَخَلْتُ المَسْجِدَ وَ{أذان} الظُّهْرِ"
     },
     "q11": {
-      "text": "A واو with the meaning of «مع» is called واو {المعية/معية}"
+      "text": "The وَ that means “with” has its own name: واو {المعية/معية}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Meaning",
-          "Ruling",
+          "Can the second one do it too?",
+          "وَ means",
           "Example"
         ],
         "rows": [
           [
-            "the two do not share in the فعل",
-            "معية, نصب",
-            "سِرْتُ وَ**النَّهْرَ**"
+            "No",
+            "“with, along” + نصب",
+            "سِرْتُ وَ**النَّهْرَ** — I walked along the river."
           ],
           [
-            "it only happens between two sides",
-            "عطف",
-            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو**"
+            "It must: the action needs two",
+            "“and”",
+            "تَخَاصَمَ زَيْدٌ وَ**عَمْرٌو** — Zayd and Amr quarrelled."
           ],
           [
-            "both are possible",
-            "both are allowed",
-            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ**"
+            "It can",
+            "“and” or “with”",
+            "جَاءَ الأَمِيرُ وَ**الجَيْشُ/الجَيْشَ** — The commander came and/with the army."
           ]
         ]
       }
     },
     {
       "points": [
-        "An اسم that is منصوب after a واو with the meaning of «**مع**», where the sentence is complete without it."
+        "A منصوب noun after a وَ that means “**with**”. The sentence is complete without it."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "I walked **along the river**.",
+    "e2": "The commander came **with the army**.",
+    "e3": "I arrived **with the dawn call to prayer**.",
+    "e4": "The student read **by the lamp**.",
+    "e5": "Zayd **and Amr** quarrelled."
+  },
+  "glossary": {
+    "مفعول معه": "what someone goes along with: “along the river”",
+    "واو المعية": "the وَ that means “with, along”",
+    "حرف عطف": "joining word, such as “and”",
+    "معطوف": "the word after “and, or, then …”",
+    "منصوب": "in the state of نصب",
+    "فعل ماضٍ": "past-tense verb",
+    "فتحة": "a vowel (ـَ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)"
+  }
 }

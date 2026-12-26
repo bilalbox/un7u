@@ -1,37 +1,37 @@
 {
-  "goal": "Membedakan اسم, فعل, dan حرف dalam kalimat apa pun.",
+  "goal": "Kelompokkan setiap kata Arab ke dalam tiga jenis: اسم, فعل, atau حرف.",
   "cards": [
     {
-      "title": "الاسم",
-      "body": "Kata yang menunjukkan makna dengan sendirinya dan **tidak terikat waktu**, seperti: «مُحَمَّد، شَجَرَة، صِدْق»."
+      "title": "Nama orang, tempat, benda, atau gagasan • الاسم",
+      "body": "**طَالِب** (siswa), **مَدِينَة** (kota), **عِلْم** (ilmu).\nSetiap kata bermakna sendiri dan tidak menunjukkan **waktu**. Inilah **اسم**. Kelompok ini lebih luas daripada kata benda: kata sifat seperti جَدِيد (baru) dan kata ganti seperti هُوَ (dia) juga termasuk."
     },
     {
-      "title": "الفعل",
-      "body": "Kata yang menunjukkan makna dengan sendirinya dan **terikat waktu**:\nماضٍ: «كَتَبَ»\nمضارع: «يَكْتُبُ»\nأمر: «اُكْتُبْ»"
+      "title": "Tindakan beserta waktunya • الفعل",
+      "body": "Tindakan yang sama pada tiga waktu:\n**كَتَبَ** — dia telah menulis. Sudah selesai: **فعل ماضٍ**.\n**يَكْتُبُ** — dia sedang atau akan menulis: **فعل مضارع**.\n**اُكْتُبْ** — tulislah! Perintah: **فعل أمر**.\nKata yang bermakna sendiri **dan** menunjukkan waktu disebut **فعل**."
     },
     {
-      "title": "الحرف",
-      "body": "Kata yang maknanya baru tampak **bersama kata lain**, seperti: «مِنْ، هَلْ، لَمْ». Adapun huruf penyusun kata, seperti الزاي pada «زيد», bukan itu yang dimaksud di sini."
+      "title": "Memerlukan kata lain • الحرف",
+      "body": "**مِنْ** (dari) … dari mana? مِنَ البَيْتِ — dari rumah itu. Sekarang maknanya jelas.\n**هَلْ** (apakah) membuat pertanyaan dan **لَمْ** berarti “tidak” untuk masa lampau. Kata seperti ini disebut **حرف**: maknanya baru tampak bersama kata lain.\nحرف juga bisa berarti huruf alfabet, tetapi bukan itu yang dimaksud di sini."
     }
   ],
   "matn": "Bagiannya ada tiga: اسم, فعل, dan حرف yang datang untuk suatu makna.",
   "glosses": {
     "e1": [
       "bepergian",
-      "Khalid",
+      "lelaki itu",
       "ke",
-      "Makkah"
+      "kota itu"
     ],
     "e2": [
-      "bermain",
-      "anak-anak",
+      "sedang bermain",
+      "anak kecil itu",
       "di",
-      "taman"
+      "rumah itu"
     ],
     "e3": [
       "apakah",
       "berhasil",
-      "Umar"
+      "anak laki-laki itu"
     ],
     "e4": [
       "tulislah",
@@ -39,62 +39,62 @@
     ],
     "e5": [
       "tidak",
-      "hadir",
+      "keluar",
       "Zaid"
     ]
   },
   "why": {
-    "q1": "«يُحِبُّ» menunjukkan makna dan waktu, dan ia مضارع.",
-    "q2": "Makna «إلى» baru tampak bersama kata lain.",
-    "q3": "«الطفل» menunjukkan suatu zat tanpa waktu.",
-    "q4": "Keduanya punya makna dengan sendirinya. Bedanya, فعل terikat dengan salah satu dari tiga waktu.",
-    "q5": "«أمانة» adalah اسم معنى, «فاطمة» adalah اسم علم, dan «بيت» adalah اسم ذات.",
-    "q6": "Menunjukkan permintaan agar mendengarkan pada masa mendatang.",
-    "q7": "Inilah pembagian yang disebutkan penulis matan.",
-    "q8": "Setiap kata punya jenisnya.",
-    "q9": "Makna \"di atas\" padanya baru tampak bersama kata lain.",
-    "q10": "Menunjukkan makna tanpa terikat waktu.",
-    "q11": "Keduanya adalah «من» dan «إلى»."
+    "q12": "Anak kecil itu sedang bermain di rumah. يَلْعَبُ adalah tindakan dan menunjukkan masa kini atau nanti. Jadi, kata ini termasuk فعل.",
+    "q13": "Lelaki itu bepergian ke kota. إِلَى berarti “ke”, dan kita langsung bertanya: ke mana? Maknanya baru jelas bersama المَدِينَةِ.",
+    "q14": "Anak kecil itu tidak keluar. الطِّفْلُ (anak kecil itu) menyebut seseorang dan tidak menunjukkan waktu. لَمْ termasuk حرف dan يَخْرُجْ termasuk فعل.",
+    "q4": "كِتَاب (buku) dan كَتَبَ (dia telah menulis) sama-sama bermakna sendiri. Hanya كَتَبَ yang menunjukkan waktu.",
+    "q15": "Benda (rumah), gagasan (ilmu), dan sifat (indah) semuanya termasuk اسم. Kelompok lain memuat خَرَجَ (dia keluar), عَنْ (tentang), dan يَقْرَأُ (dia membaca).",
+    "q16": "Kata ini menyuruh seseorang melakukan sesuatu, jadi termasuk فعل أمر. “Dia telah duduk” adalah جَلَسَ, dan “dia sedang duduk” adalah يَجْلِسُ.",
+    "q7": "Inilah pembagian dari penulis, dan setiap kata Arab termasuk ke dalamnya.",
+    "q17": "قَدْ belum jelas maknanya sebelum diikuti kata kerja. خَرَجَ adalah tindakan di masa lampau. الطِّفْلُ menyebut seseorang.",
+    "q18": "“Di” mana? Baru jelas dengan السُّوقِ (pasar). Kata yang memerlukan kata lain disebut حرف.",
+    "q19": "Ilmu memang tidak bisa disentuh, tetapi kata ini tetap menyebut sesuatu dan tidak menunjukkan waktu. Jadi, termasuk اسم.",
+    "q20": "مِنَ (dari) dan إِلَى (ke) sama-sama memerlukan kata setelahnya. خَرَجَ termasuk فعل, sedangkan orang-orang, rumah, dan pasar termasuk اسم."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk فعل-nya"
+    "q12": {
+      "prompt": "Ketuk kata yang termasuk فعل: kata mana yang menunjukkan tindakan beserta waktunya?"
     },
-    "q2": {
-      "prompt": "Ketuk حرف-nya"
+    "q13": {
+      "prompt": "Ketuk kata yang termasuk حرف: kata mana yang memerlukan kata lain agar maknanya jelas?"
     },
-    "q3": {
-      "prompt": "Ketuk اسم-nya"
+    "q14": {
+      "prompt": "Ketuk kata yang termasuk اسم: kata mana yang menyebut seseorang tanpa menunjukkan waktu?"
     },
     "q4": {
       "prompt": "Apa perbedaan اسم dan فعل?",
-      "correct": "فعل terikat waktu, sedangkan اسم tidak",
+      "correct": "Hanya فعل yang menunjukkan waktu",
       "wrong": [
-        "فعل punya makna, sedangkan اسم tidak",
-        "اسم hanya dapat dipahami bersama kata lain",
-        "اسم terikat waktu, sedangkan فعل tidak"
+        "Hanya فعل yang bermakna",
+        "Makna اسم baru jelas bersama kata lain",
+        "Hanya اسم yang menunjukkan waktu"
       ]
     },
-    "q5": {
-      "prompt": "Kelompok mana yang semuanya اسم?"
+    "q15": {
+      "prompt": "Pada kelompok mana semua katanya termasuk اسم?"
     },
-    "q6": {
-      "prompt": "Apa jenis kata «اِسْمَعْ»?"
+    "q16": {
+      "prompt": "اِجْلِسْ — Duduklah! Termasuk jenis apa kata ini?"
     },
     "q7": {
-      "text": "Kata terbagi tiga: اسم, {فعل}, dan {حرف} yang datang membawa makna"
+      "text": "Ada tiga jenis kata: اسم, yang menunjukkan waktu ({فعل}), dan yang maknanya tampak bersama kata lain ({حرف})."
     },
-    "q8": {
-      "text": "«قَدْ خَرَجَ سَعِيدٌ»: «قد» adalah {حرف}, «خرج» adalah {فعل}, dan «سعيد» adalah {اسم}"
+    "q17": {
+      "text": "قَدْ خَرَجَ الطِّفْلُ — Anak kecil itu sudah keluar. قَدْ (sudah) adalah {حرف}, خَرَجَ adalah {فعل}, dan الطِّفْلُ adalah {اسم}."
     },
-    "q9": {
-      "text": "Jenis kata «عَلَى» dalam «جَلَسْتُ عَلَى الكُرْسِيِّ» adalah {حرف/حرف خفض/حرف جر}"
+    "q18": {
+      "text": "لَعِبَ الأَطْفَالُ فِي السُّوقِ — Anak-anak bermain di pasar. Termasuk jenis apa kata فِي (di)? Ketik dalam bahasa Arab: {حرف/حرف خفض/حرف جر}"
     },
-    "q10": {
-      "text": "Jenis kata «الصَّبْر» dalam «الصَّبْرُ جَمِيلٌ» adalah {اسم/الاسم}"
+    "q19": {
+      "text": "العِلْمُ نُورٌ — Ilmu adalah cahaya. Termasuk jenis apa kata العِلْمُ (ilmu)? Ketik dalam bahasa Arab: {اسم/الاسم}"
     },
-    "q11": {
-      "prompt": "Ada berapa حرف خفض dalam «خَرَجْنَا مِنَ البَيْتِ إِلَى المَسْجِدِ»?",
+    "q20": {
+      "prompt": "خَرَجَ النَّاسُ مِنَ البَيْتِ إِلَى السُّوقِ — Orang-orang keluar dari rumah ke pasar. Ada berapa حرف?",
       "correct": "Dua",
       "wrong": [
         "Satu",
@@ -106,41 +106,41 @@
   "summary": [
     {
       "diagram": {
-        "text": "الكلمة",
+        "text": "Kata • الكلمة",
         "children": [
           {
-            "text": "الاسم",
-            "note": "bermakna tanpa waktu",
+            "text": "اسم",
+            "note": "bermakna, tanpa waktu",
             "children": [
               {
-                "text": "مُحَمَّد، شَجَرَة، صِدْق"
+                "text": "طَالِب siswa, مَدِينَة kota, عِلْم ilmu"
               }
             ]
           },
           {
-            "text": "الفعل",
-            "note": "bermakna dengan waktu",
+            "text": "فعل",
+            "note": "bermakna, dengan waktu",
             "children": [
               {
-                "text": "ماضٍ",
-                "note": "كَتَبَ"
+                "text": "فعل ماضٍ",
+                "note": "كَتَبَ — dia telah menulis"
               },
               {
-                "text": "مضارع",
-                "note": "يَكْتُبُ"
+                "text": "فعل مضارع",
+                "note": "يَكْتُبُ — dia sedang menulis"
               },
               {
-                "text": "أمر",
-                "note": "اُكْتُبْ"
+                "text": "فعل أمر",
+                "note": "اُكْتُبْ — tulislah!"
               }
             ]
           },
           {
-            "text": "الحرف",
-            "note": "bermakna bersama kata lain",
+            "text": "حرف",
+            "note": "memerlukan kata lain",
             "children": [
               {
-                "text": "مِنْ، هَلْ، لَمْ"
+                "text": "مِنْ dari, هَلْ apakah, لَمْ tidak"
               }
             ]
           }
@@ -149,9 +149,38 @@
     },
     {
       "points": [
-        "Tanyakan dulu: apakah ia bermakna sendiri? Jika tidak, ia حرف.",
-        "Lalu tanyakan: apakah terikat waktu? Jika ya, ia فعل. Jika tidak, ia اسم."
+        "Tanyakan dulu: apakah kata itu bermakna sendiri? Jika tidak, termasuk حرف.",
+        "Lalu tanyakan: apakah menunjukkan waktu? Jika ya, termasuk فعل. Jika tidak, termasuk اسم."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Lelaki itu **bepergian ke** kota itu.",
+    "e2": "Anak kecil itu **sedang bermain di** rumah itu.",
+    "e3": "**Apakah** anak laki-laki itu berhasil?",
+    "e4": "**Tulislah** pelajaran itu!",
+    "e5": "Zaid **tidak** keluar."
+  },
+  "glossary": {
+    "اسم": "kata benda, nama, kata ganti, atau kata sifat",
+    "فعل": "kata kerja",
+    "حرف": "partikel, seperti “di” atau “tidak”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "حرف استفهام": "partikel tanya",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)"
+  }
 }

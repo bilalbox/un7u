@@ -1,21 +1,21 @@
 {
-  "goal": "Know the seven places where a جملة has a محل من الإعراب.",
+  "goal": "Learn the seven places where a whole sentence stands in for one word, and takes that word’s إعراب.",
   "cards": [
     {
-      "title": "The general rule",
-      "body": "If a **single word** can take the place of the جملة, it has a محل, and its إعراب is the إعراب of that word: «جَاءَ زَيْدٌ **يَضْحَكُ**» means «ضاحكًا»."
+      "title": "Can one word replace it?",
+      "body": "جَاءَ زَيْدٌ **يَضْحَكُ** — Zayd came, **he was laughing**.\nجَاءَ زَيْدٌ **ضَاحِكًا** — Zayd came **laughing**.\nOne word, ضَاحِكًا, can stand where the sentence stood. That word is a حال, منصوب. So the sentence is a حال too, **في محل نصب**.\nThis test works for all seven places."
     },
     {
       "title": "The first three",
-      "body": "**الخبر**: «زَيْدٌ يَقْرَأُ» is رفع, and «كَانَ زَيْدٌ يَقْرَأُ» is نصب.\n**الحال**: «جَاءَ زَيْدٌ يَبْكِي» is نصب.\n**المفعول به**: «قَالَ: إِنِّي صَائِمٌ» is نصب, most often after «قال»."
+      "body": "**خبر**: زَيْدٌ **يَقْرَأُ** — Zayd **is reading**: رفع. كَانَ زَيْدٌ **يَقْرَأُ** — Zayd **was reading**: نصب, because the خبر of كَانَ is منصوب.\n**حال**: جَاءَ زَيْدٌ **يَبْكِي** — Zayd came **crying**: نصب.\n**مفعول به**: قَالَ: **إِنِّي صَائِمٌ** — He said: **“I am fasting.”** What did he say? The whole sentence is the object: نصب."
     },
     {
-      "title": "المضاف إليها وجواب الشرط",
-      "body": "**المضاف إليها** is في محل خفض, after «إِذْ», «إِذَا», «حَيْثُ», and an اسم of time: «جَلَسْتُ حَيْثُ جَلَسَ زَيْدٌ».\n**جواب الشرط الجازم** that comes with الفاء or «إذا» الفجائية is في محل جزم: «مَنْ يَصْدُقْ فَهُوَ مَحْبُوبٌ»."
+      "title": "Completing “where”, and answering “whoever”",
+      "body": "**مضاف إليه**: جَلَسْتُ حَيْثُ **جَلَسَ زَيْدٌ** — I sat where **Zayd sat**. The sentence completes حَيْثُ (where), so: خفض. The same happens after إِذْ (when, in the past), إِذَا (when) and nouns of time such as يَوْمَ (the day).\n**جواب الشرط**: مَنْ يَصْبِرْ **فَهُوَ مَحْبُوبٌ** — Whoever is patient, **he is loved**. The “then” part begins with فَـ, after a word that gives جزم, so: جزم. إِذَا meaning “suddenly” works like فَـ."
     },
     {
-      "title": "التابعتان",
-      "body": "**التابعة لمفرد**: such as the نعت in «هَذَا رَجُلٌ يُحِبُّ الخَيْرَ», which is رفع.\n**التابعة لجملة لها محل**: in «زَيْدٌ يَقْرَأُ وَيَكْتُبُ» the second is في محل رفع like the first."
+      "title": "Two that follow",
+      "body": "**It follows a word**: هَذَا رَجُلٌ **يُحِبُّ الخَيْرَ** — This is a man **who loves good**. It describes رَجُلٌ, so it takes the same state: رفع.\n**It follows another sentence**: زَيْدٌ يَقْرَأُ **وَيَكْتُبُ** — Zayd reads **and writes**. The first is in the place of رفع, so the second is too."
     }
   ],
   "matn": "On the kinds of جملة that have a محل in إعراب. They are seven.",
@@ -36,77 +36,83 @@
       "this",
       "(is) a book",
       "(that) benefits",
-      "the reader"
+      "people"
     ],
     "e4": [
       "I sat",
       "where",
       "sat",
-      "my father"
+      "the old man"
     ],
     "e5": [
       "whoever",
       "is patient",
       "then he",
-      "(will be) helped"
+      "(is) loved"
     ],
     "e6": [
-      "the worker",
-      "earns",
-      "and gives charity"
+      "the student",
+      "reads",
+      "and writes"
     ]
   },
   "why": {
-    "q1": "It means «لاعبًا بالكرة», and its صاحب الحال, «الطفل», is a معرفة.",
-    "q2": "The خبر of «إنّ» is مرفوع, so the جملة is في محل رفع.",
-    "q3": "The خبر of «كان» is منصوب.",
-    "q4": "The اسم of time, «يوم», is مضاف to the جملة.",
-    "q5": "It is the مقول القول (what is said).",
-    "q6": "It comes after a نكرة, and it means «رجل بائع».",
-    "q7": "If it did not come with الفاء, it would have no محل.",
-    "q8": "A جملة takes the إعراب of the word whose place it takes.",
-    "q9": "Ibn Hisham counted seven.",
-    "q10": "It means «مسرعًا».",
-    "q11": "«أبوه كريم» is a خبر. As for «جاء زيد», it is ابتدائية, «أكرمك» is a صلة, and «لأصدقنّ» is a جواب قسم."
+    "q12": "I saw the child playing in the market. How was he when I saw him? “Playing”: a حال. It can’t describe him as a نعت, because الطِّفْلَ is a معرفة.",
+    "q2": "Indeed, the truthful one wins. “Wins” is what we say about him: the خبر of إِنَّ, and that is always مرفوع.",
+    "q13": "My father used to love honey. “Love honey” is the خبر, and after كَانَ the خبر is منصوب.",
+    "q4": "I travelled on the day the rain fell. The day **of what**? The sentence completes يَوْمَ, as in “the day **of travel**”. The ظرف is يَوْمَ itself.",
+    "q5": "The teacher said, “Knowledge is light.” What did he say? The whole sentence is the object of “said”.",
+    "q6": "A man who sells honey visited us. “Who sells honey” describes رَجُلٌ, an indefinite noun. زَارَنَا (visited us) is the main verb.",
+    "q14": "A verb such as يَنْجَحْ would show the سكون itself. A sentence can’t show it, so we say “in the place of جزم”.",
+    "q8": "Nothing new to learn here: these are the states those words always have.",
+    "q9": "Ibn Hisham counts seven: خبر, حال, مفعول به, مضاف إليه, جواب الشرط, and two that follow.",
+    "q15": "ضَاحِكًا could stand in its place, and that word is a حال.",
+    "q11": "Zayd: **his father is generous**. It is the خبر, like كَرِيمٌ alone. The others are: a plain opening sentence (Zayd came), the clause that completes “the one who” (honoured you), and what is sworn (by Allah, I will surely be truthful). No single word can replace those."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the محل of the marked sentence?"
+    "q12": {
+      "prompt": "Which word could replace the marked sentence, and in what state?",
+      "correct": "a حال: نصب",
+      "wrong": [
+        "a نعت: نصب",
+        "a خبر: رفع",
+        "no word could replace it"
+      ]
     },
     "q2": {
-      "prompt": "What is the محل of the marked sentence?"
+      "prompt": "What is the place (محل) of the marked sentence?"
     },
-    "q3": {
-      "prompt": "What is the محل of the marked sentence?"
+    "q13": {
+      "prompt": "What is the place (محل) of the marked sentence?"
     },
     "q4": {
-      "prompt": "What is the محل of the marked sentence?"
+      "prompt": "What is the place (محل) of the marked sentence?"
     },
     "q5": {
-      "prompt": "What is the محل of the marked sentence?"
+      "prompt": "What is the place (محل) of the marked sentence?"
     },
     "q6": {
-      "prompt": "Tap the فعل whose جملة is a نعت"
+      "prompt": "Which verb begins a sentence that describes the man? Tap it"
     },
-    "q7": {
-      "text": "«مَنْ يَجْتَهِدْ فَالنَّجَاحُ حَلِيفُهُ»: the جملة الجواب is in the محل of {جزم} because its شرط is {جازم} and its جواب comes with {الفاء}"
+    "q14": {
+      "text": "مَنْ يَجْتَهِدْ فَهُوَ نَاجِحٌ — Whoever works hard, he is successful. The “then” sentence is في محل {جزم}. That is because the word “whoever” is {جازم}, and the answer begins with {الفاء}."
     },
     "q8": {
-      "text": "الخبر is in the محل of {رفع} or نصب, الحال is in the محل of {نصب}, and المضاف إليها is in the محل of {خفض}"
+      "text": "A sentence takes the state of the word it replaces. As a خبر: {رفع}, or نصب after كَانَ. As a حال: {نصب}. As a مضاف إليه: {خفض}."
     },
     "q9": {
-      "text": "How many جملة have a محل من الإعراب? {سبع/سبعة/7/٧/seven}"
+      "text": "How many kinds of sentence have a place (محل)? Type the number: {سبع/سبعة/7/٧}"
     },
-    "q10": {
-      "text": "«أَقْبَلَ خَالِدٌ يُسْرِعُ»: the جملة «يسرع» is في محل نصب, as a {حال/حالا/الحال}"
+    "q15": {
+      "text": "جَاءَ خَالِدٌ يَضْحَكُ — Khalid came laughing. How did he come? The sentence يَضْحَكُ is في محل نصب {حال/حالا/الحال}"
     },
     "q11": {
-      "prompt": "Which جملة has a محل من الإعراب?",
-      "correct": "«أَبُوهُ كَرِيمٌ» in «زَيْدٌ أَبُوهُ كَرِيمٌ»",
+      "prompt": "Which sentence fills the place of a single word?",
+      "correct": "أَبُوهُ كَرِيمٌ in: زَيْدٌ أَبُوهُ كَرِيمٌ",
       "wrong": [
-        "«جَاءَ زَيْدٌ» in «جَاءَ زَيْدٌ»",
-        "«أَكْرَمَكَ» in «جَاءَ الَّذِي أَكْرَمَكَ»",
-        "«لَأَصْدُقَنَّ» in «وَاللهِ لَأَصْدُقَنَّ»"
+        "جَاءَ زَيْدٌ in: جَاءَ زَيْدٌ",
+        "أَكْرَمَكَ in: جَاءَ الَّذِي أَكْرَمَكَ",
+        "لَأَصْدُقَنَّ in: وَاللهِ لَأَصْدُقَنَّ"
       ]
     }
   },
@@ -114,53 +120,88 @@
     {
       "table": {
         "head": [
-          "جملة",
-          "محل",
+          "The sentence is …",
+          "Its place",
           "Example"
         ],
         "rows": [
           [
-            "الخبر",
+            "خبر",
             "رفع or نصب",
-            "زَيْدٌ **يَقْرَأُ**"
+            "زَيْدٌ **يَقْرَأُ** — Zayd is reading."
           ],
           [
-            "الحال",
+            "حال",
             "نصب",
-            "جَاءَ زَيْدٌ **يَبْكِي**"
+            "جَاءَ زَيْدٌ **يَبْكِي** — Zayd came crying."
           ],
           [
-            "المفعول به",
+            "مفعول به",
             "نصب",
-            "قَالَ: **إِنِّي صَائِمٌ**"
+            "قَالَ: **إِنِّي صَائِمٌ** — He said: “I am fasting.”"
           ],
           [
-            "المضاف إليها",
+            "مضاف إليه",
             "خفض",
-            "حَيْثُ **جَلَسَ زَيْدٌ**"
+            "حَيْثُ **جَلَسَ زَيْدٌ** — where Zayd sat"
           ],
           [
-            "جواب شرط جازم بالفاء",
+            "“then” with فَـ (جواب الشرط)",
             "جزم",
-            "مَنْ يَصْدُقْ **فَهُوَ مَحْبُوبٌ**"
+            "مَنْ يَصْبِرْ **فَهُوَ مَحْبُوبٌ** — Whoever is patient, he is loved."
           ],
           [
-            "التابعة لمفرد",
-            "follows its متبوع",
-            "رَجُلٌ **يُحِبُّ الخَيْرَ**"
+            "following a word",
+            "like that word",
+            "رَجُلٌ **يُحِبُّ الخَيْرَ** — a man who loves good"
           ],
           [
-            "التابعة لجملة لها محل",
-            "follows its متبوع",
-            "يَقْرَأُ **وَيَكْتُبُ**"
+            "following a sentence that has a place",
+            "like that sentence",
+            "يَقْرَأُ **وَيَكْتُبُ** — he reads and writes"
           ]
         ]
       }
     },
     {
       "points": [
-        "The rule: if a single word can take the place of the جملة, it has a محل."
+        "The test: if one word can replace the sentence, the sentence has a محل."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "And they came to their father in the evening, **weeping**.",
+    "e2": "The boy said, **“I am fasting.”**",
+    "e3": "This is a book **that benefits people**.",
+    "e4": "I sat where **the old man sat**.",
+    "e5": "Whoever is patient, **he is loved**.",
+    "e6": "The student reads **and writes**."
+  },
+  "glossary": {
+    "محل": "a place that a single word could take",
+    "في محل": "in the place of a رفع, نصب or خفض word",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "حال": "how someone was at the time of the action",
+    "مفعول به": "direct object",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "نعت": "adjective describing a noun",
+    "جواب الشرط": "the “then” verb: the result",
+    "فعل ماضٍ": "past-tense verb",
+    "منصوب": "in the state of نصب",
+    "ألف": "the letter ا as a sign",
+    "ظرف زمان": "word that says when",
+    "فتحة": "a vowel (ـَ)",
+    "فعل مضارع": "verb for the present or future",
+    "مرفوع": "in the state of رفع",
+    "ثبوت النون": "the final ن stays",
+    "فاعل": "doer",
+    "ضمة": "u vowel (ـُ)",
+    "حرف توكيد": "particle that stresses the sentence",
+    "خبر «إنّ»": "what is said about it, after إِنَّ or a word like it",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "ظرف مكان": "word that says where",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)"
+  }
 }

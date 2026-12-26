@@ -1,37 +1,37 @@
 {
-  "goal": "Give the إعراب of الجملة الاسمية and tell apart the kinds of خبر.",
+  "goal": "Find what a sentence is about (المبتدأ) and what it says (الخبر), whatever form that takes.",
   "cards": [
     {
-      "title": "المبتدأ",
-      "body": "An اسم that is **مرفوع** with no عامل لفظي before it, such as a فعل or a حرف خفض. We begin with it in order to say something about it: «**العَدْلُ** أَسَاسُ المُلْكِ»."
+      "title": "What are we talking about? • المبتدأ",
+      "body": "**الشَّارِعُ** بَعِيدٌ — **The street** is far away.\nThe sentence starts with a noun, and everything else is about it. No verb and no word like فِي comes before it to change its ending, so it is مرفوع. This is the **مبتدأ**."
     },
     {
-      "title": "الخبر",
-      "body": "What **completes the meaning** with the مبتدأ. It is مرفوع and follows the مبتدأ: «الطَّالِبُ نَاجِحٌ، الطَّالِبَانِ نَاجِحَانِ، الطُّلَّابُ نَاجِحُونَ»."
+      "title": "What about it? • الخبر",
+      "body": "الطَّالِبُ **نَاجِحٌ** — The student **is successful**.\nThe **خبر** completes the thought. Arabic needs no word for “is”. The خبر is also مرفوع, and it matches the مبتدأ:\nالطَّالِبَانِ نَاجِحَانِ — The two students are successful.\nالطُّلَّابُ نَاجِحُونَ — The students are successful."
     },
     {
-      "title": "الخبر المفرد وغير المفرد",
-      "body": "**المفرد**: what is not a جملة or a شبه جملة, even if it is مثنى or جمع.\n**غير المفرد** is of four kinds: جار ومجرور «زَيْدٌ فِي الدَّارِ», ظرف «زَيْدٌ عِنْدَكَ», a فعل with its فاعل «زَيْدٌ قَامَ أَبُوهُ», and a مبتدأ with its خبر «زَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ»."
+      "title": "Five shapes of the خبر",
+      "body": "Zayd is … / Zayd …\nزَيْدٌ **كَرِيمٌ** — generous: one word (مفرد)\nزَيْدٌ **فِي البَيْتِ** — in the house: a phrase\nزَيْدٌ **عِنْدَكَ** — at your place: a phrase of place\nزَيْدٌ **سَافَرَ أَبُوهُ** — his father travelled: a verb and its doer\nزَيْدٌ **أَبُوهُ كَرِيمٌ** — his father is generous: a small sentence\nIn this chapter مفرد means “not a phrase or a sentence”, even for a dual or plural."
     },
     {
-      "title": "المبتدأ المضمر",
-      "body": "The مبتدأ may be a ضمير منفصل that is مبني في محل رفع: «أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ، هُوَ، هِيَ، هُمَا، هُمْ، هُنَّ»."
+      "title": "When it starts with a pronoun",
+      "body": "**أَنَا** طَالِبٌ — **I** am a student. **هُمْ** طُلَّابٌ — **They** are students.\nأَنَا I, نَحْنُ we\nأَنْتَ, أَنْتِ, أَنْتُمَا, أَنْتُمْ, أَنْتُنَّ you: a man, a woman, two, many, many women\nهُوَ he, هِيَ she, هُمَا they two, هُمْ they, هُنَّ they (women)\nPronouns never change their ending, so we say they are **in the place of** رفع: في محل رفع."
     }
   ],
   "matn": "The مبتدأ is the اسم that is مرفوع and free of any عامل that is spoken (لفظي). The خبر is the اسم that is مرفوع and is said about the مبتدأ, as when you say «زَيْدٌ قَائِمٌ» (Zayd is standing) … The خبر is of two kinds: مفرد and غير مفرد.",
   "glosses": {
     "e1": [
-      "truthfulness",
-      "(is) a way to safety"
+      "making peace",
+      "(is) good"
     ],
     "e2": [
       "we",
       "(are) Muslims"
     ],
     "e3": [
-      "the keys",
-      "(are) in",
-      "the drawer"
+      "the key",
+      "(is) in",
+      "the door"
     ],
     "e4": [
       "the teacher",
@@ -39,97 +39,118 @@
       "the lesson"
     ],
     "e5": [
-      "the garden",
-      "its flowers",
+      "the city",
+      "its streets",
       "(are) beautiful"
     ],
     "e6": [
       "in",
-      "the house",
+      "the room",
       "(there are) guests"
     ]
   },
   "why": {
-    "q1": "It completes the meaning with the مبتدأ, which is «العلم».",
-    "q2": "It is a مبتدأ مؤخر, and the ظرف before it is a خبر مقدم.",
-    "q3": "«فوق» is a ظرف مكان.",
-    "q4": "In the chapter of the خبر, مفرد means what is not a جملة or a شبه جملة, even if it is مثنى.",
-    "q5": "«ثمرها» is a مبتدأ ثانٍ and «حلو» is its خبر.",
-    "q6": "The مبتدأ and the خبر are both مرفوع.",
-    "q7": "In an اسم منقوص the ضمة is understood (مقدَّر).",
-    "q8": "Its عامل is معنوي, namely الابتداء.",
-    "q9": "The خبر follows the مبتدأ, and here it is مرفوع with واو.",
-    "q10": "It follows the مبتدأ in تثنية and تأنيث.",
-    "q11": "The ضمير is مبني, so we say «في محل رفع»."
+    "q12": "Knowledge is a light for people. نُورٌ completes the thought. لِلنَّاسِ (for people) only adds to it.",
+    "q2": "There is a man at the door. “At the door” tells us where, so it is the خبر and comes first. The man is the مبتدأ: مرفوع.",
+    "q13": "The boy is up in the tree. فَوْقَ (above, on top of) says where he is.",
+    "q14": "The two children are small. صَغِيرَانِ is dual, but it is still a single word. In this chapter that is what مفرد means.",
+    "q15": "The house: its door is open. “Its door is open” is a whole sentence of its own, and it tells us about the house.",
+    "q6": "Both parts are مرفوع: ـُونَ on the مبتدأ and ـٌ on the خبر.",
+    "q7": "There is no verb, so there is no فاعل. عَادِلٌ has no ال, so it is news about the judge, not a description inside the same phrase.",
+    "q8": "No verb and no particle makes it مرفوع. Its cause is an idea, not a word: the sentence begins with it.",
+    "q16": "The خبر is plural like the مبتدأ and also مرفوع: مُجْتَهِدُونَ.",
+    "q17": "Add ة for feminine, which opens to ت, then ـَانِ: جَدِيدَتَانِ.",
+    "q18": "The sentence is about “you”, and it starts with that word: مبتدأ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the خبر"
+    "q12": {
+      "prompt": "What do we learn about knowledge? Tap the خبر"
     },
     "q2": {
-      "prompt": "Tap the مبتدأ"
+      "prompt": "What is this sentence about? Tap the مبتدأ"
     },
-    "q3": {
-      "prompt": "Which kind of خبر is it?"
+    "q13": {
+      "prompt": "What kind of خبر is marked?",
+      "correct": "A phrase of place (شبه جملة)",
+      "wrong": [
+        "One word (مفرد)",
+        "A verb sentence (جملة فعلية)",
+        "A noun sentence (جملة اسمية)"
+      ]
     },
-    "q4": {
-      "prompt": "Which kind of خبر is it?"
+    "q14": {
+      "prompt": "What kind of خبر is marked?",
+      "correct": "One word (مفرد)",
+      "wrong": [
+        "A noun sentence (جملة اسمية)",
+        "A phrase (شبه جملة)",
+        "A verb sentence (جملة فعلية)"
+      ]
     },
-    "q5": {
-      "prompt": "Which kind of خبر is it?"
+    "q15": {
+      "prompt": "What kind of خبر is marked?",
+      "correct": "A noun sentence (جملة اسمية)",
+      "wrong": [
+        "A verb sentence (جملة فعلية)",
+        "One word (مفرد)",
+        "A phrase (شبه جملة)"
+      ]
     },
     "q6": {
-      "prompt": "Which sentence is correct?"
+      "prompt": "“The believers are brothers.” Which one is correct?"
+    },
+    "q7": {
+      "text": "القَاضِي عَادِلٌ — The judge is fair. القَاضِي opens the sentence: it is the {مبتدأ}. Its ضمة is {المقدرة}, implied, because it would be heavy on ي. عَادِلٌ says something about him: it is the {خبر}."
     },
     "q8": {
-      "text": "The مبتدأ is the اسم that is {المرفوع} and free of العوامل {اللفظية}"
+      "text": "The matn’s definition: the مبتدأ is a noun that is {المرفوع}, with no spoken cause before it. In Arabic: العاري عن العوامل {اللفظية}."
     },
-    "q9": {
-      "text": "Complete with a خبر from «مُخْلِص» that agrees with its مبتدأ: «العُمَّالُ {مخلصون}»"
+    "q16": {
+      "text": "The Muslims are **hardworking**. Make مُجْتَهِد fit المُسْلِمُونَ:\nالمُسْلِمُونَ {مجتهدون}"
     },
-    "q10": {
-      "text": "Complete with a خبر from «نَظِيف» that agrees with its مبتدأ: «الغُرْفَتَانِ {نظيفتان}»"
+    "q17": {
+      "text": "The two rooms are **new**. Make جَدِيد fit الغُرْفَتَانِ (feminine, two):\nالغُرْفَتَانِ {جديدتان}"
     },
-    "q11": {
-      "text": "«أَنْتُمْ كِرَامٌ»: «أنتم» is a ضمير منفصل في محل رفع {مبتدأ}"
+    "q18": {
+      "text": "أَنْتُمْ طُلَّابٌ — You are students. أَنْتُمْ never changes its ending. Which role puts it في محل رفع? {مبتدأ}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الخبر",
+        "text": "الخبر: what is said",
         "children": [
           {
-            "text": "مفرد",
+            "text": "one word (مفرد)",
             "children": [
               {
-                "text": "الطَّالِبُ **نَاجِحٌ**"
+                "text": "الطَّالِبُ **نَاجِحٌ** — the student is successful"
               }
             ]
           },
           {
-            "text": "جملة",
+            "text": "a sentence (جملة)",
             "children": [
               {
-                "text": "فعلية",
-                "note": "زَيْدٌ **قَامَ أَبُوهُ**"
+                "text": "with a verb",
+                "note": "زَيْدٌ **سَافَرَ أَبُوهُ** — Zayd: his father travelled"
               },
               {
-                "text": "اسمية",
-                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ**"
+                "text": "with a noun",
+                "note": "زَيْدٌ **أَبُوهُ كَرِيمٌ** — Zayd: his father is generous"
               }
             ]
           },
           {
-            "text": "شبه جملة",
+            "text": "a phrase (شبه جملة)",
             "children": [
               {
-                "text": "جار ومجرور",
-                "note": "زَيْدٌ **فِي الدَّارِ**"
+                "text": "preposition and noun",
+                "note": "زَيْدٌ **فِي البَيْتِ** — Zayd is in the house"
               },
               {
-                "text": "ظرف",
-                "note": "زَيْدٌ **عِنْدَكَ**"
+                "text": "place or time",
+                "note": "زَيْدٌ **عِنْدَكَ** — Zayd is at your place"
               }
             ]
           }
@@ -138,10 +159,42 @@
     },
     {
       "points": [
-        "The مبتدأ and the خبر are both مرفوع, and a خبر مفرد follows its مبتدأ.",
-        "«مفرد» here means not a جملة and not a شبه جملة, even if it is مثنى or جمع.",
-        "A مبتدأ that is a نكرة comes later when its خبر is a شبه جملة: «فِي البَيْتِ **ضُيُوفٌ**»."
+        "Both parts are مرفوع, and a one-word خبر matches the مبتدأ.",
+        "مفرد here means “not a sentence or a phrase”, even if the word is dual or plural.",
+        "“There is a …” puts the phrase first: فِي الغُرْفَةِ **ضُيُوفٌ** — there are guests in the room."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Making peace is good.**",
+    "e2": "**We are Muslims.**",
+    "e3": "**The key is in** the door.",
+    "e4": "**The teacher explains** the lesson.",
+    "e5": "**The city: its streets are beautiful.**",
+    "e6": "In the room **there are guests**."
+  },
+  "glossary": {
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "شبه جملة": "a phrase of place or time, such as “in the house”",
+    "جملة فعلية": "sentence that begins with a verb",
+    "جملة اسمية": "sentence that begins with a noun",
+    "خبر مقدم": "a خبر placed before its مبتدأ",
+    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "واو": "the letter و as a sign",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "فعل مضارع": "verb for the present or future",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "مبتدأ أول": "the first مبتدأ: what the whole sentence is about",
+    "مبتدأ ثان": "a second مبتدأ inside the خبر",
+    "خبر المبتدأ الثاني": "what is said about the second مبتدأ"
+  }
 }

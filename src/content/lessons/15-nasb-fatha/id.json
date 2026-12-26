@@ -1,21 +1,21 @@
 {
-  "goal": "Mengetahui tiga tempat di mana فتحة menjadi tanda نصب.",
+  "goal": "Kenali tiga jenis kata yang menunjukkan نصب dengan فتحة.",
   "cards": [
     {
-      "title": "Lima tanda",
-      "body": "فتحة adalah tanda asal, dan penggantinya ada empat: **الألف**, **الكسرة**, **الياء**, dan **حذف النون**."
+      "title": "Lima tanda نصب",
+      "body": "كَتَبَ الطَّالِبُ **الرِّسَالَةَ** — Siswa itu menulis **surat itu**. Apa yang ditulisnya? Surat itu: مفعول به, منصوب.\nTanda asalnya adalah **فتحة** (ـَ). Empat tanda lain bisa menggantikannya: ا, كسرة, ي, dan membuang ن. Pelajaran ini membahas فتحة. Yang lain menyusul."
     },
     {
-      "title": "Tempat-tempat فتحة",
-      "body": "Ada tiga:\n**الاسم المفرد**: «رَأَيْتُ القَمَرَ»\n**جمع التكسير**: «رَأَيْتُ النُّجُومَ»\n**المضارع** yang didahului ناصب dan akhirnya tidak bersambung dengan apa pun: «لَنْ يَنَامَ»"
+      "title": "Tiga jenis kata",
+      "body": "رَأَيْتُ **البَيْتَ** — Aku melihat **rumah itu**. Tunggal: مفرد.\nرَأَيْتُ **البُيُوتَ** — Aku melihat **rumah-rumah itu**. Jamak yang dipecah: جمع تكسير.\nلَنْ **يَكْذِبَ** — Dia tidak akan **berbohong**. مضارع tanpa tambahan, setelah kata seperti لَنْ (tidak akan) atau أَنْ (untuk)."
     },
     {
-      "title": "Bandingkan dengan ضمة",
-      "body": "Tempat-tempat فتحة sama dengan tempat-tempat ضمة, kecuali **جمع المؤنث السالم**, karena ia منصوب dengan كسرة, seperti yang akan dipelajari nanti."
+      "title": "Sama seperti ضمة, kecuali satu",
+      "body": "ضمة punya empat tempat. فتحة punya tiga di antaranya. Yang tidak termasuk adalah jamak dengan ـَات (**جمع المؤنث السالم**): tanda نصب untuknya adalah كسرة, seperti dijelaskan di pelajaran berikutnya."
     },
     {
-      "title": "Tampak dan dikira-kirakan",
-      "body": "فتحة tampak pada ياء dan واو karena ringan: «لَنْ يَدْعُوَ، رَأَيْتُ الدَّاعِيَ», dan dikira-kirakan (مقدَّر) pada ألف: «لَنْ يَرْضَى»."
+      "title": "Ringan, jadi terdengar",
+      "body": "رَأَيْتُ القَاضِ**يَ** — Aku melihat hakim itu.\nلَنْ يَدْعُ**وَ** — Dia tidak akan mengundang.\nفتحة mudah diucapkan pada ي dan و, jadi terdengar. Hanya ا yang tidak bisa menerimanya:\nلَنْ يَنْسَى — Dia tidak akan lupa. Di sini فتحة diperkirakan."
     }
   ],
   "matn": "نصب memiliki lima tanda: فتحة, ألف, كسرة, ياء, dan حذف النون. فتحة menjadi tanda نصب di tiga tempat: pada الاسم المفرد, جمع التكسير, dan فعل مضارع jika didahului ناصب dan akhirnya tidak bersambung dengan apa pun.",
@@ -26,123 +26,143 @@
       "surat itu"
     ],
     "e2": [
-      "aku membaca",
+      "membaca",
+      "anak laki-laki itu",
       "kisah-kisah itu"
     ],
     "e3": [
       "tidak akan",
-      "aku mengabaikan",
-      "kewajibanku"
+      "aku lupa",
+      "temanku"
     ],
     "e4": [
-      "aku suka",
-      "untuk",
+      "aku ingin",
+      "(untuk)",
       "mengundang",
       "teman-temanku"
     ],
     "e5": [
-      "mendengar",
-      "para hadirin",
-      "penyeru itu"
+      "berterima kasih kepada",
+      "orang-orang mukmin",
+      "hakim itu"
     ],
     "e6": [
       "tidak akan",
-      "rela terhadap",
-      "orang yang berakal",
+      "menyukai",
+      "orang-orang",
       "kezaliman"
     ]
   },
   "why": {
-    "q1": "مفرد-nya «زهرة», dan bentuknya berubah ketika dijamakkan.",
-    "q2": "جمع المؤنث السالم itu منصوب dengan كسرة.",
-    "q3": "«لن» me-نصب-kan مضارع, dan «الحق» adalah فاعل yang مرفوع.",
-    "q4": "Akhirnya ألف yang tidak dapat menerima harakat.",
-    "q5": "Ia مفعول به yang مفرد.",
-    "q6": "Didahului «أن» yang me-نصب-kan.",
-    "q7": "Ada ناصب, dan akhirnya tidak bersambung dengan apa pun.",
-    "q8": "فتحة adalah tanda asal, dan yang empat adalah penggantinya.",
-    "q9": "Ia اسم مفرد yang منصوب.",
-    "q10": "مفرد-nya «جبل», dan bentuknya berubah.",
-    "q11": "فتحة itu ringan, maka ia tampak pada واو, tetapi mustahil pada ألف."
+    "q12": "Direktur itu membuka pintu-pintu. بَاب (pintu) berubah bentuk menjadi أَبْوَاب, jadi termasuk جمع تكسير. Sebagai objek, akhirannya ـَ.",
+    "q2": "Jamak dengan ـَات: وَصَلَتِ الطَّالِبَاتُ (para siswi tiba) memakai ـُ, tetapi رَأَيْتُ الطَّالِبَاتِ (aku melihat para siswi) memakai ـِ.",
+    "q13": "لَنْ membuat kata kerjanya berstatus نصب: يَرْجِعَ. Tamu itu tetap pelaku, jadi الضَّيْفُ memakai ـُ.",
+    "q14": "yansā berakhir dengan ā panjang. Bunyinya tidak berubah, tetapi setelah لَنْ kata kerja ini berstatus منصوب.",
+    "q15": "Anak-anak itu mengunjungi orang tua itu. الشَّيْخَ berada di depan tetapi berakhiran ـَ: dialah yang dikunjungi. الأَوْلَادُ berakhiran ـُ: merekalah yang mengunjungi.",
+    "q16": "Aku ingin memahami pelajaran itu. أَنْ (untuk) membuat kata kerja setelahnya berstatus نصب: أَفْهَمَ. Sebelum أُرِيدُ (aku ingin) tidak ada apa-apa, jadi tetap ـُ.",
+    "q17": "Ada dua syarat: kata seperti لَنْ sebelumnya, dan tidak ada akhiran untuk “mereka”, “mereka berdua”, atau “kamu (perempuan)”.",
+    "q8": "و dan ن yang tetap ada adalah tanda رفع, sedangkan سكون tanda جزم. Pelajaran berikutnya menunjukkan tempat keempat tanda ini.",
+    "q18": "Direktur itu yang diundang: مفعول به. Kata benda tunggal menunjukkan نصب dengan ـَ.",
+    "q19": "بَيْت → بُيُوت: bentuknya “dipecah”. Karena itu tandanya فتحة, seperti kata tunggal.",
+    "q20": "لَنْ يَدْعُوَ — Dia tidak akan mengundang. Huruf و bisa menerima فتحة. Huruf ا di akhir يَنْسَى (dia lupa) dan الفَتَى (pemuda itu) tidak bisa, sedangkan pada أَخِي (saudaraku) tempatnya diisi كسرة sebelum “-ku”."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa tanda نصب kata yang ditandai?",
-      "correct": "فتحة, karena ia جمع تكسير",
-      "wrong": [
-        "كسرة, karena ia جمع مؤنث سالم",
-        "ياء, karena ia جمع مذكر سالم",
-        "ألف, karena ia termasuk الأسماء الخمسة"
-      ]
+    "q12": {
+      "prompt": "Apa tanda نصب pada kata yang ditandai, dan mengapa?"
     },
     "q2": {
-      "prompt": "Di tempat mana ضمة menjadi tanda رفع, tetapi فتحة tidak menjadi tanda نصب?",
-      "correct": "جمع المؤنث السالم",
+      "prompt": "Jenis kata mana yang bertanda ضمة untuk رفع, tetapi tidak bertanda فتحة untuk نصب?"
+    },
+    "q13": {
+      "prompt": "“Tamu itu tidak akan kembali.” Mana yang harakatnya benar?"
+    },
+    "q14": {
+      "prompt": "لَنْ يَنْسَى — Dia tidak akan lupa. Bagaimana kata kerja ini menunjukkan نصب?",
+      "correct": "فتحة yang diperkirakan: ا tidak bisa menerimanya (تعذر)",
       "wrong": [
-        "الاسم المفرد",
-        "جمع التكسير",
-        "المضارع yang akhirnya tidak bersambung dengan apa pun"
+        "فتحة yang terdengar",
+        "فتحة yang diperkirakan: berat diucapkan (ثقل)",
+        "Huruf akhirnya dibuang"
       ]
     },
-    "q3": {
-      "prompt": "Mana yang harakatnya benar?"
+    "q15": {
+      "prompt": "Siapa yang dikunjungi? Ketuk kata benda yang منصوب"
     },
-    "q4": {
-      "prompt": "Dengan apa فعل dalam «لَنْ يَنْهَى» menjadi منصوب?"
+    "q16": {
+      "prompt": "Ketuk kata kerja yang منصوب"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang منصوب dengan فتحة"
-    },
-    "q6": {
-      "prompt": "Ketuk فعل yang منصوب"
+    "q17": {
+      "text": "لَنْ يَكْذِبَ المُؤْمِنُ — Orang mukmin itu tidak akan berbohong. Setelah لَنْ, kata kerja يَكْذِبَ berstatus {منصوب}. Tandanya {الفتحة} karena tidak ada sesuatu ({شيء}) yang ditambahkan di akhirnya."
     },
     "q8": {
-      "text": "Tanda نصب ada lima: الفتحة, {^الألف}, {^الكسرة}, {^الياء}, dan {^حذف النون}"
+      "text": "نصب punya lima tanda: الفتحة, dan empat tanda penggantinya: {^الألف}, {^الكسرة}, {^الياء}, {^حذف النون}."
     },
-    "q9": {
-      "text": "«قَابَلْتُ المُدِيرَ»: tanda نصب «المدير» adalah {الفتحة/الفتحة الظاهرة}"
+    "q18": {
+      "text": "دَعَوْتُ المُدِيرَ — Aku mengundang direktur itu. Apa tanda نصب pada المُدِيرَ? Ketik namanya: {الفتحة/الفتحة الظاهرة}"
     },
-    "q10": {
-      "text": "«رَأَيْتُ الجِبَالَ»: kata «الجبال» adalah جمع {تكسير/التكسير}"
+    "q19": {
+      "text": "رَأَيْتُ البُيُوتَ — Aku melihat rumah-rumah itu. Termasuk jamak jenis apa بُيُوت (rumah-rumah)? جمع {تكسير/التكسير}"
     },
-    "q11": {
-      "prompt": "Pada huruf mana فتحة tampak?",
-      "correct": "واو dalam «لَنْ يَدْنُوَ»",
-      "wrong": [
-        "ألف dalam «لَنْ يَسْعَى»",
-        "ألف dalam «رَأَيْتُ الفَتَى»",
-        "ياء dalam «أَكْرَمْتُ أَخِي»"
-      ]
+    "q20": {
+      "prompt": "Pada huruf mana فتحة terdengar?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Tempat",
+          "Jenis kata",
           "Contoh"
         ],
         "rows": [
           [
-            "الاسم المفرد",
-            "رَأَيْتُ **القَمَرَ**"
+            "مفرد (tunggal)",
+            "رَأَيْتُ **البَيْتَ** — Aku melihat rumah itu."
           ],
           [
-            "جمع التكسير",
-            "رَأَيْتُ **النُّجُومَ**"
+            "جمع تكسير",
+            "رَأَيْتُ **البُيُوتَ** — Aku melihat rumah-rumah itu."
           ],
           [
-            "المضارع setelah ناصب",
-            "لَنْ **يَنَامَ**"
+            "مضارع setelah لَنْ, أَنْ …",
+            "لَنْ **يَكْذِبَ** — Dia tidak akan berbohong."
           ]
         ]
       }
     },
     {
       "points": [
-        "Tempat فتحة sama dengan tempat ضمة, kecuali جمع المؤنث السالم.",
-        "Ia tampak pada واو dan ياء, dan مقدَّر pada ألف."
+        "Tempat فتحة sama dengan ضمة, kecuali jamak dengan ـَات.",
+        "فتحة terdengar pada و dan ي. Pada ا hanya diperkirakan."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Siswa itu menulis **surat itu**.",
+    "e2": "Anak laki-laki itu membaca **kisah-kisah itu**.",
+    "e3": "Aku tidak akan **melupakan** temanku.",
+    "e4": "Aku ingin **mengundang** teman-temanku.",
+    "e5": "Orang-orang mukmin berterima kasih **kepada hakim itu**.",
+    "e6": "Orang-orang **tidak akan menyukai kezaliman**."
+  },
+  "glossary": {
+    "نصب": "status objek; tanda asalnya ـَ",
+    "مفرد": "satu kata, atau bentuk tunggal",
+    "جمع تكسير": "jamak yang mengubah bentuk katanya",
+    "مضارع": "bentuk untuk masa kini atau masa depan",
+    "ناصب": "kata yang membuat kata kerja berstatus نصب, seperti لَنْ",
+    "تعذر": "huruf ا tidak bisa berharakat",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "فتحة مقدرة": "harakat a yang diperkirakan, tidak terdengar",
+    "حرف مصدري": "membuat kata kerja setelahnya berfungsi sebagai kata benda",
+    "واو": "huruf و sebagai tanda"
+  }
 }

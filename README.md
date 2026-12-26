@@ -5,7 +5,7 @@ English or Indonesian explanations. It opens with a
 unit of simple sentences, examples first, then follows the chapter order of *al-Ājurrūmiyyah* (with
 definite and indefinite nouns, and inflected and fixed words, brought forward), and ends with a unit on
 sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 292 examples
-parsed word by word, and 581 written questions, plus i'rab practice generated from the examples. A
+parsed word by word, and 604 written questions, plus i'rab practice generated from the examples. A
 separate section drills i'rab on 262 passages from the Qur'an, hadith, and proverbs and wise sayings
 (895 words asked).
 
@@ -90,23 +90,27 @@ and that each word's final vowel agrees with its written i'rab. It also checks t
 
 ## Words before the lesson
 
-This is a pilot in unit 1 and in one harder lesson, الحال; the lesson after it, التمييز, stays as it was so that the
-two can be compared. A lesson that brings new words asks for their meaning before its first step
-(`src/screens/WarmUp.svelte`). The learner can skip it at any time, and it never locks the lesson or counts
+The examples and questions of all lessons are built from one list of 263 words, about two
+thirds of them among the 5,000 most frequent in the Arabic list of
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords) (film subtitles), so that a learner meets new grammar
+in words already known. A lesson asks for the meaning
+of its new words (about five) before its first step (`src/screens/WarmUp.svelte`). The learner can skip it at any time, and it never locks the lesson or counts
 towards completing it. Arabic has no translations, so it has no warm-up.
 
 `src/content/words.json` lists the words, each under the lesson that uses it first: `text` as it is shown
 (no `ال`, no case ending), `forms` for the other forms the lessons use, and a `meaning` per language.
-Particles and names are left out. `src/lib/words.svelte.ts` holds the rules:
+Particles, names, and the rare words of a rule or a quoted verse are left out; `tests/not-asked.json` names them.
+`src/lib/words.svelte.ts` holds the rules:
 
 - a word answered right at the first try is **known**, and its translation below the examples stays hidden
   until the word is tapped;
 - a word that is missed is shown, asked again until it is right, and asked once more in the next lesson
   that uses it;
-- lessons with no words in the list show every translation and ask nothing.
+- a lesson with no words in the list would show every translation and ask nothing.
 
-`npm test` checks that the lessons with a warm-up use only words from the list, that none is used before the
-lesson that teaches it, and that a lesson has at most 12 new words. When the endings decide a question («من
+`npm test` checks that the examples and questions, and the explanations in translation, use only words from the list
+(or from `not-asked.json`), that none is used before the lesson that teaches it, and that a lesson has at most 12
+new words. When the endings decide a question («من
 الذي سأل؟»), use two nouns that could both do the action, so that the meaning does not give the answer away.
 
 ## Showing the i'rab

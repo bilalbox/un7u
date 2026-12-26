@@ -1,24 +1,24 @@
 {
-  "goal": "Mengenal حرف-حرف yang pengaruhnya kebalikan dari «كان».",
+  "goal": "Pelajari kata-kata kecil yang bekerja sebaliknya dari كَانَ: “sesungguhnya”, “tetapi”, “seakan-akan”, “andai”, “semoga”.",
   "cards": [
     {
-      "title": "Pengaruhnya",
-      "body": "حرف yang masuk pada مبتدأ dan خبر, lalu **me-نصب-kan** اسم dan **me-رفع-kan** خبر:\n«اللهُ غَفُورٌ»\n«إِنَّ **اللهَ** غَفُورٌ»"
+      "title": "“Sesungguhnya …” mengubah kata pertama",
+      "body": "القَلْبُ وَاسِعٌ — Hati itu luas.\n**إِنَّ** القَلْب**َ** وَاسِعٌ — **Sesungguhnya** hati itu luas.\nMaknanya sama, hanya lebih kuat. Kata benda setelah إِنَّ menjadi منصوب: **اسم إِنَّ**. Keterangannya tetap مرفوع: **خبر إِنَّ**."
     },
     {
-      "title": "Maknanya",
-      "body": "**إِنَّ** dan **أَنَّ** untuk توكيد (penegasan).\n**لَكِنَّ** untuk استدراك (meluruskan).\n**كَأَنَّ** untuk تشبيه (penyerupaan).\n**لَيْتَ** untuk تمنٍّ (angan-angan).\n**لَعَلَّ** untuk ترجٍّ (harapan) dan توقع (kekhawatiran)."
+      "title": "إِنَّ dan saudara-saudaranya",
+      "body": "**إِنَّ** — sesungguhnya; **أَنَّ** — bahwa\n**لَكِنَّ** — tetapi\n**كَأَنَّ** — seakan-akan, seperti\n**لَيْتَ** — andai saja\n**لَعَلَّ** — semoga, mungkin"
     },
     {
-      "title": "التمني والترجي",
-      "body": "**التمني**: menginginkan yang mustahil atau jauh, «لَيْتَ الشَّبَابَ يَعُودُ».\n**الترجي**: mengharapkan hal baik yang mungkin terjadi, «لَعَلَّ اللهَ يَرْحَمُنَا». Adapun **التوقع** adalah menunggu hal yang tidak disukai, «لَعَلَّ العَدُوَّ قَرِيبٌ»."
+      "title": "Andai, atau semoga?",
+      "body": "**لَيْتَ** القَمَرَ قَرِيبٌ — **Andai saja** bulan itu dekat! Hampir tidak mungkin terjadi.\n**لَعَلَّ** الضَّيْفَ قَرِيبٌ — **Semoga** tamu itu sudah dekat. Ini mungkin terjadi dan kita mengharapkannya.\nلَعَلَّ juga dipakai untuk hal yang dikhawatirkan: “jangan-jangan bahaya sudah dekat”."
     },
     {
-      "title": "Jangan terkecoh oleh urutan",
-      "body": "خبر kadang didahulukan jika berupa شبه جملة. اسم-nya tetap **منصوب** walaupun diakhirkan: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+      "title": "Jangan terkecoh urutan",
+      "body": "إِنَّ فِي البَيْتِ **رَجُلًا** — Sesungguhnya ada **seorang lelaki** di rumah itu.\n“Di rumah” adalah خبر yang didahulukan. Lelaki itu tetap yang dibicarakan, jadi statusnya منصوب meskipun di akhir."
     }
   ],
-  "matn": "Adapun «إِنَّ» dan saudara-saudaranya, mereka me-نصب-kan اسم dan me-رفع-kan خبر. Mereka adalah «إِنَّ، أَنَّ، لَكِنَّ، كَأَنَّ، لَيْتَ، لَعَلَّ» … «إِنَّ» dan «أَنَّ» untuk menguatkan (توكيد), «لَكِنَّ» untuk meluruskan (استدراك), «كَأَنَّ» untuk menyerupakan (تشبيه), «لَيْتَ» untuk berangan-angan (تمنٍّ), dan «لَعَلَّ» untuk berharap (ترجٍّ) dan menduga akan terjadi (توقع).",
+  "matn": "Adapun «إِنَّ» dan saudara-saudaranya, mereka memberi نصب pada اسم dan memberi رفع pada خبر. Mereka adalah «إِنَّ، أَنَّ، لَكِنَّ، كَأَنَّ، لَيْتَ، لَعَلَّ» … «إِنَّ» dan «أَنَّ» untuk menguatkan (توكيد), «لَكِنَّ» untuk meluruskan (استدراك), «كَأَنَّ» untuk menyerupakan (تشبيه), «لَيْتَ» untuk berangan-angan (تمنٍّ), dan «لَعَلَّ» untuk berharap (ترجٍّ) dan menduga akan terjadi (توقع).",
   "glosses": {
     "e1": [
       "sesungguhnya",
@@ -27,8 +27,8 @@
     ],
     "e2": [
       "seakan-akan",
-      "bulan itu",
-      "(adalah) lampu"
+      "bintang-bintang",
+      "dekat"
     ],
     "e3": [
       "semoga",
@@ -36,76 +36,95 @@
       "dekat"
     ],
     "e4": [
-      "cuaca",
-      "mendung",
+      "makanan itu",
+      "banyak",
       "tetapi",
-      "hujan",
+      "air",
       "sedikit"
     ],
     "e5": [
       "andai saja",
       "saudaramu",
-      "hadir"
+      "rajin"
     ],
     "e6": [
       "sesungguhnya",
-      "bersama",
-      "kesulitan",
-      "(ada) kemudahan"
+      "di dalam",
+      "Al-Qur’an",
+      "(ada) cahaya"
     ]
   },
   "why": {
-    "q1": "«كَأَنَّ زَيْدًا أَسَدٌ», artinya Zaid menyerupai singa.",
-    "q2": "Masa muda mustahil kembali, maka yang cocok adalah تمنٍّ. Adapun «كان» me-رفع-kan اسم-nya.",
-    "q3": "اسم-nya منصوب dengan ياء, dan خبر-nya tetap مرفوع dengan ألف.",
-    "q4": "خبر yang berupa شبه جملة, yaitu «في السماء», didahulukan.",
-    "q5": "Dengannya makna menjadi sempurna, dan ia مرفوع.",
-    "q6": "Ia منصوب dengan فتحة.",
-    "q7": "Pengaruh keduanya berkebalikan: «إنّ» me-نصب-kan اسم, «كان» me-رفع-kannya.",
-    "q8": "Inilah maknanya dalam matan.",
-    "q9": "اسم «إنّ» di sini termasuk الأسماء الخمسة, maka منصوب dengan ألف.",
-    "q10": "اسم «إنّ» di sini جمع مذكر سالم, maka منصوب dengan ياء.",
-    "q11": "خبر «لكنّ» itu مرفوع, dan mengikuti اسم-nya dalam جمع dan تأنيث.",
-    "q12": "جمع المؤنث السالم itu منصوب dengan كسرة sebagai pengganti فتحة."
+    "q13": "كَأَنَّ membandingkan: “seakan-akan Zaid itu dokter”. Mungkin ia bukan dokter.",
+    "q14": "Menginginkan hal yang mustahil memakai لَيْتَ. كَانَ akan menghasilkan القَمَرُ, dan لَنْ hanya di depan kata kerja.",
+    "q15": "Kedua anak itu berubah menjadi ـَيْنِ, sedangkan keterangannya tetap ـَانِ. Dengan كَانَ terjadi sebaliknya.",
+    "q16": "صَدِيقَ berharakat ـَ: setelah إِنَّ, dialah yang dibicarakan. مُعَلِّمٌ berharakat ـٌ: itulah keterangannya. الطَّبِيبِ hanya menunjukkan teman siapa.",
+    "q17": "Sesungguhnya di langit ada bintang-bintang. “Di langit” adalah خبر yang didahulukan. Bintang adalah yang dibicarakan: اسم إِنَّ, منصوب.",
+    "q18": "Sesungguhnya hati ibu itu luas. وَاسِعٌ melengkapi makna dan berstatus مرفوع. الأُمِّ hanya menunjukkan hati siapa.",
+    "q19": "Semoga dokter itu dekat. Setelah لَعَلَّ kata bendanya berharakat ـَ, sedangkan keterangannya tetap ـٌ.",
+    "q7": "Keduanya berlawanan: إِنَّ الجَوَّ بَارِدٌ (sesungguhnya cuaca dingin), كَانَ الجَوُّ بَارِدًا (tadi cuaca dingin).",
+    "q8": "كَأَنَّ (seakan-akan) untuk التشبيه, membandingkan. النفي berarti “tidak”, dan القسم adalah sumpah.",
+    "q9": "Huruf و berganti menjadi ا: أَبَاكَ.",
+    "q20": "ـُونَ menjadi ـِينَ: المُؤْمِنِينَ.",
+    "q21": "Jamak dan feminin seperti para siswi, dan مرفوع sebagai خبر: نَاجِحَاتٌ.",
+    "q22": "Sesungguhnya para mukminah itu jujur. Setelah إِنَّ kata ini منصوب, dan jamak dengan ـَات menunjukkannya dengan ـِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa makna «كأنّ»?"
+    "q13": {
+      "prompt": "كَأَنَّ زَيْدًا طَبِيبٌ — Apa makna كَأَنَّ?",
+      "correct": "Bahwa Zaid seperti dokter",
+      "wrong": [
+        "Bahwa dia benar-benar dokter",
+        "Bahwa dia dokter meskipun tidak disangka",
+        "Bahwa kita berharap dia dokter"
+      ]
     },
-    "q2": {
-      "prompt": "حرف mana yang cocok untuk mengisi bagian kosong?"
+    "q14": {
+      "prompt": "“Andai saja bulan ada di rumahku!” Kata mana yang mengisi bagian kosong?"
     },
-    "q3": {
-      "prompt": "Pilih yang benar setelah «إنّ» masuk pada «المُجْتَهِدَانِ فَائِزَانِ»:"
+    "q15": {
+      "prompt": "الطِّفْلَانِ صَغِيرَانِ — Kedua anak itu kecil. Kalimat mana yang benar dengan “sesungguhnya”?"
     },
-    "q4": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q16": {
+      "prompt": "Apa yang dikatakan kalimat ini?",
+      "correct": "Teman dokter itu seorang guru",
+      "wrong": [
+        "Dokter itu seorang guru",
+        "Dokter itu punya guru dan teman",
+        "Dokter itu teman seorang guru"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk خبر «إنّ»"
+    "q17": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
-    "q6": {
-      "prompt": "Ketuk اسم «لعلّ»"
+    "q18": {
+      "prompt": "Ketuk خبر إِنَّ: keterangan tentang hati itu"
+    },
+    "q19": {
+      "prompt": "Ketuk اسم لَعَلَّ"
+    },
+    "q7": {
+      "text": "إِنَّ {تنصب} kata bendanya (الاسم) dan {ترفع} خبر. كَانَ {ترفع} kata bendanya dan {تنصب} خبر."
     },
     "q8": {
-      "text": "إنّ dan أنّ untuk {التوكيد}, لكنّ untuk {الاستدراك}, ليت untuk {التمني}, dan لعلّ untuk {الترجي}"
+      "text": "Nama Arab untuk maknanya: إِنَّ dan أَنَّ, menegaskan: {التوكيد}. لَكِنَّ, “tetapi”: {الاستدراك}. لَيْتَ, “andai”: {التمني}. لَعَلَّ, “semoga”: {الترجي}."
     },
     "q9": {
-      "text": "Masukkan «إنّ» pada «أَبُوكَ كَرِيمٌ»: «إِنَّ {أباك} كَرِيمٌ»"
+      "text": "أَبُوكَ كَرِيمٌ — Ayahmu dermawan. Sekarang awali dengan إِنَّ. Bagaimana أَبُوكَ berubah?\nإِنَّ {أباك} كَرِيمٌ"
     },
-    "q10": {
-      "text": "Masukkan «إنّ» pada «المُؤْمِنُونَ مُتَحَابُّونَ»: «إِنَّ {المؤمنين} مُتَحَابُّونَ»"
+    "q20": {
+      "text": "المُؤْمِنُونَ إِخْوَةٌ — Orang-orang mukmin bersaudara. Sekarang awali dengan إِنَّ. Bagaimana المُؤْمِنُونَ berubah?\nإِنَّ {المؤمنين} إِخْوَةٌ"
     },
-    "q11": {
-      "text": "Lengkapi dari «صَابِر»: «لَكِنَّ الأُمَّهَاتِ {صابرات}»"
+    "q21": {
+      "text": "… tetapi para siswi **berhasil**. Sesuaikan نَاجِح:\nلَكِنَّ الطَّالِبَاتِ {ناجحات}"
     },
-    "q12": {
-      "prompt": "Apa tanda نصب kata yang ditandai?",
-      "correct": "الكسرة",
+    "q22": {
+      "prompt": "Apa tanda نصب pada kata yang ditandai?",
+      "correct": "كسرة",
       "wrong": [
-        "الفتحة",
-        "الياء",
-        "Ia مخفوض"
+        "فتحة",
+        "ي",
+        "Tidak ada: statusnya مخفوض"
       ]
     }
   },
@@ -113,38 +132,78 @@
     {
       "table": {
         "head": [
-          "حرف",
+          "Kata",
           "Makna"
         ],
         "rows": [
           [
-            "إِنَّ، أَنَّ",
-            "التوكيد"
+            "إِنَّ, أَنَّ",
+            "sesungguhnya, bahwa (menegaskan)"
           ],
           [
             "لَكِنَّ",
-            "الاستدراك"
+            "tetapi"
           ],
           [
             "كَأَنَّ",
-            "التشبيه"
+            "seakan-akan"
           ],
           [
             "لَيْتَ",
-            "التمني"
+            "andai saja"
           ],
           [
             "لَعَلَّ",
-            "الترجي, التوقع"
+            "semoga, mungkin"
           ]
         ]
       }
     },
     {
       "points": [
-        "**Me-نصب-kan** اسم dan **me-رفع-kan** خبر: «إِنَّ اللهَ غَفُورٌ», kebalikan dari «كان».",
-        "Jika خبر شبه جملة didahulukan, اسم-nya tetap منصوب: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+        "Kata bendanya menjadi **منصوب** dan خبر tetap **مرفوع**, kebalikan dari كَانَ: إِنَّ اللهَ غَفُورٌ — sesungguhnya Allah Maha Pengampun.",
+        "Jika frasa didahulukan, kata bendanya tetap منصوب: إِنَّ فِي البَيْتِ **رَجُلًا** — sesungguhnya ada seorang lelaki di rumah itu."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Sesungguhnya ilmu adalah cahaya.**",
+    "e2": "**Seakan-akan bintang-bintang itu dekat.**",
+    "e3": "**Semoga para musafir itu sudah dekat.**",
+    "e4": "Makanannya banyak, **tetapi airnya sedikit**.",
+    "e5": "**Andai saja saudaramu rajin!**",
+    "e6": "**Sesungguhnya** di dalam Al-Qur’an **ada cahaya**."
+  },
+  "glossary": {
+    "ناسخ": "mengubah status i‘rab مبتدأ dan خبر",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "منصوب": "berstatus نصب",
+    "مرفوع": "berstatus رفع",
+    "حرف توكيد": "partikel yang menegaskan kalimat",
+    "اسم «إنّ»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "فتحة": "harakat a (ـَ)",
+    "خبر «إنّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "ضمة": "harakat u (ـُ)",
+    "حرف تشبيه": "“seakan-akan”: membandingkan dua hal",
+    "اسم «كأنّ»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "خبر «كأنّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "حرف ترج": "“semoga, mungkin”: mengharapkan hal yang mungkin",
+    "اسم «لعلّ»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "ياء": "huruf ي sebagai tanda",
+    "خبر «لعلّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "واو": "huruf و sebagai tanda",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "حرف استدراك": "“tetapi”: mengoreksi ucapan sebelumnya",
+    "اسم «لكنّ»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "خبر «لكنّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "حرف تمن": "“andai saja”: menginginkan hal yang jauh",
+    "اسم «ليت»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "ألف": "huruf ا sebagai tanda",
+    "خبر «ليت»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

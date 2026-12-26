@@ -1,37 +1,37 @@
 {
-  "goal": "Tell apart the meanings of one أداة by its place.",
+  "goal": "See how one small word, مَا, أَنْ or إِنْ, can mean different things, and how to tell.",
   "cards": [
     {
-      "title": "Why does it matter?",
-      "body": "The meaning and the effect of one أداة can change. So the إعراب cannot be right until you know which kind it is."
+      "title": "Meaning first",
+      "body": "مَا نَامَ زَيْدٌ — Zayd did **not** sleep.\nمَا اسْمُكَ؟ — **What** is your name?\nThe same مَا, two meanings, and two different إعرابs. So ask what it **means** before you name its job."
     },
     {
-      "title": "ما الاسمية",
-      "body": "**موصولة**: «أَعْجَبَنِي مَا قُلْتَ», meaning «الذي».\n**شرطية**: «مَا تَزْرَعْ تَحْصُدْ».\n**استفهامية**: «مَا اسْمُكَ؟».\n**تعجبية**: «مَا أَجْمَلَ السَّمَاءَ!»."
+      "title": "مَا as a noun",
+      "body": "**The thing that** (موصولة): أَعْجَبَنِي **مَا** قُلْتَ — I liked **what** you said.\n**Whatever** (شرطية): **مَا** تَزْرَعْ تَأْكُلْ — **Whatever** you plant, you will eat. Two verbs with جزم.\n**What?** (استفهامية): **مَا** اسْمُكَ؟ — **What** is your name?\n**How …!** (تعجبية): **مَا** أَجْمَلَ السَّمَاءَ! — **How** beautiful the sky is!"
     },
     {
-      "title": "ما الحرفية",
-      "body": "**نافية**: «مَا قَامَ زَيْدٌ».\n**مصدرية**: «سَرَّنِي مَا اجْتَهَدْتَ», meaning «اجتهادك».\n**كافّة**: «إِنَّمَا زَيْدٌ قَائِمٌ», which stops the effect of «إنّ».\n**زائدة**: «إِذَا مَا جِئْتَ أَكْرَمْتُكَ»."
+      "title": "مَا as a particle",
+      "body": "**Not** (نافية): **مَا** نَامَ زَيْدٌ — Zayd did **not** sleep.\n**The fact that** (مصدرية): أَعْجَبَنِي **مَا** اجْتَهَدْتَ — I liked **your working hard**. مَا and the verb together mean “your hard work”.\n**Only** (كافّة): إِنَّ**مَا** زَيْدٌ طَالِبٌ — Zayd is **only** a student. It stops إِنَّ from working, so زَيْدٌ stays مرفوع.\n**Extra** (زائدة): إِذَا **مَا** جِئْتَ أَكْرَمْتُكَ — When you come, I honour you. Without مَا the meaning is the same."
     },
     {
-      "title": "أنْ",
-      "body": "**مصدرية** that gives نصب: «أُحِبُّ أَنْ أَقْرَأَ».\n**مخففة** from «أنّ» after a word that means knowing: «عَلِمْتُ أَنْ سَيَقُومُ زَيْدٌ».\n**مفسِّرة** after a word that means saying: «أَشَرْتُ إِلَيْهِ أَنِ اجْلِسْ»."
+      "title": "أَنْ",
+      "body": "**To** (مصدرية): أُحِبُّ **أَنْ** أَقْرَأَ — I love **to** read. The verb takes نصب.\n**That** (مخففة), after knowing: عَرَفْتُ **أَنْ** سَيَرْجِعُ زَيْدٌ — I knew **that** Zayd would come back. It is a lighter أَنَّ, and the verb stays مرفوع.\n**Namely** (مفسِّرة): أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ — I signalled to him**:** sit down. It comes after a word that means “saying” without being “say”."
     },
     {
-      "title": "إنْ",
-      "body": "**شرطية**: «إِنْ تَصْدُقْ تَنْجُ».\n**نافية** with the meaning of «ما»: «إِنْ هَذَا إِلَّا كِتَابٌ».\n**مخففة** from «إنّ»: «إِنْ زَيْدٌ لَقَائِمٌ»."
+      "title": "إِنْ",
+      "body": "**If** (شرطية): **إِنْ** تَصْدُقْ تَنْجَحْ — **If** you are truthful, you will succeed. Two verbs with جزم.\n**Not** (نافية): **إِنْ** هَذَا إِلَّا كِتَابٌ — This is **nothing but** a book. Look for إِلَّا after it.\n**Indeed** (مخففة): **إِنْ** زَيْدٌ لَحَاضِرٌ — Zayd is **indeed** here. It is a lighter إِنَّ. Look for لَـ after it."
     }
   ],
   "glosses": {
     "e1": [
       "whatever",
-      "you sow",
-      "you will reap"
+      "you plant",
+      "you will eat"
     ],
     "e2": [
       "how",
       "beautiful",
-      "(is) spring"
+      "(is) the sky"
     ],
     "e3": [
       "only",
@@ -47,105 +47,138 @@
     "e5": [
       "I knew",
       "that",
-      "will return",
-      "the absent one"
+      "will come back",
+      "the traveller"
     ]
   },
   "why": {
-    "q1": "It negates the فعل, and it is a حرف.",
-    "q2": "It means: what my mother cooked.",
-    "q3": "The form of تعجب is «ما أفعلَ».",
-    "q4": "The اسم goes back to being a مبتدأ, مرفوع with واو.",
-    "q5": "After it comes «إلا», and the meaning is «ما أنت إلا صديق».",
-    "q6": "«ناديته» has the meaning of saying without the word itself, and after it comes an أمر.",
-    "q7": "The first is موصولة, meaning: what you want.",
-    "q8": "المصدر المؤول is the فاعل of «يسرّ».",
-    "q9": "The first gives جزم to two فعل, and after the second comes «إلا».",
-    "q10": "Because it stops the effect of «إنّ».",
-    "q11": "It gives جزم to two فعل."
+    "q12": "The guard did not sleep.",
+    "q13": "I ate what my mother cooked: the food **that** she cooked. So مَا is what I ate.",
+    "q14": "How beautiful the moon is! مَا + أَجْمَلَ + a noun with ـَ is the pattern for wonder.",
+    "q4": "إِنَّ alone would give إِنَّ المُؤْمِنِينَ. With مَا joined to it, المُؤْمِنُونَ is a plain مبتدأ again.",
+    "q5": "You are nothing but a friend. إِلَّا after it shows that إِنْ means “not”.",
+    "q15": "I signalled to him: come here! Signalling is a way of saying, and what follows is a command: the message itself.",
+    "q16": "I knew what you asked for, and I have no money. The one after عَرَفْتُ means “what, the thing that”.",
+    "q17": "What do I like? Your success. So “that you succeed” is the doer of “pleases me”.",
+    "q18": "“If” gives two verbs جزم. “Not” is followed by إِلَّا.",
+    "q10": "كَافَّة, from كَفَّ, “to hold back”.",
+    "q11": "It means “whatever”, and both verbs have جزم: تَفْعَلْ and تَجِدْ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Which kind of «ما» is it?"
+    "q12": {
+      "prompt": "What does مَا mean here?",
+      "correct": "not (نافية)",
+      "wrong": [
+        "what, the thing that (موصولة)",
+        "what? (استفهامية)",
+        "the fact that (مصدرية)"
+      ]
     },
-    "q2": {
-      "prompt": "Which kind of «ما» is it?"
+    "q13": {
+      "prompt": "What does مَا mean here?",
+      "correct": "what, the thing that (موصولة)",
+      "wrong": [
+        "not (نافية)",
+        "only (كافّة)",
+        "how …! (تعجبية)"
+      ]
     },
-    "q3": {
-      "prompt": "Which kind of «ما» is it?"
+    "q14": {
+      "prompt": "What does مَا mean here?",
+      "correct": "how …! (تعجبية)",
+      "wrong": [
+        "not (نافية)",
+        "whatever (شرطية)",
+        "the fact that (مصدرية)"
+      ]
     },
     "q4": {
-      "prompt": "Why is «المؤمنون» مرفوع in «إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ»?",
-      "correct": "Because «ما» stops the effect of «إنّ»",
+      "prompt": "إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ — The believers are but brothers. Why is المُؤْمِنُونَ مرفوع, although إِنَّ is there?",
+      "correct": "مَا stops إِنَّ from working",
       "wrong": [
-        "Because «إنّ» gives the اسم its رفع",
-        "Because «ما» is موصولة",
-        "Because it is a خبر مقدم"
+        "إِنَّ gives رفع to its noun",
+        "مَا means “the one that”",
+        "It is a خبر put first"
       ]
     },
     "q5": {
-      "prompt": "Which kind of «إنْ» is it?"
+      "prompt": "What does إِنْ mean here?",
+      "correct": "not (نافية)",
+      "wrong": [
+        "if (شرطية)",
+        "indeed: a lighter إِنَّ (مخففة)",
+        "extra (زائدة)"
+      ]
     },
-    "q6": {
-      "prompt": "Which kind of «أنْ» is it?"
+    "q15": {
+      "prompt": "What does أَنْ do here?",
+      "correct": "It explains, like a colon (مفسِّرة)",
+      "wrong": [
+        "“to”, with نصب (مصدرية)",
+        "“that”: a lighter أَنَّ (مخففة)",
+        "“if” (شرطية)"
+      ]
     },
-    "q7": {
-      "prompt": "Tap «ما» النافية"
+    "q16": {
+      "prompt": "Two مَاs. Tap the one that means “not”"
     },
-    "q9": {
-      "text": "«إنْ» in «إِنْ تَدْرُسْ تَنْجَحْ» is {شرطية}, and in «إِنْ هُوَ إِلَّا بَشَرٌ» it is {نافية}"
+    "q17": {
+      "text": "يُعْجِبُنِي أَنْ تَنْجَحَ — I like it that you succeed. This أَنْ is {مصدرية}: together with the verb it has the meaning of a {مصدر}. In one word, “your success”: «{نجاحك}»."
+    },
+    "q18": {
+      "text": "إِنْ تَصْدُقْ تَنْجَحْ — If you are truthful, you will succeed. Here إِنْ is {شرطية}.\nإِنْ هُوَ إِلَّا بَشَرٌ — He is nothing but a human being. Here إِنْ is {نافية}."
     },
     "q10": {
-      "text": "«ما» in «إِنَّمَا» is called {كافة/الكافة}"
+      "text": "The مَا in إِنَّمَا **holds back** إِنَّ from its work. It is called {كافة/الكافة}"
     },
     "q11": {
-      "text": "«مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ»: «ما» is an اسم {شرط/شرط جازم}"
+      "text": "مَا تَفْعَلْ مِنْ خَيْرٍ تَجِدْهُ — Whatever good you do, you will find it. Here مَا is اسم {شرط/شرط جازم}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الأداة",
+        "text": "What does it mean?",
         "children": [
           {
-            "text": "«ما» as an اسم",
+            "text": "مَا as a noun",
             "children": [
               {
-                "text": "موصولة",
-                "note": "أَعْجَبَنِي **مَا** قُلْتَ"
+                "text": "the thing that (موصولة)",
+                "note": "أَعْجَبَنِي **مَا** قُلْتَ — I liked what you said"
               },
               {
-                "text": "شرطية",
-                "note": "**مَا** تَزْرَعْ تَحْصُدْ"
+                "text": "whatever (شرطية)",
+                "note": "**مَا** تَزْرَعْ تَأْكُلْ — whatever you plant, you will eat"
               },
               {
-                "text": "استفهامية",
-                "note": "**مَا** اسْمُكَ؟"
+                "text": "what? (استفهامية)",
+                "note": "**مَا** اسْمُكَ؟ — what is your name?"
               },
               {
-                "text": "تعجبية",
-                "note": "**مَا** أَجْمَلَ السَّمَاءَ"
+                "text": "how …! (تعجبية)",
+                "note": "**مَا** أَجْمَلَ السَّمَاءَ — how beautiful the sky is"
               }
             ]
           },
           {
-            "text": "«ما» as a حرف",
+            "text": "مَا as a particle",
             "children": [
               {
-                "text": "نافية",
-                "note": "**مَا** قَامَ زَيْدٌ"
+                "text": "not (نافية)",
+                "note": "**مَا** نَامَ زَيْدٌ — Zayd did not sleep"
               },
               {
-                "text": "مصدرية",
-                "note": "سَرَّنِي **مَا** اجْتَهَدْتَ"
+                "text": "the fact that (مصدرية)",
+                "note": "أَعْجَبَنِي **مَا** اجْتَهَدْتَ — I liked your hard work"
               },
               {
-                "text": "كافّة",
-                "note": "إِنَّ**مَا** زَيْدٌ قَائِمٌ"
+                "text": "only (كافّة)",
+                "note": "إِنَّ**مَا** زَيْدٌ طَالِبٌ — Zayd is only a student"
               },
               {
-                "text": "زائدة",
-                "note": "إِذَا **مَا** جِئْتَ"
+                "text": "extra (زائدة)",
+                "note": "إِذَا **مَا** جِئْتَ — when you come"
               }
             ]
           },
@@ -153,16 +186,16 @@
             "text": "أَنْ",
             "children": [
               {
-                "text": "مصدرية",
-                "note": "أُحِبُّ **أَنْ** أَقْرَأَ"
+                "text": "to (مصدرية)",
+                "note": "أُحِبُّ **أَنْ** أَقْرَأَ — I love to read"
               },
               {
-                "text": "مخففة",
-                "note": "عَلِمْتُ **أَنْ** سَيَقُومُ"
+                "text": "that (مخففة)",
+                "note": "عَرَفْتُ **أَنْ** سَيَرْجِعُ — I knew that he would come back"
               },
               {
-                "text": "مفسِّرة",
-                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ"
+                "text": "like a colon (مفسِّرة)",
+                "note": "أَشَرْتُ إِلَيْهِ **أَنِ** اجْلِسْ — I signalled to him: sit down"
               }
             ]
           },
@@ -170,16 +203,16 @@
             "text": "إِنْ",
             "children": [
               {
-                "text": "شرطية",
-                "note": "**إِنْ** تَصْدُقْ تَنْجُ"
+                "text": "if (شرطية)",
+                "note": "**إِنْ** تَصْدُقْ تَنْجَحْ — if you are truthful, you will succeed"
               },
               {
-                "text": "نافية",
-                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ"
+                "text": "not (نافية)",
+                "note": "**إِنْ** هَذَا إِلَّا كِتَابٌ — this is nothing but a book"
               },
               {
-                "text": "مخففة",
-                "note": "**إِنْ** زَيْدٌ لَقَائِمٌ"
+                "text": "indeed (مخففة)",
+                "note": "**إِنْ** زَيْدٌ لَحَاضِرٌ — Zayd is indeed here"
               }
             ]
           }
@@ -188,8 +221,44 @@
     },
     {
       "points": [
-        "Decide which kind of أداة it is before you give the إعراب, because its effect changes with its meaning."
+        "Decide what the word means before you name its job: when the meaning changes, so does what it does."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Whatever** you plant, you will eat.",
+    "e2": "**How** beautiful the sky is!",
+    "e3": "Knowledge is **nothing less than** a treasure.",
+    "e4": "This is **nothing but** news.",
+    "e5": "I knew **that** the traveller would come back."
+  },
+  "glossary": {
+    "موصولة": "“what, the thing that”",
+    "شرطية": "“if, whatever”",
+    "استفهامية": "“what?”",
+    "تعجبية": "“how …!”",
+    "نافية": "“not”",
+    "مصدرية": "makes the verb after it act as a noun",
+    "كافة": "stops إِنَّ from working: “only”",
+    "زائدة": "only makes the meaning stronger",
+    "مخففة": "a lighter form of a word with شدّة",
+    "مفسرة": "says what the word before it meant",
+    "مفعول به مقدم": "whom or what was acted on, put first",
+    "فعل مضارع": "verb for the present or future",
+    "مجزوم": "in the state of جزم",
+    "سكون": "no vowel (ـْ)",
+    "مبتدأ": "what we’re talking about",
+    "فعل ماضٍ جامد": "a past verb with only one form",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "حرف توكيد": "particle that stresses the sentence",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "حرف نفي": "negative particle: “not”",
+    "أداة حصر": "“only”: with a “not” before it",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer"
+  }
 }

@@ -1,17 +1,17 @@
 {
-  "goal": "Mengetahui kapan ucapan kita disebut «كلام» menurut ahli نحو.",
+  "goal": "Ketahui kapan ucapan disebut كلام oleh ahli nahwu, yaitu kalimat yang lengkap.",
   "cards": [
     {
-      "title": "Apa itu كلام?",
-      "body": "Menurut ahli نحو, كلام adalah sesuatu yang memenuhi empat syarat: **لفظ**, **تركيب**, **إفادة**, dan **وضع**. Jika kurang satu syarat saja, ia bukan كلام."
+      "title": "Mana yang sudah lengkap?",
+      "body": "البَيْتُ **جَدِيدٌ** — Rumah itu **baru**. Kita bisa berhenti di sini karena maknanya sudah lengkap.\nالبَيْتُ **الجَدِيدُ** — Rumah **baru** itu … Kenapa? Kita masih menunggu lanjutannya.\nAhli nahwu menyebut yang pertama **كلام**, yaitu ucapan yang lengkap. Yang kedua bukan كلام."
     },
     {
-      "title": "اللفظ والمركب",
-      "body": "**لفظ**: suara yang mengandung sebagian huruf hijaiyah. Karena itu isyarat dan tulisan bukan لفظ.\n**مركب**: yang tersusun dari dua kata atau lebih, walaupun salah satunya tersembunyi (مقدَّر), seperti «اِجْلِسْ», maksudnya: «اجلس أنت»."
+      "title": "Diucapkan dan lebih dari satu kata",
+      "body": "**لفظ** — diucapkan dengan bunyi huruf. Lambaian tangan bukan لفظ, meskipun kita memahaminya.\n**مركب** — tersusun dari dua kata atau lebih. Salah satunya boleh tersirat: اِجْلِسْ (Duduklah!) tampak seperti satu kata, tetapi artinya “duduklah **kamu**”. Kata yang tersirat adalah أَنْتَ (kamu)."
     },
     {
-      "title": "المفيد بالوضع",
-      "body": "**مفيد**: yang pantas untuk diam setelahnya, sehingga pendengar tidak menunggu apa-apa lagi.\n**بالوضع**: kata-katanya termasuk yang ditetapkan orang Arab untuk menunjukkan suatu makna."
+      "title": "Lengkap dan berbahasa Arab",
+      "body": "**مفيد** — maknanya lengkap sehingga pendengar tidak menunggu lanjutannya. إِذَا جَاءَ المُعَلِّمُ — Apabila guru itu datang … Belum مفيد: lalu apa?\n**بالوضع** — kata-katanya memang diberi makna itu oleh orang Arab.\nKeempat syarat ini bersama-sama membentuk كلام."
     }
   ],
   "matn": "كلام adalah ucapan (لفظ) yang tersusun (مركب) dan memberi makna sempurna (مفيد), dengan kata-kata yang ditetapkan untuk maknanya (بالوضع).",
@@ -21,7 +21,7 @@
       "(adalah) cahaya"
     ],
     "e2": [
-      "datang",
+      "duduk",
       "guru itu"
     ],
     "e3": [
@@ -30,86 +30,81 @@
       "buku itu"
     ],
     "e4": [
-      "langit",
-      "cerah"
+      "rumah itu",
+      "baru"
     ],
     "e5": [
-      "duduklah"
+      "duduklah!"
     ],
     "e6": [
       "apabila",
       "telah terbit",
       "matahari",
-      "pergilah",
-      "malam"
+      "keluarlah",
+      "orang-orang"
     ]
   },
   "why": {
-    "q1": "Ia مركب dan مفيد, pantas untuk diam setelahnya. Pada yang lain, pendengar masih menunggu lanjutannya.",
-    "q2": "Ia لفظ berbahasa Arab dan مركب, tetapi pendengar masih menunggu جواب الشرط.",
-    "q3": "Isyarat memang memberi makna, tetapi ia bukan suara yang mengandung huruf.",
-    "q4": "تركيب bisa diucapkan, bisa juga dikira-kirakan (مقدَّر). Asalnya: «قم أنت».",
-    "q5": "Ini definisi penulis الآجرومية dengan keempat syaratnya.",
-    "q6": "Lawan dari مركب adalah مفرد, sedangkan مفيد adalah yang setelahnya pendengar tidak menunggu apa-apa lagi.",
-    "q7": "Ini syarat pertama dari syarat-syarat كلام.",
-    "q8": "Pendengar menunggu جواب الشرط, misalnya: «ذهب الليل».",
-    "q9": "«الطالب المجتهد» saja tidak pantas untuk diam setelahnya. Ketika ditambah «ناجح», maknanya menjadi sempurna.",
-    "q10": "اللفظ, التركيب, الإفادة, dan الوضع.",
-    "q11": "«باب المسجد» terdiri dari dua kata tetapi tidak pantas untuk diam setelahnya, sedangkan «مسجد» itu مفرد, bukan مركب."
+    "q12": "“Pelajaran itu mudah.” Tidak ada yang kurang, jadi kalimat ini مفيد. Yang lain masih menggantung: “Apabila guru itu datang …”, “buku siswa itu …”, “rumah baru itu …”.",
+    "q13": "Ini ucapan berbahasa Arab dan terdiri atas beberapa kata, tetapi pendengar masih bertanya: “Lalu apa?” Jadi, belum مفيد.",
+    "q3": "Kamu memahami lambaian itu, jadi maknanya ada. Namun, lambaian bukan bunyi yang terdiri atas huruf, sedangkan كلام harus diucapkan.",
+    "q14": "Siapa yang harus duduk? Kamu. Pelakunya, أَنْتَ, tersirat tetapi tidak diucapkan. Jadi, kalimat ini terdiri atas dua kata: “duduklah” dan “kamu”.",
+    "q5": "Itulah syarat dari penulis. Syarat keempat, yang sudah tertulis, adalah terdiri atas lebih dari satu kata (المركب).",
+    "q6": "مركب berarti “tersusun”, lawan dari مفرد (tunggal). مفيد berarti pendengar tidak menunggu lanjutannya.",
+    "q7": "لفظ adalah apa yang diucapkan mulut. Isyarat atau gambar bisa bermakna, tetapi bukan لفظ.",
+    "q15": "Harus ada lanjutannya, misalnya “orang-orang keluar”. Sebelum itu maknanya belum lengkap: غير مفيد.",
+    "q16": "الطَّالِبُ الجَدِيدُ — siswa baru itu … Kenapa? Kata نَاجِحٌ (berhasil) menjawabnya dan melengkapi kalimat.",
+    "q10": "Diucapkan (لفظ), terdiri atas lebih dari satu kata (مركب), lengkap (مفيد), dan memakai kata sesuai makna dari orang Arab (بالوضع).",
+    "q17": "بَابُ البَيْتِ hanya “pintu rumah itu …”: dua kata, tetapi maknanya belum lengkap. “Rumah itu besar” dan “Anak itu membuka pintu” sudah lengkap. بَيْتٌ (sebuah rumah) hanya satu kata."
   },
   "questions": {
-    "q1": {
-      "prompt": "Mana yang merupakan كلام menurut ahli نحو?"
+    "q12": {
+      "prompt": "Mana yang maknanya sudah lengkap (كلام)?"
     },
-    "q2": {
-      "prompt": "Mengapa «إِنْ حَضَرَ المُعَلِّمُ» tidak dianggap كلام?",
-      "correct": "Karena tidak مفيد",
+    "q13": {
+      "prompt": "إِذَا جَاءَ المُعَلِّمُ — Apabila guru itu datang … Mengapa ini bukan كلام?",
+      "correct": "Maknanya belum lengkap (غير مفيد)",
       "wrong": [
-        "Karena tidak مركب",
-        "Karena bukan لفظ",
-        "Karena bukan bahasa Arab"
+        "Hanya terdiri atas satu kata",
+        "Tidak diucapkan",
+        "Bukan bahasa Arab"
       ]
     },
     "q3": {
-      "prompt": "Teman Anda melambaikan tangan, maksudnya «تعال». Mengapa isyarat itu bukan كلام menurut ilmu نحو?",
-      "correct": "Karena bukan لفظ",
+      "prompt": "Seorang teman melambaikan tangan agar kamu datang. Mengapa lambaian itu bukan كلام dalam nahwu?",
+      "correct": "Tidak diucapkan (bukan لفظ)",
       "wrong": [
-        "Karena tidak memberi makna",
-        "Karena tidak dapat dipahami",
-        "Karena terdiri dari dua kata"
+        "Tidak bermakna",
+        "Tidak bisa dipahami",
+        "Terdiri atas dua kata"
       ]
     },
-    "q4": {
-      "prompt": "Kata «قُمْ» adalah كلام yang sempurna. Lalu di mana تركيب-nya?",
-      "correct": "Pada فعل dan فاعل yang tersembunyi, yaitu «أنت»",
+    "q14": {
+      "prompt": "اِجْلِسْ — Duduklah! Ini sudah كلام. Apa kata keduanya?",
+      "correct": "Pelaku yang tersirat, أَنْتَ (kamu)",
       "wrong": [
-        "Pada dua huruf القاف dan الميم",
-        "Pada فعل dan مفعول yang dibuang",
-        "Tidak ada تركيب di dalamnya, maka ia bukan كلام"
+        "Huruf ج",
+        "Objek yang tersirat",
+        "Tidak ada, jadi bukan كلام"
       ]
     },
     "q5": {
-      "text": "كلام adalah {اللفظ} yang مركب dan {المفيد} dengan {الوضع}",
-      "extra": [
-        "الإشارة",
-        "الطويل",
-        "الكتابة"
-      ]
+      "text": "Definisi penulis: كلام adalah sesuatu yang diucapkan ({اللفظ}), terdiri atas lebih dari satu kata, bermakna lengkap ({المفيد}), dengan kata yang diberi makna oleh orang Arab ({الوضع})."
     },
     "q6": {
-      "text": "Yang tersusun dari dua kata atau lebih disebut {مركبًا}, dan yang pantas untuk diam setelahnya disebut {مفيدًا}"
+      "text": "Yang tersusun dari dua kata atau lebih disebut {مركبًا}. Yang maknanya lengkap sehingga kita bisa berhenti disebut {مفيدًا}."
     },
     "q7": {
-      "text": "Suara yang mengandung sebagian huruf hijaiyah disebut {لفظ/لفظا/اللفظ}"
+      "text": "Bunyi yang terdiri atas huruf adalah syarat pertama كلام. Ketik istilah Arabnya: {لفظ/لفظا/اللفظ}"
     },
-    "q8": {
-      "text": "«إِذَا أَشْرَقَتِ الشَّمْسُ» tidak pantas untuk diam setelahnya, maka ia لفظ yang مركب tetapi tidak {مفيد}"
+    "q15": {
+      "text": "إِذَا طَلَعَتِ الشَّمْسُ — Apabila matahari terbit … Kita masih menunggu. Ucapan ini terdiri atas beberapa kata, tetapi belum {مفيد}."
     },
-    "q9": {
-      "prompt": "Ketuk kata yang menyempurnakan makna sehingga ucapannya menjadi مفيد"
+    "q16": {
+      "prompt": "Ketuk kata yang melengkapi maknanya"
     },
     "q10": {
-      "prompt": "Ada berapa syarat كلام menurut ahli نحو?",
+      "prompt": "Berapa syarat yang harus dipenuhi oleh كلام?",
       "correct": "Empat",
       "wrong": [
         "Dua",
@@ -117,8 +112,8 @@
         "Lima"
       ]
     },
-    "q11": {
-      "prompt": "Mana yang مركب tetapi tidak مفيد?"
+    "q17": {
+      "prompt": "Mana yang lebih dari satu kata, tetapi maknanya belum lengkap?"
     }
   },
   "summary": [
@@ -126,38 +121,65 @@
       "table": {
         "head": [
           "Syarat",
-          "Artinya",
-          "Yang tidak termasuk"
+          "Makna",
+          "Yang tidak memenuhi"
         ],
         "rows": [
           [
-            "اللفظ",
-            "suara yang berhuruf",
-            "isyarat dan tulisan"
+            "لفظ",
+            "Diucapkan dengan huruf",
+            "Isyarat"
           ],
           [
-            "التركيب",
-            "dua kata atau lebih",
-            "زَيْدٌ"
+            "مركب",
+            "Dua kata atau lebih",
+            "بَيْتٌ — sebuah rumah"
           ],
           [
-            "الإفادة",
-            "pantas diam setelahnya",
-            "إِنْ حَضَرَ زَيْدٌ"
+            "مفيد",
+            "Lengkap: tidak menunggu lanjutan",
+            "إِذَا جَاءَ المُعَلِّمُ — Apabila guru itu datang …"
           ],
           [
-            "الوضع",
-            "ditetapkan orang Arab",
-            "selain bahasa Arab"
+            "بالوضع",
+            "Kata yang diberi makna oleh orang Arab",
+            "Kata yang bukan bahasa Arab"
           ]
         ]
       }
     },
     {
       "points": [
-        "Jika kurang satu syarat, ia bukan كلام menurut ahli نحو.",
-        "Salah satu kata bisa tersembunyi: «قُمْ», yaitu «قم أنت»."
+        "Jika satu syarat saja tidak terpenuhi, itu bukan كلام.",
+        "Salah satu katanya boleh tersirat: اِجْلِسْ (Duduklah!) berarti “duduklah kamu”."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Ilmu **adalah cahaya**.",
+    "e2": "**Guru itu** duduk.",
+    "e3": "Siswa itu **membaca buku itu**.",
+    "e4": "Rumah itu **baru**.",
+    "e5": "**Duduklah!** (kamu)",
+    "e6": "Apabila matahari terbit, **orang-orang keluar**."
+  },
+  "glossary": {
+    "كلام": "dalam nahwu: ucapan yang lengkap dan bermakna",
+    "لفظ": "sesuatu yang diucapkan, terdiri atas bunyi huruf",
+    "مركب": "terdiri atas dua kata atau lebih",
+    "مفرد": "satu kata, atau bentuk tunggal",
+    "مفيد": "memberi makna yang lengkap",
+    "وضع": "kata yang diberi makna oleh orang Arab",
+    "مبتدأ": "pokok pembicaraan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "ظرف": "kata waktu atau tempat, seperti “ketika”"
+  }
 }

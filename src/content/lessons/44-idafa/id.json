@@ -1,39 +1,39 @@
 {
-  "goal": "Menutup kitab dengan الإضافة beserta jenis-jenisnya, dan التابع للمخفوض.",
+  "goal": "Tutup kitab ini dengan إضافة: “cincin **perak**”, “salat **malam**”, “buku **Zaid**”.",
   "cards": [
     {
-      "title": "الإضافة",
-      "body": "Menyandarkan suatu اسم kepada اسم lain. Yang pertama disebut **مضاف** dan di-إعراب sesuai kedudukannya. Yang kedua disebut **مضاف إليه** dan selalu مخفوض: «كِتَابُ **الطَّالِبِ**»."
+      "title": "Dua kata benda, satu makna",
+      "body": "كِتَابُ **الطَّالِبِ** — buku **siswa itu**.\nKata pertama, كِتَاب, adalah **مضاف**. Akhirannya bergantung pada fungsinya dalam kalimat.\nKata kedua, الطَّالِبِ, adalah **مضاف إليه**. Statusnya **selalu** مخفوض.\nكِتَاب**ُ** الطَّالِبِ جَدِيدٌ — buku siswa itu baru. قَرَأْتُ كِتَاب**َ** الطَّالِبِ — aku membaca buku siswa itu. Hanya kata pertama yang berubah."
     },
     {
-      "title": "Dengan perkiraan apa?",
-      "body": "**مِنْ**: jika مضاف terbuat dari مضاف إليه, «خَاتَمُ ذَهَبٍ».\n**فِي**: jika مضاف إليه menjadi waktu atau tempat bagi مضاف, «صَلَاةُ اللَّيْلِ».\n**اللام**: untuk selain itu, «كِتَابُ زَيْدٍ».\nPenulis matan menyebutkan اللام dan «من», sedangkan ulama lain menambahkan «في»."
+      "title": "Apa hubungannya?",
+      "body": "Ada kata kecil yang tersirat di antara kedua kata benda:\n**مِنْ**, terbuat dari: خَاتَمُ فِضَّةٍ — cincin **perak**, cincin yang terbuat dari perak\n**فِي**, di atau pada: صَلَاةُ اللَّيْلِ — salat **malam**, salat pada malam hari\n**لِـ**, milik: كِتَابُ زَيْدٍ — buku **Zaid**. Selain dua di atas masuk ke sini.\nMatn menyebut لِـ dan مِنْ. Ulama lain menambahkan فِي."
     },
     {
-      "title": "Yang dibuang karena إضافة",
-      "body": "**التنوين**: «كِتَابٌ» → «كِتَابُ زَيْدٍ».\n**نون المثنى والجمع**: «كِتَابَانِ» → «كِتَابَا زَيْدٍ», «مُعَلِّمُونَ» → «مُعَلِّمُو المَدْرَسَةِ».\nDan umumnya **ال**."
+      "title": "Yang hilang dari kata pertama",
+      "body": "**تنوين**: كِتَابٌ sebuah buku → كِتَاب**ُ** زَيْدٍ buku Zaid\n**ن pada bentuk dua dan jamak ـُونَ**: كِتَابَانِ dua buku → كِتَاب**َا** زَيْدٍ dua buku Zaid; مُعَلِّمُونَ para guru → مُعَلِّم**ُو** المَدْرَسَةِ para guru sekolah itu\nDan biasanya juga **ال**."
     },
     {
-      "title": "التابع للمخفوض",
-      "body": "النعت: «بِالرَّجُلِ الكَرِيمِ».\nالعطف: «بِزَيْدٍ وَعَمْرٍو».\nالتوكيد: «بِالقَوْمِ كُلِّهِمْ».\nالبدل: «بِأَخِيكَ زَيْدٍ»."
+      "title": "Kata yang mengikuti kata مخفوض",
+      "body": "Setelah مَرَرْتُ, “aku melewati …”, pengikutnya juga خفض:\n**نعت**: بِالرَّجُلِ **الكَرِيمِ** — lelaki dermawan itu\n**عطف**: بِزَيْدٍ **وَعَمْرٍو** — Zaid dan Amr\n**توكيد**: بِالقَوْمِ **كُلِّهِمْ** — seluruh kaum itu\n**بدل**: بِأَخِيكَ **زَيْدٍ** — saudaramu, Zaid"
     }
   ],
   "matn": "Adapun yang مخفوض karena إضافة, contohnya ucapanmu «غُلَامُ زَيْدٍ» (pelayan Zaid). Ia ada dua macam: yang dikira-kirakan dengan اللام dan yang dikira-kirakan dengan «مِنْ» (dari). Yang dengan اللام seperti «غُلَامُ زَيْدٍ». Yang dengan «مِنْ» seperti «ثَوْبُ خَزٍّ» (pakaian dari sutra), «بَابُ سَاجٍ» (pintu dari kayu jati), dan «خَاتَمُ حَدِيدٍ» (cincin dari besi).",
   "matnNote": "Penulis menyebut dua macam. Pelajaran ini menambahkan yang ketiga, yaitu yang dikira-kirakan dengan «في», seperti ulama lain.",
   "glosses": {
     "e1": [
-      "air",
-      "laut",
-      "(itu) asin"
+      "pintu",
+      "rumah itu",
+      "terbuka"
     ],
     "e2": [
-      "memakai",
-      "pengantin perempuan itu",
+      "membeli",
+      "ibu itu",
       "cincin",
-      "emas"
+      "perak"
     ],
     "e3": [
-      "hadir",
+      "tiba",
       "para guru",
       "sekolah itu"
     ],
@@ -54,65 +54,86 @@
     ]
   },
   "why": {
-    "q1": "Pintu itu terbuat dari kayu.",
-    "q2": "Mobil itu milik Khalid, maka maknanya ملك (milik).",
-    "q3": "Malam adalah waktu untuk begadang.",
-    "q4": "نون dibuang karena إضافة, dan فاعل-nya مرفوع dengan واو.",
-    "q5": "Ia نعت bagi «الجبل», dan كسرة-nya مقدرة pada ياء karena ثقل.",
-    "q6": "Ia selalu مخفوض.",
-    "q7": "Ia di-إعراب sebagai مفعول به sesuai kedudukannya, dan setelahnya adalah مضاف إليه.",
-    "q8": "مضاف إليه itu مخفوض karena إضافة.",
-    "q9": "تنوين dan إضافة tidak bisa berkumpul.",
-    "q10": "نون dibuang karena إضافة, dan ألف sebagai tanda رفع tetap ada.",
-    "q11": "نون dibuang karena إضافة, dan ياء sebagai tanda نصب tetap ada.",
-    "q12": "Adapun yang pertama sesuai kedudukannya dalam kalimat."
+    "q13": "Cincin perak: cincin itu terbuat dari perak.",
+    "q2": "Mobil Khalid: mobil itu milik Khalid.",
+    "q14": "Bepergian pada malam hari itu mudah. Malam adalah waktu terjadinya perjalanan.",
+    "q15": "Mereka yang datang, jadi pelaku: و. Sebelum المَدْرَسَةِ huruf ن dihapus: مُعَلِّمُو.",
+    "q16": "Aku pergi ke masjid yang dekat itu. إِلَى menyebabkan خفض pada المَسْجِدِ, dan “yang dekat” menyifatinya, jadi akhirannya mengikuti. Ini bukan “masjid **milik** yang dekat”.",
+    "q17": "Suara guru itu indah. المُعَلِّمِ melengkapi “suara …”.",
+    "q18": "Anak itu membuka jendela kamar. نَافِذَةَ adalah kata pertama dalam pasangan itu. Jendela itu dibuka, jadi sebagai objek ia berharakat ـَ.",
+    "q19": "Kata pertama punya dua sebutan: satu untuk fungsinya dalam kalimat, satu untuk tempatnya dalam pasangan.",
+    "q9": "كِتَابٌ → كِتَابُ زَيْدٍ, dan كِتَابَانِ → كِتَابَا زَيْدٍ. Akhirannya tetap menunjukkan status.",
+    "q10": "Hapus ن: كِتَابَا. Huruf ا sebagai tanda رفع tetap ada.",
+    "q20": "Hapus ن: صَاحِبَيِ. Huruf ي sebagai tanda نصب tetap ada, karena mereka yang dikunjungi.",
+    "q12": "مخفوض, apa pun keadaannya. Kata pertama berubah menurut fungsinya."
   },
   "questions": {
-    "q1": {
-      "prompt": "إضافة ini dengan perkiraan apa?"
-    },
-    "q2": {
-      "prompt": "إضافة ini dengan perkiraan apa?"
-    },
-    "q3": {
-      "prompt": "إضافة ini dengan perkiraan apa?"
-    },
-    "q4": {
-      "prompt": "Ungkapan mana yang benar?"
-    },
-    "q5": {
-      "prompt": "Apa sebab خفض pada kata yang ditandai?",
-      "correct": "Karena ia تابع bagi yang مخفوض",
+    "q13": {
+      "prompt": "Apa hubungan kedua kata benda ini?",
+      "correct": "مِنْ: terbuat dari",
       "wrong": [
-        "Karena ia مضاف إليه",
-        "Karena didahului حرف خفض",
-        "Karena ia ممنوع من الصرف"
+        "لِـ: milik",
+        "فِي: di, pada",
+        "إِلَى: ke"
       ]
     },
-    "q6": {
-      "prompt": "Ketuk مضاف إليه-nya"
+    "q2": {
+      "prompt": "Apa hubungan kedua kata benda ini?",
+      "correct": "لِـ: milik",
+      "wrong": [
+        "مِنْ: terbuat dari",
+        "فِي: di, pada",
+        "عَلَى: di atas"
+      ]
     },
-    "q7": {
-      "prompt": "Ketuk مضاف-nya"
+    "q14": {
+      "prompt": "Apa hubungan dua kata benda pertama ini?",
+      "correct": "فِي: di, pada",
+      "wrong": [
+        "مِنْ: terbuat dari",
+        "لِـ: milik",
+        "عَنْ: tentang"
+      ]
+    },
+    "q15": {
+      "prompt": "“Para guru sekolah itu datang.” Mana yang benar?"
+    },
+    "q16": {
+      "prompt": "Mengapa kata yang ditandai مخفوض?",
+      "correct": "Kata ini menyifati kata yang مخفوض, jadi mengikutinya",
+      "wrong": [
+        "Kata ini مضاف إليه",
+        "Ada حرف خفض tepat sebelumnya",
+        "Kata ini termasuk yang tidak menerima تنوين (ممنوع من الصرف)"
+      ]
+    },
+    "q17": {
+      "prompt": "Suara siapa? Ketuk مضاف إليه"
+    },
+    "q18": {
+      "prompt": "Apa yang dibuka? Ketuk مضاف"
+    },
+    "q19": {
+      "text": "كِتَابُ النَّحْوِ مُفِيدٌ — Buku nahwu itu bermanfaat. كِتَابُ adalah hal yang dibicarakan, yaitu {مبتدأ}, sekaligus {مضاف}. النَّحْوِ (nahwu) melengkapinya: {مضاف إليه}."
     },
     "q9": {
-      "text": "Yang dibuang dari مضاف adalah {التنوين} dan {نون} المثنى والجمع"
+      "text": "Kata pertama kehilangan {التنوين} (ـٌ menjadi ـُ). Bentuk dua dan jamak dengan ـُونَ kehilangan {نون}."
     },
     "q10": {
-      "text": "Jadikan «كِتَابَانِ» sebagai مضاف kepada «زَيْد»: «هَذَانِ {كتابا} زَيْدٍ»"
+      "text": "Ini **dua buku** Zaid. Ubah كِتَابَانِ (dua buku) agar tepat sebelum زَيْدٍ:\nهَذَانِ {كتابا} زَيْدٍ"
     },
-    "q11": {
-      "text": "Jadikan «سَاكِنِينَ» sebagai مضاف kepada «القَرْيَة»: «زُرْتُ {ساكني} القَرْيَةِ»"
+    "q20": {
+      "text": "Aku mengunjungi **dua pemilik** rumah itu. Ubah صَاحِبَيْنِ (dua pemilik) agar tepat sebelum البَيْتِ:\nزُرْتُ {صاحبي} البَيْتِ"
     },
     "q12": {
-      "text": "اسم kedua dalam إضافة selalu {مخفوضا/مجرورا/مخفوض/مجرور}"
+      "text": "Dalam إضافة kata benda kedua selalu {مخفوضا/مجرورا/مخفوض/مجرور}. Ketik statusnya dalam bahasa Arab."
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Perkiraan",
+          "Yang tersirat",
           "Kapan?",
           "Contoh"
         ],
@@ -120,26 +141,55 @@
           [
             "مِنْ",
             "yang pertama terbuat dari yang kedua",
-            "خَاتَمُ **ذَهَبٍ**"
+            "خَاتَمُ **فِضَّةٍ** — cincin perak"
           ],
           [
             "فِي",
-            "yang kedua waktu atau tempat",
-            "صَلَاةُ **اللَّيْلِ**"
+            "yang kedua adalah waktu atau tempat",
+            "صَلَاةُ **اللَّيْلِ** — salat malam"
           ],
           [
-            "اللام",
+            "لِـ",
             "selain itu",
-            "كِتَابُ **زَيْدٍ**"
+            "كِتَابُ **زَيْدٍ** — buku Zaid"
           ]
         ]
       }
     },
     {
       "points": [
-        "**مضاف** di-إعراب sesuai kedudukannya, dan **مضاف إليه** selalu مخفوض.",
-        "Dari مضاف dibuang تنوين serta نون المثنى والجمع: «**مُعَلِّمُو** المَدْرَسَةِ»."
+        "**مضاف** berubah menurut fungsinya. **مضاف إليه** selalu مخفوض.",
+        "مضاف kehilangan تنوين serta ن bentuk dua dan jamak: **مُعَلِّمُو** المَدْرَسَةِ — para guru sekolah itu."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Pintu **rumah itu** terbuka.",
+    "e2": "Ibu itu membeli cincin **perak**.",
+    "e3": "**Para guru sekolah itu** tiba.",
+    "e4": "Aku menyukai salat **malam**.",
+    "e5": "Aku melewati rumah **saudaramu yang sakit**.",
+    "e6": "Aku mencuci **kedua tanganku**."
+  },
+  "glossary": {
+    "مضاف": "kata pertama dalam “X milik Y”",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مخفوض": "berstatus خفض",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "معطوف": "kata setelah “dan, atau, kemudian …”",
+    "مبتدأ": "pokok pembicaraan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "كسرة": "harakat i (ـِ)",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "واو": "huruf و sebagai tanda",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "ياء": "huruf ي sebagai tanda"
+  }
 }

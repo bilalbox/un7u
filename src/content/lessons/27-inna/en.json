@@ -1,21 +1,21 @@
 {
-  "goal": "Know the حروف that do the opposite of «كان».",
+  "goal": "Learn the small words that do the opposite of كَانَ: “indeed”, “but”, “as if”, “if only”, “perhaps”.",
   "cards": [
     {
-      "title": "What they do",
-      "body": "They are حروف that come before a مبتدأ and a خبر, **give نصب** to the اسم, and **give رفع** to the خبر:\n«اللهُ غَفُورٌ»\n«إِنَّ **اللهَ** غَفُورٌ»"
+      "title": "“Indeed …” changes the first noun",
+      "body": "القَلْبُ وَاسِعٌ — The heart is wide.\n**إِنَّ** القَلْب**َ** وَاسِعٌ — **Indeed**, the heart is wide.\nThe meaning is the same, only stronger. The noun after إِنَّ becomes منصوب: **اسم إِنَّ**. What we say about it stays مرفوع: **خبر إِنَّ**."
     },
     {
-      "title": "What they mean",
-      "body": "**إِنَّ** and **أَنَّ** for توكيد (stressing).\n**لَكِنَّ** for استدراك (correcting).\n**كَأَنَّ** for تشبيه (likening).\n**لَيْتَ** for تمنٍّ (wishing).\n**لَعَلَّ** for ترجٍّ (hoping) and توقع (fearing)."
+      "title": "إِنَّ and its sisters",
+      "body": "**إِنَّ** — indeed; **أَنَّ** — that\n**لَكِنَّ** — but, however\n**كَأَنَّ** — as if, it is like\n**لَيْتَ** — if only\n**لَعَلَّ** — perhaps, hopefully"
     },
     {
-      "title": "التمني والترجي",
-      "body": "**التمني**: wanting what is impossible or far off, «لَيْتَ الشَّبَابَ يَعُودُ».\n**الترجي**: hoping for something good that can happen, «لَعَلَّ اللهَ يَرْحَمُنَا». As for **التوقع**, it is expecting something unwelcome, «لَعَلَّ العَدُوَّ قَرِيبٌ»."
+      "title": "If only, or perhaps?",
+      "body": "**لَيْتَ** القَمَرَ قَرِيبٌ — **If only** the moon were near! It can’t be, or hardly.\n**لَعَلَّ** الضَّيْفَ قَرِيبٌ — **Perhaps** the guest is near. It may well be so, and we hope for it.\nلَعَلَّ can also be used for something we fear: “perhaps the danger is near”."
     },
     {
-      "title": "Do not let the order mislead you",
-      "body": "The خبر sometimes comes first when it is a شبه جملة. The اسم stays **منصوب** even though it comes later: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+      "title": "Don’t trust the order",
+      "body": "إِنَّ فِي البَيْتِ **رَجُلًا** — Indeed, there is **a man** in the house.\n“In the house” is the خبر, moved forward. The man is still what the sentence is about, so he is منصوب, even at the end."
     }
   ],
   "matn": "As for «إِنَّ» and its sisters, they give نصب to the اسم and رفع to the خبر. They are «إِنَّ، أَنَّ، لَكِنَّ، كَأَنَّ، لَيْتَ، لَعَلَّ» … «إِنَّ» and «أَنَّ» are for stressing (توكيد), «لَكِنَّ» for correcting (استدراك), «كَأَنَّ» for likening (تشبيه), «لَيْتَ» for wishing (تمنٍّ), and «لَعَلَّ» for hoping (ترجٍّ) and expecting (توقع).",
@@ -27,8 +27,8 @@
     ],
     "e2": [
       "as if",
-      "the moon",
-      "(were) a lamp"
+      "the stars",
+      "(were) near"
     ],
     "e3": [
       "perhaps",
@@ -36,76 +36,95 @@
       "(are) near"
     ],
     "e4": [
-      "the weather",
-      "(is) cloudy",
+      "the food",
+      "(is) plentiful",
       "but",
-      "the rain",
+      "the water",
       "(is) little"
     ],
     "e5": [
       "if only",
       "your brother",
-      "(were) present"
+      "(were) hardworking"
     ],
     "e6": [
       "indeed",
-      "with",
-      "hardship",
-      "(comes) ease"
+      "in",
+      "the Quran",
+      "(there is) light"
     ]
   },
   "why": {
-    "q1": "«كَأَنَّ زَيْدًا أَسَدٌ» means that Zayd resembles a lion.",
-    "q2": "Youth cannot come back, so تمنٍّ is what fits. As for «كان», it gives رفع to its اسم.",
-    "q3": "Its اسم is منصوب with ياء, and its خبر stays مرفوع with ألف.",
-    "q4": "The خبر, which is the شبه جملة «في السماء», comes first.",
-    "q5": "It completes the meaning, and it is مرفوع.",
-    "q6": "It is منصوب with a فتحة.",
-    "q7": "They do opposite things: «إنّ» gives the اسم its نصب, and «كان» gives it رفع.",
-    "q8": "These are their meanings in the matn.",
-    "q9": "The اسم of «إنّ» here is one of الأسماء الخمسة, so it is منصوب with ألف.",
-    "q10": "The اسم of «إنّ» here is a جمع مذكر سالم, so it is منصوب with ياء.",
-    "q11": "The خبر of «لكنّ» is مرفوع, and it follows its اسم in جمع and تأنيث.",
-    "q12": "جمع المؤنث السالم is منصوب with a كسرة in place of the فتحة."
+    "q13": "كَأَنَّ compares: “it is as if Zayd were a doctor”. He is probably not one.",
+    "q14": "Wishing for the impossible is لَيْتَ. كَانَ would give القَمَرُ, and لَنْ comes only before a verb.",
+    "q15": "The children change to ـَيْنِ, and what is said about them keeps ـَانِ. With كَانَ it would be the other way round.",
+    "q16": "صَدِيقَ has ـَ: after إِنَّ, the sentence is about the friend. مُعَلِّمٌ has ـٌ: that is what he is. الطَّبِيبِ only says whose friend.",
+    "q17": "Indeed, there are stars in the sky. “In the sky” is the خبر, moved forward. The stars are what the sentence is about: اسم إِنَّ, منصوب.",
+    "q18": "Indeed, a mother’s heart is wide. وَاسِعٌ completes the thought and is مرفوع. الأُمِّ only says whose heart.",
+    "q19": "Perhaps the doctor is near. After لَعَلَّ the noun takes ـَ, and what is said about it keeps ـٌ.",
+    "q7": "They are opposites: إِنَّ الجَوَّ بَارِدٌ (indeed the weather is cold), كَانَ الجَوُّ بَارِدًا (the weather was cold).",
+    "q8": "كَأَنَّ (as if) is for التشبيه, comparing. النفي is “not”, and القسم is an oath.",
+    "q9": "و gives way to ا: أَبَاكَ.",
+    "q20": "ـُونَ becomes ـِينَ: المُؤْمِنِينَ.",
+    "q21": "Plural and feminine like the students, and مرفوع as the خبر: نَاجِحَاتٌ.",
+    "q22": "Indeed, the believing women are truthful. After إِنَّ the word is منصوب, and a plural in ـَات shows that with ـِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "What does «كأنّ» mean?"
+    "q13": {
+      "prompt": "كَأَنَّ زَيْدًا طَبِيبٌ — What does كَأَنَّ tell us?",
+      "correct": "That Zayd is like a doctor",
+      "wrong": [
+        "That he really is a doctor",
+        "That he is a doctor, although we thought otherwise",
+        "That we wish he were a doctor"
+      ]
     },
-    "q2": {
-      "prompt": "Which حرف fits the gap?"
+    "q14": {
+      "prompt": "“If only the moon were in my house!” Which word goes in the gap?"
     },
-    "q3": {
-      "prompt": "Choose what is correct after «إنّ» comes before «المُجْتَهِدَانِ فَائِزَانِ»:"
+    "q15": {
+      "prompt": "الطِّفْلَانِ صَغِيرَانِ — The two children are small. Which sentence begins with “indeed” correctly?"
     },
-    "q4": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q16": {
+      "prompt": "What does the sentence say?",
+      "correct": "The doctor’s friend is a teacher",
+      "wrong": [
+        "The doctor is a teacher",
+        "The doctor has a teacher as well as a friend",
+        "The doctor is a friend of the teacher"
+      ]
     },
-    "q5": {
-      "prompt": "Tap the خبر of «إنّ»"
+    "q17": {
+      "prompt": "What role and case does the marked word have?"
     },
-    "q6": {
-      "prompt": "Tap the اسم of «لعلّ»"
+    "q18": {
+      "prompt": "Tap the خبر of إِنَّ: what is said about the heart"
+    },
+    "q19": {
+      "prompt": "Tap the noun of لَعَلَّ"
+    },
+    "q7": {
+      "text": "إِنَّ {تنصب} the noun (الاسم) and {ترفع} the خبر. كَانَ {ترفع} the noun and {تنصب} the خبر."
     },
     "q8": {
-      "text": "إنّ and أنّ are for {التوكيد}, لكنّ for {الاستدراك}, ليت for {التمني}, and لعلّ for {الترجي}"
+      "text": "The Arabic names for these meanings: إِنَّ and أَنَّ, stressing: {التوكيد}. لَكِنَّ, “but”: {الاستدراك}. لَيْتَ, “if only”: {التمني}. لَعَلَّ, “perhaps”: {الترجي}."
     },
     "q9": {
-      "text": "Put «إنّ» before «أَبُوكَ كَرِيمٌ»: «إِنَّ {أباك} كَرِيمٌ»"
+      "text": "أَبُوكَ كَرِيمٌ — Your father is generous. Now begin with إِنَّ. How does أَبُوكَ change?\nإِنَّ {أباك} كَرِيمٌ"
     },
-    "q10": {
-      "text": "Put «إنّ» before «المُؤْمِنُونَ مُتَحَابُّونَ»: «إِنَّ {المؤمنين} مُتَحَابُّونَ»"
+    "q20": {
+      "text": "المُؤْمِنُونَ إِخْوَةٌ — The believers are brothers. Now begin with إِنَّ. How does المُؤْمِنُونَ change?\nإِنَّ {المؤمنين} إِخْوَةٌ"
     },
-    "q11": {
-      "text": "Complete from «صَابِر»: «لَكِنَّ الأُمَّهَاتِ {صابرات}»"
+    "q21": {
+      "text": "… but the female students are **successful**. Make نَاجِح fit:\nلَكِنَّ الطَّالِبَاتِ {ناجحات}"
     },
-    "q12": {
-      "prompt": "What is the sign of نصب of the marked word?",
-      "correct": "الكسرة",
+    "q22": {
+      "prompt": "What is the sign of نصب in the marked word?",
+      "correct": "A كسرة",
       "wrong": [
-        "الفتحة",
-        "الياء",
-        "It is مخفوض"
+        "A فتحة",
+        "ي",
+        "None: it is مخفوض"
       ]
     }
   },
@@ -113,38 +132,78 @@
     {
       "table": {
         "head": [
-          "حرف",
+          "Word",
           "Meaning"
         ],
         "rows": [
           [
-            "إِنَّ، أَنَّ",
-            "التوكيد"
+            "إِنَّ, أَنَّ",
+            "indeed, that (stressing)"
           ],
           [
             "لَكِنَّ",
-            "الاستدراك"
+            "but"
           ],
           [
             "كَأَنَّ",
-            "التشبيه"
+            "as if"
           ],
           [
             "لَيْتَ",
-            "التمني"
+            "if only"
           ],
           [
             "لَعَلَّ",
-            "الترجي, التوقع"
+            "perhaps, hopefully"
           ]
         ]
       }
     },
     {
       "points": [
-        "They **give نصب** to the اسم and **give رفع** to the خبر: «إِنَّ اللهَ غَفُورٌ», the opposite of «كان».",
-        "When the خبر is a شبه جملة and comes first, the اسم stays منصوب: «إِنَّ فِي الدَّارِ **رَجُلًا**»."
+        "The noun becomes **منصوب** and the خبر stays **مرفوع**, the opposite of كَانَ: إِنَّ اللهَ غَفُورٌ — indeed, Allah is forgiving.",
+        "If a phrase comes first, the noun is still منصوب: إِنَّ فِي البَيْتِ **رَجُلًا** — indeed, there is a man in the house."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Indeed, knowledge is light.**",
+    "e2": "It is **as if the stars were near**.",
+    "e3": "**Perhaps the travellers are near.**",
+    "e4": "There is plenty of food, **but there is little water**.",
+    "e5": "**If only your brother were hardworking!**",
+    "e6": "**Indeed, there is light** in the Quran."
+  },
+  "glossary": {
+    "ناسخ": "changes the case of a مبتدأ and خبر",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "منصوب": "in the state of نصب",
+    "مرفوع": "in the state of رفع",
+    "حرف توكيد": "particle that stresses the sentence",
+    "اسم «إنّ»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "فتحة": "a vowel (ـَ)",
+    "خبر «إنّ»": "what is said about it, after إِنَّ or a word like it",
+    "ضمة": "u vowel (ـُ)",
+    "حرف تشبيه": "“as if”: compares two things",
+    "اسم «كأنّ»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "خبر «كأنّ»": "what is said about it, after إِنَّ or a word like it",
+    "حرف ترج": "“perhaps”: hopes for something possible",
+    "اسم «لعلّ»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "ياء": "the letter ي as a sign",
+    "خبر «لعلّ»": "what is said about it, after إِنَّ or a word like it",
+    "واو": "the letter و as a sign",
+    "خبر المبتدأ": "what we say about the مبتدأ",
+    "حرف استدراك": "“but”: corrects what was said before",
+    "اسم «لكنّ»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "خبر «لكنّ»": "what is said about it, after إِنَّ or a word like it",
+    "حرف تمن": "“if only”: wishes for something far off",
+    "اسم «ليت»": "who or what the sentence is about, after إِنَّ or a word like it",
+    "ألف": "the letter ا as a sign",
+    "خبر «ليت»": "what is said about it, after إِنَّ or a word like it",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)"
+  }
 }

@@ -1,25 +1,25 @@
 {
-  "goal": "Mengenal kata-kata yang me-نصب-kan فعل مضارع beserta maknanya.",
+  "goal": "Kenali kata-kata kecil yang membuat kata kerja berstatus نصب beserta maknanya.",
   "cards": [
     {
-      "title": "Empat yang me-نصب-kan dengan sendirinya",
-      "body": "**أَنْ**: مصدرية, «أُحِبُّ أَنْ أَقْرَأَ» artinya «أُحِبُّ القِرَاءَةَ».\n**لَنْ**: meniadakan masa mendatang.\n**إِذَنْ**: untuk jawaban dan balasan.\n**كَيْ**: menunjukkan sebab (تعليل)."
+      "title": "Empat kata yang melakukannya sendiri",
+      "body": "**أَنْ** — untuk: أُحِبُّ أَنْ أَقْرَأَ — Aku suka membaca.\n**لَنْ** — tidak akan: لَنْ أَكْذِبَ — Aku **tidak akan** berbohong.\n**كَيْ** — agar: أَقْرَأُ كَيْ أَفْهَمَ — Aku membaca **agar** paham.\n**إِذَنْ** — kalau begitu: jawaban atas ucapan seseorang.\nSetelah setiap kata ini, kata kerjanya berakhiran ـَ."
     },
     {
-      "title": "اللام وحتى",
-      "body": "مضارع setelahnya منصوب oleh «أن» yang **مضمرة** (tersembunyi):\n**لام كي** untuk sebab: «جِئْتُ لِأَتَعَلَّمَ»\n**لام الجحود** setelah «كان» yang dinafikan: «مَا كَانَ زَيْدٌ لِيَكْذِبَ»\n**حتى** untuk batas akhir (غاية): «اِجْلِسْ حَتَّى يَأْذَنَ لَكَ»"
+      "title": "Yang memiliki أَنْ tersirat",
+      "body": "جِئْتُ **لِ**أَتَعَلَّمَ — Aku datang **untuk** belajar. Huruf لِـ ini menyatakan tujuan: لام كي.\nمَا كَانَ زَيْدٌ **لِ**يَكْذِبَ — Zaid **tidak mungkin** berbohong. Huruf لِـ ini menguatkan “tidaklah”: لام الجحود.\nاِنْتَظِرْ **حَتَّى** يَرْجِعَ — Tunggulah **sampai** dia kembali.\nMenurut ahli nahwu, setelah kata-kata ini ada أَنْ tersirat yang membuat kata kerja berstatus نصب."
     },
     {
-      "title": "الفاء والواو وأو",
-      "body": "**الفاء** untuk سببية dan **الواو** untuk معية jika didahului نفي atau طلب: «اِجْتَهِدْ فَتَنْجَحَ».\n**أو** yang bermakna «إلى أن» atau «إلا أن»: «لَأَلْزَمَنَّكَ أَوْ تَقْضِيَنِي حَقِّي»."
+      "title": "فَـ, وَ, dan أَوْ setelah perintah atau “tidak”",
+      "body": "لَا تَكْذِبْ **فَ**تَنْدَمَ — Jangan berbohong, **nanti** kamu menyesal. فَـ menunjukkan akibat.\nلَا تَأْكُلْ **وَ**تَضْحَكَ — Jangan makan **sambil** tertawa. وَ berarti keduanya bersamaan.\nلَأَنْتَظِرَنَّ **أَوْ** يَرْجِعَ — Aku akan menunggu **sampai** dia kembali. أَوْ bisa berarti “sampai” atau “kecuali jika”.\nفَـ dan وَ begini hanya setelah permintaan, perintah, larangan, atau “tidak”."
     },
     {
-      "title": "Bagaimana membedakan kedua لام itu?",
-      "body": "Jika didahului «ما كان» atau «لم يكن», ia **لام الجحود**. Jika menjelaskan sebab, ia **لام كي**."
+      "title": "لِـ yang mana?",
+      "body": "Tanyakan: **untuk apa?**\nذَهَبَ لِيَلْعَبَ — Dia pergi. Untuk apa? Untuk bermain. → لام كي\nLalu periksa apakah ada **مَا كَانَ** atau **لَمْ يَكُنْ** (tidaklah) sebelumnya:\nمَا كَانَ لِيَلْعَبَ — Dia bukan orang yang akan bermain. → لام الجحود"
     }
   ],
-  "matn": "Kata yang me-نصب-kan ada sepuluh: «أَنْ، لَنْ، إِذَنْ، كَيْ», لام كي, لام الجحود, «حَتَّى», dan jawaban (جواب) dengan الفاء, الواو, dan «أَوْ».",
-  "matnNote": "Penulis menghitung kesepuluhnya sebagai yang me-نصب-kan. Menurut pelajaran ini hanya empat yang pertama melakukannya dengan sendirinya, sedangkan setelah yang lain ada «أن» yang tersembunyi.",
+  "matn": "Kata yang memberi نصب ada sepuluh: «أَنْ، لَنْ، إِذَنْ، كَيْ», لام كي, لام الجحود, «حَتَّى», dan jawaban (جواب) dengan الفاء, الواو, dan «أَوْ».",
+  "matnNote": "Penulis menghitung kesepuluhnya sebagai yang memberi نصب. Menurut pelajaran ini hanya empat yang pertama melakukannya dengan sendirinya, sedangkan setelah yang lain ada «أن» yang tersembunyi.",
   "glosses": {
     "e1": [
       "aku ingin",
@@ -28,7 +28,7 @@
       "bahasa Arab"
     ],
     "e2": [
-      "bersungguh-sungguhlah",
+      "bersabarlah",
       "agar",
       "kamu berhasil"
     ],
@@ -37,11 +37,10 @@
       "untuk mengunjungimu"
     ],
     "e4": [
-      "tidaklah",
-      "(dahulu)",
-      "sahabat itu",
-      "akan mengkhianati",
-      "sahabatnya"
+      "tidak",
+      "(adalah)",
+      "orang mukmin",
+      "akan berbohong"
     ],
     "e5": [
       "tunggulah",
@@ -51,109 +50,125 @@
     ],
     "e6": [
       "jangan",
-      "lalai",
+      "meninggalkan",
+      "salat",
       "nanti kamu menyesal"
     ]
   },
   "why": {
-    "q1": "Didahului «كان» yang dinafikan, yaitu «ما كان».",
-    "q2": "Ia menjelaskan sebab kepergiannya.",
-    "q3": "«إذن» adalah حرف جواب وجزاء. Ia me-نصب-kan مضارع setelahnya karena berada di awal jawaban, dan فعل itu bermakna akan datang serta langsung bersambung dengannya.",
-    "q4": "فاء itu didahului أمر, dan أمر termasuk طلب.",
-    "q5": "Ia «أن» المصدرية, dan maknanya: «يسرني نجاحك».",
-    "q6": "«لن» meniadakan masa mendatang.",
-    "q7": "Yang kedua didahului «كان» yang dinafikan.",
-    "q8": "Termasuk الأفعال الخمسة, maka نصب-nya dengan حذف النون.",
-    "q9": "«لن» untuk meniadakan masa mendatang.",
-    "q10": "Maksudnya: «إلى أن تبلغ».",
-    "q11": "«أرى» itu منصوب dengan فتحة مقدرة pada ألف, sedangkan yang lain seharusnya dengan فتحة ظاهرة."
+    "q12": "Ayah itu tidak mungkin menzalimi anak-anaknya. Sebelumnya ada مَا كَانَ (tidaklah), jadi لِـ ini menguatkan penyangkalan.",
+    "q13": "Aku pergi ke sekolah untuk belajar. Untuk apa? Untuk belajar. Itu tujuannya.",
+    "q14": "إِذَنْ membuka jawaban, kata kerja langsung mengikutinya dan bermakna akan datang, jadi statusnya منصوب: تَنْجَحَ. تَنْجَحُوا untuk beberapa teman, تَنْجَحْ berstatus جزم, dan نَجَحَ lampau.",
+    "q4": "Kunjungilah aku, maka aku akan memuliakanmu. Memuliakan adalah akibat dari kunjungan itu, dan زُرْنِي (kunjungilah aku!) adalah perintah.",
+    "q15": "Anak kecil itu suka bermain di rumah. أَنْ menghubungkan kedua kata kerja, dan يَلْعَبَ setelahnya berakhiran ـَ.",
+    "q6": "“Tidak akan” adalah لَنْ, dengan ـَ. Untuk “tidak” lampau dipakai لَمْ, dengan ـْ.",
+    "q7": "Belajar adalah tujuan kedatangan. مَا كُنْتُ (aku bukanlah) menjadikan yang lain penyangkalan kuat.",
+    "q8": "Setelah أَنْ, huruf ن dibuang: يُسَافِرُوا.",
+    "q9": "لَنْ untuk masa depan. Kata kerja setelahnya berakhiran ـَ: أَكْذِبَ.",
+    "q16": "حَتَّى menunjukkan batas akhir menunggu. Kata kerja setelahnya berakhiran ـَ: يَخْرُجَ.",
+    "q17": "Aku ingin melihat saudaraku. أَرَى berakhir dengan ا, jadi فتحة diperkirakan. Yang lain perlu ـَ: أَكْتُبَ (menulis), تَنْدَمَ (menyesal), أَتَعَلَّمَ (belajar)."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis لام pada فعل yang ditandai?"
-    },
-    "q2": {
-      "prompt": "Apa jenis لام pada فعل yang ditandai?"
-    },
-    "q3": {
-      "prompt": "Teman Anda berkata: «سَأَجْتَهِدُ». Apa jawaban Anda?"
-    },
-    "q4": {
-      "prompt": "Mengapa فعل yang ditandai itu منصوب?",
-      "correct": "Karena terletak setelah فاء السببية yang didahului طلب",
+    "q12": {
+      "prompt": "لِـ jenis apa pada kata kerja yang ditandai?",
+      "correct": "لام الجحود: menguatkan “tidaklah”",
       "wrong": [
-        "Karena ia معطوف pada فعل أمر",
-        "Karena kemasukan «كي» dalam ucapan",
-        "Karena ia فعل ماضٍ"
+        "لام كي: menyatakan tujuan",
+        "لام الأمر: “hendaklah”",
+        "لام القسم: jawaban sumpah"
       ]
     },
-    "q5": {
-      "prompt": "Ketuk kata yang me-نصب-kan"
+    "q13": {
+      "prompt": "لِـ jenis apa pada kata kerja yang ditandai?",
+      "correct": "لام كي: menyatakan tujuan",
+      "wrong": [
+        "لام الجحود: menguatkan “tidaklah”",
+        "لام الأمر: “hendaklah”",
+        "لام خفض tambahan"
+      ]
+    },
+    "q14": {
+      "prompt": "Temanmu berkata سَأَصْبِرُ — “Aku akan bersabar.” Bagaimana kamu menjawab “Kalau begitu, kamu akan berhasil”?"
+    },
+    "q4": {
+      "prompt": "Mengapa kata kerja yang ditandai berakhiran ـَ?",
+      "correct": "Didahului فَـ yang menunjukkan akibat, setelah perintah",
+      "wrong": [
+        "Perintah kedua yang disambung dengan yang pertama",
+        "Ada kata كَيْ di depannya",
+        "Kata kerja lampau"
+      ]
+    },
+    "q15": {
+      "prompt": "Ketuk kata yang membuat kata kerja berstatus نصب"
+    },
+    "q6": {
+      "text": "لَنْ نَتْرُكَ الصَّلَاةَ — Kami tidak akan meninggalkan salat. لَنْ meniadakan masa depan dan memberi {نصب}. Kata kerja نَتْرُكَ berstatus {منصوب}. Tandanya {الفتحة}."
     },
     "q7": {
-      "text": "لام dalam «جِئْتُ لِأَتَعَلَّمَ» adalah لام {كي}, dan dalam «مَا كُنْتُ لِأَكْذِبَ» adalah لام {الجحود}"
+      "text": "جِئْتُ لِأَتَعَلَّمَ — Aku datang untuk belajar: ini لام {كي}.\nمَا كُنْتُ لِأَكْذِبَ — Aku tidak mungkin berbohong: ini لام {الجحود}."
     },
     "q8": {
-      "text": "Masukkan «أن» pada «يُسَافِرُونَ»: «يُرِيدُونَ أَنْ {يسافروا}»"
+      "text": "Mereka ingin **bepergian**. Ubah يُسَافِرُونَ (mereka bepergian) agar sesuai setelah أَنْ:\nيُرِيدُونَ أَنْ {يسافروا}"
     },
     "q9": {
-      "text": "Isi dengan حرف نصب yang meniadakan masa mendatang: «{لن} أَكْذِبَ أَبَدًا»"
+      "text": "Aku **tidak akan** pernah berbohong. Kata apa yang berarti “tidak akan” dan memberi نصب?\n{لن} أَكْذِبَ أَبَدًا"
     },
-    "q10": {
-      "text": "Isi dengan حرف نصب yang menunjukkan batas akhir (غاية): «سِرْ {حتى} تَبْلُغَ المَسْجِدَ»"
+    "q16": {
+      "text": "Tunggulah **sampai** dokter itu keluar. Kata apa yang berarti “sampai”?\nاِنْتَظِرْ {حتى} يَخْرُجَ الطَّبِيبُ"
     },
-    "q11": {
-      "prompt": "Kalimat mana yang harakatnya benar?"
+    "q17": {
+      "prompt": "Kalimat mana yang harakat akhirnya benar?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "نواصب المضارع",
+        "text": "Yang memberi kata kerja نصب",
         "children": [
           {
-            "text": "me-نصب-kan sendiri",
+            "text": "dengan sendirinya",
             "children": [
               {
                 "text": "أَنْ",
-                "note": "مصدرية"
+                "note": "untuk, agar"
               },
               {
                 "text": "لَنْ",
-                "note": "meniadakan masa depan"
+                "note": "tidak akan"
               },
               {
                 "text": "إِذَنْ",
-                "note": "jawaban dan balasan"
+                "note": "kalau begitu"
               },
               {
                 "text": "كَيْ",
-                "note": "sebab"
+                "note": "agar"
               }
             ]
           },
           {
-            "text": "dengan «أن» مضمرة",
+            "text": "dengan أَنْ tersirat",
             "children": [
               {
                 "text": "لام كي",
-                "note": "جِئْتُ لِأَتَعَلَّمَ"
+                "note": "جِئْتُ لِأَتَعَلَّمَ — aku datang untuk belajar"
               },
               {
                 "text": "لام الجحود",
-                "note": "مَا كَانَ لِيَكْذِبَ"
+                "note": "مَا كَانَ لِيَكْذِبَ — dia tidak mungkin berbohong"
               },
               {
-                "text": "حتى",
-                "note": "حَتَّى يَأْذَنَ"
+                "text": "حَتَّى",
+                "note": "sampai"
               },
               {
-                "text": "الفاء والواو",
-                "note": "setelah نفي atau طلب"
+                "text": "فَـ dan وَ",
+                "note": "“maka” dan “sambil”, setelah “tidak” atau permintaan"
               },
               {
-                "text": "أو",
-                "note": "bermakna «إلى أن» atau «إلا أن»"
+                "text": "أَوْ",
+                "note": "jika berarti “sampai” atau “kecuali jika”"
               }
             ]
           }
@@ -162,8 +177,39 @@
     },
     {
       "points": [
-        "لام الجحود didahului «كان» yang dinafikan, sedangkan لام كي menjelaskan sebab."
+        "لام الجحود didahului “tidaklah”. لام كي menjelaskan tujuan."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku ingin **belajar** bahasa Arab.",
+    "e2": "Bersabarlah **agar kamu berhasil**.",
+    "e3": "Aku datang **untuk mengunjungimu**.",
+    "e4": "Orang mukmin itu **tidak mungkin berbohong**.",
+    "e5": "Tunggulah **sampai ayahmu kembali**.",
+    "e6": "Jangan tinggalkan salat, **nanti kamu menyesal**."
+  },
+  "glossary": {
+    "ناصب": "kata yang membuat kata kerja berstatus نصب, seperti لَنْ",
+    "منصوب": "berstatus نصب",
+    "حرف مصدري": "membuat kata kerja setelahnya berfungsi sebagai kata benda",
+    "لام كي": "huruf لِـ yang menyatakan tujuan: “untuk, agar”",
+    "لام الجحود": "huruf لِـ setelah “tidaklah”, untuk penyangkalan kuat",
+    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فتحة": "harakat a (ـَ)",
+    "مفعول به": "objek langsung",
+    "فعل أمر": "kata perintah, seperti “tulislah!”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "اسم «كان»": "yang dibicarakan, setelah كَانَ atau kata sejenisnya",
+    "حرف غاية": "menunjukkan “sampai”",
+    "فاعل": "pelaku",
+    "واو": "huruf و sebagai tanda",
+    "حرف نهي": "“jangan …!”",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)"
+  }
 }

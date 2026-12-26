@@ -1,34 +1,34 @@
 {
-  "goal": "Mengenal المنصوبات dan memulai dengan yang paling dikenal.",
+  "goal": "Kenali kata-kata benda yang منصوب, dimulai dari yang paling dikenal: objek.",
   "cards": [
     {
-      "title": "المنصوبات",
-      "body": "Yang sudah Anda pelajari adalah خبر «كان», اسم «إنّ», dua مفعول dari «ظنّ», dan التوابع. Di sini Anda mempelajari sisanya."
+      "title": "Tempat-tempat نصب",
+      "body": "Di Unit 1 kamu mengenal kata benda pertama yang berakhiran ـَ: objek (**مفعول به**), seperti dalam “siswa itu membaca **buku**”. Setelah itu kamu mengenal yang lain: kata setelah كَانَ (dahulu), setelah إِنَّ (sesungguhnya), dan setelah ظَنَّ (mengira).\nUnit ini membahas semuanya. Masing-masing menjawab pertanyaan sendiri: siapa atau apa? bagaimana? kapan? mengapa?"
     },
     {
-      "title": "المفعول به",
-      "body": "اسم yang منصوب dan **dikenai perbuatan فاعل**: «قَرَأْتُ **الكِتَابَ**». Tanyakan: apa yang Anda baca?"
+      "title": "Siapa atau apa? • المفعول به",
+      "body": "شَرِبَ المَرِيضُ **الدَّوَاءَ** — Orang sakit itu meminum **obat**.\nApa yang diminumnya? Obat. Obat dikenai perbuatan pelaku, jadi inilah **مفعول به**, berstatus منصوب."
     },
     {
-      "title": "الظاهر والمضمر",
-      "body": "**الظاهر**: «أَكْرَمْتُ زَيْدًا».\n**المضمر المتصل**: «أَكْرَمَنِي، أَكْرَمَكَ، أَكْرَمَهُ».\n**المضمر المنفصل**: «إِيَّايَ، إِيَّاكَ، إِيَّاهُ»."
+      "title": "Zaid, dia, hanya dia",
+      "body": "أَكْرَمْتُ **زَيْدًا** — Aku memuliakan **Zaid**. Kata benda.\nأَكْرَمَ**نِي**, أَكْرَمَ**كَ**, أَكْرَمَ**هُ** — Dia memuliakan**ku**, memuliakan**mu**, memuliakan**nya**. Kata gantinya tersambung dengan kata kerja.\n**إِيَّاهُ** أَكْرَمْتُ — **Dialah** yang kumuliakan. Kata ganti yang berdiri sendiri, dengan إِيَّا."
     },
     {
-      "title": "ضمير: فاعل atau مفعول?",
-      "body": "«أَكْرَمْ**نَا** زَيْدًا»: akhir فعل bersukun, maka «نا» adalah **فاعل**.\n«أَكْرَمَ**نَا** زَيْدٌ»: akhir فعل tetap فتحة, maka «نا» adalah **مفعول به**."
+      "title": "“Kami memuliakan Zaid” atau “Zaid memuliakan kami”?",
+      "body": "أَكْرَم**ْ**نَا زَيْد**ًا** — **Kami** memuliakan Zaid.\nأَكْرَم**َ**نَا زَيْد**ٌ** — Zaid memuliakan **kami**.\nPerhatikan huruf tepat sebelum نَا. Jika ـْ, maka نَا adalah pelaku. Jika ـَ, maka نَا adalah objek. Satu tanda kecil membalik maknanya."
     },
     {
-      "title": "Urutan",
-      "body": "مفعول bisa mendahului فاعل atau فعل: «إِيَّاكَ نَعْبُدُ». Yang menjadi patokan adalah إعراب dan makna, bukan letaknya."
+      "title": "Objek bisa didahulukan",
+      "body": "قَرَأَ **الرِّسَالَةَ** المُدِيرُ — Direktur itu membaca **surat itu**. Objek berada sebelum pelaku.\n**إِيَّاكَ** نَعْبُدُ — **Hanya kepada-Mu** kami menyembah. Objek yang didahulukan sebelum kata kerja berarti “hanya”.\nPercayalah pada akhirannya, bukan letaknya."
     }
   ],
   "matn": "المنصوبات ada lima belas: مفعول به, مصدر, ظرف الزمان, ظرف المكان, حال, تمييز, مستثنى, اسم dari «لَا», منادى, مفعول من أجله, مفعول معه, خبر dari «كَانَ» dan saudara-saudaranya, اسم dari «إِنَّ» dan saudara-saudaranya, dan kata yang mengikuti kata yang منصوب …\nمفعول به adalah اسم yang منصوب dan dikenai perbuatan.",
   "matnNote": "Daftar ini menyebut empat belas. Para pensyarah menjelaskan yang kelima belas dengan berbagai cara; banyak yang mengatakan itu adalah dua مفعول dari «ظنّ».",
   "glosses": {
     "e1": [
-      "mematahkan",
-      "angin itu",
-      "dahan itu"
+      "meminum",
+      "orang sakit itu",
+      "obat itu"
     ],
     "e2": [
       "membantumu",
@@ -39,7 +39,7 @@
       "kami menyembah"
     ],
     "e4": [
-      "menasihati",
+      "berterima kasih kepada",
       "ayah itu",
       "kedua anaknya"
     ],
@@ -49,79 +49,94 @@
       "direktur itu"
     ],
     "e6": [
-      "melayani",
+      "membantu",
       "dokter itu",
-      "orang-orang sakit"
+      "pemuda itu"
     ]
   },
   "why": {
-    "q1": "Ia mendahului فاعل, dan kita mengenalinya dari نصب.",
-    "q2": "مفعول به boleh mendahului فعل.",
-    "q3": "فعل-nya مبني على الفتح, dan فاعل-nya adalah «الأستاذ».",
-    "q4": "Akhir فعل bersukun karena bersambung dengan ضمير رفع.",
-    "q5": "Ia termasuk الأسماء الخمسة.",
-    "q6": "Penanaman itu mengenai pohon.",
-    "q7": "Keduanya في محل نصب مفعول به.",
-    "q8": "Ia مفعول به yang منصوب dengan ياء.",
-    "q9": "مفعول به yang مثنى itu منصوب dengan ياء.",
-    "q10": "Ia menyebutkannya di awal bab.",
-    "q11": "جمع المؤنث السالم itu منصوب dengan كسرة."
+    "q12": "Anak-anak itu menanam pohon. الشَّجَرَةَ berada sebelum pelaku, tetapi ـَ menunjukkan bahwa pohon itulah yang ditanam.",
+    "q2": "Buku itulah yang dibaca Zaid. الكِتَابَ berada paling depan, tetapi ـَ menunjukkan bahwa buku itu dibaca. زَيْدٌ dengan ـٌ adalah pembacanya.",
+    "q13": "Dokter itu membantu kami. Huruf د sebelum نَا berharakat ـَ, jadi نَا adalah objek. Dan الطَّبِيبُ berharakat ـُ: dialah pelakunya.",
+    "q14": "Kami membantu dokter itu. Huruf د sebelum نَا berharakat ـْ, jadi نَا adalah pelaku. الطَّبِيبَ berharakat ـَ: dialah yang dibantu.",
+    "q15": "Musafir itu melihat ayahnya di laut. Siapa yang dilihatnya? Ayahnya: objek. Lima kata khusus menunjukkan نصب dengan ا.",
+    "q6": "Apa yang kutanam? Sebatang pohon. Pohon dikenai perbuatan menanam, jadi pohon adalah objek.",
+    "q7": "Keduanya menunjuk orang yang dimuliakan, jadi keduanya في محل نصب. Akhiran kata ganti tidak berubah.",
+    "q16": "Siapa yang dimuliakan? Para musafir: objek, jadi ـِينَ: المُسَافِرِينَ.",
+    "q17": "Apel-apel itu dimakan, jadi bentuk dua memakai ي: التُّفَّاحَتَيْنِ.",
+    "q10": "Lima belas. Matn menyebutkannya di awal bab.",
+    "q18": "Ibu itu memuliakan: ـُ. Anak-anak perempuan dimuliakan, dan jamak dengan ـَات menunjukkan نصب dengan ـِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk مفعول به-nya"
+    "q12": {
+      "prompt": "Apa yang ditanam? Ketuk objeknya"
     },
     "q2": {
-      "prompt": "Ketuk مفعول به-nya"
+      "prompt": "Ketuk objeknya"
     },
-    "q3": {
-      "prompt": "Apa محل «نا» dalam «عَلَّمَنَا الأُسْتَاذُ»?"
+    "q13": {
+      "prompt": "Siapa membantu siapa?",
+      "correct": "Dokter itu membantu kami",
+      "wrong": [
+        "Kami membantu dokter itu",
+        "Kami meminta dokter membantu orang lain",
+        "Tidak dapat ditentukan"
+      ]
     },
-    "q4": {
-      "prompt": "Apa محل «نا» dalam «عَلَّمْنَا الأَوْلَادَ»?"
+    "q14": {
+      "prompt": "Dua harakat kecil berubah. Siapa membantu siapa sekarang?",
+      "correct": "Kami membantu dokter itu",
+      "wrong": [
+        "Dokter itu membantu kami",
+        "Kami meminta dokter membantu orang lain",
+        "Tidak dapat ditentukan"
+      ]
     },
-    "q5": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q15": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+    },
+    "q6": {
+      "text": "زَرَعْتُ شَجَرَةً — Aku menanam sebatang pohon. ـتُ adalah “aku”, yang menanam: في محل رفع {فاعل}. شَجَرَةً, sebatang pohon, adalah yang ditanam: {مفعول به}, منصوب. Tandanya {الفتحة}."
     },
     "q7": {
-      "text": "ضمير متصل dalam «أَكْرَمَهُ» adalah {الهاء}, dan ضمير منفصل dalam «إِيَّاهُ أَكْرَمْتُ» adalah {إياه}"
+      "text": "أَكْرَمَهُ — Dia memuliakannya. Kata ganti “-nya” yang tersambung adalah {الهاء}.\nإِيَّاهُ أَكْرَمْتُ — Dialah yang kumuliakan. Kata ganti yang berdiri sendiri adalah {إياه}."
     },
-    "q8": {
-      "text": "Jadikan «المُتَسَابِق» sebagai جمع مذكر سالم: «شَجَّعَ الجُمْهُورُ {المتسابقين/متسابقين}»"
+    "q16": {
+      "text": "Kaum itu memuliakan **para musafir**. Ubah المُسَافِر menjadi jamak:\nأَكْرَمَ القَوْمُ {المسافرين/مسافرين}"
     },
-    "q9": {
-      "text": "Jadikan «الوَرْدَة» bentuk مثنى: «قَطَفَتِ البِنْتُ {الوردتين/وردتين}»"
+    "q17": {
+      "text": "Anak perempuan itu makan **kedua apel itu**. Ubah التُّفَّاحَة menjadi bentuk dua:\nأَكَلَتِ البِنْتُ {التفاحتين/تفاحتين}"
     },
     "q10": {
-      "text": "Ada berapa اسم yang termasuk المنصوبات menurut penulis matan? {خمسة عشر/خمس عشرة/15/١٥/lima belas}"
+      "text": "Ada berapa jenis kata benda منصوب menurut matn? Ketik angkanya: {خمسة عشر/خمس عشرة/15/١٥}"
     },
-    "q11": {
-      "prompt": "Mana yang harakatnya benar?"
+    "q18": {
+      "prompt": "“Ibu itu memuliakan anak-anak perempuan itu.” Mana yang harakat akhirnya benar?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المفعول به",
+        "text": "المفعول به: siapa atau apa?",
         "children": [
           {
-            "text": "ظاهر",
+            "text": "kata benda (ظاهر)",
             "children": [
               {
-                "text": "أَكْرَمْتُ **زَيْدًا**"
+                "text": "أَكْرَمْتُ **زَيْدًا** — aku memuliakan Zaid"
               }
             ]
           },
           {
-            "text": "مضمر",
+            "text": "kata ganti (مضمر)",
             "children": [
               {
-                "text": "متصل",
-                "note": "أَكْرَمَ**كَ**، أَكْرَمَ**هُ**"
+                "text": "tersambung",
+                "note": "أَكْرَمَ**كَ** — dia memuliakanmu; أَكْرَمَ**هُ** — dia memuliakannya"
               },
               {
-                "text": "منفصل",
-                "note": "**إِيَّاكَ** نَعْبُدُ"
+                "text": "berdiri sendiri",
+                "note": "**إِيَّاكَ** نَعْبُدُ — hanya kepada-Mu kami menyembah"
               }
             ]
           }
@@ -130,10 +145,35 @@
     },
     {
       "points": [
-        "Ia منصوب, dikenai perbuatan فاعل, dan boleh didahulukan.",
-        "«نا» setelah فعل yang akhirnya bersukun adalah **فاعل**: «أَكْرَمْنَا زَيْدًا».",
-        "«نا» setelah فعل yang akhirnya فتحة adalah **مفعول به**: «أَكْرَمَنَا زَيْدٌ»."
+        "Statusnya منصوب, dikenai perbuatan pelaku, dan bisa didahulukan.",
+        "ـْ sebelum نَا: نَا adalah **pelaku**. أَكْرَمْنَا زَيْدًا — kami memuliakan Zaid.",
+        "ـَ sebelum نَا: نَا adalah **objek**. أَكْرَمَنَا زَيْدٌ — Zaid memuliakan kami."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Orang sakit itu meminum **obat itu**.",
+    "e2": "Temanmu **membantumu**.",
+    "e3": "**Hanya kepada-Mu** kami menyembah.",
+    "e4": "Ayah itu berterima kasih kepada **kedua anaknya**.",
+    "e5": "Direktur itu membaca **surat itu**.",
+    "e6": "Dokter itu membantu **pemuda itu**."
+  },
+  "glossary": {
+    "مفعول به": "objek langsung",
+    "فاعل": "pelaku",
+    "ظاهر": "kata benda biasa, bukan kata ganti",
+    "مضمر": "kata ganti",
+    "متصل": "tersambung dengan kata kerja",
+    "منصوب": "berstatus نصب",
+    "فعل ماضٍ": "kata kerja lampau",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "فتحة": "harakat a (ـَ)",
+    "مفعول به مقدم": "objek yang didahulukan",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ياء": "huruf ي sebagai tanda",
+    "فاعل مؤخر": "pelaku yang disebut kemudian",
+    "فتحة مقدرة": "harakat a yang diperkirakan, tidak terdengar"
+  }
 }

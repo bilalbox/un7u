@@ -1,21 +1,21 @@
 {
-  "goal": "Know the فعل that give نصب to both the مبتدأ and the خبر.",
+  "goal": "Learn the verbs that take two objects, as in “I thought **the road** **long**”.",
   "cards": [
     {
-      "title": "What they do",
-      "body": "They come before a مبتدأ and a خبر after taking their فاعل, and **give نصب to both** as two مفعول:\n«الأَمْرُ سَهْلٌ»\n«ظَنَنْتُ **الأَمْرَ سَهْلًا**»"
+      "title": "“I thought the road was long”",
+      "body": "الطَّرِيق**ُ** طَوِيل**ٌ** — The road is long.\nظَنَنْتُ الطَّرِيق**َ** طَوِيل**ًا** — I thought the road was long.\nWhat did I think of? The road. What did I think about it? That it was long. Both become objects of ظَنَنْتُ, and both are منصوب."
     },
     {
-      "title": "What they mean",
-      "body": "**الرجحان** (thinking likely): «ظَنَنْتُ، حَسِبْتُ، خِلْتُ، زَعَمْتُ».\n**اليقين** (being certain): «رَأَيْتُ، عَلِمْتُ، وَجَدْتُ».\n**التصيير** (turning into): «اتَّخَذْتُ، جَعَلْتُ».\nThe author of the matn also counts «**سَمِعْتُ**» among them."
+      "title": "Three groups",
+      "body": "**Thinking it is so**: ظَنَنْتُ, حَسِبْتُ, خِلْتُ I thought; زَعَمْتُ I claimed\n**Being sure**: رَأَيْتُ I saw (that), عَلِمْتُ I knew, وَجَدْتُ I found\n**Turning one thing into another**: جَعَلْتُ I made, اتَّخَذْتُ I took (as)\nThe matn also counts سَمِعْتُ (I heard) among them."
     },
     {
-      "title": "«رأى» with the heart and «رأى» with the eye",
-      "body": "«رَأَيْتُ العِلْمَ نَافِعًا»: a رؤية **قلبية**, meaning I knew, and it takes two مفعول.\n«رَأَيْتُ زَيْدًا»: a رؤية **بصرية**, meaning I saw with my eyes, and it takes one مفعول."
+      "title": "Seeing with the eyes or with the mind",
+      "body": "رَأَيْتُ زَيْدًا — I saw Zayd. With my eyes: **one** object.\nرَأَيْتُ العِلْمَ نُورًا — I see knowledge **as** a light. With my mind: **two** objects.\nThe second one needs the extra word, or the thought is not finished."
     },
     {
-      "title": "The three النواسخ",
-      "body": "«**كان**»: رفع then نصب.\n«**إنّ**»: نصب then رفع.\n«**ظنّ**»: نصب for both."
+      "title": "One sentence, three changes",
+      "body": "الجَوُّ بَارِدٌ — The weather is cold.\nكَانَ الجَوّ**ُ** بَارِد**ًا** — It was cold.\nإِنَّ الجَوّ**َ** بَارِد**ٌ** — Indeed it is cold.\nظَنَنْتُ الجَوّ**َ** بَارِد**ًا** — I thought it was cold."
     }
   ],
   "matn": "As for «ظَنَنْتُ» and its sisters, they give نصب to the مبتدأ and the خبر, because both become their مفعول. They are «ظَنَنْتُ» (I thought), «حَسِبْتُ» (I supposed), «خِلْتُ» (I imagined), «زَعَمْتُ» (I claimed), «رَأَيْتُ» (I saw to be), «عَلِمْتُ» (I knew), «وَجَدْتُ» (I found), «اتَّخَذْتُ» (I took as), «جَعَلْتُ» (I made into), and «سَمِعْتُ» (I heard).",
@@ -23,24 +23,24 @@
     "e1": [
       "I thought",
       "the road",
-      "(to be) near"
+      "(to be) long"
     ],
     "e2": [
       "took",
-      "the man",
-      "the mirage",
-      "(for) water"
+      "the child",
+      "the moon",
+      "(for) a sun"
     ],
     "e3": [
       "I found",
-      "patience",
-      "(to be) beneficial"
+      "the book",
+      "(to be) useful"
     ],
     "e4": [
       "made",
-      "the carpenter",
-      "the wood",
-      "(into) a chair"
+      "the man",
+      "the house",
+      "(into) a school"
     ],
     "e5": [
       "took",
@@ -51,99 +51,139 @@
     "e6": [
       "I think",
       "the two students",
-      "(are) absent"
+      "(are) ill"
     ]
   },
   "why": {
-    "q1": "It gives نصب to both the مبتدأ and the خبر.",
-    "q2": "Truthfulness is not seen with the eye, so this is قلبية, which gives نصب to two مفعول.",
-    "q3": "«جَعَلْتُ الطِّينَ إِبْرِيقًا» means that I turned the clay into a jug.",
-    "q4": "الهلال is seen with the eye.",
-    "q5": "It was a خبر: «الكذبُ مذمومٌ».",
-    "q6": "It was a مبتدأ: «الثمنُ مرتفعٌ».",
-    "q7": "The two of them were a مبتدأ and a خبر.",
-    "q8": "These are the three النواسخ: «كان» gives رفع then نصب, «إنّ» does the opposite, and «ظنّ» gives نصب to both.",
-    "q9": "It is the second مفعول, منصوب with ياء.",
-    "q10": "It is the first مفعول and one of الأسماء الخمسة, so it is منصوب with ألف.",
-    "q11": "It is the second مفعول and a جمع مذكر سالم, so it is منصوب with ياء.",
-    "q12": "«المالُ دائمٌ» is a sound sentence, while «الفقيرُ ثوبٌ» makes no sense."
+    "q1": "ظَنَنْتُ already has its doer, “I”. Everything else is an object: ـَ and ـً.",
+    "q13": "I considered making peace to be good. Eyes can’t see that peace is good, so this verb takes two objects.",
+    "q3": "جَعَلْتُ البَيْتَ مَدْرَسَةً — I made the house a school. The others mean thought, knew and claimed.",
+    "q14": "I saw the moon. The thought is complete. The others need a second word: the lesson as easy, knowledge as a light, peace as good.",
+    "q15": "The manager thought the teacher was a doctor. المُدِيرُ ـُ did the thinking, المُعَلِّمَ ـَ is whom he thought of, and طَبِيبًا is what he thought.",
+    "q16": "I found the city beautiful. It was “the city is beautiful”: the خبر becomes the second object.",
+    "q17": "The neighbour claimed that the man was rich. It was “the man is rich”: the مبتدأ becomes the first object. الجَارُ is the one who claims.",
+    "q18": "Take ظَنَنْتُ away and a sentence is left: الطَّرِيقُ نَهْرٌ — the road is a river.",
+    "q8": "تنصبهما means “puts both of them in نصب”.",
+    "q19": "The second object is منصوب too, so ـَانِ becomes ـَيْنِ: مَرِيضَيْنِ.",
+    "q20": "Your brother is now the first object: ا, أَخَاكَ.",
+    "q21": "Plural like المُجْتَهِدِينَ, and منصوب as the second object: نَاجِحِينَ.",
+    "q22": "I thought the money was little → “the money is little” makes sense. In the others (I asked the neighbour for money, I gave the guest more food, I gave the child a gift) “the neighbour is money” or “the child is a gift” does not."
   },
   "questions": {
     "q1": {
-      "prompt": "Choose what is correct after «ظننت» comes before «البَابُ مَفْتُوحٌ»:"
+      "prompt": "البَابُ مَفْتُوحٌ — The door is open. How do you say “I thought the door was open”?"
     },
-    "q2": {
-      "prompt": "What does «رأى» mean here?",
-      "correct": "I knew with my heart",
+    "q13": {
+      "prompt": "What kind of seeing is this?",
+      "correct": "I saw it with my mind: I was sure",
       "wrong": [
-        "I saw with my eyes",
-        "I dreamt in my sleep",
-        "I changed"
+        "I saw it with my eyes",
+        "I dreamt it",
+        "I turned it into something"
       ]
     },
     "q3": {
-      "prompt": "Which فعل means تصيير (turning into)?"
+      "prompt": "Which verb means turning one thing into another?"
     },
-    "q4": {
-      "prompt": "In which sentence does «رأى» give نصب to only one مفعول?"
+    "q14": {
+      "prompt": "In which sentence does رَأَيْتُ mean seeing with the eyes, with one object?"
     },
-    "q5": {
-      "prompt": "Tap the second مفعول"
+    "q15": {
+      "prompt": "Whom did the manager take for a doctor?",
+      "correct": "The teacher",
+      "wrong": [
+        "The manager himself",
+        "The doctor",
+        "Nobody"
+      ]
     },
-    "q6": {
-      "prompt": "Tap the first مفعول"
+    "q16": {
+      "prompt": "Tap the second object: what did I find the city to be?"
     },
-    "q9": {
-      "text": "Put «ظننت» before «الحَارِسَانِ نَائِمَانِ»: «ظَنَنْتُ الحَارِسَيْنِ {نائمين}»"
+    "q17": {
+      "prompt": "Tap the first object: what was the claim about?"
     },
-    "q10": {
-      "text": "Put «علمت» before «أَخُوكَ صَادِقٌ»: «عَلِمْتُ {أخاك} صَادِقًا»"
+    "q18": {
+      "text": "ظَنَنْتُ الطَّرِيقَ نَهْرًا — I thought the road was a river. الطَّرِيقَ is the first object, مفعول به {أول}. نَهْرًا is the second, مفعول به {ثانٍ}. Both are {منصوب}."
     },
-    "q11": {
-      "text": "Complete from «مُخْلِص»: «وَجَدْتُ العَامِلِينَ {مخلصين}»"
+    "q8": {
+      "text": "كَانَ (was) keeps the noun in رفع and {تنصب} the خبر. إِنَّ (indeed) puts the noun in نصب and {ترفع} the خبر. ظَنَّ (thought) {تنصبهما}, both together."
     },
-    "q12": {
-      "prompt": "In which sentence were the two مفعول a مبتدأ and a خبر?"
+    "q19": {
+      "text": "الوَلَدَانِ مَرِيضَانِ — The two boys are ill. Now say “I thought the two boys were **ill**”:\nظَنَنْتُ الوَلَدَيْنِ {مريضين}"
+    },
+    "q20": {
+      "text": "أَخُوكَ مَشْغُولٌ — Your brother is busy. Now say “I thought **your brother** was busy”:\nظَنَنْتُ {أخاك} مَشْغُولًا"
+    },
+    "q21": {
+      "text": "I found the hardworking people **successful**. Make نَاجِح fit:\nوَجَدْتُ المُجْتَهِدِينَ {ناجحين}"
+    },
+    "q22": {
+      "prompt": "Take the verb away. In which one do the two objects make a sentence that makes sense?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "ناسخ",
-          "المبتدأ",
-          "الخبر",
+          "Word",
+          "مبتدأ",
+          "خبر",
           "Example"
         ],
         "rows": [
           [
-            "كان",
+            "كَانَ (was)",
             "مرفوع",
             "منصوب",
-            "كَانَ الجَوُّ بَارِدًا"
+            "كَانَ الجَوُّ بَارِدًا — the weather was cold"
           ],
           [
-            "إنّ",
+            "إِنَّ (indeed)",
             "منصوب",
             "مرفوع",
-            "إِنَّ الجَوَّ بَارِدٌ"
+            "إِنَّ الجَوَّ بَارِدٌ — indeed the weather is cold"
           ],
           [
-            "ظنّ",
+            "ظَنَّ (thought)",
             "منصوب",
             "منصوب",
-            "ظَنَنْتُ الجَوَّ بَارِدًا"
+            "ظَنَنْتُ الجَوَّ بَارِدًا — I thought the weather was cold"
           ]
         ]
       }
     },
     {
       "points": [
-        "**الرجحان** (thinking likely): «ظَنَّ، حَسِبَ، خَالَ، زَعَمَ».",
-        "**اليقين** (being certain): «رَأَى، عَلِمَ، وَجَدَ».",
-        "**التصيير** (turning into): «اِتَّخَذَ، جَعَلَ».",
-        "«رأى» with the heart takes two مفعول, and with the eye one مفعول."
+        "**Thinking**: ظَنَّ, حَسِبَ, خَالَ (thought), زَعَمَ (claimed).",
+        "**Being sure**: رَأَى (saw), عَلِمَ (knew), وَجَدَ (found).",
+        "**Turning into**: اِتَّخَذَ (took as), جَعَلَ (made).",
+        "Seeing with the mind takes two objects, seeing with the eyes takes one."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**I thought the road was long.**",
+    "e2": "The child **took the moon for a sun**.",
+    "e3": "**I found the book useful.**",
+    "e4": "The man **made the house into a school**.",
+    "e5": "Salim **took your brother as a companion**.",
+    "e6": "**I think the two students are ill.**"
+  },
+  "glossary": {
+    "مفعول به أول": "the first object: whom or what it is about",
+    "مفعول به ثان": "the second object: what is said about the first",
+    "مبتدأ": "what we’re talking about",
+    "خبر": "what we say about it",
+    "منصوب": "in the state of نصب",
+    "ناسخ": "changes the case of a مبتدأ and خبر",
+    "فعل ماضٍ": "past-tense verb",
+    "فتحة": "a vowel (ـَ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "ألف": "the letter ا as a sign",
+    "فعل مضارع": "verb for the present or future",
+    "ياء": "the letter ي as a sign"
+  }
 }

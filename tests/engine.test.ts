@@ -121,6 +121,9 @@ describe('Arabic inside another language', () => {
     expect(mixed('الفاعل اسم **مرفوع**.').length).toBe(1);
   });
   it('keeps a blank inside its Arabic phrase', () => {
+    expect(clozeGroups('The **big** one: {كبرى}').flatMap((g) => g.parts)).toEqual([
+      { text: 'The ' }, { text: 'big', bold: true }, { text: ' one: ' }, { blank: 0 },
+    ]);
     const groups = clozeGroups('Lengkapi: «نَجَحَ {أخوك} اليَوْمَ» dan {فاعل}');
     expect(groups.map((g) => [g.arabic, g.parts.length])).toEqual([[false, 1], [true, 3], [false, 1], [true, 1]]);
   });

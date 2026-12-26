@@ -1,21 +1,21 @@
 {
-  "goal": "Mengetahui tujuh tempat di mana جملة memiliki محل من الإعراب.",
+  "goal": "Kenali tujuh tempat kalimat utuh menggantikan satu kata, lalu memakai إعراب kata itu.",
   "cards": [
     {
-      "title": "Kaidah umumnya",
-      "body": "Jika **satu kata** bisa menggantikan جملة itu, maka ia punya محل, dan إعراب-nya seperti إعراب kata tersebut: «جَاءَ زَيْدٌ **يَضْحَكُ**», artinya «ضاحكًا»."
+      "title": "Bisakah satu kata menggantikannya?",
+      "body": "جَاءَ زَيْدٌ **يَضْحَكُ** — Zaid datang, **dia tertawa**.\nجَاءَ زَيْدٌ **ضَاحِكًا** — Zaid datang **sambil tertawa**.\nSatu kata, ضَاحِكًا, bisa menempati tempat kalimat itu. Kata itu adalah حال, berstatus منصوب. Jadi kalimatnya juga حال, **في محل نصب**.\nUji ini berlaku untuk ketujuh tempat."
     },
     {
       "title": "Tiga yang pertama",
-      "body": "**الخبر**: «زَيْدٌ يَقْرَأُ» رفع, dan «كَانَ زَيْدٌ يَقْرَأُ» نصب.\n**الحال**: «جَاءَ زَيْدٌ يَبْكِي» نصب.\n**المفعول به**: «قَالَ: إِنِّي صَائِمٌ» نصب, paling sering setelah «قال»."
+      "body": "**خبر**: زَيْدٌ **يَقْرَأُ** — Zaid **membaca**: رفع. كَانَ زَيْدٌ **يَقْرَأُ** — Dahulu Zaid **membaca**: نصب, karena خبر bagi كَانَ berstatus منصوب.\n**حال**: جَاءَ زَيْدٌ **يَبْكِي** — Zaid datang **sambil menangis**: نصب.\n**مفعول به**: قَالَ: **إِنِّي صَائِمٌ** — Dia berkata: **“Aku berpuasa.”** Apa yang dikatakannya? Seluruh kalimat itu menjadi objek: نصب."
     },
     {
-      "title": "المضاف إليها وجواب الشرط",
-      "body": "**المضاف إليها** في محل خفض, setelah «إِذْ», «إِذَا», «حَيْثُ», dan اسم waktu: «جَلَسْتُ حَيْثُ جَلَسَ زَيْدٌ».\n**جواب الشرط الجازم** yang disertai الفاء atau «إذا» الفجائية في محل جزم: «مَنْ يَصْدُقْ فَهُوَ مَحْبُوبٌ»."
+      "title": "Melengkapi “di tempat”, dan menjawab “siapa yang”",
+      "body": "**مضاف إليه**: جَلَسْتُ حَيْثُ **جَلَسَ زَيْدٌ** — Aku duduk di tempat **Zaid duduk**. Kalimat itu melengkapi حَيْثُ (di tempat), jadi: خفض. Begitu pula setelah إِذْ (ketika, lampau), إِذَا (ketika), dan kata waktu seperti يَوْمَ (hari).\n**جواب الشرط**: مَنْ يَصْبِرْ **فَهُوَ مَحْبُوبٌ** — Siapa yang bersabar, **maka dia dicintai**. Bagian “maka” diawali فَـ, setelah kata yang menyebabkan جزم, jadi: جزم. إِذَا yang berarti “tiba-tiba” berfungsi seperti فَـ."
     },
     {
-      "title": "التابعتان",
-      "body": "**التابعة لمفرد**: seperti نعت «هَذَا رَجُلٌ يُحِبُّ الخَيْرَ», رفع.\n**التابعة لجملة لها محل**: «زَيْدٌ يَقْرَأُ وَيَكْتُبُ», yang kedua في محل رفع seperti yang pertama."
+      "title": "Dua yang mengikuti",
+      "body": "**Mengikuti sebuah kata**: هَذَا رَجُلٌ **يُحِبُّ الخَيْرَ** — Ini lelaki **yang mencintai kebaikan**. Kalimat itu menyifati رَجُلٌ, jadi statusnya sama: رفع.\n**Mengikuti kalimat lain**: زَيْدٌ يَقْرَأُ **وَيَكْتُبُ** — Zaid membaca **dan menulis**. Yang pertama menempati رفع, jadi yang kedua juga."
     }
   ],
   "matn": "Tentang macam-macam جملة yang memiliki محل dalam إعراب. Jumlahnya tujuh.",
@@ -36,47 +36,53 @@
       "ini",
       "buku",
       "(yang) bermanfaat bagi",
-      "pembaca"
+      "orang-orang"
     ],
     "e4": [
       "aku duduk",
       "di tempat",
       "duduk",
-      "ayahku"
+      "orang tua itu"
     ],
     "e5": [
       "siapa",
       "bersabar",
       "maka dia",
-      "akan ditolong"
+      "dicintai"
     ],
     "e6": [
-      "pekerja itu",
-      "mencari nafkah",
-      "dan bersedekah"
+      "siswa itu",
+      "membaca",
+      "dan menulis"
     ]
   },
   "why": {
-    "q1": "Artinya «لاعبًا بالكرة», dan صاحب الحال-nya «الطفل» itu معرفة.",
-    "q2": "خبر «إنّ» itu مرفوع, maka جملة itu في محل رفع.",
-    "q3": "خبر «كان» itu منصوب.",
-    "q4": "اسم waktu «يوم» menjadi مضاف kepada جملة itu.",
-    "q5": "Ia adalah مقول القول (isi ucapan).",
-    "q6": "Ia datang setelah نكرة, artinya «رجل بائع».",
-    "q7": "Seandainya tidak disertai الفاء, ia tidak punya محل.",
-    "q8": "جملة mengambil إعراب kata yang digantikannya.",
-    "q9": "Ibnu Hisyam menghitungnya tujuh.",
-    "q10": "Artinya «مسرعًا».",
-    "q11": "«أبوه كريم» adalah خبر. Adapun «جاء زيد» adalah ابتدائية, «أكرمك» adalah صلة, dan «لأصدقنّ» adalah جواب قسم."
+    "q12": "Aku melihat anak kecil itu bermain di pasar. Bagaimana keadaannya ketika kulihat? “Bermain”: حال. Ini bukan نعت, karena الطِّفْلَ adalah معرفة.",
+    "q2": "Sesungguhnya orang jujur itu menang. “Menang” adalah keterangan tentangnya: خبر bagi إِنَّ, dan itu selalu مرفوع.",
+    "q13": "Dahulu ayahku menyukai madu. “Menyukai madu” adalah خبر, dan setelah كَانَ status خبر adalah منصوب.",
+    "q4": "Aku bepergian pada hari hujan turun. Hari **apa**? Kalimat itu melengkapi يَوْمَ, seperti “hari **keberangkatan**”. Yang menjadi ظرف adalah يَوْمَ sendiri.",
+    "q5": "Guru itu berkata, “Ilmu adalah cahaya.” Apa yang dikatakannya? Seluruh kalimat itu objek “berkata”.",
+    "q6": "Seorang lelaki yang menjual madu mengunjungi kami. “Yang menjual madu” menyifati رَجُلٌ, kata benda umum. زَارَنَا (mengunjungi kami) adalah kata kerja utama.",
+    "q14": "Kata kerja seperti يَنْجَحْ akan menampakkan سكون. Kalimat tidak bisa menampakkannya, jadi kita katakan “menempati posisi جزم”.",
+    "q8": "Tidak ada hal baru di sini: inilah status yang selalu dimiliki kata-kata itu.",
+    "q9": "Ibnu Hisyam menghitung tujuh: خبر, حال, مفعول به, مضاف إليه, جواب الشرط, dan dua yang mengikuti.",
+    "q15": "ضَاحِكًا bisa menempati tempatnya, dan kata itu adalah حال.",
+    "q11": "Zaid, **ayahnya dermawan**. Kalimat itu خبر, seperti كَرِيمٌ sendirian. Yang lain: kalimat pembuka biasa (Zaid datang), klausa pelengkap “orang yang” (memuliakanmu), dan isi sumpah (demi Allah, aku pasti akan jujur). Tidak ada satu kata yang bisa menggantikannya."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa محل kalimat yang ditandai?"
+    "q12": {
+      "prompt": "Kata seperti apa yang bisa menggantikan kalimat yang ditandai, dan apa statusnya?",
+      "correct": "حال: نصب",
+      "wrong": [
+        "نعت: نصب",
+        "خبر: رفع",
+        "tidak ada kata yang bisa menggantikannya"
+      ]
     },
     "q2": {
       "prompt": "Apa محل kalimat yang ditandai?"
     },
-    "q3": {
+    "q13": {
       "prompt": "Apa محل kalimat yang ditandai?"
     },
     "q4": {
@@ -86,27 +92,27 @@
       "prompt": "Apa محل kalimat yang ditandai?"
     },
     "q6": {
-      "prompt": "Ketuk فعل yang جملة-nya menjadi نعت"
+      "prompt": "Kata kerja mana yang mengawali kalimat yang menyifati lelaki itu? Ketuk"
     },
-    "q7": {
-      "text": "«مَنْ يَجْتَهِدْ فَالنَّجَاحُ حَلِيفُهُ»: جملة الجواب dalam محل {جزم} karena شرط-nya {جازم} dan جواب-nya disertai {الفاء}"
+    "q14": {
+      "text": "مَنْ يَجْتَهِدْ فَهُوَ نَاجِحٌ — Siapa yang bersungguh-sungguh, maka dia berhasil. Kalimat “maka” ini في محل {جزم}. Sebabnya, kata “siapa yang” bersifat {جازم}, dan jawabannya diawali {الفاء}."
     },
     "q8": {
-      "text": "الخبر dalam محل {رفع} atau نصب, الحال dalam محل {نصب}, dan المضاف إليها dalam محل {خفض}"
+      "text": "Kalimat memakai status kata yang digantikannya. Sebagai خبر: {رفع}, atau نصب setelah كَانَ. Sebagai حال: {نصب}. Sebagai مضاف إليه: {خفض}."
     },
     "q9": {
-      "text": "Ada berapa جملة yang punya محل من الإعراب? {سبع/سبعة/7/٧/tujuh}"
+      "text": "Ada berapa jenis kalimat yang punya محل? Ketik angkanya: {سبع/سبعة/7/٧}"
     },
-    "q10": {
-      "text": "«أَقْبَلَ خَالِدٌ يُسْرِعُ»: جملة «يسرع» في محل نصب, menjadi {حال/حالا/الحال}"
+    "q15": {
+      "text": "جَاءَ خَالِدٌ يَضْحَكُ — Khalid datang sambil tertawa. Bagaimana dia datang? Kalimat يَضْحَكُ في محل نصب {حال/حالا/الحال}"
     },
     "q11": {
-      "prompt": "جملة mana yang punya محل من الإعراب?",
-      "correct": "«أَبُوهُ كَرِيمٌ» dalam «زَيْدٌ أَبُوهُ كَرِيمٌ»",
+      "prompt": "Kalimat mana yang mengisi tempat satu kata?",
+      "correct": "أَبُوهُ كَرِيمٌ dalam: زَيْدٌ أَبُوهُ كَرِيمٌ",
       "wrong": [
-        "«جَاءَ زَيْدٌ» dalam «جَاءَ زَيْدٌ»",
-        "«أَكْرَمَكَ» dalam «جَاءَ الَّذِي أَكْرَمَكَ»",
-        "«لَأَصْدُقَنَّ» dalam «وَاللهِ لَأَصْدُقَنَّ»"
+        "جَاءَ زَيْدٌ dalam: جَاءَ زَيْدٌ",
+        "أَكْرَمَكَ dalam: جَاءَ الَّذِي أَكْرَمَكَ",
+        "لَأَصْدُقَنَّ dalam: وَاللهِ لَأَصْدُقَنَّ"
       ]
     }
   },
@@ -114,53 +120,88 @@
     {
       "table": {
         "head": [
-          "جملة",
+          "Kalimatnya menjadi …",
           "محل",
           "Contoh"
         ],
         "rows": [
           [
-            "الخبر",
+            "خبر",
             "رفع atau نصب",
-            "زَيْدٌ **يَقْرَأُ**"
+            "زَيْدٌ **يَقْرَأُ** — Zaid membaca."
           ],
           [
-            "الحال",
+            "حال",
             "نصب",
-            "جَاءَ زَيْدٌ **يَبْكِي**"
+            "جَاءَ زَيْدٌ **يَبْكِي** — Zaid datang sambil menangis."
           ],
           [
-            "المفعول به",
+            "مفعول به",
             "نصب",
-            "قَالَ: **إِنِّي صَائِمٌ**"
+            "قَالَ: **إِنِّي صَائِمٌ** — Dia berkata: “Aku berpuasa.”"
           ],
           [
-            "المضاف إليها",
+            "مضاف إليه",
             "خفض",
-            "حَيْثُ **جَلَسَ زَيْدٌ**"
+            "حَيْثُ **جَلَسَ زَيْدٌ** — di tempat Zaid duduk"
           ],
           [
-            "جواب شرط جازم بالفاء",
+            "“maka” dengan فَـ (جواب الشرط)",
             "جزم",
-            "مَنْ يَصْدُقْ **فَهُوَ مَحْبُوبٌ**"
+            "مَنْ يَصْبِرْ **فَهُوَ مَحْبُوبٌ** — Siapa yang bersabar, maka dia dicintai."
           ],
           [
-            "التابعة لمفرد",
-            "ikut متبوع",
-            "رَجُلٌ **يُحِبُّ الخَيْرَ**"
+            "mengikuti sebuah kata",
+            "seperti kata itu",
+            "رَجُلٌ **يُحِبُّ الخَيْرَ** — lelaki yang mencintai kebaikan"
           ],
           [
-            "التابعة لجملة لها محل",
-            "ikut متبوع",
-            "يَقْرَأُ **وَيَكْتُبُ**"
+            "mengikuti kalimat yang punya محل",
+            "seperti kalimat itu",
+            "يَقْرَأُ **وَيَكْتُبُ** — dia membaca dan menulis"
           ]
         ]
       }
     },
     {
       "points": [
-        "Kaidahnya: jika satu kata bisa menggantikan جملة itu, maka ia punya محل."
+        "Ujinya: jika satu kata bisa menggantikan kalimat itu, kalimat itu punya محل."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Dan mereka datang kepada ayah mereka pada petang hari **sambil menangis**.",
+    "e2": "Anak itu berkata, **“Aku berpuasa.”**",
+    "e3": "Ini buku **yang bermanfaat bagi orang-orang**.",
+    "e4": "Aku duduk di tempat **orang tua itu duduk**.",
+    "e5": "Siapa yang bersabar, **maka dia dicintai**.",
+    "e6": "Siswa itu membaca **dan menulis**."
+  },
+  "glossary": {
+    "محل": "tempat yang bisa diisi satu kata",
+    "في محل": "menempati posisi رفع, نصب, atau خفض",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "حال": "keadaan seseorang saat perbuatan terjadi",
+    "مفعول به": "objek langsung",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "جواب الشرط": "kata kerja jawaban: bagian “maka”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "منصوب": "berstatus نصب",
+    "ألف": "huruf ا sebagai tanda",
+    "ظرف زمان": "keterangan waktu: kapan",
+    "فتحة": "harakat a (ـَ)",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مرفوع": "berstatus رفع",
+    "ثبوت النون": "huruf ن di akhir tetap ada",
+    "فاعل": "pelaku",
+    "ضمة": "harakat u (ـُ)",
+    "حرف توكيد": "partikel yang menegaskan kalimat",
+    "خبر «إنّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "ظرف مكان": "keterangan tempat: di mana",
+    "مجزوم": "berstatus جزم",
+    "سكون": "tanpa harakat (ـْ)"
+  }
 }

@@ -1,21 +1,21 @@
 {
-  "goal": "Tell apart what gives جزم to one فعل and what gives it to two.",
+  "goal": "Tell the words that give جزم to one verb from those that give it to two.",
   "cards": [
     {
-      "title": "What gives جزم to one فعل",
-      "body": "«**لَمْ، لَمَّا، أَلَمْ، أَلَمَّا**»: for نفي.\n**لام الأمر والدعاء**: «لِيَكْتُبْ», «لِيَغْفِرْ لَنَا رَبُّنَا».\n«**لا في النهي والدعاء**»: «لَا تَكْذِبْ», «رَبَّنَا لَا تُؤَاخِذْنَا»."
+      "title": "One verb",
+      "body": "**لَمْ** — did not: لَمْ يَكْتُبْ — He **did not** write.\n**لَمَّا** — not yet: لَمَّا يَكْتُبْ — He has **not** written **yet**.\n**أَلَمْ** — did … not? أَلَمْ تَسْمَعْ؟ — **Didn’t** you hear?\n**لِـ** — let …! لِيَكْتُبْ — **Let** him write.\n**لَا** — don’t! لَا تَكْذِبْ — **Don’t** lie.\nTo Allah, لِـ and لَا are a prayer, not an order: لِيَغْفِرْ لَنَا رَبُّنَا — May our Lord forgive us."
     },
     {
-      "title": "لم ولما",
-      "body": "Both negate the مضارع and turn its time to the past. But the نفي of **لَمَّا** goes on until now, and what it negates is still expected: «لَمَّا يَصِلِ القِطَارُ» means that the train has not arrived yet."
+      "title": "Did not, or not yet?",
+      "body": "**لَمْ** يَصِلِ الضَّيْفُ — The guest **did not** arrive.\n**لَمَّا** يَصِلِ الضَّيْفُ — The guest has **not** arrived **yet**. We still expect the guest.\nBoth turn a present verb into a past “not”. (The ـِ on يَصِلِ only makes it easier to join to the next word.)"
     },
     {
-      "title": "What gives جزم to two فعل",
-      "body": "These are the أدوات الشرط. The first is called **فعل الشرط** and the second **جواب الشرط**: «مَنْ **يَزْرَعْ يَحْصُدْ**»."
+      "title": "Two verbs: if … then …",
+      "body": "مَنْ **يَصْبِرْ يَنْجَحْ** — **Whoever is patient succeeds.**\nيَصْبِرْ is the condition: **فعل الشرط**.\nيَنْجَحْ is what follows from it: **جواب الشرط**.\nOne word, مَنْ, gives جزم to both."
     },
     {
-      "title": "What the أدوات الشرط mean",
-      "body": "**إِنْ** and **إِذْمَا** for a plain condition.\n**مَنْ** for beings with reason, **مَا** and **مَهْمَا** for everything else.\n**مَتَى** and **أَيَّانَ** for time.\n**أَيْنَ**, **أَنَّى**, and **حَيْثُمَا** for place.\n**كَيْفَمَا** for manner, and **أَيّ** according to its مضاف إليه."
+      "title": "What each “if” word means",
+      "body": "**إِنْ**, **إِذْمَا** — if\n**مَنْ** — whoever\n**مَا**, **مَهْمَا** — whatever\n**مَتَى**, **أَيَّانَ** — whenever\n**أَيْنَ**, **أَنَّى**, **حَيْثُمَا** — wherever\n**كَيْفَمَا** — however\n**أَيّ** — whichever, depending on the word after it"
     }
   ],
   "matn": "The words that give جزم are eighteen: «لَمْ، لَمَّا، أَلَمْ، أَلَمَّا», the لام of command and of prayer (دعاء), «لَا» in forbidding and in prayer, «إِنْ، مَا، مَنْ، مَهْمَا، إِذْمَا، أَيٌّ، مَتَى، أَيَّانَ، أَيْنَ، أَنَّى، حَيْثُمَا، كَيْفَمَا», and «إِذَا» in poetry only.",
@@ -23,20 +23,21 @@
   "glosses": {
     "e1": [
       "not yet",
-      "have ripened",
-      "the grapes"
+      "have arrived",
+      "the guest"
     ],
     "e2": [
-      "let spend",
+      "let help",
       "the rich man",
-      "from",
-      "his wealth"
+      "people",
+      "with his money"
     ],
     "e3": [
       "do not",
-      "postpone",
+      "leave",
       "the work",
-      "(of) today"
+      "(of) today",
+      "for tomorrow"
     ],
     "e4": [
       "if",
@@ -45,126 +46,133 @@
     ],
     "e5": [
       "whoever",
-      "sows",
-      "will reap"
+      "seeks",
+      "knowledge",
+      "will find it"
     ],
     "e6": [
       "wherever",
-      "you go",
+      "you (all) go",
       "you will find",
       "good"
     ]
   },
   "why": {
-    "q1": "«متى» is an اسم شرط for time, while the others give جزم to only one فعل.",
-    "q2": "We say «لَمَّا يَحْضُرْ» about someone who is still expected to come.",
-    "q3": "The فعل الشرط and the جواب الشرط are both مجزوم.",
-    "q4": "It asks for the act to be left, so it gives the فعل its جزم.",
-    "q5": "Understanding depends on studying.",
-    "q6": "It is the first فعل, the condition for its answer.",
-    "q7": "«إن» gives جزم to two فعل.",
-    "q8": "Each word has its own meaning, and all of them give جزم to two فعل.",
-    "q9": "لام الأمر gives the مضارع its جزم.",
-    "q10": "Its جزم is with حذف حرف العلة.",
-    "q11": "Its جزم is with حذف النون because it is one of الأفعال الخمسة.",
-    "q12": "It is one of the أدوات الشرط.",
-    "q13": "In prose «إذا» is an أداة شرط that does not give جزم."
+    "q1": "مَتَى (whenever) needs a condition and a result: two verbs. لَمْ (did not), لَمَّا (not yet) and لِـ (let) work on one.",
+    "q14": "لَمَّا يَرْجِعْ — He has not come back yet, but we expect him to. لَمْ يَرْجِعْ only says that he did not.",
+    "q15": "Condition and result are both مجزوم: ـْ on each.",
+    "q16": "Don’t forget the time of prayer! It tells someone not to do it, and تَنْسَى lost its final letter: that is جزم.",
+    "q17": "If you read the book, you will understand the lesson. The reading comes first; understanding follows from it.",
+    "q18": "Whenever you travel, I will travel with you. My travelling depends on yours, so تُسَافِرْ is the condition.",
+    "q7": "The visit is the condition, the honour is the result. إِنْ gives جزم to both.",
+    "q8": "مَتَى whenever, أَيْنَ wherever, مَنْ whoever. All three give جزم to two verbs.",
+    "q19": "لِـ is written as part of the verb and gives it ـْ: لِيَكْتُبْ.",
+    "q20": "The verb ends in a weak letter, so that letter goes: تَنْسَ.",
+    "q21": "Both verbs lose their ن: يَصْدُقُوا and يَنْجَحُوا.",
+    "q22": "مَا means “whatever” here. It gives جزم to both verbs, so the ن goes: تَفْعَلُوا.",
+    "q13": "إِذَا (when) also opens a condition, but in ordinary Arabic the verbs after it are not مجزوم."
   },
   "questions": {
     "q1": {
-      "prompt": "Which one gives جزم to two فعل?"
+      "prompt": "Which word gives جزم to **two** verbs?"
     },
-    "q2": {
-      "prompt": "What is the difference between «لم» and «لما»?",
-      "correct": "The نفي of «لما» goes on until now, and what it negates is still expected",
+    "q14": {
+      "prompt": "How is لَمَّا different from لَمْ?",
+      "correct": "لَمَّا means “not yet”: we still expect it",
       "wrong": [
-        "«لما» gives جزم to two فعل, and «لم» to one فعل",
-        "«لم» negates the future, and «لما» negates the present",
-        "«لما» comes before an اسم, and «لم» before a فعل"
+        "لَمَّا works on two verbs, لَمْ on one",
+        "لَمْ negates the future, لَمَّا the present",
+        "لَمَّا comes before nouns, لَمْ before verbs"
       ]
     },
-    "q3": {
-      "prompt": "Which sentence is correct?"
+    "q15": {
+      "prompt": "“Whoever tells the truth succeeds.” Which one is correct?"
     },
-    "q4": {
-      "prompt": "Which kind of «لا» is this?"
+    "q16": {
+      "prompt": "What does لَا do here?",
+      "correct": "It says “don’t!” and gives جزم",
+      "wrong": [
+        "It says “not” and changes nothing",
+        "It says “not a single”",
+        "It joins two words"
+      ]
     },
-    "q5": {
-      "prompt": "Tap the جواب الشرط"
+    "q17": {
+      "prompt": "Tap the result (جواب الشرط)"
     },
-    "q6": {
-      "prompt": "Tap the فعل الشرط"
+    "q18": {
+      "prompt": "Tap the condition (فعل الشرط)"
     },
     "q7": {
-      "text": "«إِنْ تَزُرْنَا نُكْرِمْكَ»: «تزر» is مجزوم because it is the {فعل الشرط}, and «نكرم» is مجزوم because it is the {جواب الشرط}"
+      "text": "إِنْ تَزُرْنَا نُكْرِمْكَ — If you visit us, we will honour you. تَزُرْ is مجزوم as {فعل الشرط}, and نُكْرِمْ is مجزوم as {جواب الشرط}."
     },
     "q8": {
-      "text": "Among the أدوات الشرط: {متى} for time, {أين} for place, and {من} for beings with reason"
+      "text": "Words that open a condition: {متى} is for time, {أين} for place, {من} for people."
     },
-    "q9": {
-      "text": "Put لام الأمر on «يُحْسِنُ»: «{ليحسن} كُلُّ وَاحِدٍ إِلَى جَارِهِ»"
+    "q19": {
+      "text": "**Let** every student **write** his lesson. Put لِـ (let) before يَكْتُبُ (he writes):\n{ليكتب} كُلُّ طَالِبٍ دَرْسَهُ"
     },
-    "q10": {
-      "text": "Put «لا» الناهية before «تَنْسَى»: «لَا {تنس} ذِكْرَ اللهِ»"
+    "q20": {
+      "text": "**Don’t forget** your Lord. Change تَنْسَى (you forget) to follow لَا:\nلَا {تنس} رَبَّكَ"
     },
-    "q11": {
-      "text": "Complete the جواب الشرط from «يَرْبَحُونَ»: «إِنْ يَصْدُقُوا {يربحوا}»"
+    "q21": {
+      "text": "If they tell the truth, **they will succeed**. Change يَنْجَحُونَ (they succeed) to be the result:\nإِنْ يَصْدُقُوا {ينجحوا}"
     },
-    "q12": {
-      "text": "To how many فعل does «حيثما» give جزم? {فعلين/فعلان/اثنين/اثنان/2/٢/two}"
+    "q22": {
+      "text": "Whatever good **you all do**, you will find it. Change تَفْعَلُونَ (you all do) to be the condition:\nمَا {تفعلوا} مِنْ خَيْرٍ تَجِدُوهُ"
     },
     "q13": {
-      "prompt": "Which one, for the author of the matn, gives جزم only in poetry?"
+      "prompt": "According to the matn, which word gives جزم only in poetry?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "جوازم المضارع",
+        "text": "What gives a verb جزم",
         "children": [
           {
-            "text": "one فعل",
+            "text": "to one verb",
             "children": [
               {
-                "text": "لَمْ، لَمَّا",
-                "note": "negate the past"
+                "text": "لَمْ, لَمَّا",
+                "note": "did not, not yet"
               },
               {
-                "text": "لام الأمر",
-                "note": "لِيَكْتُبْ"
+                "text": "لِـ",
+                "note": "let …! لِيَكْتُبْ — let him write"
               },
               {
-                "text": "لا الناهية",
-                "note": "لَا تَكْذِبْ"
+                "text": "لَا",
+                "note": "don’t! لَا تَكْذِبْ — don’t lie"
               }
             ]
           },
           {
-            "text": "two فعل",
+            "text": "to two verbs",
             "children": [
               {
-                "text": "إِنْ، إِذْمَا",
-                "note": "a plain condition"
+                "text": "إِنْ, إِذْمَا",
+                "note": "if"
               },
               {
                 "text": "مَنْ",
-                "note": "beings with reason"
+                "note": "whoever"
               },
               {
-                "text": "مَا، مَهْمَا",
-                "note": "everything else"
+                "text": "مَا, مَهْمَا",
+                "note": "whatever"
               },
               {
-                "text": "مَتَى، أَيَّانَ",
-                "note": "time"
+                "text": "مَتَى, أَيَّانَ",
+                "note": "whenever"
               },
               {
-                "text": "أَيْنَ، أَنَّى، حَيْثُمَا",
-                "note": "place"
+                "text": "أَيْنَ, أَنَّى, حَيْثُمَا",
+                "note": "wherever"
               },
               {
                 "text": "كَيْفَمَا",
-                "note": "manner"
+                "note": "however"
               }
             ]
           }
@@ -173,9 +181,42 @@
     },
     {
       "points": [
-        "In a شرط the first is the **فعل الشرط** and the second is the **جواب الشرط**.",
-        "The نفي of «لمّا» goes on until now, and what it negates is still expected."
+        "In a condition the “if” verb is **فعل الشرط** and the “then” verb is **جواب الشرط**.",
+        "لَمَّا means “not yet”: it may still happen."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The guest has **not arrived yet**.",
+    "e2": "**Let** the rich man **help** people with his money.",
+    "e3": "**Don’t leave** today’s work for tomorrow.",
+    "e4": "**If you are patient, you will succeed.**",
+    "e5": "**Whoever seeks** knowledge **will find it**.",
+    "e6": "**Wherever you all go, you will find** good."
+  },
+  "glossary": {
+    "جازم": "a word that puts the verb in جزم, such as لَمْ",
+    "مجزوم": "in the state of جزم",
+    "فعل الشرط": "the “if” verb: the condition",
+    "جواب الشرط": "the “then” verb: the result",
+    "اسم شرط": "“whoever, wherever, when”: a noun that opens a condition",
+    "لام الأمر": "the لِـ that means “let …!”",
+    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "فعل مضارع": "verb for the present or future",
+    "سكون": "no vowel (ـْ)",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فتحة": "a vowel (ـَ)",
+    "اسم مخفوض": "noun after a preposition",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "حرف نهي": "“do not …!”",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "حرف شرط": "conditional particle: “if”",
+    "مبتدأ": "what we’re talking about",
+    "حذف النون": "the final ن is dropped"
+  }
 }

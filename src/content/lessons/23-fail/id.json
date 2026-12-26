@@ -1,136 +1,145 @@
 {
-  "goal": "Mengenal yang pertama dari tujuh المرفوعات dan meng-إعراب-nya dalam berbagai bentuk.",
+  "goal": "Temukan pelaku perbuatan (الفاعل), baik berupa kata benda maupun kata ganti.",
   "cards": [
     {
-      "title": "المرفوعات ada tujuh",
-      "body": "الفاعل, نائب الفاعل, المبتدأ, الخبر, اسم «كان», خبر «إنّ», dan التابع للمرفوع. Kita akan mempelajarinya satu per satu."
+      "title": "Tujuh tempat رفع",
+      "body": "Kata benda berstatus مرفوع karena salah satu dari tujuh alasan. Tiga di antaranya sudah dikenal dari Unit 1: **pelaku** (الفاعل), kata benda yang **membuka** kalimat (المبتدأ), dan **keterangan** tentangnya (الخبر).\nUnit ini membahasnya satu per satu, ditambah kalimat pasif, كَانَ, dan إِنَّ. Yang ketujuh adalah kata yang mengikuti kata مرفوع, misalnya kata sifat."
     },
     {
-      "title": "الفاعل",
-      "body": "اسم yang **مرفوع**, didahului **فعل-nya**, dan menunjukkan siapa yang melakukan فعل itu atau yang disifati dengannya: «كَتَبَ **زَيْدٌ**», «مَاتَ **الرَّجُلُ**»."
+      "title": "Siapa pelakunya? • الفاعل",
+      "body": "صَنَعَ **الجَارُ** البَابَ — **Tetangga itu** membuat pintu.\nSiapa yang membuatnya? Tetangga itu. الجَارُ adalah **فاعل**: kata benda مرفوع setelah kata kerjanya yang menyebut siapa pelakunya, atau siapa yang mengalaminya:\nنَامَ **الطِّفْلُ** — **Anak kecil itu** tidur."
     },
     {
-      "title": "ظاهر ومضمر",
-      "body": "**الظاهر**: «قَامَ الرِّجَالُ».\n**المضمر** المتصل: «كَتَبْتُ، كَتَبْنَا، كَتَبُوا».\n**المضمر** المستتر: «زَيْدٌ كَتَبَ», yaitu «هو»."
+      "title": "Kata benda, akhiran, atau tidak terlihat",
+      "body": "رَجَعَ **الرِّجَالُ** — **Para lelaki** kembali. Kata benda: ظاهر.\nكَتَبْ**تُ**, كَتَبْ**نَا**, كَتَبُ**وا** — **Aku**, **kami**, **mereka** menulis. Akhirannya adalah pelaku: kata ganti yang tersambung.\nزَيْدٌ كَتَبَ — Zaid menulis. Di dalam كَتَبَ ada هُوَ (dia) yang tersembunyi: kata ganti yang tidak terlihat."
     },
     {
-      "title": "Dua kaidah",
-      "body": "فعل bersama فاعل yang ظاهر **selalu berbentuk مفرد**: «حَضَرَ الرِّجَالُ», bukan «حَضَرُوا الرِّجَالُ».\nفعل menjadi مؤنث bersama فاعل yang مؤنث: «حَضَرَتْ هِنْدٌ»."
+      "title": "Dua kaidah untuk kata kerja",
+      "body": "Jika pelakunya kata benda setelah kata kerja, kata kerjanya **tetap tunggal**:\nرَجَعَ الرِّجَالُ — Para lelaki kembali. Bukan رَجَعُوا.\nUntuk perempuan, tambahkan تْ:\nرَجَعَ**تِ** البِنْتُ — Anak perempuan itu kembali."
     }
   ],
-  "matn": "المرفوعات ada tujuh: فاعل, مفعول yang فاعل-nya tidak disebutkan, مبتدأ, خبر-nya, اسم dari «كَانَ» dan saudara-saudaranya, خبر dari «إِنَّ» dan saudara-saudaranya, dan kata yang mengikuti kata yang مرفوع …\nفاعل adalah اسم yang مرفوع dan فعل-nya disebutkan sebelumnya.",
+  "matn": "المرفوعات ada tujuh: فاعل, مفعول yang pelakunya (فاعل) tidak disebutkan, مبتدأ, خبر untuk مبتدأ itu, اسم dari «كَانَ» dan saudara-saudaranya, خبر dari «إِنَّ» dan saudara-saudaranya, dan kata yang mengikuti kata yang مرفوع …\nفاعل adalah اسم yang مرفوع dan kata kerjanya (فعل) disebutkan sebelumnya.",
   "glosses": {
     "e1": [
-      "memahami",
-      "murid itu",
-      "persoalan itu"
+      "bertanya kepada",
+      "tetangga itu",
+      "dokter itu"
     ],
     "e2": [
-      "menolong",
+      "membantu",
       "kaum muslimin",
-      "orang yang dizalimi"
+      "orang sakit itu"
     ],
     "e3": [
       "membaca",
       "kedua gadis itu",
-      "kasidah itu"
+      "kisah itu"
     ],
     "e4": [
-      "kami bepergian",
+      "kami berjalan",
       "ke",
-      "kota itu"
+      "sungai"
     ],
     "e5": [
-      "pekerja itu",
-      "mengerjakan dengan baik",
-      "pekerjaannya"
+      "suami itu",
+      "membuat",
+      "makanan itu"
     ],
     "e6": [
-      "tiba",
+      "masuk",
       "ini",
       "tamu (itu)"
     ]
   },
   "why": {
-    "q1": "فاعل-nya terletak setelah مفعول. Kita mengenalinya dari رفع dan dari maknanya.",
-    "q2": "فاعل itu مرفوع dengan ضمة walaupun ada pemisah antara ia dan فعل-nya.",
-    "q3": "تاء المتكلم adalah ضمير متصل في محل رفع فاعل.",
-    "q4": "فعل selalu berbentuk مفرد bersama فاعل yang ظاهر.",
-    "q5": "Ia termasuk الأسماء الخمسة dan didahului فعل-nya.",
-    "q6": "Syarat فاعل adalah فعل-nya disebut sebelumnya. Maka di sini ia مبتدأ.",
-    "q7": "Ia اسم yang مرفوع dan didahului فعل-nya.",
-    "q8": "مضمر bisa متصل dan bisa مستتر.",
-    "q9": "فاعل yang مثنى itu مرفوع dengan ألف.",
-    "q10": "Kembali kepada «هند».",
-    "q11": "الفاعل, نائب الفاعل, المبتدأ, الخبر, اسم «كان», خبر «إنّ», dan التابع."
+    "q12": "Orang sakit itu berterima kasih kepada dokter. المَرِيضُ berakhiran ـُ, jadi dialah yang berterima kasih meskipun disebut terakhir. الطَّبِيبَ berakhiran ـَ: dialah yang diberi ucapan terima kasih.",
+    "q13": "Siswa itu bertanya kepada guru. Urutannya seolah menunjuk guru, tetapi harakat akhir yang menentukan: ـُ untuk pelaku, ـَ untuk yang ditanya.",
+    "q3": "Siapa yang mendengar? Aku. “Aku” adalah ـتُ di akhir kata kerja. Azan adalah yang didengar.",
+    "q4": "Jika pelakunya kata benda setelah kata kerja, kata kerjanya tetap tunggal: نَجَحَ. Kata bendanya sudah menunjukkan jumlahnya.",
+    "q14": "Ayahmu membantu orang sakit itu. Siapa yang membantu? Ayahmu: pelakunya. أَب termasuk lima kata khusus, jadi tandanya و.",
+    "q6": "فاعل berada setelah kata kerjanya. Di sini kalimat dibuka dengan Zaid, jadi dia مبتدأ, dan pelaku جَاءَ adalah هُوَ (dia) yang tersembunyi.",
+    "q7": "Kata kerjanya lebih dulu, jadi الحَقُّ adalah pelaku, bukan مبتدأ.",
+    "q8": "ظاهر berarti “tampak”, مضمر berarti kata ganti: tersambung (كَتَبْتُ, aku menulis) atau tersembunyi (كَتَبَ, dia menulis).",
+    "q15": "Mereka adalah pelaku, jadi bentuk dua memakai ا: الجَارَانِ. Kata kerjanya tetap tunggal.",
+    "q16": "“Dia” yang menulis adalah anak perempuan itu: هِيَ. Huruf تْ hanya menandai kata kerjanya feminin.",
+    "q11": "Tujuh: pelaku, penggantinya dalam kalimat pasif, مبتدأ, خبر, kata benda setelah كَانَ, خبر dari إِنَّ, dan kata yang mengikuti salah satunya."
   },
   "questions": {
-    "q1": {
-      "prompt": "Ketuk فاعل-nya"
+    "q12": {
+      "prompt": "Siapa yang berterima kasih? Ketuk pelakunya"
     },
-    "q2": {
-      "prompt": "Ketuk فاعل-nya"
+    "q13": {
+      "prompt": "Siapa yang bertanya?",
+      "correct": "Siswa itu: الطَّالِبُ berstatus مرفوع",
+      "wrong": [
+        "Guru itu: disebut lebih dulu",
+        "Guru itu: المُعَلِّمَ berstatus منصوب",
+        "Tidak dapat ditentukan"
+      ]
     },
     "q3": {
-      "prompt": "Mana فاعل dalam «سَمِعْتُ الأَذَانَ»?",
-      "correct": "التاء",
+      "prompt": "سَمِعْتُ الأَذَانَ — Aku mendengar azan. Di mana pelakunya?",
+      "correct": "Akhiran ـتُ, “aku”",
       "wrong": [
-        "الأَذَان",
-        "ضمير مستتر",
-        "Tidak ada فاعل"
+        "الأَذَانَ, azan",
+        "Kata ganti tersembunyi",
+        "Tidak ada"
       ]
     },
     "q4": {
-      "prompt": "Kalimat mana yang lebih fasih?"
+      "prompt": "“Para siswa berhasil.” Mana yang sesuai bahasa Arab baku?"
     },
-    "q5": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q14": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     },
     "q6": {
-      "prompt": "Mengapa «زيد» dalam «زَيْدٌ جَاءَ» tidak di-إعراب sebagai فاعل?",
-      "correct": "Karena ia mendahului فعل",
+      "prompt": "زَيْدٌ جَاءَ — Zaid datang. Mengapa زَيْدٌ di sini tidak disebut فاعل?",
+      "correct": "Karena berada sebelum kata kerja",
       "wrong": [
-        "Karena ia منصوب",
-        "Karena فعل-nya لازم",
-        "Karena ia نكرة"
+        "Karena berstatus منصوب",
+        "Karena kata kerjanya tidak berobjek",
+        "Karena bukan orang tertentu"
       ]
     },
+    "q7": {
+      "text": "جَاءَ الحَقُّ — Kebenaran datang. جَاءَ adalah فعل {ماضٍ}. Apa yang datang? Kebenaran: الحَقُّ adalah {فاعل}, مرفوع. Tandanya {الضمة}."
+    },
     "q8": {
-      "text": "فاعل ada dua macam: {^ظاهر} dan {^مضمر}"
+      "text": "Ada dua jenis فاعل: kata benda biasa atau kata ganti. Dalam bahasa Arab: {^ظاهر} dan {^مضمر}."
     },
-    "q9": {
-      "text": "Jadikan «اللَّاعِب» bentuk مثنى: «فَازَ {اللاعبان/لاعبان}»"
+    "q15": {
+      "text": "**Kedua tetangga itu** masuk. Ubah الجَار menjadi bentuk dua:\nدَخَلَ {الجاران/جاران}"
     },
-    "q10": {
-      "text": "Lengkapi dengan ضمير yang dikira-kirakan: فاعل bagi «كتبت» dalam «هِنْدٌ كَتَبَتْ» adalah ضمير مستتر, yaitu {هي}"
+    "q16": {
+      "text": "البِنْتُ كَتَبَتْ — Anak perempuan itu menulis. Pelaku كَتَبَتْ adalah kata ganti tersembunyi. Ketik kata gantinya: {هي}"
     },
     "q11": {
-      "text": "Ada berapa اسم yang termasuk المرفوعات? {سبعة/سبع/7/٧/tujuh}"
+      "text": "Ada berapa tempat kata benda berstatus مرفوع? Ketik angkanya: {سبعة/سبع/7/٧}"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "الفاعل",
+        "text": "Pelaku (الفاعل)",
         "children": [
           {
-            "text": "ظاهر",
+            "text": "kata benda (ظاهر)",
             "children": [
               {
-                "text": "قَامَ الرِّجَالُ"
+                "text": "رَجَعَ الرِّجَالُ — para lelaki kembali"
               }
             ]
           },
           {
-            "text": "مضمر",
+            "text": "kata ganti (مضمر)",
             "children": [
               {
-                "text": "متصل",
-                "note": "كَتَبْتُ، كَتَبُوا"
+                "text": "tersambung",
+                "note": "كَتَبْتُ — aku menulis; كَتَبُوا — mereka menulis"
               },
               {
-                "text": "مستتر",
-                "note": "زَيْدٌ كَتَبَ (هُوَ)"
+                "text": "tersembunyi",
+                "note": "زَيْدٌ كَتَبَ (هُوَ) — Zaid menulis (dia)"
               }
             ]
           }
@@ -139,10 +148,39 @@
     },
     {
       "points": [
-        "Ia مرفوع dan فعل-nya disebut sebelumnya. Jika اسم-nya didahulukan, ia menjadi مبتدأ.",
-        "فعل selalu مفرد bersama فاعل yang ظاهر: «حَضَرَ الرِّجَالُ».",
-        "فعل diberi تاء jika فاعل-nya مؤنث: «حَضَرَتْ هِنْدٌ»."
+        "فاعل berstatus مرفوع dan berada setelah kata kerjanya. Kata benda sebelum kata kerja adalah مبتدأ.",
+        "Kata kerja tetap tunggal sebelum kata benda: رَجَعَ الرِّجَالُ — para lelaki kembali.",
+        "Kata kerja mendapat تْ jika pelakunya feminin: رَجَعَتِ البِنْتُ — anak perempuan itu kembali."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Tetangga itu** bertanya kepada dokter.",
+    "e2": "**Kaum muslimin** membantu orang sakit itu.",
+    "e3": "**Kedua gadis itu** membaca kisah itu.",
+    "e4": "**Kami berjalan** ke sungai.",
+    "e5": "Suami itu **membuat** makanan.",
+    "e6": "Tamu **ini** masuk."
+  },
+  "glossary": {
+    "فاعل": "pelaku",
+    "ظاهر": "kata benda biasa, bukan kata ganti",
+    "مضمر": "kata ganti",
+    "متصل": "tersambung dengan kata kerja",
+    "ضمير مستتر": "kata ganti yang tersirat, tidak diucapkan",
+    "مرفوع": "berstatus رفع",
+    "فعل ماضٍ": "kata kerja lampau",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "واو": "huruf و sebagai tanda",
+    "ألف": "huruf ا sebagai tanda",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مبتدأ": "pokok pembicaraan",
+    "بدل": "menyebut hal yang sama dengan kata sebelumnya"
+  }
 }

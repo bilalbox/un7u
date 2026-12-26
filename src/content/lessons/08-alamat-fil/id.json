@@ -1,33 +1,33 @@
 {
-  "goal": "Mengenali فعل dari tanda-tandanya, dan حرف dari tidak adanya tanda.",
+  "goal": "Kenali فعل melalui tandanya, dan حرف karena tidak memiliki tanda.",
   "cards": [
     {
-      "title": "قد",
-      "body": "Masuk pada dua فعل:\nماضٍ, dengan makna **تحقيق** (kepastian) atau تقريب (dekatnya waktu): «قَدْ نَجَحَ»\nمضارع, biasanya dengan makna **تقليل** (jarang): «قَدْ يَصْدُقُ الكَذُوبُ»"
+      "title": "“Sudah” atau “kadang-kadang” • قَدْ",
+      "body": "قَدْ **نَجَحَ** الوَلَدُ — Anak itu **sungguh sudah** berhasil. Sebelum فعل ماضٍ, kata قَدْ menegaskan (تحقيق) bahwa hal itu benar terjadi.\nقَدْ **يَصْدُقُ** الكَذُوبُ — Pembohong **kadang-kadang** berkata jujur. Sebelum فعل مضارع, artinya biasanya “kadang-kadang, jarang” (تقليل).\nKata setelah قَدْ pasti termasuk **فعل**."
     },
     {
-      "title": "السين وسوف",
-      "body": "Keduanya hanya masuk pada **مضارع** dan menjadikannya bermakna akan datang. السين untuk yang dekat, dan «سوف» untuk yang lebih jauh: «سَأَقْرَأُ، سَوْفَ أَقْرَأُ»."
+      "title": "“Akan” • سَـ dan سَوْفَ",
+      "body": "يَرْجِعُ — dia kembali\n**سَـ**يَرْجِعُ — dia **akan** kembali (sebentar lagi)\n**سَوْفَ** يَرْجِعُ — dia **akan** kembali (nanti)\nKeduanya hanya datang sebelum **فعل مضارع** dan mengubahnya menjadi masa depan. Huruf سَـ ditulis menyatu dengan katanya."
     },
     {
-      "title": "تاء التأنيث الساكنة",
-      "body": "Hanya menempel di akhir **ماضٍ**: «كَتَبَتْ». Jika التاء itu berharakat, maka bukan itu yang dimaksud, seperti pada «فَاطِمَةٌ»."
+      "title": "“Dia (perempuan)” yang melakukannya • تْ yang mati",
+      "body": "كَتَبَ — **dia (laki-laki)** menulis\nكَتَبَ**تْ** — **dia (perempuan)** menulis\nHuruf تْ ini tidak berharakat. Letaknya hanya di akhir **فعل ماضٍ** dan menunjukkan bahwa pelakunya perempuan.\nBandingkan dengan كَتَبْتُ (**aku** menulis): di situ ت berharakat dan menjadi pelakunya. Pada طَالِبَةٌ, huruf ة adalah bagian dari kata benda."
     },
     {
-      "title": "علامة الحرف",
-      "body": "Tandanya adalah **tidak menerima** satu pun tanda اسم maupun tanda فعل. Jadi tandanya justru tidak bertanda."
+      "title": "Tanpa tanda juga merupakan tanda • الحرف",
+      "body": "Coba kata فِي (di). Kita tidak bisa memberinya ال atau تنوين, dan tidak bisa menaruh قَدْ sebelumnya. Tidak ada tanda اسم atau فعل yang cocok, jadi kata ini termasuk **حرف**."
     }
   ],
   "matn": "فعل dikenali dengan «قَدْ», السين, «سَوْفَ», dan تاء التأنيث الساكنة. حرف adalah kata yang tidak cocok dengan tanda اسم maupun tanda فعل.",
   "glosses": {
     "e1": [
       "sungguh telah",
-      "didirikan",
-      "salat"
+      "kembali",
+      "guru itu"
     ],
     "e2": [
-      "akan kembali",
-      "musafir itu"
+      "akan keluar",
+      "orang-orang"
     ],
     "e3": [
       "akan",
@@ -36,13 +36,13 @@
     ],
     "e4": [
       "menghafal",
-      "Maryam",
-      "Al-Qur'an"
+      "siswi itu",
+      "Al-Qur’an"
     ],
     "e5": [
-      "terkadang",
-      "bermurah hati",
-      "orang kikir itu"
+      "kadang-kadang",
+      "berkata jujur",
+      "pembohong"
     ],
     "e6": [
       "apakah",
@@ -51,51 +51,69 @@
     ]
   },
   "why": {
-    "q1": "«قد» dipakai untuk ماضٍ dan مضارع, sedangkan السين dan سوف untuk مضارع.",
-    "q2": "السين dan سوف hanya masuk pada مضارع.",
-    "q3": "Ia masuk pada ماضٍ, maka maknanya kepastian bahwa hal itu terjadi.",
-    "q4": "Ia bersukun di akhir فعل ماضٍ, sedangkan التاء pada «كتبتُ» adalah ضمير yang berharakat.",
-    "q5": "التاء bersukun di akhir ماضٍ menunjukkan bahwa فاعل-nya مؤنث.",
-    "q6": "«في» adalah حرف, dan tandanya adalah tidak menerima tanda.",
-    "q7": "السين hanya masuk pada مضارع.",
-    "q8": "Inilah kaidah حرف dalam matan.",
-    "q9": "Waktu «سوف» lebih jauh daripada السين.",
-    "q10": "«قد» termasuk tanda-tanda فعل.",
-    "q11": "Ia masuk pada مضارع, dan maknanya: ia jarang berkata jujur."
+    "q1": "كَتَبَتْ (dia perempuan menulis) selalu lampau. سَـ dan سَوْفَ (akan) hanya untuk مضارع, sedangkan قَدْ bisa untuk keduanya.",
+    "q12": "سَوْفَ dan سَـ memerlukan فعل مضارع: يَنْجَحُ (dia berhasil). نَجَحَ sudah lampau, dan الطَّالِبُ bukan kata kerja.",
+    "q13": "Para siswa sungguh telah berhasil. نَجَحَ adalah فعل ماضٍ, jadi قَدْ menegaskan bahwa hal itu benar terjadi.",
+    "q14": "جَلَسَتْ — dia (perempuan) duduk. Huruf تْ tidak berharakat dan mengikuti kata kerja lampau. Pada كَتَبْتُ (aku menulis), huruf ت berharakat dan berarti “aku”. مَدِينَةٌ (kota) dan بَيْتٌ (rumah) adalah kata benda.",
+    "q15": "Maryam membuka pintu. فَتَحَ berarti “dia (laki-laki) membuka”, dan فَتَحَتْ “dia (perempuan) membuka”. Huruf تْ juga membuktikan bahwa kata ini termasuk فعل.",
+    "q16": "Anak itu bermain di pasar. Kata فِي (di) tidak menerima ال maupun قَدْ. Tidak adanya tanda menunjukkan bahwa kata ini termasuk حرف.",
+    "q17": "Tanpa سَـ, yang tersisa adalah أُسَافِرُ (aku bepergian), yaitu فعل مضارع. Huruf سَـ tidak pernah datang sebelum jenis kata lain.",
+    "q8": "Inilah kaidah dalam matn: jika tidak ada tanda yang cocok, kata itu termasuk حرف.",
+    "q18": "سَوْفَ berdiri sendiri dan menunjukkan masa depan yang lebih jauh. سَـ menyatu dengan kata kerjanya: سَيَرْجِعُ.",
+    "q10": "قَدْ hanya datang sebelum فعل. نَجَحَ berarti “berhasil”.",
+    "q19": "يَصْدُقُ adalah فعل مضارع, dan sebelum مضارع kata قَدْ biasanya berarti “kadang-kadang”. Dengan bentuk lampau, قَدْ صَدَقَ, artinya “ia sungguh telah berkata jujur”."
   },
   "questions": {
     "q1": {
-      "prompt": "Tanda mana yang khusus untuk فعل ماضٍ saja?"
+      "prompt": "Tanda mana yang khusus untuk فعل ماضٍ?",
+      "correct": "تْ mati untuk pelaku perempuan",
+      "wrong": [
+        "سَـ",
+        "سَوْفَ",
+        "قَدْ"
+      ]
     },
-    "q2": {
-      "prompt": "Ungkapan mana yang benar?"
+    "q12": {
+      "prompt": "“Siswa itu akan berhasil.” Mana yang benar?"
     },
-    "q3": {
-      "prompt": "Apa makna «قد» di sini?"
+    "q13": {
+      "prompt": "Makna apa yang ditambahkan قَدْ di sini?",
+      "correct": "Menegaskan bahwa hal itu terjadi (تحقيق)",
+      "wrong": [
+        "Berarti “kadang-kadang” (تقليل)",
+        "Mengajukan pertanyaan",
+        "Berarti “tidak”"
+      ]
     },
-    "q4": {
-      "prompt": "Pada kata mana التاء menjadi تاء التأنيث الساكنة?"
+    "q14": {
+      "prompt": "Kata mana yang berakhir dengan تْ mati yang menunjukkan pelaku perempuan?"
     },
-    "q5": {
-      "prompt": "Ketuk kata yang kita kenali sebagai فعل karena تاء التأنيث"
+    "q15": {
+      "prompt": "Ketuk kata kerja dengan huruf تْ yang menunjukkan pelaku perempuan"
     },
-    "q6": {
-      "prompt": "Ketuk kata yang tidak menerima tanda اسم maupun tanda فعل"
+    "q16": {
+      "prompt": "Ketuk kata yang tidak menerima tanda اسم maupun فعل"
     },
-    "q7": {
-      "text": "«سَأُسَافِرُ غَدًا»: السين adalah حرف {استقبال}, dan masuknya menjadi bukti bahwa kata itu {فعل} {مضارع}"
+    "q17": {
+      "text": "سَأُسَافِرُ غَدًا — Aku akan bepergian besok. سَـ adalah partikel masa depan (حرف {استقبال}). Partikel ini menunjukkan bahwa katanya adalah kata kerja ({فعل}) bentuk kini atau nanti ({مضارع})."
     },
     "q8": {
-      "text": "حرف adalah kata yang tidak menerima tanda {^الاسم} maupun tanda {^الفعل}"
+      "text": "حرف adalah kata yang tidak menerima tanda اسم ({^الاسم}) dan tidak menerima tanda فعل ({^الفعل})."
     },
-    "q9": {
-      "text": "Ubah menjadi masa depan yang jauh: «{سوف} أَزُورُ البَيْتَ الحَرَامَ»"
+    "q18": {
+      "text": "“Saudaraku **akan** kembali (suatu hari nanti).” Ketik kata terpisah yang berarti “akan”.\n{سوف} يَرْجِعُ أَخِي"
     },
     "q10": {
-      "text": "«قد» masuk pada kata «نَجَحَ», berarti kata itu adalah {فعل/فعل ماض}"
+      "text": "Ada قَدْ sebelum نَجَحَ. Kalau begitu, termasuk jenis kata apa نَجَحَ? Ketik dalam bahasa Arab: {فعل/فعل ماض}"
     },
-    "q11": {
-      "prompt": "«قَدْ يَصْدُقُ الكَذُوبُ»: apa makna «قد»?"
+    "q19": {
+      "prompt": "قَدْ يَصْدُقُ الكَذُوبُ — Apa makna kalimat ini tentang si pembohong?",
+      "correct": "Kadang-kadang ia berkata jujur (تقليل)",
+      "wrong": [
+        "Ia sudah berkata jujur (تحقيق)",
+        "Ia akan berkata jujur",
+        "Ia harus berkata jujur"
+      ]
     }
   },
   "summary": [
@@ -103,33 +121,59 @@
       "table": {
         "head": [
           "Tanda",
-          "Masuk pada",
+          "Dipakai dengan",
           "Contoh"
         ],
         "rows": [
           [
-            "قد",
+            "قَدْ",
             "ماضٍ dan مضارع",
-            "قَدْ نَجَحَ، قَدْ يَصْدُقُ"
+            "قَدْ نَجَحَ — ia sungguh telah berhasil; قَدْ يَصْدُقُ — ia kadang-kadang jujur"
           ],
           [
-            "السين dan سوف",
-            "المضارع",
-            "سَأَقْرَأُ، سَوْفَ أَقْرَأُ"
+            "سَـ, سَوْفَ",
+            "hanya مضارع",
+            "سَيَرْجِعُ, سَوْفَ يَرْجِعُ — ia akan kembali"
           ],
           [
-            "تاء التأنيث الساكنة",
-            "الماضي",
-            "كَتَبَتْ"
+            "تْ mati",
+            "hanya ماضٍ",
+            "كَتَبَتْ — ia (perempuan) menulis"
           ]
         ]
       }
     },
     {
       "points": [
-        "«قد» bersama ماضٍ untuk تحقيق atau تقريب, dan bersama مضارع biasanya untuk تقليل.",
-        "Tanda **حرف** adalah tidak menerima tanda اسم maupun tanda فعل."
+        "قَدْ dengan kata kerja lampau menegaskan: “sungguh telah”. Dengan مضارع biasanya berarti “kadang-kadang”.",
+        "**حرف** tidak menerima tanda اسم maupun فعل. Itulah tandanya."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Guru itu **sungguh telah kembali**.",
+    "e2": "Orang-orang **akan keluar**.",
+    "e3": "Matahari **akan terbit**.",
+    "e4": "**Siswi itu menghafal** Al-Qur’an.",
+    "e5": "Pembohong **kadang-kadang berkata jujur**.",
+    "e6": "**Apakah** saudaramu sudah kembali?"
+  },
+  "glossary": {
+    "فعل": "kata kerja",
+    "حرف": "partikel, seperti “di” atau “tidak”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "مضارع": "bentuk untuk masa kini atau masa depan",
+    "حرف تحقيق": "partikel penegas: “sungguh”",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "حرف استقبال": "partikel masa depan: “akan”",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف تقليل": "partikel untuk “kadang-kadang”",
+    "حرف استفهام": "partikel tanya",
+    "واو": "huruf و sebagai tanda"
+  }
 }

@@ -1,21 +1,21 @@
 {
-  "goal": "Know the اسم that gives the reason why the فعل happened.",
+  "goal": "Say **why** someone acted: “he fled **out of fear**”.",
   "cards": [
     {
-      "title": "المفعول من أجله",
-      "body": "A مصدر that is منصوب and gives the **reason** for the فعل. It answers the question **why?** and is also called المفعول له and المفعول لأجله."
+      "title": "Why? • المفعول لأجله",
+      "body": "هَرَبَ السَّارِقُ **خَوْفًا** — The thief fled **out of fear**.\n**Why** did he flee? Fear. English needs “out of” or “for”. Arabic puts the reason in نصب.\nThree names mean the same thing: المفعول **من أجله**, المفعول **لأجله** and المفعول **له**."
     },
     {
-      "title": "Its conditions",
-      "body": "It must be a **مصدر**.\n**قلبي**, meaning an act of the heart: wanting, fearing, loving, respecting.\nIt is the **reason** for what comes before it.\nIt shares the **time** and the **فاعل** of its فعل."
+      "title": "Four conditions",
+      "body": "1. It is a **مصدر**, a noun that names an action or feeling.\n2. It happens **in the heart**: رَغْبَة desire, خَوْف fear, حُبّ love, إِجْلَال deep respect.\n3. It is the **reason** for the verb.\n4. The **same person** does both, at the **same time**. The thief fled and the thief feared, and he feared as he fled."
     },
     {
-      "title": "Its forms",
-      "body": "**Without «ال» and without إضافة**, usually نصب: «قُمْتُ إِجْلَالًا لَهُ».\n**مضاف**, both نصب and خفض with a حرف are allowed: «ابْتِغَاءَ الأَجْرِ».\n**With «ال»**, usually خفض: «قُمْتُ لِلْإِجْلَالِ»."
+      "title": "Three forms",
+      "body": "**Alone**: وَقَفْتُ **إِجْلَالًا** لَهُ — I stood up out of respect for him. Usually منصوب.\n**مضاف**: سَافَرْتُ **طَلَبَ** الخَيْرِ or **لِطَلَبِ** الخَيْرِ — I travelled to seek good. Both are common.\n**With ال**: وَقَفْتُ **لِلْإِجْلَالِ** — I stood up for respect. Usually with لِـ and خفض."
     },
     {
-      "title": "مطلق or لأجله?",
-      "body": "«خَافَ **خَوْفًا**»: it shares the letters of its فعل, so it is a مفعول **مطلق**.\n«هَرَبَ **خَوْفًا**»: it gives the reason for fleeing, so it is a مفعول **لأجله**."
+      "title": "Same word, two jobs",
+      "body": "خَافَ **خَوْفًا** — He was **really** afraid. خَوْفًا repeats its own verb and makes it stronger: مفعول **مطلق**.\nهَرَبَ **خَوْفًا** — He fled **out of fear**. Fleeing is one thing, fear another, and fear is the reason: مفعول **لأجله**."
     }
   ],
   "matn": "It is the اسم that is منصوب and is mentioned to show the reason for the فعل, as when you say «قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو» (Zayd stood up out of respect for Amr) and «قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ» (I came to you seeking your kindness).",
@@ -26,56 +26,56 @@
       "out of fear"
     ],
     "e2": [
-      "I give charity",
-      "seeking",
-      "the reward"
+      "I am patient",
+      "to seek",
+      "good"
     ],
     "e3": [
-      "stood",
-      "the pupils",
-      "out of respect",
-      "for the teacher"
+      "fell silent",
+      "the students",
+      "to honour",
+      "the teacher"
     ],
     "e4": [
       "travel",
-      "the young people",
+      "people",
       "in search",
       "of knowledge"
     ],
     "e5": [
-      "was silent",
+      "cried",
       "the boy",
-      "out of shyness",
+      "out of shame",
       "before",
       "his father"
     ]
   },
   "why": {
-    "q1": "It answers: why did you visit him?",
-    "q2": "Fear is the reason for weeping.",
-    "q3": "It shares the letters of its فعل and shows its kind.",
-    "q4": "It gives the reason why the فعل happened.",
-    "q5": "الحرص (care) is the reason for teaching him manners. As for «تأديبًا», it is a مفعول مطلق, «صباحًا» is a ظرف, and «صغيرًا» is a حال.",
-    "q6": "المفعول لأجله is a مصدر قلبي. The correct way is «جئتك لكتابٍ».",
-    "q7": "And it must be the reason for what comes before it.",
-    "q8": "It answers: why did you fast?",
-    "q9": "It is a مفعول لأجله without «ال» and without إضافة, and it is منصوب.",
-    "q10": "Love is the reason for the service.",
-    "q11": "It is a مفعول لأجله that is مضاف.",
-    "q12": "What is without «ال» and without إضافة is usually منصوب with تنوين."
+    "q13": "I visited the sick man out of a desire for good. Why did I visit him? رَغْبَةً. The sick man, المَرِيضَ, is whom I visited: the object.",
+    "q2": "The child cried out of fear. Crying and fearing are different actions, and fear is the reason for the crying.",
+    "q3": "The child was very afraid: “he feared **a strong fear**”. خَوْفًا repeats its own verb خَافَ. It is not the reason for it.",
+    "q4": "It gives the reason. “How?” is answered by the حال, “when?” by the ظرف.",
+    "q14": "Out of shyness: that is why. The others: **truly** honoured (مفعول مطلق), in the **morning** (when? ظرف), **happily** (how? حال).",
+    "q6": "Only a feeling in the heart, such as fear or love, can be used this way. For a thing Arabic uses لِـ: جِئْتُكَ لِكِتَابٍ — I came to you for a book.",
+    "q7": "One person does both at one time: he fled and he feared, together.",
+    "q15": "Why was I patient? Out of obedience.",
+    "q9": "Why did I stand? إِكْرَامًا. In “he honoured his guest إِكْرَامًا” the same word only made its own verb stronger.",
+    "q16": "Love is the reason she helps, so it is منصوب: حُبًّا.",
+    "q11": "اِبْتِغَاءَ, “seeking”. It is a مضاف, so it has one ـَ and no تنوين.",
+    "q17": "It gives the reason, so it is منصوب. It has no ال and is not a مضاف, so it takes تنوين: ـً."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap المفعول لأجله"
+    "q13": {
+      "prompt": "Why? Tap the word that gives the reason"
     },
     "q2": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     },
     "q3": {
-      "prompt": "What is the إعراب of the marked word?"
+      "prompt": "What role and case does the marked word have?"
     },
     "q4": {
-      "prompt": "Which question does المفعول لأجله answer?",
+      "prompt": "Which question does the المفعول لأجله answer?",
       "correct": "Why?",
       "wrong": [
         "How?",
@@ -83,32 +83,35 @@
         "How many?"
       ]
     },
-    "q5": {
-      "prompt": "Which sentence has a مفعول لأجله?"
+    "q14": {
+      "prompt": "In which one does the last word tell **why** I honoured the guest?"
     },
     "q6": {
-      "prompt": "Why can «كتابًا» not be a مفعول لأجله in «جِئْتُكَ كِتَابًا»?",
-      "correct": "Because it is not a مصدر",
+      "prompt": "You want to say “I came to you **for a book**”. Why can’t كِتَابًا (a book) stand here as the reason?\nجِئْتُكَ كِتَابًا ✗",
+      "correct": "“A book” is a thing, not an action or feeling (مصدر)",
       "wrong": [
-        "Because it is a نكرة",
-        "Because it is منصوب",
-        "Because it is مفرد"
+        "It has no ال",
+        "It is منصوب",
+        "It is singular"
       ]
     },
     "q7": {
-      "text": "The conditions of المفعول لأجله: it must be {^مصدرًا} and {^قلبيًّا}, and share with its فعل the time and {الفاعل}"
+      "text": "The reason word must name an action or feeling, and that feeling must be in the heart: {^مصدرًا} {^قلبيًّا}. It shares with its verb the time and the doer, {الفاعل}."
+    },
+    "q15": {
+      "text": "صَبَرْتُ طَاعَةً لِلهِ — I was patient out of obedience to Allah. طَاعَةً is a مفعول {لأجله}, and it is {منصوب}. It gives the {سبب} (reason) for the patience."
     },
     "q9": {
-      "text": "Complete with the مصدر of «أَكْرَمَ»: «وَقَفْتُ {إكراما} لِلضَّيْفِ»"
+      "text": "I stood up **to honour** the guest. Use the noun that belongs to أَكْرَمَ (he honoured), pattern إِفْعَال:\nوَقَفْتُ {إكراما} لِلضَّيْفِ"
     },
-    "q10": {
-      "text": "Complete with the مصدر of «حَبَّ»: «يَخْدُمُ الجُنْدِيُّ وَطَنَهُ {حبا} لَهُ»"
+    "q16": {
+      "text": "The girl helps her mother **out of love** for her. The noun is حُبّ (love). Make it fit:\nتُسَاعِدُ البِنْتُ أُمَّهَا {حبا} لَهَا"
     },
     "q11": {
-      "text": "The author of the matn said: «قَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ»"
+      "text": "The matn’s example: I came to you **seeking** your kindness. Type the word that gives the reason:\nقَصَدْتُكَ {ابتغاء} مَعْرُوفِكَ"
     },
-    "q12": {
-      "prompt": "Which vowel marks are the most usual?"
+    "q17": {
+      "prompt": "“I stood up out of respect for the teacher.” Which form is the usual one?"
     }
   },
   "summary": [
@@ -121,28 +124,53 @@
         ],
         "rows": [
           [
-            "Question",
+            "It answers",
             "Why?",
             "How? How many times?"
           ],
           [
-            "Relation to the فعل",
-            "its reason",
-            "same letters or same meaning"
+            "Its link to the verb",
+            "the reason for it",
+            "the verb’s own action"
           ],
           [
             "Example",
-            "هَرَبَ **خَوْفًا**",
-            "خَافَ **خَوْفًا**"
+            "هَرَبَ **خَوْفًا** — He fled out of fear.",
+            "خَافَ **خَوْفًا** — He was really afraid."
           ]
         ]
       }
     },
     {
       "points": [
-        "Its conditions: a مصدر, قلبي, the reason, and sharing the time and the فاعل of its فعل.",
-        "What is without «ال» and without إضافة is usually منصوب, and what has «ال» is usually مخفوض."
+        "It names a feeling in the heart, it is the reason, and the same person acts and feels at the same time.",
+        "Alone it is usually منصوب. With ال it usually takes لِـ and خفض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The thief fled **out of fear**.",
+    "e2": "I am patient **to seek** good.",
+    "e3": "The students fell silent **to honour** the teacher.",
+    "e4": "People travel **in search** of knowledge.",
+    "e5": "The boy cried **out of shame** before his father."
+  },
+  "glossary": {
+    "مفعول لأجله": "the reason: “out of fear”",
+    "مفعول مطلق": "the verb’s own action, named as a noun: “with real joy”",
+    "مصدر": "a noun that names an action: “patience”, “writing”",
+    "منصوب": "in the state of نصب",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "فعل مضارع": "verb for the present or future",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "اسم مخفوض": "noun after a preposition",
+    "حرف خفض": "preposition, such as “to” or “in”",
+    "ياء": "the letter ي as a sign"
+  }
 }

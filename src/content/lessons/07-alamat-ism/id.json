@@ -1,17 +1,17 @@
 {
-  "goal": "Mengenali اسم dengan empat tanda.",
+  "goal": "Kenali اسم melalui salah satu dari empat tandanya.",
   "cards": [
     {
-      "title": "Empat tanda",
-      "body": "Cukup satu tanda untuk memastikan bahwa sebuah kata adalah اسم:\n**خفض** di akhirnya: «كِتَابِ اللهِ»\n**تنوين**: «رَجُلٌ»\n**ال** di awalnya: «الرَّجُل»\n**حرف خفض** sebelumnya: «إِلَى رَجُلٍ»"
+      "title": "Empat tanda, satu saja cukup",
+      "body": "Lihat awal kata, akhir kata, dan kata sebelumnya:\n**ال** di awal: **الـ**رَّجُل — lelaki **itu**\n**تنوين** di akhir: رَجُلٌ — **seorang** lelaki. Terdengar bunyi “n”: rajulu**n**.\n**خفض** di akhir: بَابُ البَيْتِ — pintu **rumah itu**. Tandanya di sini ـِ.\n**حرف خفض** sebelumnya: **إِلَى** رَجُلٍ — **kepada** seorang lelaki\nJika sebuah kata bisa menerima satu saja dari tanda ini, kata itu termasuk **اسم**."
     },
     {
-      "title": "التنوين",
-      "body": "نون bersukun yang mengikuti akhir اسم **dalam pengucapan**, bukan tulisan. Tandanya adalah harakat yang digandakan: «كِتَابٌ، كِتَابًا، كِتَابٍ»."
+      "title": "Bunyi “n” yang terdengar tetapi tidak ditulis • التنوين",
+      "body": "كِتَابٌ — kitābu**n**\nكِتَابًا — kitāba**n**\nكِتَابٍ — kitābi**n**\nHuruf ن tidak ditulis. Sebagai gantinya, harakatnya ditulis dua kali. تنوين tidak pernah bersama ال: katakan كِتَابٌ (sebuah buku) atau الكِتَابُ (buku itu)."
     },
     {
-      "title": "حروف القسم",
-      "body": "Ada tiga, dan semuanya termasuk حروف الخفض:\n**الواو**: «وَاللهِ»\n**الباء**: «بِاللهِ»\n**التاء**: «تَاللهِ», dan ia hanya masuk pada لفظ الجلالة."
+      "title": "Bersumpah “demi Allah” • حروف القسم",
+      "body": "**وَ**اللهِ, **بِ**اللهِ, **تَ**اللهِ — ketiganya berarti **demi** Allah.\nHuruf-huruf ini juga termasuk حرف خفض, jadi kata setelahnya berakhiran ـِ. Huruf تَ hanya dipakai dengan nama Allah.\nHuruf وَ juga punya fungsi lain: dalam زَيْدٌ **وَ**خَالِدٌ artinya hanya “dan”."
     }
   ],
   "matn": "اسم dikenali dengan خفض, dengan تنوين, dengan masuknya الألف واللام, dan dengan حروف الخفض, yaitu «مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ», الباء, الكاف, dan اللام, serta حروف القسم, yaitu الواو, الباء, dan التاء.",
@@ -24,25 +24,23 @@
     "e2": [
       "datang",
       "seorang lelaki",
-      "yang mulia"
+      "yang dermawan"
     ],
     "e3": [
       "demi Allah",
-      "sungguh aku akan jujur"
+      "berhasil",
+      "siswa itu"
     ],
     "e4": [
-      "betapa banyak",
-      "saudara",
-      "bagimu",
-      "tidak",
-      "melahirkannya",
-      "ibumu"
-    ],
-    "e5": [
-      "keluar",
-      "orang-orang",
+      "kembali",
+      "saudaraku",
       "dari",
       "masjid"
+    ],
+    "e5": [
+      "menulis",
+      "anak laki-laki itu",
+      "dengan sebuah pena"
     ],
     "e6": [
       "pintu",
@@ -51,57 +49,63 @@
     ]
   },
   "why": {
-    "q1": "تنوين tidak bertemu dengan «ال», dan kata ini مرفوع, bukan مخفوض.",
-    "q2": "الباء adalah حرف خفض, di awalnya ada «ال», dan كسرة adalah tanda خفض-nya.",
-    "q3": "Kita mengatakan «تَاللهِ», tetapi tidak mengatakan «تالبيتِ».",
-    "q4": "الواو dalam «والله» untuk sumpah, sedangkan dalam «وعمرو» untuk عطف.",
-    "q5": "«كتابًا» berakhir dengan تنوين نصب.",
-    "q6": "«في» termasuk حروف الخفض, dan ia men-خفض-kan «الحقيبةِ».",
-    "q7": "Inilah tanda-tanda اسم dalam matan.",
-    "q8": "حرف خفض hanya masuk pada اسم.",
-    "q9": "Tandanya dalam tulisan adalah harakat yang digandakan.",
-    "q10": "«عن» menunjukkan مجاوزة (menjauh), dan ia termasuk حروف الخفض.",
-    "q11": "«يكتب» adalah فعل, maka ia tidak menerima «ال», تنوين, maupun خفض."
+    "q12": "Kata ini diawali ال. Akhirannya ـُ, bukan ـِ, dan tidak ada bunyi “n”. Kata sebelumnya adalah kata kerja.",
+    "q13": "Uraikan katanya: بِـ (dengan) adalah حرف خفض, lalu ada ال, dan ـِ di akhir adalah tanda خفض. Ada tiga tanda dalam satu kata.",
+    "q3": "Kita mengatakan تَاللهِ (demi Allah), tetapi تَ tidak dipakai dengan kata lain. Huruf وَ dan بِ tidak dibatasi seperti ini.",
+    "q14": "“Demi Allah, ilmu adalah cahaya!” Di sini وَ diikuti اللهِ dengan ـِ. Dalam زَيْدٌ وَخَالِدٌ huruf yang sama berarti “dan”, sedangkan بِ dalam بِالقَلَمِ berarti “dengan”.",
+    "q15": "Lelaki itu membaca sebuah buku di masjid. كِتَابًا berakhiran ـًا dan dibaca kitāban: **sebuah** buku. Dua kata benda lainnya memakai ال, jadi tidak bisa memiliki تنوين.",
+    "q16": "Pena itu di rumah. فِي berarti “di” dan membuat البَيْتِ berakhiran ـِ.",
+    "q7": "Inilah empat tanda dalam matn. الألف واللام adalah sebutan penulis untuk ال.",
+    "q17": "حرف خفض hanya datang sebelum اسم. Jadi, إِلَى memberi tahu dua hal tentang المَدِينَةِ: termasuk اسم dan berstatus مخفوض.",
+    "q9": "تنوين ditandai dengan harakat ganda: ـٌ ـً ـٍ.",
+    "q18": "مِنْ (dari) menunjukkan titik awal, dan إِلَى (ke) titik akhirnya. Keduanya membuat kata setelahnya berakhiran ـِ.",
+    "q19": "يَكْتُبُ (dia menulis) termasuk فعل. Kita bisa mengatakan القَلَم (pena itu), كَرِيمٌ (dermawan), dan فِي المَسْجِدِ (di masjid), tetapi ال tidak bisa dipasang pada يَكْتُبُ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Dengan tanda apa kita tahu bahwa «قَمَر» adalah اسم dalam «طَلَعَ القَمَرُ»?"
-    },
-    "q2": {
-      "prompt": "Kata mana yang mengumpulkan tiga tanda اسم?",
-      "correct": "«بِالحَدِيقَةِ»: حرف خفض, «ال», dan خفض",
+    "q12": {
+      "prompt": "طَلَعَتِ الشَّمْسُ — Matahari terbit. Tanda mana yang menunjukkan bahwa الشَّمْسُ termasuk اسم?",
+      "correct": "ال di awal kata",
       "wrong": [
-        "«بِالحَدِيقَةِ»: تنوين, «ال», dan خفض",
-        "«مَرَرْتُ»: تنوين, خفض, dan «ال»",
-        "Tidak ada kata seperti itu dalam kalimatnya"
+        "تنوين di akhir kata",
+        "خفض di akhir kata",
+        "حرف خفض sebelumnya"
+      ]
+    },
+    "q13": {
+      "prompt": "كَتَبَ الوَلَدُ بِالقَلَمِ — Anak itu menulis dengan pena itu. Tanda اسم apa saja yang ada pada kata yang ditandai?",
+      "correct": "حرف خفض, ال, dan خفض",
+      "wrong": [
+        "تنوين, ال, dan خفض",
+        "حرف خفض dan تنوين",
+        "Hanya ال"
       ]
     },
     "q3": {
-      "prompt": "Huruf sumpah mana yang hanya dipakai dengan لفظ الجلالة?"
+      "prompt": "Huruf sumpah mana yang hanya dipakai dengan nama Allah?"
     },
-    "q4": {
-      "prompt": "Kalimat mana yang mengandung sumpah?"
+    "q14": {
+      "prompt": "Kalimat mana yang berisi sumpah?"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang ber-تنوين"
+    "q15": {
+      "prompt": "Ketuk kata yang memiliki تنوين: kata mana yang berakhir dengan bunyi “n”?"
     },
-    "q6": {
-      "prompt": "Ketuk حرف خفض-nya"
+    "q16": {
+      "prompt": "Ketuk kata yang termasuk حرف خفض"
     },
     "q7": {
-      "text": "اسم dikenali dengan خفض, {التنوين}, masuknya {الألف واللام}, dan حروف {الخفض}"
+      "text": "Ciri اسم adalah خفض, bunyi “n” di akhir ({التنوين}), awalan ال ({الألف واللام}), dan kata seperti “ke” atau “dari” sebelumnya (حروف {الخفض})."
     },
-    "q8": {
-      "text": "«سِرْتُ إِلَى البَيْتِ»: «إلى» adalah حرف {خفض}, dan «البيت» adalah اسم yang {مخفوض}"
+    "q17": {
+      "text": "سَافَرَ زَيْدٌ إِلَى المَدِينَةِ — Zaid bepergian ke kota itu. إِلَى adalah حرف {خفض}. Kata setelahnya menjadi {مخفوض} dengan tanda ـِ."
     },
     "q9": {
-      "text": "نون bersukun yang mengikuti akhir اسم dalam pengucapan, bukan tulisan, adalah {التنوين/تنوين}"
+      "text": "Di akhir رَجُلٌ terdengar bunyi “n”, tetapi huruf ن tidak ditulis. Ketik istilah Arabnya: {التنوين/تنوين}"
     },
-    "q10": {
-      "text": "Lengkapi dengan حرف خفض yang sesuai: «اِبْتَعِدْ {عن} الشَّرِّ»"
+    "q18": {
+      "text": "Lelaki itu keluar **dari** rumah ke pasar. Ketik حرف خفض yang hilang.\nخَرَجَ الرَّجُلُ {من} البَيْتِ إِلَى السُّوقِ"
     },
-    "q11": {
-      "prompt": "Kata mana yang tidak menerima satu pun tanda اسم?"
+    "q19": {
+      "prompt": "Kata mana yang tidak bisa menerima satu pun tanda اسم?"
     }
   },
   "summary": [
@@ -109,39 +113,66 @@
       "table": {
         "head": [
           "Tanda",
-          "Tempat",
+          "Tempatnya",
           "Contoh"
         ],
         "rows": [
           [
-            "الخفض",
-            "akhir",
-            "كِتَابِ **اللهِ**"
+            "خفض",
+            "Akhir kata",
+            "بَابُ **البَيْتِ** — pintu rumah itu"
           ],
           [
-            "التنوين",
-            "akhir",
-            "**رَجُلٌ**"
+            "تنوين",
+            "Akhir kata",
+            "**رَجُلٌ** — seorang lelaki"
           ],
           [
             "ال",
-            "awal",
-            "**الرَّجُل**"
+            "Awal kata",
+            "**الرَّجُل** — lelaki itu"
           ],
           [
-            "حرف الخفض",
-            "sebelum",
-            "**إِلَى** رَجُلٍ"
+            "حرف خفض",
+            "Kata sebelumnya",
+            "**إِلَى** رَجُلٍ — kepada seorang lelaki"
           ]
         ]
       }
     },
     {
       "points": [
-        "Satu tanda cukup untuk memastikan bahwa sebuah kata adalah اسم.",
-        "تنوين dan «ال» tidak berkumpul.",
-        "Huruf sumpah الواو, الباء, dan التاء termasuk حروف الخفض."
+        "Satu tanda saja cukup untuk mengetahui bahwa sebuah kata termasuk اسم.",
+        "تنوين dan ال tidak pernah muncul bersama.",
+        "Huruf sumpah وَ, بِ, dan تَ juga termasuk حرف خفض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Aku memberi salam **kepada guru itu**.",
+    "e2": "**Seorang lelaki yang dermawan** datang.",
+    "e3": "**Demi Allah**, siswa itu berhasil!",
+    "e4": "Saudaraku kembali **dari masjid**.",
+    "e5": "Anak laki-laki itu menulis **dengan sebuah pena**.",
+    "e6": "Pintu **rumah itu** terbuka."
+  },
+  "glossary": {
+    "اسم": "kata benda, nama, kata ganti, atau kata sifat",
+    "خفض": "status setelah kata depan; tanda asalnya ـِ",
+    "تنوين": "bunyi “n” di akhir: ـٌ ـً ـٍ",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "حرف قسم": "partikel sumpah: “demi …”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "مبتدأ": "pokok pembicaraan",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "خبر المبتدأ": "keterangan tentang مبتدأ"
+  }
 }

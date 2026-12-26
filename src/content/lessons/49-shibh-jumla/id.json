@@ -1,50 +1,50 @@
 {
-  "goal": "Mengetahui kepada apa الجار والمجرور dan الظرف terkait (تعلّق).",
+  "goal": "Temukan kata tempat bergantungnya frasa seperti “di rumah”.",
   "cards": [
     {
-      "title": "شبه الجملة",
-      "body": "Yaitu **الظرف** dan **الجار والمجرور**. Disebut demikian karena keduanya sering menggantikan فعل atau وصف: «زَيْدٌ فِي الدَّارِ», artinya «مستقر فيها»."
+      "title": "Mirip kalimat • شبه الجملة",
+      "body": "زَيْدٌ **فِي البَيْتِ** — Zaid **di rumah**.\n**شبه الجملة** berarti “sesuatu yang mirip kalimat”. Ada dua jenis: kata kecil dengan kata bendanya (**فِي البَيْتِ**, di rumah), dan **ظرف** (**أَمَامَ** البَابِ, di depan pintu).\nFrasa ini bermakna seperti kata kerja: “Zaid **berada** di rumah”."
     },
     {
-      "title": "التعلّق",
-      "body": "Makna شبه الجملة tidak berdiri sendiri, maka ia harus terkait dengan **فعل** atau **kata yang mengandung makna فعل**:\n«كَتَبْتُ **بِالقَلَمِ**»: terkait dengan «كتب».\n«أَنَا رَاغِبٌ **فِي العِلْمِ**»: terkait dengan «راغب»."
+      "title": "Bergantung pada kata mana? • التعلّق",
+      "body": "“Dengan pena” tidak bermakna sendirian. **Apa** yang dilakukan dengan pena?\nكَتَبْتُ **بِالقَلَمِ** — Aku **menulis** dengan pena. Frasa ini bergantung pada kata kerja كَتَبَ.\nأَنَا صَابِرٌ **عَلَى الظُّلْمِ** — Aku **bersabar** atas kezaliman. Frasa ini bergantung pada صَابِرٌ, kata yang mengandung makna kata kerja.\nKita katakan frasa itu **متعلق** dengan kata tersebut: terikat padanya."
     },
     {
-      "title": "المتعلَّق المحذوف",
-      "body": "Wajib dibuang jika شبه الجملة menjadi خبر, نعت, حال, atau صلة, dan diperkirakan sebagai «كائن» atau «استقر»: «الكِتَابُ **عَلَى المَكْتَبِ**»."
+      "title": "Jika katanya tidak disebutkan",
+      "body": "الكِتَابُ **عَلَى المَكْتَبِ** — Buku itu **di atas meja**.\nTidak ada kata kerja tempatnya bergantung. Bahasa Arab memahami kata yang tidak pernah diucapkan: **كَائِنٌ**, “ada”, atau **اِسْتَقَرَّ**, “berada”: buku itu **berada** di atas meja.\nIni terjadi jika frasanya menjadi خبر, نعت, حال, atau صلة."
     },
     {
-      "title": "Setelah نكرة dan معرفة",
-      "body": "Kaidahnya sama dengan kaidah جملة:\n«رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**»: نعت.\n«رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**»: حال."
+      "title": "Kaidahnya sama dengan kalimat",
+      "body": "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ** — Aku melihat seekor burung **yang ada di dahan**. Setelah نكرة: **نعت**.\nرَأَيْتُ القَمَرَ **بَيْنَ السَّحَابِ** — Aku melihat bulan, **di antara awan**. Setelah معرفة: **حال**."
     },
     {
-      "title": "Yang tidak punya متعلَّق",
-      "body": "حرف خفض yang **زائد** dan yang شبيه بالزائد: «كَفَى بِاللهِ شَهِيدًا», «رُبَّ رَجُلٍ لَقِيتُهُ»."
+      "title": "Ada yang tidak bergantung pada apa pun",
+      "body": "كَفَى **بِاللهِ** شَهِيدًا — Cukuplah Allah sebagai saksi. Maksudnya كَفَى اللهُ: Allah adalah pelakunya. بِـ ini **زائد**: menguatkan, bukan menghubungkan.\n**رُبَّ** رَجُلٍ رَأَيْتُهُ — betapa banyak lelaki yang pernah kulihat. رُبَّ juga tidak bergantung pada apa pun."
     }
   ],
   "glosses": {
     "e1": [
       "bepergian",
-      "delegasi itu",
+      "orang tua itu",
       "ke",
-      "ibu kota"
+      "desa itu"
     ],
     "e2": [
       "air itu",
       "di dalam",
-      "kendi"
+      "laut"
     ],
     "e3": [
-      "aku memetik",
-      "bunga",
+      "aku mengambil",
+      "sebuah apel",
       "dari",
-      "kebun itu"
+      "pohon itu"
     ],
     "e4": [
       "aku",
-      "menjaga",
-      "(atas)",
-      "waktu"
+      "bersabar",
+      "atas",
+      "kezaliman"
     ],
     "e5": [
       "aku melihat",
@@ -54,111 +54,147 @@
     ]
   },
   "why": {
-    "q1": "Perbuatan pergi itulah yang berakhir di sekolah.",
-    "q2": "شبه الجملة itu menjadi خبر.",
-    "q3": "Ia datang setelah نكرة.",
-    "q4": "Ia زائدة untuk توكيد. Asalnya: «كفى اللهُ».",
-    "q5": "«مشتاقة» adalah اسم فاعل yang mengandung makna فعل.",
-    "q6": "Kesabaran itulah yang ada dalam menghadapi cobaan.",
-    "q7": "Keduanya harus punya متعلَّق.",
-    "q8": "Pada ketiganya متعلَّق-nya dibuang.",
-    "q9": "Atau «استقر» menurut yang memperkirakannya sebagai فعل.",
-    "q10": "شبه الجملة itu datang setelah نكرة."
+    "q1": "Anak kecil itu pergi ke sekolah. Apa yang “ke sekolah”? Perginya.",
+    "q15": "Meja itu di depan jendela. Tidak ada kata kerja. Frasa ini adalah keterangan tentang meja, jadi “berada” tersirat.",
+    "q11": "Aku membeli cincin **dari perak**. خَاتَمًا adalah نكرة, jadi frasa setelahnya menyifatinya.",
+    "q4": "Cukuplah Allah sebagai saksi: كَفَى اللهُ bermakna sama. Yang lain mengikat sesuatu pada kata kerja: menulis **dengan** pena, duduk **di** rumah, keluar **dari** rumah.",
+    "q12": "Ibu itu gembira dengan anaknya. Apa yang “dengan anaknya”? Kegembiraannya. مَسْرُورَةٌ bukan kata kerja, tetapi mengandung maknanya.",
+    "q13": "Orang mukmin bersabar atas kezaliman. Apa yang “atas kezaliman”? Kesabarannya.",
+    "q7": "Keduanya membutuhkan kata tempat bergantung.",
+    "q8": "Pada ketiganya, kata tempat bergantungnya tidak disebutkan.",
+    "q14": "كَائِنٌ, “ada”. Yang memilih kata kerja mengatakan اِسْتَقَرَّ, “berada”.",
+    "q10": "Frasa itu menyifati hadiahnya: “hadiah **yang** dari saudaraku”. نعت."
   },
   "questions": {
     "q1": {
-      "prompt": "Terkait dengan apa الجار والمجرور itu?",
-      "correct": "Dengan فعل «ذهب»",
+      "prompt": "Frasa ini bergantung pada kata mana?",
+      "correct": "kata kerja ذَهَبَ",
       "wrong": [
-        "Dengan «الطفل»",
-        "Dengan خبر yang dibuang",
-        "Tidak punya متعلَّق"
+        "الطِّفْلُ",
+        "خبر yang tidak disebutkan",
+        "tidak ada"
       ]
     },
-    "q2": {
-      "prompt": "Terkait dengan apa ظرف itu?",
-      "correct": "Dengan خبر yang dibuang, perkiraannya «كائن»",
+    "q15": {
+      "prompt": "Frasa ini bergantung pada kata mana?",
+      "correct": "خبر yang tidak disebutkan: كَائِنٌ, “ada”",
       "wrong": [
-        "Dengan «المسجد»",
-        "Dengan «البيت»",
-        "Dengan فعل yang disebutkan"
+        "المَكْتَبُ",
+        "النَّافِذَةِ",
+        "kata kerja dalam kalimat"
       ]
     },
-    "q3": {
-      "prompt": "Apa إعراب شبه الجملة itu?"
+    "q11": {
+      "prompt": "Apa fungsi frasa ini?",
+      "correct": "Menyifati خَاتَمًا: نعت",
+      "wrong": [
+        "Menunjukkan keadaan خَاتَمًا: حال",
+        "Menjadi خبر",
+        "Menjadi objek kedua"
+      ]
     },
     "q4": {
-      "prompt": "حرف خفض mana yang tidak terkait dengan apa pun?",
-      "correct": "الباء dalam «كَفَى بِاللهِ شَهِيدًا»",
+      "prompt": "Kata kecil mana yang tidak bergantung pada apa pun, karena maknanya sama tanpa kata itu?",
+      "correct": "بِـ dalam كَفَى بِاللهِ شَهِيدًا",
       "wrong": [
-        "الباء dalam «كَتَبْتُ بِالقَلَمِ»",
-        "«في» dalam «جَلَسْتُ فِي البَيْتِ»",
-        "«من» dalam «خَرَجْتُ مِنَ البَيْتِ»"
+        "بِـ dalam كَتَبْتُ بِالقَلَمِ",
+        "فِي dalam جَلَسْتُ فِي البَيْتِ",
+        "مِنَ dalam خَرَجْتُ مِنَ البَيْتِ"
       ]
     },
-    "q5": {
-      "prompt": "Terkait dengan apa الجار والمجرور itu?",
-      "correct": "Dengan «مشتاقة»",
+    "q12": {
+      "prompt": "Frasa ini bergantung pada kata mana?",
+      "correct": "مَسْرُورَةٌ",
       "wrong": [
-        "Dengan «الأم»",
-        "Dengan خبر yang dibuang",
-        "Tidak punya متعلَّق"
+        "الأُمُّ",
+        "خبر yang tidak disebutkan",
+        "tidak ada"
       ]
     },
-    "q6": {
-      "prompt": "Ketuk kata yang menjadi متعلَّق bagi الجار والمجرور"
+    "q13": {
+      "prompt": "عَلَى الظُّلْمِ bergantung pada kata mana? Ketuk"
     },
     "q7": {
-      "text": "شبه الجملة ada dua jenis: {^الظرف} dan {^الجار والمجرور}"
+      "text": "شبه الجملة ada dua jenis: kata waktu atau tempat seperti أَمَامَ, dan حرف خفض dengan kata bendanya seperti فِي البَيْتِ. Namanya {^الظرف} dan {^الجار والمجرور}."
     },
     "q8": {
-      "text": "شبه الجملة setelah نكرة adalah {نعت}, setelah معرفة adalah {حال}, dan setelah مبتدأ adalah {خبر}"
+      "text": "Setelah نكرة frasanya menjadi {نعت} (seekor burung **yang** ada di dahan). Setelah معرفة menjadi {حال} (bulan, di antara awan). Setelah مبتدأ yang menunggu, menjadi {خبر} (buku itu **ada** di atas meja)."
     },
-    "q9": {
-      "text": "متعلَّق yang dibuang dalam «العُصْفُورُ فَوْقَ الشَّجَرَةِ» diperkirakan sebagai «{كائن/مستقر/موجود/استقر/يستقر}»"
+    "q14": {
+      "text": "الطَّائِرُ عَلَى الغُصْنِ — Burung itu di dahan. Pada kata apa, yang tidak pernah diucapkan, frasa ini bergantung? Ketik salah satunya:\n{كائن/مستقر/موجود/استقر/يستقر}"
     },
     "q10": {
-      "text": "«هَذِهِ هَدِيَّةٌ مِنْ أَخِي»: الجار والمجرور terkait dengan محذوف yang menjadi {نعت/صفة}"
+      "text": "هَذِهِ هَدِيَّةٌ مِنْ أَخِي — Ini hadiah dari saudaraku. هَدِيَّةٌ adalah نكرة. Jadi apa fungsi frasa setelahnya?\nالجار والمجرور متعلقان بمحذوف {نعت/صفة}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Kedudukannya",
-          "متعلَّق",
+          "Letaknya",
+          "Bergantung pada",
           "Contoh"
         ],
         "rows": [
           [
-            "setelah فعل atau وصف",
-            "yang disebutkan",
-            "كَتَبْتُ **بِالقَلَمِ**"
+            "setelah kata kerja, atau kata seperti صَابِر",
+            "kata itu",
+            "كَتَبْتُ **بِالقَلَمِ** — Aku menulis dengan pena."
           ],
           [
-            "خبر",
-            "dibuang",
-            "الكِتَابُ **عَلَى المَكْتَبِ**"
+            "sebagai خبر",
+            "kata yang tidak disebutkan",
+            "الكِتَابُ **عَلَى المَكْتَبِ** — Buku itu di atas meja."
           ],
           [
-            "نعت setelah نكرة",
-            "dibuang",
-            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ**"
+            "sebagai نعت setelah نكرة",
+            "kata yang tidak disebutkan",
+            "رَأَيْتُ طَائِرًا **عَلَى الغُصْنِ** — Aku melihat burung di dahan."
           ],
           [
-            "حال setelah معرفة",
-            "dibuang",
-            "رَأَيْتُ الهِلَالَ **بَيْنَ السَّحَابِ**"
+            "sebagai حال setelah معرفة",
+            "kata yang tidak disebutkan",
+            "رَأَيْتُ القَمَرَ **بَيْنَ السَّحَابِ** — Aku melihat bulan di antara awan."
           ]
         ]
       }
     },
     {
       "points": [
-        "شبه الجملة: **الظرف** dan **الجار والمجرور**.",
-        "Yang dibuang diperkirakan sebagai «كائن» atau «استقر».",
-        "حرف الخفض yang زائد tidak terkait dengan apa pun: «كَفَى **بِاللهِ** شَهِيدًا»."
+        "Ada dua jenis: **ظرف** (di depan pintu), dan **حرف خفض dengan kata bendanya** (di rumah).",
+        "Kata yang tidak disebutkan adalah كَائِنٌ (ada) atau اِسْتَقَرَّ (berada).",
+        "حرف yang hanya menguatkan tidak bergantung pada apa pun: كَفَى **بِاللهِ** شَهِيدًا — cukuplah Allah sebagai saksi."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Orang tua itu bepergian **ke desa**.",
+    "e2": "Air itu **di laut**.",
+    "e3": "Aku mengambil sebuah apel **dari pohon itu**.",
+    "e4": "Aku bersabar **atas kezaliman**.",
+    "e5": "Aku melihat bulan **di antara awan**."
+  },
+  "glossary": {
+    "شبه جملة": "frasa tempat atau waktu, seperti “di rumah”",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "ظرف": "kata waktu atau tempat, seperti “ketika”",
+    "متعلق": "kata tempat frasa bergantung",
+    "خبر": "keterangan tentang pokok pembicaraan",
+    "نعت": "kata sifat yang menerangkan kata benda",
+    "حال": "keadaan seseorang saat perbuatan terjadi",
+    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مبتدأ": "pokok pembicaraan",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "ظرف مكان": "keterangan tempat: di mana"
+  }
 }

@@ -1,34 +1,34 @@
 {
-  "goal": "Know المنصوبات and begin with the best known of them.",
+  "goal": "Meet the nouns that are منصوب, beginning with the one you know best: the object.",
   "cards": [
     {
-      "title": "المنصوبات",
-      "body": "You have already studied the خبر of «كان», the اسم of «إنّ», the two مفعول of «ظنّ», and التوابع. Here you study the rest."
+      "title": "Places for نصب",
+      "body": "In Unit 1 you met the first noun that ends in ـَ: the object (**مفعول به**), as in “the student read **the book**”. Since then you have met more: what comes after كَانَ (was), after إِنَّ (indeed) and after ظَنَّ (thought).\nThis unit goes through all of them. Each one answers its own question: whom or what? how? when? why?"
     },
     {
-      "title": "المفعول به",
-      "body": "An اسم that is منصوب and that **the act of the فاعل falls on**: «قَرَأْتُ **الكِتَابَ**». Ask: what did you read?"
+      "title": "Whom or what? • المفعول به",
+      "body": "شَرِبَ المَرِيضُ **الدَّوَاءَ** — The sick man drank **the medicine**.\nWhat did he drink? The medicine. It is acted on by the doer, so it is the **مفعول به**, and منصوب."
     },
     {
-      "title": "الظاهر والمضمر",
-      "body": "**الظاهر**: «أَكْرَمْتُ زَيْدًا».\n**المضمر المتصل**: «أَكْرَمَنِي، أَكْرَمَكَ، أَكْرَمَهُ».\n**المضمر المنفصل**: «إِيَّايَ، إِيَّاكَ، إِيَّاهُ»."
+      "title": "Zayd, him, him alone",
+      "body": "أَكْرَمْتُ **زَيْدًا** — I honoured **Zayd**. A noun.\nأَكْرَمَ**نِي**, أَكْرَمَ**كَ**, أَكْرَمَ**هُ** — He honoured **me**, **you**, **him**. The pronoun is attached to the verb.\n**إِيَّاهُ** أَكْرَمْتُ — It was **him** I honoured. A pronoun that stands alone, with إِيَّا."
     },
     {
-      "title": "The ضمير: فاعل or مفعول?",
-      "body": "«أَكْرَمْ**نَا** زَيْدًا»: the end of the فعل has a سكون, so «نا» is the **فاعل**.\n«أَكْرَمَ**نَا** زَيْدٌ»: the end of the فعل keeps its فتحة, so «نا» is the **مفعول به**."
+      "title": "“We honoured Zayd” or “Zayd honoured us”?",
+      "body": "أَكْرَم**ْ**نَا زَيْد**ًا** — **We** honoured Zayd.\nأَكْرَم**َ**نَا زَيْد**ٌ** — Zayd honoured **us**.\nLook at the letter right before نَا. With ـْ, نَا is the doer: we. With ـَ, نَا is the object: us. One small mark, and the meaning turns round."
     },
     {
-      "title": "Order",
-      "body": "The مفعول may come before the فاعل or before the فعل: «إِيَّاكَ نَعْبُدُ». What counts is the إعراب and the meaning, not the position."
+      "title": "The object may come first",
+      "body": "قَرَأَ **الرِّسَالَةَ** المُدِيرُ — The manager read **the letter**. The object stands before the doer.\n**إِيَّاكَ** نَعْبُدُ — **You alone** we worship. Putting the object before the verb means “only”.\nTrust the ending, not the place."
     }
   ],
   "matn": "المنصوبات are fifteen: the مفعول به, the مصدر, ظرف الزمان, ظرف المكان, the حال, the تمييز, the مستثنى, the اسم of «لَا», the منادى, the مفعول من أجله, the مفعول معه, the خبر of «كَانَ» and its sisters, the اسم of «إِنَّ» and its sisters, and what follows a word that is منصوب …\nThe مفعول به is the اسم that is منصوب and that the act falls on.",
   "matnNote": "The list names fourteen. Commentators explain the fifteenth in different ways; many say it is the two مفعول of «ظنّ».",
   "glosses": {
     "e1": [
-      "broke",
-      "the wind",
-      "the branch"
+      "drank",
+      "the sick man",
+      "the medicine"
     ],
     "e2": [
       "helped you",
@@ -39,89 +39,104 @@
       "we worship"
     ],
     "e4": [
-      "advised",
+      "thanked",
       "the father",
       "his two sons"
     ],
     "e5": [
       "read",
       "the letter",
-      "the director"
+      "the manager"
     ],
     "e6": [
-      "serves",
+      "helped",
       "the doctor",
-      "the sick"
+      "the young man"
     ]
   },
   "why": {
-    "q1": "It comes before the فاعل, and we know it by its نصب.",
-    "q2": "The مفعول به may come before the فعل.",
-    "q3": "Its فعل is مبني على الفتح, and its فاعل is «الأستاذ».",
-    "q4": "The end of the فعل has a سكون because it is joined to a ضمير رفع.",
-    "q5": "It is one of الأسماء الخمسة.",
-    "q6": "The planting falls on the trees.",
-    "q7": "Both are في محل نصب مفعول به.",
-    "q8": "It is a مفعول به, منصوب with ياء.",
-    "q9": "A مفعول به that is مثنى is منصوب with ياء.",
-    "q10": "The number is given at the beginning of the chapter.",
-    "q11": "جمع المؤنث السالم is منصوب with a كسرة."
+    "q12": "The boys planted the tree. الشَّجَرَةَ stands before the doer, but its ـَ shows that it was planted.",
+    "q2": "It was the book that Zayd read. الكِتَابَ comes first of all, yet ـَ says it was read. زَيْدٌ, with ـٌ, did the reading.",
+    "q13": "The doctor helped us. The د before نَا has ـَ, so نَا means “us”: the object. And الطَّبِيبُ has ـُ: he did it.",
+    "q14": "We helped the doctor. The د before نَا has ـْ, so نَا means “we”: the doer. الطَّبِيبَ has ـَ: he was helped.",
+    "q15": "The traveller saw his father at sea. Whom did he see? His father: the object. The five nouns show نصب with ا.",
+    "q6": "What did I plant? A tree. The planting happened to it, so it is the object.",
+    "q7": "Both mean “him”, the person honoured, so both are في محل نصب. Pronouns don’t change their ending.",
+    "q16": "Whom did they honour? The travellers: the object, so ـِينَ: المُسَافِرِينَ.",
+    "q17": "The apples were eaten, so the dual takes ي: التُّفَّاحَتَيْنِ.",
+    "q10": "Fifteen. The matn lists them at the start of the chapter.",
+    "q18": "The mother honours: ـُ. The girls are honoured, and a plural in ـَات shows نصب with ـِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Tap the مفعول به"
+    "q12": {
+      "prompt": "What was planted? Tap the object"
     },
     "q2": {
-      "prompt": "Tap the مفعول به"
+      "prompt": "Tap the object"
     },
-    "q3": {
-      "prompt": "What is the محل of «نا» in «عَلَّمَنَا الأُسْتَاذُ»?"
+    "q13": {
+      "prompt": "Who helped whom?",
+      "correct": "The doctor helped us",
+      "wrong": [
+        "We helped the doctor",
+        "We asked the doctor to help others",
+        "We can’t tell"
+      ]
     },
-    "q4": {
-      "prompt": "What is the محل of «نا» in «عَلَّمْنَا الأَوْلَادَ»?"
+    "q14": {
+      "prompt": "Two small marks have changed. Who helped whom now?",
+      "correct": "We helped the doctor",
+      "wrong": [
+        "The doctor helped us",
+        "We asked the doctor to help others",
+        "We can’t tell"
+      ]
     },
-    "q5": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q15": {
+      "prompt": "What role and case does the marked word have?"
+    },
+    "q6": {
+      "text": "زَرَعْتُ شَجَرَةً — I planted a tree. The ـتُ is “I”, the one who planted: في محل رفع {فاعل}. شَجَرَةً, a tree, was planted: {مفعول به}, منصوب. Its sign is {الفتحة}."
     },
     "q7": {
-      "text": "The ضمير متصل in «أَكْرَمَهُ» is {الهاء}, and the ضمير منفصل in «إِيَّاهُ أَكْرَمْتُ» is {إياه}"
+      "text": "أَكْرَمَهُ — He honoured him. The attached pronoun for “him” is {الهاء}.\nإِيَّاهُ أَكْرَمْتُ — It was him I honoured. The pronoun that stands alone is {إياه}."
     },
-    "q8": {
-      "text": "Turn «المُتَسَابِق» into a جمع مذكر سالم: «شَجَّعَ الجُمْهُورُ {المتسابقين/متسابقين}»"
+    "q16": {
+      "text": "The people honoured **the travellers**. Make المُسَافِر plural:\nأَكْرَمَ القَوْمُ {المسافرين/مسافرين}"
     },
-    "q9": {
-      "text": "Make «الوَرْدَة» مثنى: «قَطَفَتِ البِنْتُ {الوردتين/وردتين}»"
+    "q17": {
+      "text": "The girl ate **the two apples**. Make التُّفَّاحَة dual:\nأَكَلَتِ البِنْتُ {التفاحتين/تفاحتين}"
     },
     "q10": {
-      "text": "How many اسم are counted among المنصوبات by the author of the matn? {خمسة عشر/خمس عشرة/15/١٥/fifteen}"
+      "text": "How many kinds of منصوب noun does the matn count? Type the number: {خمسة عشر/خمس عشرة/15/١٥}"
     },
-    "q11": {
-      "prompt": "Which one has the correct vowel marks?"
+    "q18": {
+      "prompt": "“The mother honoured the girls.” Which has the right endings?"
     }
   },
   "summary": [
     {
       "diagram": {
-        "text": "المفعول به",
+        "text": "المفعول به: whom or what?",
         "children": [
           {
-            "text": "ظاهر",
+            "text": "a noun (ظاهر)",
             "children": [
               {
-                "text": "أَكْرَمْتُ **زَيْدًا**"
+                "text": "أَكْرَمْتُ **زَيْدًا** — I honoured Zayd"
               }
             ]
           },
           {
-            "text": "مضمر",
+            "text": "a pronoun (مضمر)",
             "children": [
               {
-                "text": "متصل",
-                "note": "أَكْرَمَ**كَ**، أَكْرَمَ**هُ**"
+                "text": "attached",
+                "note": "أَكْرَمَ**كَ** — he honoured you; أَكْرَمَ**هُ** — he honoured him"
               },
               {
-                "text": "منفصل",
-                "note": "**إِيَّاكَ** نَعْبُدُ"
+                "text": "standing alone",
+                "note": "**إِيَّاكَ** نَعْبُدُ — You alone we worship"
               }
             ]
           }
@@ -130,10 +145,35 @@
     },
     {
       "points": [
-        "It is منصوب, the act of the فاعل falls on it, and it may come earlier.",
-        "«نا» after a فعل that ends in a سكون is the **فاعل**: «أَكْرَمْنَا زَيْدًا».",
-        "«نا» after a فعل that ends in a فتحة is the **مفعول به**: «أَكْرَمَنَا زَيْدٌ»."
+        "It is منصوب, it is acted on by the doer, and it may come first.",
+        "ـْ before نَا: نَا is the **doer**. أَكْرَمْنَا زَيْدًا — we honoured Zayd.",
+        "ـَ before نَا: نَا is the **object**. أَكْرَمَنَا زَيْدٌ — Zayd honoured us."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The sick man drank **the medicine**.",
+    "e2": "Your friend **helped you**.",
+    "e3": "**You alone** we worship.",
+    "e4": "The father thanked **his two sons**.",
+    "e5": "The manager read **the letter**.",
+    "e6": "The doctor helped **the young man**."
+  },
+  "glossary": {
+    "مفعول به": "direct object",
+    "فاعل": "doer",
+    "ظاهر": "an ordinary noun, not a pronoun",
+    "مضمر": "a pronoun",
+    "متصل": "attached to the verb",
+    "منصوب": "in the state of نصب",
+    "فعل ماضٍ": "past-tense verb",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "مفعول به مقدم": "whom or what was acted on, put first",
+    "فعل مضارع": "verb for the present or future",
+    "ياء": "the letter ي as a sign",
+    "فاعل مؤخر": "who did the action, put later",
+    "فتحة مقدرة": "an implied a vowel, not heard"
+  }
 }

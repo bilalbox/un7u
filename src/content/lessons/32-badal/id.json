@@ -1,42 +1,42 @@
 {
-  "goal": "Mengenal تابع yang menjadi tujuan pembicaraan beserta empat jenisnya.",
+  "goal": "Kenali kata benda yang menggantikan kata sebelumnya: “saudaramu, **Zaid**”.",
   "cards": [
     {
-      "title": "البدل",
-      "body": "تابع yang **menjadi tujuan pembicaraan** tanpa perantara: «جَاءَ الخَلِيفَةُ **عُمَرُ**». Seandainya «الخليفة» dibuang, maknanya tetap utuh."
+      "title": "Yang sebenarnya dimaksud • البدل",
+      "body": "جَاءَ الخَلِيفَةُ **عُمَرُ** — Khalifah **Umar** datang.\nDua kata benda, satu orang. الخَلِيفَةُ (khalifah) hanya pengantar; yang dimaksud adalah عُمَرُ. Tanpa “khalifah”, kalimatnya tetap jalan. عُمَرُ adalah **بدل**, “pengganti”. Kata ini mengikuti status i‘rab tanpa kata “dan”."
     },
     {
-      "title": "كل من كل",
-      "body": "بدل **sama persis** dengan المبدل منه: «حَضَرَ أَخُوكَ **زَيْدٌ**»."
+      "title": "Orang atau hal yang sama • كل من كل",
+      "body": "وَصَلَ أَخُوكَ **زَيْدٌ** — Saudaramu, **Zaid**, tiba.\nSaudaramu **adalah** Zaid. Kedua kata menyebut orang yang sama."
     },
     {
-      "title": "بعض من كل",
-      "body": "بدل adalah **bagian nyata** dari المبدل منه: «أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**»."
+      "title": "Sebagian darinya • بعض من كل",
+      "body": "أَكَلْتُ الخُبْزَ **نِصْفَهُ** — Aku makan roti itu, **setengahnya**.\nSetengah roti adalah bagian nyata dari roti itu."
     },
     {
-      "title": "اشتمال",
-      "body": "Antara بدل dan المبدل منه ada **hubungan, tetapi bukan sebagai bagian** dan bukan pula sama persis: «أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**»."
+      "title": "Sesuatu tentangnya • اشتمال",
+      "body": "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ** — Zaid membuatku kagum, yaitu **ilmunya**.\nIlmunya bukan Zaid itu sendiri, dan bukan bagian tubuhnya seperti tangan. Namun ilmu itu miliknya."
     },
     {
-      "title": "الغلط",
-      "body": "Lidah telanjur menyebut yang pertama, padahal yang dimaksud adalah yang kedua: «رَأَيْتُ زَيْدًا **الفَرَسَ**». Maksudnya «الفرس», lalu keliru."
+      "title": "Eh, maksudku … • الغلط",
+      "body": "اِشْتَرَيْتُ كِتَابًا **قَلَمًا** — Aku membeli buku, **maksudku pena**.\nLidah terpeleset, lalu kata kedua meralatnya."
     },
     {
-      "title": "الضمير",
-      "body": "بدل **البعض** dan بدل **الاشتمال** harus memiliki ضمير yang kembali kepada المبدل منه."
+      "title": "Dua jenis memerlukan “-nya”",
+      "body": "نِصْفَ**هُ** — setengah**nya**. عِلْمُ**هُ** — ilmu**nya**.\nJika بدل adalah bagian atau sesuatu yang dimiliki, harus ada kata ganti yang merujuk ke kata pertama. Jika sama atau hanya ralat, tidak perlu."
     }
   ],
-  "matn": "Jika sebuah اسم menjadi بدل dari اسم, atau فعل dari فعل, ia mengikutinya dalam seluruh إعراب-nya. Jenisnya ada empat: sesuatu dari sesuatu yang sama (بدل الشيء من الشيء), sebagian dari keseluruhan (بدل البعض من الكل), sesuatu yang berkaitan dengannya (بدل الاشتمال), dan salah ucap (بدل الغلط).",
+  "matn": "Jika sebuah اسم menjadi بدل dari اسم, atau فعل dari فعل, ia mengikutinya dalam seluruh إعراب. Jenisnya ada empat: sesuatu dari sesuatu yang sama (بدل الشيء من الشيء), sebagian dari keseluruhan (بدل البعض من الكل), sesuatu yang berkaitan dengannya (بدل الاشتمال), dan salah ucap (بدل الغلط).",
   "glosses": {
     "e1": [
-      "menaklukkan",
-      "panglima itu",
+      "mengunjungi",
+      "panglima",
       "Khalid",
       "kota itu"
     ],
     "e2": [
       "aku menghafal",
-      "Al-Qur'an",
+      "Al-Qur’an",
       "setengahnya"
     ],
     "e3": [
@@ -50,63 +50,101 @@
       "(maksudku) pena"
     ],
     "e5": [
-      "aku melewati",
+      "aku memberi salam",
+      "kepada",
       "saudaramu",
-      "Sa'id"
+      "Muhammad"
     ],
     "e6": [
       "aku membaca",
       "ini",
-      "buku (itu)"
+      "buku"
     ]
   },
   "why": {
-    "q1": "Kaki adalah bagian dari kursi.",
-    "q2": "Suara bukan bagian dari burung bulbul, tetapi berhubungan dengannya.",
-    "q3": "الفاروق adalah Umar sendiri.",
-    "q4": "Seperti «نصفَهُ» dan «أدبُهُ».",
-    "q5": "الشافعي adalah tujuan pembicaraannya.",
-    "q6": "«نصحه» adalah بدل اشتمال dari «المعلم».",
-    "q7": "Ayahmu adalah Muhammad itu sendiri.",
-    "q8": "Empat jenis dalam matan.",
-    "q9": "Ia بدل بعض من كل yang منصوب, dan الهاء kembali kepada «الكتاب».",
-    "q10": "Inilah bedanya dengan معطوف, karena antara معطوف dan متبوع-nya ada حرف.",
-    "q11": "Ia بدل بعض من كل yang منصوب dengan ياء karena مثنى, dan نون-nya dibuang karena إضافة.",
-    "q12": "Ia mengikuti المبدل منه dalam خفض."
+    "q13": "Aku mengunjungi kota itu, setengahnya. Setengah kota adalah bagian dari kota itu.",
+    "q14": "Anak itu memikatku, yaitu suaranya. Suara bukan bagian tubuh, tetapi miliknya.",
+    "q3": "Al-Faruq, yaitu Umar, adalah orang yang adil. Dua nama untuk satu orang.",
+    "q15": "Dokter itu, Zaid, bertanya kepada tetangga. زَيْدٌ berharakat ـٌ, jadi menyebut ulang الطَّبِيبُ. Untuk tetangga seharusnya زَيْدًا.",
+    "q4": "نِصْفَهُ — setengah**nya**; أَدَبُهُ — adab**nya**. Tanpa kata ganti, kita tidak tahu setengah dari apa atau adab siapa.",
+    "q16": "Raja Khalid mengunjungi Mesir. خَالِدٌ adalah nama raja itu dan mengikuti ـُ padanya.",
+    "q17": "Guru itu menyenangkanku, yaitu adabnya. أَدَبُهُ menggantikan المُعَلِّمُ, dan ـهُ merujuk kepadanya.",
+    "q7": "Nama tidak menerangkan sifat, jadi bukan نعت. Nama menunjukkan siapa ayahnya.",
+    "q8": "سببي adalah jenis نعت, dan لفظي jenis توكيد.",
+    "q18": "Kata ini mengikuti الكِتَابَ, jadi منصوب: نِصْفَهُ.",
+    "q10": "“Saudaramu, **Zaid**”: بدل. Jika ada kata seperti وَ (dan) di antaranya, namanya معطوف.",
+    "q19": "Pintu adalah bagian dari rumah, jadi perlu kata ganti. Kata ini mengikuti البَيْتَ: بَابَهُ.",
+    "q12": "صَدِيقِكَ berstatus مخفوض setelah عَلَى, dan Khalid adalah teman itu: ـٍ."
   },
   "questions": {
-    "q1": {
-      "prompt": "Apa jenis بدل-nya?"
+    "q13": {
+      "prompt": "Apa hubungan kata yang ditandai dengan kota itu?",
+      "correct": "Sebagian darinya (بعض من كل)",
+      "wrong": [
+        "Hal yang sama (كل من كل)",
+        "Sesuatu yang terkait dengannya (اشتمال)",
+        "Ralat (غلط)"
+      ]
     },
-    "q2": {
-      "prompt": "Apa jenis بدل-nya?"
+    "q14": {
+      "prompt": "Apa hubungan kata yang ditandai dengan anak itu?",
+      "correct": "Sesuatu yang terkait dengannya (اشتمال)",
+      "wrong": [
+        "Bagian dari anak itu (بعض من كل)",
+        "Orang yang sama (كل من كل)",
+        "Ralat (غلط)"
+      ]
     },
     "q3": {
-      "prompt": "Apa jenis بدل-nya?"
+      "prompt": "“Al-Faruq” adalah julukan Umar. Apa hubungan kata yang ditandai dengannya?",
+      "correct": "Orang yang sama (كل من كل)",
+      "wrong": [
+        "Bagian darinya (بعض من كل)",
+        "Sesuatu yang terkait dengannya (اشتمال)",
+        "Ralat (غلط)"
+      ]
+    },
+    "q15": {
+      "prompt": "Siapa yang bernama Zaid?",
+      "correct": "Dokter itu",
+      "wrong": [
+        "Tetangga itu",
+        "Orang ketiga",
+        "Tidak dapat ditentukan"
+      ]
     },
     "q4": {
-      "prompt": "Dua jenis بدل mana yang membutuhkan ضمير yang kembali kepada المبدل منه?"
+      "prompt": "Dua jenis mana yang memerlukan kata ganti (“-nya”) yang merujuk ke belakang?",
+      "correct": "Bagian, dan sesuatu yang terkait",
+      "wrong": [
+        "Hal yang sama, dan ralat",
+        "Hal yang sama, dan bagian",
+        "Ralat, dan sesuatu yang terkait"
+      ]
     },
-    "q5": {
-      "prompt": "Ketuk بدل-nya"
+    "q16": {
+      "prompt": "Raja yang mana? Ketuk بدل"
     },
-    "q6": {
-      "prompt": "Ketuk المبدل منه"
+    "q17": {
+      "prompt": "Adab siapa? Ketuk مبدل منه"
+    },
+    "q7": {
+      "text": "جَاءَ أَبُوكَ مُحَمَّدٌ — Ayahmu, Muhammad, datang. Ayahmu adalah pelaku: {فاعل}. مُحَمَّدٌ menyebutnya lagi: {بدل}. Keduanya orang yang sama: {كل من كل}."
     },
     "q8": {
-      "text": "Jenis-jenis بدل: {^كل من كل}, {^بعض من كل}, {^اشتمال}, dan {^غلط}"
+      "text": "Empat jenis بدل, hal yang sama, bagian, sesuatu yang terkait, ralat: {^كل من كل}, {^بعض من كل}, {^اشتمال}, {^غلط}."
     },
-    "q9": {
-      "text": "Lengkapi dari «رُبُع» beserta ضمير: «قَرَأْتُ الكِتَابَ {ربعه}»"
+    "q18": {
+      "text": "Aku membaca buku itu, **setengahnya**. Gabungkan نِصْف (setengah) dengan ـهُ (-nya):\nقَرَأْتُ الكِتَابَ {نصفه}"
     },
     "q10": {
-      "text": "تابع yang menjadi tujuan pembicaraan tanpa perantara adalah {البدل/بدل}"
+      "text": "Kata pengikut yang sebenarnya dimaksud, tanpa kata sambung di antaranya. Apa namanya dalam bahasa Arab? {البدل/بدل}"
     },
-    "q11": {
-      "text": "Lengkapi dari «ثُلُثَانِ» sebagai مضاف kepada الهاء: «أَكَلْتُ الرَّغِيفَ {ثلثيه}»"
+    "q19": {
+      "text": "Aku melihat rumah tua itu, **pintunya**. Gabungkan بَاب (pintu) dengan ـهُ (-nya):\nرَأَيْتُ البَيْتَ القَدِيمَ {بابه}"
     },
     "q12": {
-      "prompt": "Bagaimana harakat kata yang ditandai?"
+      "prompt": "“Aku memberi salam kepada temanmu, Khalid.” Bentuk Khalid mana yang tepat?"
     }
   },
   "summary": [
@@ -114,38 +152,67 @@
       "table": {
         "head": [
           "Jenis",
-          "Hubungannya",
+          "Hubungannya dengan kata pertama",
           "Contoh"
         ],
         "rows": [
           [
             "كل من كل",
-            "sama persis",
-            "حَضَرَ أَخُوكَ **زَيْدٌ**"
+            "sama",
+            "وَصَلَ أَخُوكَ **زَيْدٌ** — Saudaramu, Zaid, tiba."
           ],
           [
             "بعض من كل",
             "bagiannya",
-            "أَكَلْتُ الرَّغِيفَ **ثُلُثَهُ**"
+            "أَكَلْتُ الخُبْزَ **نِصْفَهُ** — Aku makan roti itu, setengahnya."
           ],
           [
-            "الاشتمال",
-            "berhubungan, bukan bagian",
-            "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ**"
+            "اشتمال",
+            "terkait, tetapi bukan bagian",
+            "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ** — Zaid membuatku kagum, yaitu ilmunya."
           ],
           [
-            "الغلط",
-            "keliru ucap",
-            "رَأَيْتُ زَيْدًا **الفَرَسَ**"
+            "غلط",
+            "meralat salah ucap",
+            "اِشْتَرَيْتُ كِتَابًا **قَلَمًا** — Aku membeli buku, maksudku pena."
           ]
         ]
       }
     },
     {
       "points": [
-        "بدل adalah tujuan pembicaraan, dan mengikuti إعراب المبدل منه tanpa حرف.",
-        "بدل البعض dan بدل الاشتمال memiliki ضمير yang kembali kepada المبدل منه."
+        "بدل adalah yang sebenarnya dimaksud. Kata ini mengikuti status i‘rab kata sebelumnya tanpa kata sambung.",
+        "Bagian atau sesuatu yang terkait memerlukan kata ganti yang merujuk ke belakang."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Panglima **Khalid** mengunjungi kota itu.",
+    "e2": "Aku menghafal Al-Qur’an, **setengahnya**.",
+    "e3": "Siswa itu menyenangkanku, yaitu **adabnya**.",
+    "e4": "Aku membeli buku, **maksudku pena**.",
+    "e5": "Aku memberi salam kepada saudaramu, **Muhammad**.",
+    "e6": "Aku membaca **buku** ini."
+  },
+  "glossary": {
+    "بدل": "menyebut hal yang sama dengan kata sebelumnya",
+    "مبدل منه": "kata yang digantikan بدل",
+    "بدل كل من كل": "orang atau hal yang sama, disebut lagi",
+    "بدل بعض من كل": "sebagian dari yang baru disebut",
+    "بدل اشتمال": "sesuatu yang terkait dengannya, tetapi bukan bagiannya",
+    "بدل غلط": "meralat salah ucap",
+    "تابع": "kata yang mengikuti status i‘rab kata sebelumnya",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "ياء": "huruf ي sebagai tanda",
+    "كسرة": "harakat i (ـِ)"
+  }
 }

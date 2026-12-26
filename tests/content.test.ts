@@ -144,8 +144,8 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
   });
 });
 
-describe.each(['en', 'id'] as const)('guided lessons in %s', (locale) => {
-  it.each(lessons.filter((l) => l.unit === 1 || l.id === 'hal'))('$id explains each example and question', async (lesson) => {
+describe.each(['en', 'id'] as const)('explanations in %s', (locale) => {
+  it.each(lessons)('$id explains each example and question', async (lesson) => {
     const { content } = await loadExplanation(lesson.id, locale);
     for (const { id } of lesson.questions) expect(content.questions?.[id], id).toBeDefined();
     for (const { id, words } of lesson.examples) {

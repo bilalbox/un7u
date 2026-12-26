@@ -1,31 +1,31 @@
 {
-  "goal": "Memahami apa yang mengubah akhir kata, kapan harakatnya tampak, dan kapan dikira-kirakan (مقدَّر).",
+  "goal": "Temukan apa yang mengubah akhir kata, dan ketahui kapan perubahan itu tidak terdengar.",
   "cards": [
     {
-      "title": "الإعراب",
-      "body": "Lihat akhir katanya:\n«حَضَرَ **زَيْدٌ**»\n«رَأَيْتُ **زَيْدًا**»\n«مَرَرْتُ بِـ**زَيْدٍ**»\nAkhirnya berubah karena **عامل**-nya berubah. Inilah إعراب."
+      "title": "Akhir kata mengikuti fungsinya • الإعراب",
+      "body": "وَصَلَ **زَيْدٌ** — **Zaid** tiba.\nرَأَيْتُ **زَيْدًا** — Aku melihat **Zaid**.\nذَهَبْتُ إِلَى **زَيْدٍ** — Aku pergi kepada **Zaid**.\nSatu orang, tiga akhiran. Perubahan di akhir kata ini disebut **إعراب**."
     },
     {
-      "title": "العامل",
-      "body": "Yang menyebabkan إعراب di akhir kata:\nDalam «حَضَرَ زَيْدٌ», فعل «حضر» yang me-**رفع**-kan «زيد».\nDalam «مَرَرْتُ بِزَيْدٍ», الباء yang men-**خفض**-kannya.\nJadi, ketika meng-إعراب suatu kata, tanyakan: apa عامل-nya?"
+      "title": "Apa penyebabnya? • العامل",
+      "body": "Ada sesuatu dalam kalimat yang menuntut setiap akhiran. Penyebab ini disebut **عامل**.\n**وَصَلَ** زَيْدٌ — “tiba” memerlukan orang yang tiba, jadi kata kerja ini memberi زَيْدٌ akhiran ـٌ.\nذَهَبْتُ **إِلَى** زَيْدٍ — إِلَى memberi kata setelahnya akhiran ـٍ.\nUntuk setiap kata, tanyakan: apa yang memengaruhinya?"
     },
     {
-      "title": "لفظًا أو تقديرًا",
-      "body": "Harakat kadang tampak, kadang dikira-kirakan (مقدَّر):\npada ألف karena **تعذر** (mustahil diucapkan): «جَاءَ الفَتَى»\npada ياء dan واو karena **ثقل** (berat diucapkan): «جَاءَ القَاضِي، يَدْعُو»\nsebelum ياء المتكلم karena **مناسبة** (menyesuaikan): «هَذَا كِتَابِي»"
+      "title": "Akhiran yang tidak terdengar • مقدر",
+      "body": "Kadang sebuah kata punya إعراب, tetapi harakatnya hanya diperkirakan (**مقدر**):\nجَاءَ **الفَتَى** — **Pemuda itu** datang. Bunyi ا di akhir tidak bisa berharakat: **تعذر** (mustahil).\nجَاءَ **القَاضِي** — **Hakim itu** datang. “al-qāḍiyu” bisa diucapkan, tetapi berat: **ثقل** (berat).\nهَذَا **كِتَابِي** — Ini **bukuku**. Huruf ي (“-ku”) menuntut كسرة sebelumnya, sehingga ضمة tidak mendapat tempat: **مناسبة** (kesesuaian)."
     },
     {
-      "title": "البناء",
-      "body": "Lawan dari إعراب, yaitu akhir kata yang **selalu tetap** walaupun عامل-nya berubah.\nKetika meng-إعراب kata yang مبني, sebutkan مبني على apa dan **في محل** رفع, نصب, atau خفض, karena harakatnya tidak berubah."
+      "title": "Kata yang tetap pun punya fungsi • البناء",
+      "body": "ذَهَبْتُ إِلَى **هَؤُلَاءِ** — Aku pergi kepada **mereka ini**.\nهَؤُلَاءِ selalu berakhiran ـِ, apa pun yang memengaruhinya. Inilah **بناء**, lawan dari إعراب.\nNamun, posisinya adalah posisi kata berstatus خفض. Karena itu kita mengatakan **في محل** خفض: “menempati posisi” خفض."
     }
   ],
   "matn": "إعراب adalah perubahan akhir kata karena berbedanya عوامل yang masuk padanya, baik perubahan itu diucapkan maupun dikira-kirakan.",
   "glosses": {
     "e1": [
-      "datang",
+      "tiba",
       "pemuda itu"
     ],
     "e2": [
-      "memutuskan",
+      "memutuskan perkara",
       "hakim itu",
       "dengan adil"
     ],
@@ -43,71 +43,80 @@
       "mereka ini"
     ],
     "e6": [
-      "takut kepada",
-      "orang mukmin",
-      "Tuhannya"
+      "lupa",
+      "anak kecil itu",
+      "pelajaran itu"
     ]
   },
   "why": {
-    "q1": "إعراب ada di akhir kata, dan sebabnya adalah perbedaan عامل.",
-    "q2": "Akhirnya ألف, dan ألف sama sekali tidak dapat menerima harakat.",
-    "q3": "Sebenarnya bisa diucapkan pada ياء, tetapi berat.",
-    "q4": "فتحة itu ringan, maka kita mengatakan «رأيتُ القاضيَ».",
-    "q5": "Akhirnya selalu كسرة, sedangkan «القاضي» dan «الفتى» itu معرب dengan harakat yang مقدَّر.",
-    "q6": "الأسماء الموصولة itu مبني, dan «الذي» menempati محل رفع sebagai فاعل.",
-    "q7": "ياء menuntut كسرة sebelumnya, maka akhir kata sudah ditempati olehnya.",
-    "q8": "بناء adalah lawan dari إعراب.",
-    "q9": "Karena ألف tidak dapat menerima harakat.",
-    "q10": "Sulit diucapkan, maka dikira-kirakan (مقدَّر).",
-    "q11": "«جاء» membutuhkan فاعل, sedangkan «رأيت» membutuhkan مفعول به."
+    "q12": "زَيْدٌ, زَيْدًا, زَيْدٍ: perubahannya di akhir kata dan disebabkan oleh عامل. Jika akhirnya tetap, itu disebut بناء.",
+    "q2": "Mūsā berakhir dengan ā panjang. Coba tambahkan bunyi “u”: tidak bisa. ضمة hanya diperkirakan.",
+    "q13": "“al-qāḍiyu” bisa diucapkan, tetapi terasa berat, sehingga harakatnya dihilangkan. Huruf ي ini bagian dari katanya, bukan “-ku”.",
+    "q4": "رَأَيْتُ القَاضِيَ — Aku melihat hakim itu. فتحة ringan, jadi diucapkan. ضمة dan كسرة berat pada huruf ي.",
+    "q5": "هَؤُلَاءِ (mereka ini) selalu berakhiran ـِ. القَاضِي dan الفَتَى tampak tetap, tetapi keduanya معرب: harakatnya hanya diperkirakan.",
+    "q14": "Orang yang kulihat di pasar telah tiba. الَّذِي (orang yang) tidak pernah berubah. Siapa yang tiba? Dia, jadi kata ini menempati posisi فاعل.",
+    "q15": "Yang terdengar adalah ṣadīq**ī**, bukan ṣadīq**u**. كسرة sebelum “-ku” menempati tempat ضمة.",
+    "q8": "Setiap kata Arab termasuk salah satunya. بناء tetap seperti tembok, sedangkan إعراب berubah.",
+    "q16": "تعذر berarti “tidak mungkin”. Alasan ini menyembunyikan ketiga harakat: ضمة, فتحة, dan كسرة.",
+    "q17": "ثقل berarti “berat”. Alasan ini menyembunyikan ضمة dan كسرة, tetapi tidak menyembunyikan فتحة yang ringan.",
+    "q18": "“Datang” memerlukan pelaku: مُحَمَّدٌ. “Aku melihat” sudah punya pelaku, yaitu “aku”, dan memerlukan orang yang dilihat: مُحَمَّدًا."
   },
   "questions": {
-    "q1": {
+    "q12": {
       "prompt": "Apa itu إعراب?",
-      "correct": "Perubahan akhir kata karena perbedaan عامل",
+      "correct": "Akhir kata berubah karena ada yang memengaruhinya",
       "wrong": [
-        "Akhir kata yang selalu tetap",
-        "Perubahan awal kata karena perbedaan makna",
-        "Pengetahuan tentang arti kata"
+        "Akhir kata selalu tetap",
+        "Awal kata berubah sesuai maknanya",
+        "Mengetahui arti kata"
       ]
     },
     "q2": {
-      "prompt": "Mengapa ضمة tidak tampak di sini?"
+      "prompt": "جَاءَ مُوسَى — Musa datang. Mengapa ضمة pada pelakunya tidak terdengar?",
+      "correct": "Huruf ا di akhir tidak bisa berharakat (تعذر)",
+      "wrong": [
+        "Berat diucapkan (ثقل)",
+        "Harus sesuai dengan huruf ي “-ku” (مناسبة)",
+        "Katanya مبني"
+      ]
     },
-    "q3": {
-      "prompt": "Mengapa ضمة tidak tampak di sini?"
+    "q13": {
+      "prompt": "حَكَمَ القَاضِي — Hakim itu memutuskan perkara. Mengapa ضمة pada القَاضِي tidak terdengar?",
+      "correct": "Berat diucapkan pada huruf ي (ثقل)",
+      "wrong": [
+        "Tidak mungkin ada harakat di sana (تعذر)",
+        "Harus sesuai dengan huruf ي “-ku” (مناسبة)",
+        "Katanya مبني"
+      ]
     },
     "q4": {
-      "prompt": "Harakat mana yang tampak pada ياء kata «القاضي»?",
-      "correct": "الفتحة",
-      "wrong": [
-        "الضمة",
-        "الكسرة",
-        "Tidak ada harakat yang tampak"
-      ]
+      "prompt": "القَاضِي — hakim itu. Harakat mana yang terdengar pada huruf ي di akhirnya?"
     },
     "q5": {
       "prompt": "Kata mana yang مبني?"
     },
-    "q6": {
+    "q14": {
       "prompt": "Ketuk اسم yang مبني"
     },
+    "q15": {
+      "text": "سَافَرَ صَدِيقِي — Temanku bepergian. صَدِيق adalah pelaku, jadi berstatus {مرفوع}. ضمة pada kata ini hanya diperkirakan ({المقدرة}) karena huruf ي “-ku” menuntut كسرة yang sesuai ({المناسبة})."
+    },
     "q8": {
-      "text": "Akhir kata yang selalu tetap disebut {البناء}, dan perubahannya karena perbedaan عامل disebut {الإعراب}"
+      "text": "Jika akhir kata tidak pernah berubah, itu disebut {البناء}. Jika berubah karena ada yang memengaruhinya, itu disebut {الإعراب}."
     },
-    "q9": {
-      "text": "Penghalang tampaknya harakat pada ألف kata «الهُدَى» adalah {التعذر/تعذر}"
+    "q16": {
+      "text": "الفَتَى (pemuda itu) berakhir dengan bunyi ا. Harakat tidak mungkin ada di situ. Ketik nama Arab untuk alasan ini: {التعذر/تعذر}"
     },
-    "q10": {
-      "text": "Penghalang tampaknya ضمة pada ياء kata «الدَّاعِي» adalah {الثقل/ثقل}"
+    "q17": {
+      "text": "القَاضِي (hakim itu) bisa berharakat ضمة pada huruf ي, tetapi berat diucapkan. Ketik nama Arab untuk alasan ini: {الثقل/ثقل}"
     },
-    "q11": {
-      "prompt": "Apa yang membuat akhir «محمد» berbeda dalam «جَاءَ مُحَمَّدٌ» dan «رَأَيْتُ مُحَمَّدًا»?",
-      "correct": "Perbedaan عامل",
+    "q18": {
+      "prompt": "جَاءَ مُحَمَّدٌ — Muhammad datang. رَأَيْتُ مُحَمَّدًا — Aku melihat Muhammad. Apa yang mengubah akhirannya?",
+      "correct": "Yang memengaruhinya berbeda (العامل)",
       "wrong": [
-        "Perbedaan arti kamusnya",
-        "Perbedaan jumlah huruf",
-        "Karena ia مبني"
+        "Orangnya berbeda",
+        "Jumlah hurufnya berbeda",
+        "Katanya مبني"
       ]
     }
   },
@@ -115,45 +124,79 @@
     {
       "table": {
         "head": [
-          "Akhirnya",
-          "Yang مقدَّر",
-          "Sebab",
+          "Akhir kata",
+          "Yang tidak terdengar",
+          "Alasan",
           "Contoh"
         ],
         "rows": [
           [
-            "ألف",
-            "semua",
-            "التعذر",
-            "الفَتَى"
+            "bunyi ا",
+            "semua harakat",
+            "تعذر: mustahil",
+            "الفَتَى — pemuda itu"
           ],
           [
-            "ياء",
+            "ي",
             "ضمة, كسرة",
-            "الثقل",
-            "القَاضِي"
+            "ثقل: berat",
+            "القَاضِي — hakim itu"
           ],
           [
-            "واو",
-            "الضمة",
-            "الثقل",
-            "يَدْعُو"
+            "و",
+            "ضمة",
+            "ثقل: berat",
+            "يَدْعُو — ia memanggil"
           ],
           [
-            "sebelum ياء المتكلم",
-            "semua",
-            "المناسبة",
-            "كِتَابِي"
+            "ي “-ku”",
+            "semua harakat",
+            "مناسبة: kesesuaian",
+            "كِتَابِي — bukuku"
           ]
         ]
       }
     },
     {
       "points": [
-        "إعراب: perubahan akhir kata karena **عامل**.",
-        "بناء: akhir kata selalu tetap, maka kita mengatakan «في محل كذا».",
-        "فتحة tampak pada ياء dan واو karena ringan."
+        "إعراب: akhir kata berubah karena ada **عامل**.",
+        "بناء: akhir kata tetap, jadi kita mengatakan في محل: menempati posisi رفع, نصب, atau خفض.",
+        "فتحة ringan sehingga tetap terdengar pada ي dan و: رَأَيْتُ القَاضِيَ — Aku melihat hakim itu."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "**Pemuda itu** tiba.",
+    "e2": "**Hakim itu** memutuskan perkara dengan adil.",
+    "e3": "Aku melihat **hakim itu**.",
+    "e4": "Ini **bukuku**.",
+    "e5": "Aku memberi salam **kepada mereka ini**.",
+    "e6": "Anak kecil itu **lupa** pelajarannya."
+  },
+  "glossary": {
+    "إعراب": "akhir kata berubah sesuai fungsinya",
+    "بناء": "akhir kata tidak pernah berubah",
+    "عامل": "kata yang menyebabkan perubahan akhir kata",
+    "مقدر": "diperkirakan, tidak terdengar",
+    "تعذر": "huruf ا tidak bisa berharakat",
+    "ثقل": "harakatnya berat diucapkan",
+    "مناسبة": "huruf ي (“-ku”) menuntut كسرة sebelumnya",
+    "في محل": "menempati posisi رفع, نصب, atau خفض",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "مفعول به": "objek langsung",
+    "منصوب": "berstatus نصب",
+    "فتحة": "harakat a (ـَ)",
+    "مبتدأ": "pokok pembicaraan",
+    "خبر المبتدأ": "keterangan tentang مبتدأ",
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم إشارة": "kata tunjuk: “ini”, “itu”",
+    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
+    "ضمة": "harakat u (ـُ)"
+  }
 }

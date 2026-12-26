@@ -1,30 +1,30 @@
 {
-  "goal": "Mengenal حروف الخفض beserta maknanya.",
+  "goal": "Pelajari pengaruh kata kecil **dari, ke, di atas, di, dengan, seperti**, dan **demi** pada kata benda setelahnya.",
   "cards": [
     {
-      "title": "Tiga sebab خفض",
-      "body": "**الحرف**: «مِنَ البَيْتِ».\n**الإضافة**: «بَابُ البَيْتِ».\n**التبعية** kepada yang مخفوض: «مِنَ البَيْتِ الكَبِيرِ»."
+      "title": "Tiga sebab ـِ",
+      "body": "**Ada حرف sebelumnya**: مِنَ البَيْت**ِ** — dari rumah itu.\n**إضافة**: بَابُ البَيْت**ِ** — pintu rumah itu.\n**Mengikuti kata benda yang مخفوض**: مِنَ البَيْتِ الكَبِير**ِ** — dari rumah besar itu.\nKetiganya sudah kamu kenal. Pelajaran ini membahas yang pertama."
     },
     {
-      "title": "Makna حروف الخفض (1)",
-      "body": "**مِنْ** untuk ابتداء (titik awal).\n**إِلَى** untuk انتهاء (titik akhir).\n**عَنْ** untuk مجاوزة (menjauh).\n**عَلَى** untuk استعلاء (di atas).\n**فِي** untuk ظرفية (di dalam)."
+      "title": "Maknanya (1)",
+      "body": "**مِنْ** — dari: tempat mulai (الابتداء)\n**إِلَى** — ke, sampai: tempat berakhir (الانتهاء)\n**عَنْ** — menjauh dari, tentang: meninggalkan sesuatu (المجاوزة)\n**عَلَى** — di atas: berada di atas (الاستعلاء)\n**فِي** — di, dalam: tempat atau waktu yang memuatnya (الظرفية)\nIni makna dasarnya. Masing-masing punya makna lain."
     },
     {
-      "title": "Makna حروف الخفض (2)",
-      "body": "**رُبَّ** untuk تقليل atau تكثير (sedikit atau banyak), dan hanya men-خفض-kan نكرة.\n**الباء** untuk تعدية dan استعانة (dengan alat).\n**الكاف** untuk تشبيه (seperti).\n**اللام** untuk ملك dan استحقاق (milik)."
+      "title": "Maknanya (2)",
+      "body": "**رُبَّ** رَجُلٍ — banyak lelaki, atau sedikit lelaki: رُبَّ hanya masuk pada نكرة.\n**بِـ**القَلَمِ — **dengan** pena: alat yang membantu (الاستعانة). Atau menghubungkan kata kerja dengan objeknya (التعدية): ذَهَبْتُ **بِـ**الطِّفْلِ, aku **membawa** anak itu.\n**كَـ**الأَسَدِ — **seperti** singa (التشبيه)\n**لِـ**زَيْدٍ — **milik** Zaid (الملك), atau hak seseorang (الاستحقاق): الحَمْدُ **لِـ**لهِ."
     },
     {
-      "title": "القسم, واو رُبَّ, مُذْ, dan مُنْذُ",
-      "body": "**الواو**, **الباء**, dan **التاء** untuk sumpah.\n**واو رُبَّ**: «وَلَيْلٍ كَمَوْجِ البَحْرِ».\n**مُذْ** dan **مُنْذُ** untuk waktu: «مَا رَأَيْتُهُ مُنْذُ يَوْمِ الجُمُعَةِ»."
+      "title": "Sumpah dan waktu",
+      "body": "**وَ**اللهِ, **بِـ**اللهِ, **تَـ**اللهِ — **Demi** Allah! Ketiganya untuk bersumpah.\n**وَ**لَيْلٍ كَمَوْجِ البَحْرِ — **Betapa banyak** malam seperti ombak laut. وَ ini menggantikan رُبَّ (واو رُبَّ). Baris ini berasal dari sebuah syair.\nمَا رَأَيْتُهُ **مُنْذُ** يَوْمِ الجُمُعَةِ — Aku tidak melihatnya **sejak** hari Jumat. مُذْ dan مُنْذُ berarti “sejak” atau “selama”."
     }
   ],
-  "matn": "المخفوضات ada tiga macam: yang مخفوض karena حرف, yang مخفوض karena إضافة, dan yang mengikuti kata yang مخفوض. Yang مخفوض karena حرف adalah yang di-خفض-kan oleh «مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ», الباء, الكاف, dan اللام, oleh حروف القسم, yaitu الواو, الباء, dan التاء, oleh واو رُبَّ, serta oleh «مُذْ» dan «مُنْذُ».",
+  "matn": "المخفوضات ada tiga macam: yang مخفوض karena حرف, yang مخفوض karena إضافة, dan yang mengikuti kata yang مخفوض. Yang مخفوض karena حرف adalah yang diberi خفض oleh «مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ», الباء, الكاف, dan اللام, oleh حروف القسم, yaitu الواو, الباء, dan التاء, oleh واو رُبَّ, serta oleh «مُذْ» dan «مُنْذُ».",
   "glosses": {
     "e1": [
       "bepergian",
-      "jemaah haji itu",
+      "orang tua itu",
       "dari",
-      "Madinah",
+      "desa itu",
       "ke",
       "Makkah"
     ],
@@ -54,119 +54,163 @@
     ]
   },
   "why": {
-    "q1": "Zaid diserupakan dengan singa dalam keberanian.",
-    "q2": "Rumah itu miliknya.",
-    "q3": "«رُبَّ» hanya masuk pada نكرة dan men-خفض-kannya.",
-    "q4": "Titik awal dengan «من» dan titik akhir dengan «إلى».",
-    "q5": "Di-خفض-kan oleh حرف خفض «في».",
-    "q6": "Ia علم yang مؤنث, maka لا ينصرف.",
-    "q7": "Inilah makna asal حرف-حرف itu.",
-    "q8": "Inilah pembagian dalam matan.",
-    "q9": "جمع المذكر السالم itu مخفوض dengan ياء.",
-    "q10": "الأسماء الخمسة itu مخفوض dengan ياء.",
-    "q11": "«عن» untuk مجاوزة (menjauh).",
-    "q12": "Ia menjadi جواب القسم, dan التاء dalam «تالله» adalah حرف قسم."
+    "q1": "Zaid seperti singa: berani seperti singa.",
+    "q13": "Mobil itu milik Khalid. Bahasa Indonesia memakai “milik”.",
+    "q3": "“Betapa banyak” memerlukan kata umum, “teman”, bukan “teman itu” atau “Zaid”. Dan رُبَّ memberinya ـٍ.",
+    "q4": "مِنْ menunjukkan tempat mulai, إِلَى menunjukkan tempat berakhir.",
+    "q14": "Ikan itu tidur di laut. فِي (di) membuat البَحْرِ berharakat ـِ. السَّمَكُ adalah pelakunya.",
+    "q15": "Lelaki itu bepergian dari desa ke Damaskus. إِلَى menyebabkan خفض, tetapi nama kota ini tidak menerima ـِ: tanda خفض di sini ـَ.",
+    "q7": "Perhatikan arti namanya: ابتداء “permulaan”, انتهاء “akhir”, استعلاء “berada di atas”, ظرف “wadah”.",
+    "q8": "Beginilah pembagian dalam matn.",
+    "q9": "Setelah عَلَى kata bendanya مخفوض, dan jamak ini menunjukkannya dengan ي: المُعَلِّمِينَ.",
+    "q10": "Setelah مِنْ statusnya خفض. Lima kata khusus menunjukkannya dengan ي: أَبِيهِ.",
+    "q16": "عَنْ. Setelah سَأَلَ (bertanya) artinya “tentang”.",
+    "q17": "Demi Allah, sungguh aku akan membantu orang sakit itu! نَّ di akhir berarti “sungguh”, dan membuat akhiran kata kerja tetap dengan ـَ. Tidak ada penyebab نصب di sini."
   },
   "questions": {
     "q1": {
-      "prompt": "Apa makna الكاف?"
+      "prompt": "Apa makna كَـ?",
+      "correct": "Seperti apa Zaid (التشبيه)",
+      "wrong": [
+        "Siapa pemiliknya (الملك)",
+        "Sumpah (القسم)",
+        "Berada di atas (الاستعلاء)"
+      ]
     },
-    "q2": {
-      "prompt": "Apa makna اللام?"
+    "q13": {
+      "prompt": "Apa makna لِـ?",
+      "correct": "Siapa pemiliknya (الملك)",
+      "wrong": [
+        "Alasannya (التعليل)",
+        "Sumpah (القسم)",
+        "Tempat berakhir (الانتهاء)"
+      ]
     },
     "q3": {
-      "prompt": "اسم mana yang benar setelah «رُبَّ»?"
+      "prompt": "“**Betapa banyak** teman yang setia …” Mana yang benar setelah رُبَّ?"
     },
     "q4": {
-      "prompt": "حرف mana yang cocok untuk mengisi bagian kosong?"
+      "prompt": "“Aku berjalan dari rumah **ke** masjid.” Kata mana yang tepat?"
     },
-    "q5": {
-      "prompt": "Ketuk اسم yang مخفوض"
+    "q14": {
+      "prompt": "Di dalam apa? Ketuk kata benda yang مخفوض"
     },
-    "q6": {
-      "prompt": "Ketuk اسم yang مخفوض dengan فتحة"
+    "q15": {
+      "prompt": "Satu kata benda setelah حرف خفض berakhiran ـَ. Ketuk kata itu"
     },
     "q7": {
-      "text": "من {للابتداء}, إلى {للانتهاء}, على {للاستعلاء}, dan في {للظرفية}"
+      "text": "مِنْ (dari) menunjukkan tempat mulai: {للابتداء}. إِلَى (ke) menunjukkan tempat berakhir: {للانتهاء}. عَلَى (di atas) menunjukkan posisi di atas: {للاستعلاء}. فِي (di) menunjukkan tempat atau waktu yang memuatnya: {للظرفية}."
     },
     "q8": {
-      "text": "المخفوضات ada tiga: yang مخفوض {^بالحرف}, yang مخفوض {^بالإضافة}, dan yang {تابع} للمخفوض"
+      "text": "Kata benda menjadi مخفوض karena salah satu dari tiga sebab. Ada kata kecil seperti “dari” sebelumnya, atau kata itu melengkapi kata benda lain (“pintu **rumah itu**”): {^بالحرف}, {^بالإضافة}. Atau mengikuti kata benda yang sudah مخفوض: ia {تابع}."
     },
     "q9": {
-      "text": "Lengkapi dengan bentuk جمع dari «المُعَلِّم»: «سَلَّمْتُ عَلَى {المعلمين/معلمين}»"
+      "text": "Aku memberi salam kepada **para guru**. Ubah المُعَلِّم menjadi jamak setelah عَلَى:\nسَلَّمْتُ عَلَى {المعلمين/معلمين}"
     },
     "q10": {
-      "text": "Lengkapi dari «أَب» sebagai مضاف kepada الهاء: «أَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}»"
+      "text": "Anak itu mengambil uang dari **ayahnya**. Gabungkan أَب dengan ـهُ (-nya):\nأَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}"
     },
-    "q11": {
-      "text": "Lengkapi dengan حرف خفض yang bermakna مجاوزة: «رَمَيْتُ السَّهْمَ {عن} القَوْسِ»"
+    "q16": {
+      "text": "Aku bertanya **tentang** jalan itu. Kata kecil mana yang berarti “tentang, menjauh dari”?\nسَأَلْتُ {عن} الطَّرِيقِ"
     },
-    "q12": {
-      "prompt": "Apa إعراب kata yang ditandai?"
+    "q17": {
+      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "حرف",
-          "Makna",
+          "Kata",
+          "Maknanya",
           "Contoh"
         ],
         "rows": [
           [
             "مِنْ",
-            "الابتداء",
-            "مِنَ البَيْتِ"
+            "permulaan (الابتداء)",
+            "مِنَ البَيْتِ — dari rumah"
           ],
           [
             "إِلَى",
-            "الانتهاء",
-            "إِلَى المَسْجِدِ"
+            "akhir (الانتهاء)",
+            "إِلَى المَسْجِدِ — ke masjid"
           ],
           [
             "عَنْ",
-            "المجاوزة",
-            "عَنِ القَوْسِ"
+            "meninggalkan, tentang (المجاوزة)",
+            "عَنِ الطَّرِيقِ — tentang jalan itu"
           ],
           [
             "عَلَى",
-            "الاستعلاء",
-            "عَلَى الكُرْسِيِّ"
+            "berada di atas (الاستعلاء)",
+            "عَلَى الأَرْضِ — di atas tanah"
           ],
           [
             "فِي",
-            "الظرفية",
-            "فِي الدَّارِ"
+            "tempat atau waktu yang memuat (الظرفية)",
+            "فِي البَيْتِ — di rumah"
           ],
           [
             "رُبَّ",
-            "التقليل, التكثير",
-            "رُبَّ رَجُلٍ"
+            "sedikit atau banyak",
+            "رُبَّ رَجُلٍ — betapa banyak lelaki"
           ],
           [
-            "الباء",
-            "الاستعانة, التعدية",
-            "بِالقَلَمِ"
+            "بِـ",
+            "alat (الاستعانة), atau penghubung ke objek (التعدية)",
+            "بِالقَلَمِ — dengan pena"
           ],
           [
-            "الكاف",
-            "التشبيه",
-            "كَالأَسَدِ"
+            "كَـ",
+            "kemiripan (التشبيه)",
+            "كَالأَسَدِ — seperti singa"
           ],
           [
-            "اللام",
-            "الملك, الاستحقاق",
-            "لِزَيْدٍ"
+            "لِـ",
+            "kepemilikan (الملك), hak (الاستحقاق)",
+            "لِزَيْدٍ — milik Zaid"
           ]
         ]
       }
     },
     {
       "points": [
-        "حروف القسم: الواو, الباء, dan التاء. Untuk waktu: مُذْ dan مُنْذُ.",
-        "Sebab خفض ada tiga: الحرف, الإضافة, dan التبعية."
+        "Untuk bersumpah: وَ, بِـ, تَـ (demi …). Untuk waktu: مُذْ, مُنْذُ (sejak, selama).",
+        "Tiga sebab خفض: حرف, إضافة, atau mengikuti kata benda yang مخفوض."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "Orang tua itu bepergian **dari desa ke Makkah**.",
+    "e2": "Ilmu itu **seperti cahaya**.",
+    "e3": "Segala puji **bagi Allah**.",
+    "e4": "Aku menulis **dengan pena**.",
+    "e5": "**Demi pena**, sesungguhnya ilmu adalah kemuliaan!",
+    "e6": "Aku tidak tidur **sejak dua hari**."
+  },
+  "glossary": {
+    "حرف خفض": "kata depan, seperti “ke” atau “di”",
+    "اسم مخفوض": "kata benda setelah kata depan",
+    "للابتداء": "tempat mulai: “dari”",
+    "للانتهاء": "tempat berakhir: “ke, sampai”",
+    "الملك": "pemiliknya: “milik”",
+    "التشبيه": "kemiripan: “seperti”",
+    "الاستعانة": "alat yang membantu: “dengan” pena",
+    "القسم": "sumpah: “demi …”",
+    "فعل ماضٍ": "kata kerja lampau",
+    "فاعل": "pelaku",
+    "مرفوع": "berstatus رفع",
+    "ضمة": "harakat u (ـُ)",
+    "مخفوض": "berstatus خفض",
+    "كسرة": "harakat i (ـِ)",
+    "فتحة": "harakat a (ـَ)",
+    "مبتدأ": "pokok pembicaraan",
+    "حرف توكيد": "partikel yang menegaskan kalimat",
+    "اسم «إنّ»": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya",
+    "منصوب": "berstatus نصب",
+    "خبر «إنّ»": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya",
+    "حرف نفي": "partikel ingkar: “tidak”",
+    "ياء": "huruf ي sebagai tanda"
+  }
 }

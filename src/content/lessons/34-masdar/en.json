@@ -1,21 +1,21 @@
 {
-  "goal": "Know المفعول المطلق and its three purposes.",
+  "goal": "Say “he rejoiced **with real joy**”: repeat the action as a noun, for one of three reasons.",
   "cards": [
     {
-      "title": "المصدر",
-      "body": "What comes third in the تصريف: «كَتَبَ يَكْتُبُ **كِتَابَةً**». When its فعل gives it نصب, it is called **المفعول المطلق**."
+      "title": "A noun that names an action • المصدر",
+      "body": "صَبَرَ — he was patient. صَبْر — **patience**.\nكَتَبَ — he wrote. كِتَابَة — **writing**.\nA noun like this names the action itself, without saying who or when. It comes from the same root as the verb. When it follows its own verb and is منصوب, it is called **المفعول المطلق**:\nفَرِحَ **فَرَحًا** — He rejoiced **with real joy**."
     },
     {
-      "title": "Three purposes",
-      "body": "**توكيد الفعل** (stressing the act): «حَفِظْتُ الدَّرْسَ حِفْظًا».\n**بيان النوع** (showing the kind): «سِرْتُ سَيْرَ الصَّالِحِينَ».\n**بيان العدد** (showing the number): «سَجَدْتُ سَجْدَتَيْنِ»."
+      "title": "Really, in what way, how many times?",
+      "body": "حَفِظْتُ الدَّرْسَ **حِفْظًا** — I **really** memorised the lesson. It stands alone: it makes the verb stronger.\nمَشَيْتُ **مَشْيَ الأَسَدِ** — I walked **like a lion**. Something follows it: it says in what way.\nسَجَدْتُ **سَجْدَتَيْنِ** — I bowed down **twice**. It gives a number."
     },
     {
-      "title": "لفظي ومعنوي",
-      "body": "**اللفظي**: it shares the letters of its فعل: «فَرِحَ فَرَحًا».\n**المعنوي**: it has the meaning of its فعل but different letters: «جَلَسْتُ قُعُودًا»."
+      "title": "Same letters, or only the same meaning",
+      "body": "فَرِحَ **فَرَحًا** — the same root letters, ف ر ح: **لفظي**.\nجَلَسْتُ **قُعُودًا** — I sat down, **sitting**. قُعُود also means “sitting”, but it has other letters: **معنوي**."
     },
     {
-      "title": "Not every مصدر is a مفعول مطلق",
-      "body": "In «**العِلْمُ** نَافِعٌ» it is a مبتدأ, and in «أُحِبُّ **الصِّدْقَ**» it is a مفعول به. A مفعول مطلق must get its نصب from a فعل with the same letters or the same meaning."
+      "title": "The same noun can do other jobs",
+      "body": "**الصَّبْرُ** جَمِيلٌ — **Patience** is beautiful. Here it is the مبتدأ.\nأُحِبُّ **الصَّبْرَ** — I love **patience**. What do I love? It is the مفعول به.\nصَبَرْتُ **صَبْرًا** — I was **truly** patient. Only here does it repeat its own verb: مفعول مطلق."
     }
   ],
   "matn": "The مصدر is the اسم that is منصوب and comes third when you go through the forms of the فعل, such as «ضَرَبَ يَضْرِبُ ضَرْبًا» (he hit, he hits, hitting). It is of two kinds, لفظي and معنوي. If it matches its فعل in its letters, it is لفظي, such as «قَتَلْتُهُ قَتْلًا» (literally: I killed him a killing). If it matches its فعل in meaning but not in letters, it is معنوي, such as «جَلَسْتُ قُعُودًا» (literally: I sat a sitting) and «قُمْتُ وُقُوفًا» (literally: I stood a standing).",
@@ -26,104 +26,148 @@
       "with (real) joy"
     ],
     "e2": [
-      "leapt",
-      "the soldier",
-      "the leap",
+      "walked",
+      "the commander",
+      "the walk",
       "(of) a lion"
     ],
     "e3": [
-      "struck",
-      "the clock",
-      "two strokes"
+      "bowed down",
+      "the Muslim",
+      "two bows"
     ],
     "e4": [
-      "I stood up",
-      "standing"
+      "I sat down",
+      "sitting"
     ],
     "e5": [
       "was patient",
-      "the patient",
+      "the sick man",
       "(with) patience",
       "beautiful"
     ]
   },
   "why": {
-    "q1": "It shows the number of blows.",
-    "q2": "The مصدر is described, so it shows the kind of effort.",
-    "q3": "It comes alone, with no description, إضافة, or number.",
-    "q4": "«قعودًا» has the meaning of its فعل but a different wording.",
-    "q5": "It is a مصدر that shares the letters of its فعل. As for «الغني», it is a مفعول به.",
-    "q6": "It is a مصدر, but it has neither the wording nor the meaning of «يحب». It is what the liking falls on.",
-    "q7": "The مصدر is مضاف, so it shows its kind.",
-    "q8": "As in the matn.",
-    "q9": "«أكرم يُكرم إكرامًا».",
-    "q10": "«انطلق ينطلق انطلاقًا».",
-    "q11": "It is a مفعول مطلق that shows the number, منصوب with ياء."
+    "q12": "The man bowed down twice. سَجْدَتَيْنِ is dual: two bows.",
+    "q13": "The student rejoiced greatly: “with strong joy”. The describing word شَدِيدًا tells what kind.",
+    "q3": "The child really slept. نَوْمًا stands alone, with no description, no “of” and no number. It only makes the verb stronger.",
+    "q4": "قُعُود and جُلُوس both mean “sitting”. جُلُوسًا has the letters of جَلَسَ, so it is لفظي. مَسْرُورًا (happy) says how he was, and يَوْمًا (for a day) says how long.",
+    "q14": "The guest truly thanked the rich man. شُكْرًا (thanks) has the letters of شَكَرَ. الغَنِيَّ is whom he thanked: مفعول به.",
+    "q15": "Allah loves patience. What does Allah love? Patience: the object. It names an action, but not the action of its own verb, “love”.",
+    "q16": "“The joy **of children**”: the added word tells us what kind of joy.",
+    "q8": "فَرِحَ فَرَحًا shares the letters. جَلَسْتُ قُعُودًا shares only the meaning “sit”.",
+    "q9": "أَكْرَمَ → إِكْرَام, “honouring”. After its own verb it is منصوب: إِكْرَامًا.",
+    "q17": "فَهِمَ → فَهْم, “understanding”. منصوب: فَهْمًا, written with ا.",
+    "q18": "It is منصوب, so the dual takes ي: سَجْدَتَيْنِ."
   },
   "questions": {
-    "q1": {
-      "prompt": "What is the purpose of المفعول المطلق here?"
+    "q12": {
+      "prompt": "What does the marked word tell us?",
+      "correct": "How many times",
+      "wrong": [
+        "In what way",
+        "That it really happened",
+        "For what reason"
+      ]
     },
-    "q2": {
-      "prompt": "What is the purpose of المفعول المطلق here?"
+    "q13": {
+      "prompt": "What do the marked words tell us?",
+      "correct": "What kind of joy",
+      "wrong": [
+        "How many times",
+        "Only that it really happened",
+        "When it happened"
+      ]
     },
     "q3": {
-      "prompt": "What is the purpose of المفعول المطلق here?"
+      "prompt": "What does the marked word tell us?",
+      "correct": "That it really happened",
+      "wrong": [
+        "In what way",
+        "How many times",
+        "Where"
+      ]
     },
     "q4": {
-      "prompt": "Which sentence has a مفعول مطلق معنوي?"
+      "prompt": "In which one does the added noun have the verb’s meaning, but not its letters (معنوي)?"
     },
-    "q5": {
-      "prompt": "Tap المفعول المطلق"
+    "q14": {
+      "prompt": "Tap the noun that repeats its own verb"
     },
-    "q6": {
-      "prompt": "What is the إعراب of the marked word?"
+    "q15": {
+      "prompt": "What role and case does the marked word have?"
+    },
+    "q16": {
+      "text": "فَرِحَ فَرَحَ الأَطْفَالِ — He rejoiced the way children do. The second word, فَرَحَ, is a مفعول {مطلق}, and {منصوب}. It says in what way: بيان {النوع}."
     },
     "q8": {
-      "text": "If the مصدر matches the {لفظ} of its فعل, it is لفظي. If it matches only its {معناه}, it is {معنوي}"
+      "text": "If the noun shares the {لفظ} (the letters) of its verb, it is لفظي. If it shares only {معناه} (its meaning), it is {معنوي}."
     },
     "q9": {
-      "text": "Write the مصدر of this فعل: «أَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}»"
+      "text": "Zayd **truly** honoured his guest. Add the noun that names the action. Hint: verbs like أَكْرَمَ give the pattern إِفْعَال:\nأَكْرَمَ زَيْدٌ ضَيْفَهُ {إكراما}"
     },
-    "q10": {
-      "text": "Write the مصدر of this فعل: «انْطَلَقَ العَدَّاءُ {انطلاقا}»"
+    "q17": {
+      "text": "The boy **really** understood the lesson. Add the noun that names the action. Hint: keep the three letters of فَهِمَ, on the pattern of صَبْر:\nفَهِمَ الوَلَدُ الدَّرْسَ {فهما}"
     },
-    "q11": {
-      "text": "Make «سَجْدَة» مثنى: «سَجَدَ المُصَلِّي {سجدتين}»"
+    "q18": {
+      "text": "The imam bowed down **twice**. Make سَجْدَة (one bow) dual:\nسَجَدَ الإِمَامُ {سجدتين}"
     }
   },
   "summary": [
     {
       "table": {
         "head": [
-          "Purpose",
-          "How to know it",
+          "It says …",
+          "How you know",
           "Example"
         ],
         "rows": [
           [
-            "توكيد الفعل",
-            "the مصدر is alone",
-            "حَفِظْتُ **حِفْظًا**"
+            "“really”",
+            "it stands alone",
+            "حَفِظْتُ **حِفْظًا** — I really memorised it."
           ],
           [
-            "بيان النوع",
-            "described or مضاف",
-            "سِرْتُ **سَيْرَ** الصَّالِحِينَ"
+            "in what way",
+            "a description or “of …” follows",
+            "مَشَيْتُ **مَشْيَ** الأَسَدِ — I walked like a lion."
           ],
           [
-            "بيان العدد",
-            "shows a number",
-            "سَجَدْتُ **سَجْدَتَيْنِ**"
+            "how many times",
+            "it shows a number",
+            "سَجَدْتُ **سَجْدَتَيْنِ** — I bowed down twice."
           ]
         ]
       }
     },
     {
       "points": [
-        "**لفظي**: it shares the letters of its فعل. **معنوي**: it shares only the meaning: «جَلَسْتُ **قُعُودًا**».",
-        "Not every مصدر is a مفعول مطلق: in «أُحِبُّ **الصِّدْقَ**» it is a مفعول به."
+        "**لفظي** has the letters of its verb. **معنوي** has only the meaning: جَلَسْتُ **قُعُودًا** — I sat, sitting.",
+        "A noun that names an action can do other jobs: in أُحِبُّ **الصَّبْرَ** (I love patience) it is the object."
       ]
     }
-  ]
+  ],
+  "translations": {
+    "e1": "The one who succeeded rejoiced **with real joy**.",
+    "e2": "The commander walked **like a lion**.",
+    "e3": "The Muslim bowed down **twice**.",
+    "e4": "I **sat right** down.",
+    "e5": "The sick man was patient, **with beautiful patience**."
+  },
+  "glossary": {
+    "مصدر": "a noun that names an action: “patience”, “writing”",
+    "مفعول مطلق": "the verb’s own action, named as a noun: “with real joy”",
+    "مفعول به": "direct object",
+    "منصوب": "in the state of نصب",
+    "فعل ماضٍ": "past-tense verb",
+    "فاعل": "doer",
+    "مرفوع": "in the state of رفع",
+    "ضمة": "u vowel (ـُ)",
+    "فتحة": "a vowel (ـَ)",
+    "مضاف إليه": "the second noun in “X of Y”",
+    "مخفوض": "in the state of خفض",
+    "كسرة": "i vowel (ـِ)",
+    "ياء": "the letter ي as a sign",
+    "نعت": "adjective describing a noun"
+  }
 }
