@@ -46,7 +46,7 @@
   "why": {
     "q12": "The child is playing in the house. يَلْعَبُ is an action, and it tells you it is happening now or later. That makes it a فعل.",
     "q13": "The man travelled to the city. إِلَى means “to”, and we ask at once: to where? Its meaning shows only with المَدِينَةِ.",
-    "q14": "The child did not go out. الطِّفْلُ (the child) names someone and says nothing about when. لَمْ is a حرف and يَخْرُجْ is a فعل.",
+    "q14": "The child did not go out. الطِّفْلُ (the child) names someone and says nothing about when. لَمْ is a حرف and يَخْرُجِ is a فعل.",
     "q4": "كِتَاب (book) and كَتَبَ (he wrote) both mean something by themselves. Only كَتَبَ tells you when.",
     "q15": "A thing (house), an idea (knowledge) and a description (beautiful) are all اسم. The other groups hide خَرَجَ (he went out), عَنْ (about) and يَقْرَأُ (he reads).",
     "q16": "It asks someone to do something, so it is a command: فعل أمر. “He sat” is جَلَسَ, and “he sits” is يَجْلِسُ.",
@@ -179,7 +179,7 @@
     "مفعول به": "direct object",
     "منصوب": "in the state of نصب",
     "فتحة": "a vowel (ـَ)",
-    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
     "مجزوم": "in the state of جزم",
     "سكون": "no vowel (ـْ)"
   }

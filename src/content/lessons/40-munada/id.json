@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "Memanggil seseorang",
-      "body": "**يَا** زَيْد**ُ** — **Wahai** Zaid!\nيَا adalah kata panggil yang paling sering dipakai. Yang lebih lama: أَيَا, هَيَا, أَيْ, dan huruf أَ. Orang yang dipanggil disebut **منادى**.\nMemanggil itu seperti berkata “aku memanggil Zaid”, maka setiap منادى menempati posisi نصب. Tetapi tidak semuanya menampakkannya."
+      "body": "**يَا** زَيْد**ُ** — **Wahai** Zaid!\nيَا adalah kata panggil yang paling sering dipakai. Yang lain adalah أَيَا, هَيَا, أَيْ, dan huruf أَ. Orang yang dipanggil disebut **منادى**.\nMemanggil itu seperti berkata “aku memanggil Zaid”, maka setiap منادى menempati posisi نصب. Tetapi tidak semuanya menampakkannya."
     },
     {
       "title": "مفرد di sini berarti “satu kata saja”",
@@ -180,13 +180,13 @@
     "علم": "nama, seperti “Zaid”",
     "نكرة مقصودة": "kata benda umum untuk orang tertentu yang dimaksud",
     "شبيه بالمضاف": "kata yang maknanya dilengkapi kata setelahnya, tanpa إضافة",
-    "مضاف": "kata pertama dalam “X milik Y”",
+    "مضاف": "kata pertama dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
     "مبني": "kata yang akhirnya tetap",
-    "في محل": "menempati posisi رفع, نصب, atau خفض",
+    "في محل": "menempati posisi رفع, نصب, خفض, atau جزم",
     "منصوب": "berstatus نصب",
     "فعل أمر": "kata perintah, seperti “tulislah!”",
     "فتحة": "harakat a (ـَ)",
-    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مضاف إليه": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
     "مخفوض": "berstatus خفض",
     "كسرة": "harakat i (ـِ)",
     "مفعول به": "objek langsung"

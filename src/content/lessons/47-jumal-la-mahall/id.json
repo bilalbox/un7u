@@ -183,7 +183,7 @@
     }
   ],
   "translations": {
-    "e1": "**Sesungguhnya Kami** telah memberimu Al-Kautsar.",
+    "e1": "**Sesungguhnya Kami telah memberimu Al-Kautsar.**",
     "e2": "Orang yang **bersungguh-sungguh** berhasil.",
     "e3": "Kakekku, **semoga Allah merahmatinya**, adalah orang alim.",
     "e4": "Demi Allah, **sungguh aku akan membantu** orang miskin itu!",
@@ -199,7 +199,7 @@
     "جواب الشرط": "kata kerja jawaban: bagian “maka”",
     "حرف توكيد": "partikel yang menegaskan kalimat",
     "فعل ماضٍ": "kata kerja lampau",
-    "مفعول به ثان": "objek kedua: keterangan tentang objek pertama",
+    "مفعول به ثان": "objek kedua pada kata kerja yang membutuhkan dua objek",
     "منصوب": "berstatus نصب",
     "فتحة": "harakat a (ـَ)",
     "فاعل": "pelaku",

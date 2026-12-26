@@ -11,7 +11,7 @@
     },
     {
       "title": "Other tenses do the same",
-      "body": "يَكُونُ الجَوُّ بَارِدًا — The weather **is (sometimes)** cold.\nكُنْ صَادِقًا — **Be** truthful!\nOnly لَيْسَ (is not) and مَا دَامَ (as long as) have just one form."
+      "body": "يَكُونُ الجَوُّ بَارِدًا — The weather **is (sometimes)** cold.\nكُنْ صَادِقًا — **Be** truthful!\nOnly لَيْسَ (is not) and مَا دَامَ (as long as) have only the past tense."
     },
     {
       "title": "A pronoun, a phrase, a sentence",
@@ -56,7 +56,7 @@
     "q14": "المُدِيرُ has ـُ: the sentence is about the manager. صَدِيقَ has ـَ: that is what he was, “friend of the doctor”.",
     "q15": "Your father was Zayd’s teacher. أَبُوكَ has و, so the sentence is about your father, although he comes last. مُعَلِّمَ has ـَ: it is the خبر, put first.",
     "q2": "صَارَ المَاءُ بَارِدًا — The water became cold. لَيْسَ is “is not”, بَاتَ “spent the night”, مَا دَامَ “as long as”.",
-    "q3": "We say يَكُونُ, يُصْبِحُ and يَصِيرُ, but لَيْسَ (is not) has only this form.",
+    "q3": "We say يَكُونُ, يُصْبِحُ and يَصِيرُ, but لَيْسَ (is not) has only the past tense.",
     "q16": "Your father was in the room. The phrase “in the room” is the خبر and comes first. أَبُوكَ still has و.",
     "q17": "The child was sad all night in the house. حَزِينًا is what we learn about the child: ـً.",
     "q18": "Who was busy? I was: ـتُ. مَشْغُولًا is what I was, so it is the خبر: ـً.",
@@ -167,7 +167,7 @@
     {
       "points": [
         "The noun stays **مرفوع**, the خبر becomes **منصوب**: كَانَ الجَوُّ بَارِدًا — the weather was cold.",
-        "يَكُونُ (is, will be) and كُنْ (be!) do the same. لَيْسَ and مَا دَامَ have only one form."
+        "يَكُونُ (is, will be) and كُنْ (be!) do the same. لَيْسَ and مَا دَامَ have only the past tense."
       ]
     }
   ],

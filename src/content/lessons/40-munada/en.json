@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "Calling someone",
-      "body": "**يَا** زَيْد**ُ** — **O** Zayd!\nيَا is by far the most common word for calling. Older ones are أَيَا, هَيَا, أَيْ and the letter أَ. The person called is the **منادى**.\nCalling is like saying “I call Zayd”, so every منادى stands in the position of نصب. But not every one shows it."
+      "body": "**يَا** زَيْد**ُ** — **O** Zayd!\nيَا is by far the most common word for calling. Other ones are أَيَا, هَيَا, أَيْ and the letter أَ. The person called is the **منادى**.\nCalling is like saying “I call Zayd”, so every منادى stands in the position of نصب. But not every one shows it."
     },
     {
       "title": "مفرد here means “just one word”",
@@ -182,7 +182,7 @@
     "شبيه بالمضاف": "a word completed by what follows, without إضافة",
     "مضاف": "the first noun in “X of Y”",
     "مبني": "a word whose ending stays fixed",
-    "في محل": "in the place of a رفع, نصب or خفض word",
+    "في محل": "in the place of رفع, نصب, خفض or جزم",
     "منصوب": "in the state of نصب",
     "فعل أمر": "command, such as “write!”",
     "فتحة": "a vowel (ـَ)",

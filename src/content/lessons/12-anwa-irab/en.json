@@ -153,7 +153,7 @@
   "glossary": {
     "رفع": "the state of doers and topics; basic sign ـُ",
     "نصب": "the state of objects; basic sign ـَ",
-    "خفض": "the state after a preposition; basic sign ـِ",
+    "خفض": "the state after a preposition or in “X of Y”; basic sign ـِ",
     "جزم": "a state of the فعل مضارع; basic sign ـْ",
     "فعل مضارع": "verb for the present or future",
     "مرفوع": "in the state of رفع",
@@ -164,7 +164,7 @@
     "فتحة": "a vowel (ـَ)",
     "حرف نفي": "negative particle: “not”",
     "ضمة مقدرة": "an implied u vowel, not heard",
-    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
+    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
     "مجزوم": "in the state of جزم",
     "سكون": "no vowel (ـْ)",
     "فعل ماضٍ": "past-tense verb",

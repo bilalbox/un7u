@@ -53,8 +53,8 @@
     "e5": [
       "aku mengunjungi",
       "sekolah-sekolah itu",
-      "selain",
-      "dari",
+      "(ma)",
+      "kecuali",
       "sebuah sekolah"
     ]
   },
@@ -189,9 +189,9 @@
     "منصوب": "berstatus نصب",
     "فتحة": "harakat a (ـَ)",
     "حرف نفي": "partikel ingkar: “tidak”",
-    "بدل": "menyebut hal yang sama dengan kata sebelumnya",
+    "بدل": "kata yang menggantikan, merinci, atau menyebut bagian dari kata sebelumnya",
     "مفعول به": "objek langsung",
-    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مضاف إليه": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
     "مخفوض": "berstatus خفض",
     "كسرة": "harakat i (ـِ)",
     "حرف مصدري": "membuat kata kerja setelahnya berfungsi sebagai kata benda",

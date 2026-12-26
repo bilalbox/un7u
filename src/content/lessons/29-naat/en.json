@@ -11,7 +11,7 @@
     },
     {
       "title": "What must match",
-      "body": "**Case**: فِي بَيْت**ٍ** جَدِيد**ٍ** — in a new house\n**ال or no ال**: **ال**بَيْتُ **ال**جَدِيدُ — the new house\n**Masculine or feminine, one, two or many**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — two hardworking female students"
+      "body": "**Case**: فِي بَيْت**ٍ** جَدِيد**ٍ** — in a new house\n**Definite or indefinite** (e.g., ال or no ال): **ال**بَيْتُ **ال**جَدِيدُ — the new house\n**Masculine or feminine, one, two or many**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — two hardworking female students"
     },
     {
       "title": "A man **whose mother** is generous",
@@ -19,7 +19,7 @@
     },
     {
       "title": "“The hardworking student” or “the student is hardworking”?",
-      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — the hardworking student … Both have ال: a نعت. You are still waiting for the news.\nالطَّالِبُ مُجْتَهِدٌ — The student **is** hardworking. Only the first has ال: a خبر. The sentence is complete."
+      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — the hardworking student … Both are definite: a نعت. You are still waiting for the news.\nالطَّالِبُ مُجْتَهِدٌ — The student **is** hardworking. Only the first is definite: a خبر. The sentence is complete."
     }
   ],
   "matn": "The نعت follows the منعوت in its رفع, نصب, and خفض, and in being معرفة or نكرة. You say «قَامَ زَيْدٌ العَاقِلُ» (Zayd the wise stood up), «رَأَيْتُ زَيْدًا العَاقِلَ» (I saw Zayd the wise), and «مَرَرْتُ بِزَيْدٍ العَاقِلِ» (I passed by Zayd the wise).",
@@ -111,7 +111,7 @@
       "prompt": "Which one means “a house **whose rooms** are spacious” (نعت سببي)?"
     },
     "q7": {
-      "text": "A نعت copies its noun in case ({الإعراب}), and in having ال or not ({التعريف} والتنكير). The ordinary kind also copies gender (النوع) and number ({العدد})."
+      "text": "A نعت copies its noun in case ({الإعراب}), and in being definite or indefinite ({التعريف} والتنكير). The ordinary kind also copies gender (النوع) and number ({العدد})."
     },
     "q8": {
       "text": "أَكْرَمْتُ رَجُلًا كَرِيمًا — I honoured a generous man. رَجُلًا is whom I honoured: {مفعول به}. كَرِيمًا says what kind of man: {نعت}. It copies رَجُلًا, so it is {منصوب}."
@@ -146,7 +146,7 @@
             "from the noun before"
           ],
           [
-            "ال or no ال",
+            "Definite / indefinite",
             "from the noun before",
             "from the noun before"
           ],

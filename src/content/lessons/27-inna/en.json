@@ -90,7 +90,7 @@
       "correct": "The doctor’s friend is a teacher",
       "wrong": [
         "The doctor is a teacher",
-        "The doctor has a teacher as well as a friend",
+        "The teacher is the doctor’s friend (and the sentence is about the teacher)",
         "The doctor is a friend of the teacher"
       ]
     },

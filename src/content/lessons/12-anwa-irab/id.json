@@ -153,7 +153,7 @@
   "glossary": {
     "رفع": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ",
     "نصب": "status objek; tanda asalnya ـَ",
-    "خفض": "status setelah kata depan; tanda asalnya ـِ",
+    "خفض": "status setelah kata depan atau kata kedua dalam “X Y”; tanda asalnya ـِ",
     "جزم": "status فعل مضارع; tanda asalnya ـْ",
     "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
     "مرفوع": "berstatus رفع",
@@ -164,7 +164,7 @@
     "فتحة": "harakat a (ـَ)",
     "حرف نفي": "partikel ingkar: “tidak”",
     "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
-    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "حرف نفي وجزم": "“tidak” (untuk lampau), dan menyebabkan جزم",
     "مجزوم": "berstatus جزم",
     "سكون": "tanpa harakat (ـْ)",
     "فعل ماضٍ": "kata kerja lampau",
@@ -173,7 +173,7 @@
     "مخفوض": "berstatus خفض",
     "كسرة": "harakat i (ـِ)",
     "مبتدأ": "pokok pembicaraan",
-    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مضاف إليه": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
     "خبر المبتدأ": "keterangan tentang مبتدأ"
   }
 }

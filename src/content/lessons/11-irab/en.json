@@ -11,7 +11,7 @@
     },
     {
       "title": "The ending you can’t hear • مقدر",
-      "body": "Sometimes the word has إعراب but its vowel is only implied (**مقدر**):\nجَاءَ **الفَتَى** — **The young man** came. The final ا sound can’t carry a vowel: **تعذر** (impossible).\nجَاءَ **القَاضِي** — **The judge** came. “al-qāḍiyu” is possible but heavy: **ثقل** (heaviness).\nهَذَا **كِتَابِي** — This is **my book**. The ي of “my” needs a كسرة before it, and that takes the place of the ضمة: **مناسبة** (matching)."
+      "body": "Sometimes the word has إعراب but its vowel is only implied (**مقدر**):\nجَاءَ **الفَتَى** — **The young man** came. The final ا sound can’t carry a vowel: **تعذر** (impossible).\nجَاءَ **القَاضِي** — **The judge** came. “al-qāḍiyu” is possible but heavy: **ثقل** (heaviness).\nهَذَا **كِتَابِي** — This is **my book**. The ي of “my” needs a كسرة before it, leaving no room for the ضمة: **مناسبة** (matching)."
     },
     {
       "title": "Fixed words still have a job • البناء",
@@ -55,7 +55,7 @@
     "q4": "رَأَيْتُ القَاضِيَ — I saw the judge. A فتحة is light, so it is pronounced. ضمة and كسرة are heavy on ي.",
     "q5": "هَؤُلَاءِ (these people) always ends in ـِ. القَاضِي and الفَتَى may look fixed, but they are معرب: their vowels are only implied.",
     "q14": "The one I saw in the market arrived. الَّذِي (the one who) never changes. Who arrived? He did, so it is in the place of a فاعل.",
-    "q15": "You hear ṣadīq**ī**, not ṣadīq**u**. The كسرة before “my” takes the place where the ضمة would be.",
+    "q15": "You hear ṣadīq**ī**, not ṣadīq**u**. The كسرة before “my” blocks the ضمة from appearing.",
     "q8": "Every Arabic word is one or the other. بناء is like a wall, and إعراب moves.",
     "q16": "تعذر means “being impossible”. It hides all three vowels: ضمة, فتحة and كسرة.",
     "q17": "ثقل means “heaviness”. It hides ضمة and كسرة, but not the light فتحة.",
@@ -181,7 +181,7 @@
     "تعذر": "the ا cannot carry a vowel",
     "ثقل": "the vowel would be hard to say",
     "مناسبة": "the ي of “my” needs a كسرة before it",
-    "في محل": "in the place of a رفع, نصب or خفض word",
+    "في محل": "in the place of رفع, نصب, خفض or جزم",
     "فعل ماضٍ": "past-tense verb",
     "فاعل": "doer",
     "مرفوع": "in the state of رفع",

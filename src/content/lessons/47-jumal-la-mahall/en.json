@@ -183,7 +183,7 @@
     }
   ],
   "translations": {
-    "e1": "**Indeed We** have given you al-Kawthar.",
+    "e1": "**Indeed We have given you al-Kawthar.**",
     "e2": "The one who **worked hard** succeeded.",
     "e3": "My grandfather, **may Allah have mercy on him**, was a scholar.",
     "e4": "By Allah, **I will surely help** the poor man!",
@@ -199,7 +199,7 @@
     "جواب الشرط": "the “then” verb: the result",
     "حرف توكيد": "particle that stresses the sentence",
     "فعل ماضٍ": "past-tense verb",
-    "مفعول به ثان": "the second object: what is said about the first",
+    "مفعول به ثان": "the second object of a verb that takes two",
     "منصوب": "in the state of نصب",
     "فتحة": "a vowel (ـَ)",
     "فاعل": "doer",

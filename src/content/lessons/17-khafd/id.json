@@ -83,7 +83,7 @@
       "prompt": "Apa tanda خفض pada kata yang ditandai?"
     },
     "q13": {
-      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — Aku membaca di sekolah-sekolah kota itu. مَدَارِس biasanya memakai ـَ. Mengapa di sini ـِ?",
+      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — Aku membaca di sekolah-sekolah kota itu. Dalam خفض, مَدَارِس biasanya memakai ـَ. Mengapa di sini ـِ?",
       "correct": "Karena disandarkan pada “kota itu” (مضاف)",
       "wrong": [
         "Karena bisa menerima تنوين",
@@ -172,7 +172,7 @@
     "e7": "Direktur itu memberi salam **kepada para siswi**."
   },
   "glossary": {
-    "خفض": "status setelah kata depan; tanda asalnya ـِ",
+    "خفض": "status setelah kata depan atau kata kedua dalam “X Y”; tanda asalnya ـِ",
     "نيابة": "menggantikan tanda asal",
     "لا ينصرف": "tidak memiliki تنوين dan memakai ـَ untuk خفض",
     "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",

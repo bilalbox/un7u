@@ -83,7 +83,7 @@
       "prompt": "What is the sign of خفض in the marked word?"
     },
     "q13": {
-      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — I read in the schools of the city. مَدَارِس usually takes ـَ. Why ـِ here?",
+      "prompt": "قَرَأْتُ فِي مَدَارِسِ المَدِينَةِ — I read in the schools of the city. In خفض, مَدَارِس usually takes ـَ. Why ـِ here?",
       "correct": "Because “of the city” follows it (مضاف)",
       "wrong": [
         "Because it can take تنوين",
@@ -172,7 +172,7 @@
     "e7": "The manager greeted **the female students**."
   },
   "glossary": {
-    "خفض": "the state after a preposition; basic sign ـِ",
+    "خفض": "the state after a preposition or in “X of Y”; basic sign ـِ",
     "نيابة": "standing in for the basic sign",
     "لا ينصرف": "takes no تنوين and uses ـَ for خفض",
     "الأسماء الخمسة": "five nouns, such as أَب and أَخ, that take letters as signs",

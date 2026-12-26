@@ -11,7 +11,7 @@
     },
     {
       "title": "Jika katanya tidak disebutkan",
-      "body": "الكِتَابُ **عَلَى المَكْتَبِ** — Buku itu **di atas meja**.\nTidak ada kata kerja tempatnya bergantung. Bahasa Arab memahami kata yang tidak pernah diucapkan: **كَائِنٌ**, “ada”, atau **اِسْتَقَرَّ**, “berada”: buku itu **berada** di atas meja.\nIni terjadi jika frasanya menjadi خبر, نعت, حال, atau صلة."
+      "body": "الكِتَابُ **عَلَى المَكْتَبِ** — Buku itu **di atas meja**.\nTidak ada kata kerja tempatnya bergantung. Bahasa Arab memahami kata yang tidak pernah diucapkan: **كَائِنٌ**, “ada”, atau **اِسْتَقَرَّ**, “berada”: buku itu **berada** di atas meja.\nIni terjadi jika frasanya menjadi خبر, نعت, حال, atau صلة (untuk صلة, yang dipahami hanya kata kerja اِسْتَقَرَّ, bukan كَائِنٌ)."
     },
     {
       "title": "Kaidahnya sama dengan kalimat",
@@ -182,7 +182,7 @@
     "خبر": "keterangan tentang pokok pembicaraan",
     "نعت": "kata sifat yang menerangkan kata benda",
     "حال": "keadaan seseorang saat perbuatan terjadi",
-    "مضاف إليه": "kata kedua dalam “X milik Y”",
+    "مضاف إليه": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
     "فعل ماضٍ": "kata kerja lampau",
     "فاعل": "pelaku",
     "مرفوع": "berstatus رفع",

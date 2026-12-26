@@ -46,7 +46,7 @@
   "why": {
     "q12": "Anak kecil itu sedang bermain di rumah. يَلْعَبُ adalah tindakan dan menunjukkan masa kini atau nanti. Jadi, kata ini termasuk فعل.",
     "q13": "Lelaki itu bepergian ke kota. إِلَى berarti “ke”, dan kita langsung bertanya: ke mana? Maknanya baru jelas bersama المَدِينَةِ.",
-    "q14": "Anak kecil itu tidak keluar. الطِّفْلُ (anak kecil itu) menyebut seseorang dan tidak menunjukkan waktu. لَمْ termasuk حرف dan يَخْرُجْ termasuk فعل.",
+    "q14": "Anak kecil itu tidak keluar. الطِّفْلُ (anak kecil itu) menyebut seseorang dan tidak menunjukkan waktu. لَمْ termasuk حرف dan يَخْرُجِ termasuk فعل.",
     "q4": "كِتَاب (buku) dan كَتَبَ (dia telah menulis) sama-sama bermakna sendiri. Hanya كَتَبَ yang menunjukkan waktu.",
     "q15": "Benda (rumah), gagasan (ilmu), dan sifat (indah) semuanya termasuk اسم. Kelompok lain memuat خَرَجَ (dia keluar), عَنْ (tentang), dan يَقْرَأُ (dia membaca).",
     "q16": "Kata ini menyuruh seseorang melakukan sesuatu, jadi termasuk فعل أمر. “Dia telah duduk” adalah جَلَسَ, dan “dia sedang duduk” adalah يَجْلِسُ.",
@@ -179,7 +179,7 @@
     "مفعول به": "objek langsung",
     "منصوب": "berstatus نصب",
     "فتحة": "harakat a (ـَ)",
-    "حرف نفي وجزم": "“(belum) tidak”, dan menyebabkan جزم",
+    "حرف نفي وجزم": "“tidak” (untuk lampau), dan menyebabkan جزم",
     "مجزوم": "berstatus جزم",
     "سكون": "tanpa harakat (ـْ)"
   }

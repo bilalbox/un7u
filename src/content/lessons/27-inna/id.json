@@ -90,7 +90,7 @@
       "correct": "Teman dokter itu seorang guru",
       "wrong": [
         "Dokter itu seorang guru",
-        "Dokter itu punya guru dan teman",
+        "Guru itu teman dokter (dan kalimatnya tentang guru)",
         "Dokter itu teman seorang guru"
       ]
     },
