@@ -49,6 +49,14 @@
     <span class="sample-small" aria-hidden="true">أَعْرِبْ</span>
   </a>
 
+  <a class="drills" href="#examples">
+    <span>
+      <b>{ui.examples}</b>
+      <Mixed text={ui.examplesLine} />
+    </span>
+    <Icon name="search" />
+  </a>
+
   {const overall = $derived(meanMastery(lessons))}
   <section class="mastery" aria-labelledby="mastery-title">
     <div class="line">
@@ -141,7 +149,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 0.625rem;
     padding: 1rem 1.25rem;
     border-radius: 0.75rem;
     background: var(--tint);
@@ -156,7 +164,7 @@
   }
 
   .mastery {
-    margin-bottom: 1.5rem;
+    margin: 2rem 0 1.5rem;
   }
   .mastery h2 {
     font-size: 1.125rem;

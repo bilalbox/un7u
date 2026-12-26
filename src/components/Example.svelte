@@ -2,7 +2,6 @@
   import { untrack } from 'svelte';
   import type { Example, Locale } from '../content/types';
   import { stateOf } from '../lib/irab';
-  import { settings } from '../lib/settings.svelte';
   import { partsOf } from '../lib/signs';
   import { term } from '../lib/terms';
   import { ui } from '../ui';
@@ -29,9 +28,8 @@
   let tapped = $state<number[]>([]);
   const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
-  const signs = $derived(settings.marks === 'signs');
-  /** In colour, a word whose phrase holds the place, not the word itself, stays plain. */
-  const caseState = $derived(word && (!signs || partsOf(word).length > 0) ? stateOf(word.irab) : null);
+  /** A word whose phrase holds the place, not the word itself, stays plain. */
+  const caseState = $derived(word && partsOf(word).length > 0 ? stateOf(word.irab) : null);
   const guide = $derived(glossary && word?.guide);
 
   function pick(i: number) {
@@ -55,7 +53,7 @@
 {/if}
 <div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
   {#if word}
-    <p class={['word', { signs }]}>{#if signs}<Signed {word} />{:else if guide?.[3]}{word.text.slice(0, -guide[3].length)}<span>{guide[3]}</span>{:else}{word.text}{/if}</p>
+    <p class="word"><Signed {word} /></p>
     {#if guide && glossary}
       <dl lang={glossLang} dir="ltr">
         <dt>{ui.wordRole}</dt>
@@ -128,15 +126,6 @@
   }
   .word {
     font: 700 1.75rem/1.8 var(--naskh);
-    color: var(--c, var(--ink));
-  }
-  .word.signs {
-    color: var(--ink);
-  }
-  .word > span {
-    background: var(--tint);
-    text-decoration: underline;
-    text-underline-offset: 0.3em;
   }
   .translation {
     margin-bottom: 0.75rem;

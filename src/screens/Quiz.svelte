@@ -9,18 +9,21 @@
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { PASS, answer, drillQuiz, masteries, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
+  import { PASS, answer, drillQuiz, masteries, practiceQuiz, quizOf, reviewQuiz, saveQuiz } from '../lib/progress.svelte';
+  import { search } from '../lib/examples.svelte';
   import { localize, type Item } from '../lib/questions';
   import { dirOf } from '../lib/text';
   import { settings } from '../lib/settings.svelte';
   import { term } from '../lib/terms';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
-  /** Quiz of one lesson, an i'rab drill, or (with neither) a review of due questions. */
-  let { lesson, drill }: { lesson?: Lesson; drill?: Collection } = $props();
+  /** Quiz of one lesson, an i'rab drill, practice on examples, or (with none) a review of due questions. */
+  let { lesson, drill, practice = false }: { lesson?: Lesson; drill?: Collection; practice?: boolean } = $props();
 
-  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : reviewQuiz());
-  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : ui.reviewTitle));
+  const make = () => (lesson ? quizOf(lesson) : drill ? drillQuiz(drill) : practice ? practiceQuiz(search.practise) : reviewQuiz());
+  const title = $derived((lesson && term(lesson.title)) ?? (drill ? ui.collections[drill] : practice ? ui.examples : ui.reviewTitle));
+
+  const back = $derived(practice ? 'examples' : '');
 
   const opening = untrack(make);
   let queue = $state.raw<Item[]>(opening);
@@ -98,12 +101,12 @@
 
 <main class={['page', result && 'answered']}>
   {#if total === 0}
-    <TopBar label={title} done={0} total={1} />
+    <TopBar label={title} done={0} total={1} {back} />
     <h1>{title}</h1>
-    <p class="note">{drill ? ui.drillsLocked : ui.reviewEmpty}</p>
+    <p class="note">{drill ? ui.drillsLocked : practice ? ui.practiseNone : ui.reviewEmpty}</p>
     <a class="button" href="#home">{ui.home}</a>
   {:else if item}
-    <TopBar label={title} done={solved} {total} />
+    <TopBar label={title} done={solved} {total} {back} />
     {#if retry}<p class="retry">{ui.retryNote}</p>{/if}
     {#key at}
       {#await shown then q}{#if q}<Question item={q} {onanswer} />{/if}{/await}
@@ -133,7 +136,7 @@
     <div class="end">
       <p class="score">{ui.score(digits(firstTry), digits(total))}</p>
       <p>{ui.scoreLabel}</p>
-      <p class="note"><Mixed text={drill ? ui.drillDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
+      <p class="note"><Mixed text={drill ? ui.drillDone : practice ? ui.practiceDone : !lesson ? ui.reviewDone : share >= PASS ? ui.passed : ui.notPassed} /></p>
       {#if grown.length}
         <section class="grown" aria-labelledby="grown-title">
           <h2 id="grown-title">{ui.masteryGrew}</h2>
@@ -154,8 +157,12 @@
         <button class={['button', share >= PASS && following && 'quiet']} onclick={restart}>{ui.again}</button>
         {#if share < PASS}<a class="button quiet" href="#lesson-{lesson.id}">{ui.lessonAgain}</a>{/if}
       {/if}
+      {#if practice}
+        <button class="button" onclick={restart}>{ui.drillAgain}</button>
+        <a class="button quiet" href="#examples">{ui.backToExamples}</a>
+      {/if}
       {#if drill}<button class="button" onclick={restart}>{ui.drillAgain}</button>{/if}
-      <a class={['button', (lesson || drill) && 'quiet']} href="#home">{ui.home}</a>
+      <a class={['button', (lesson || drill || practice) && 'quiet']} href="#home">{ui.home}</a>
       {#if passages.length}
         <h2><Mixed text={ui.readParsing} /></h2>
         {#each passages as passage}

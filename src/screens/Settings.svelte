@@ -68,10 +68,10 @@
   {@render choice(ui.harakat, Object.entries(ui.harakatChoices), settings.harakat, (v) => (settings.harakat = v as typeof settings.harakat))}
   <p class="under">{ui.harakatNote}</p>
   {@render choice(ui.terms, Object.entries(ui.termChoices), settings.terms, (v) => (settings.terms = v as typeof settings.terms))}
-  <p class="under"><Mixed text={ui.termsNote} /></p>
+  <p class="under"><Mixed text={ui.termsNote} raw /></p>
 
   <section>
-    {@render choice(ui.marks, Object.entries(ui.marksChoices), settings.marks, (v) => (settings.marks = v as typeof settings.marks))}
+    <h2><Mixed text={ui.marks} /></h2>
     <dl>
       {#each samples.cases as word, i}
         <div>
@@ -80,17 +80,13 @@
         </div>
       {/each}
     </dl>
-    {#if settings.marks === 'signs'}
-      <p><Mixed text={ui.signsNote} /></p>
-      <dl class="unsigned">
-        {#each unsigned as kind}
-          <dt><Signed word={samples[kind]} /></dt>
-          <dd><Mixed text={ui.signsKey[kind]} /></dd>
-        {/each}
-      </dl>
-    {:else}
-      <p><Mixed text={ui.dotsNote} /></p>
-    {/if}
+    <p><Mixed text={ui.signsNote} /></p>
+    <dl class="unsigned">
+      {#each unsigned as kind}
+        <dt><Signed word={samples[kind]} /></dt>
+        <dd><Mixed text={ui.signsKey[kind]} /></dd>
+      {/each}
+    </dl>
   </section>
 
   <section>

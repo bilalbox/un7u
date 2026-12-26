@@ -1,4 +1,4 @@
-/** Outlines of the words, made by `build/shapes.ts`. Loaded only when signs are coloured. */
+/** Outlines of the words, made by `build/shapes.ts`. Loaded when the first word is shown. */
 
 export interface Shapes {
   /** Outline, then its left, bottom, right and top, in font units. */

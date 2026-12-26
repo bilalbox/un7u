@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { go } from '../lib/router.svelte';
+  import { go, type Path } from '../lib/router.svelte';
   import { digits, ui } from '../ui';
   import Icon from './Icon.svelte';
-  let { label, done, total }: { label: string; done: number; total: number } = $props();
+  let { label, done, total, back = '' }: { label: string; done: number; total: number; back?: Path } = $props();
 </script>
 
 <header>
-  <button onclick={() => go('')} aria-label={ui.close}><Icon name="close" /></button>
+  <button onclick={() => go(back)} aria-label={ui.close}><Icon name="close" /></button>
   <div
     class="track"
     role="progressbar"

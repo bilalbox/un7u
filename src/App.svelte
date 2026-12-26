@@ -4,6 +4,7 @@
   import { route } from './lib/router.svelte';
   import { applySettings } from './lib/settings.svelte';
   import Drills from './screens/Drills.svelte';
+  import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
   import Lesson from './screens/Lesson.svelte';
   import Quiz from './screens/Quiz.svelte';
@@ -32,6 +33,10 @@
     <Drills />
   {:else if at.name === 'drill'}
     <Quiz drill={at.collection} />
+  {:else if at.name === 'examples'}
+    <Examples />
+  {:else if at.name === 'practice'}
+    <Quiz practice />
   {:else if at.name === 'review'}
     <Quiz />
   {:else if !lesson}

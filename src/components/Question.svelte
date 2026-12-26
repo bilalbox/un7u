@@ -1,11 +1,14 @@
 <script lang="ts">
   import { untrack, type Snippet } from 'svelte';
   import type { ChoiceQuestion } from '../content/types';
+  import { learn } from '../lib/hints.svelte';
   import { bank, checkCloze, checkTyped, clozeGroups, findWords, parseBlanks, shuffle, type Choice, type Item } from '../lib/questions';
   import { term } from '../lib/terms';
   import { dirOf } from '../lib/text';
   import { ui } from '../ui';
+  import HowTo from './HowTo.svelte';
   import Icon from './Icon.svelte';
+  import Labels from './Labels.svelte';
   import Marked from './Marked.svelte';
   import Mixed from './Mixed.svelte';
 
@@ -18,10 +21,14 @@
   } = $props();
   const q = untrack(() => item.question);
 
+  const way = q.type === 'label' ? q.kind : q.type;
+  const inputId = $props.id();
+
   let answered = $state(false);
 
   function finish(correct: boolean, solution: string) {
     answered = true;
+    learn(way);
     onanswer(correct, solution);
   }
 
@@ -52,6 +59,8 @@
   const words = q.type === 'cloze' ? bank(q) : [];
   let placed = $state<(number | null)[]>(blanks.map(() => null));
   let marks = $state<boolean[]>([]);
+  /** The blank that the next word goes into. */
+  const next = $derived(answered ? -1 : placed.indexOf(null));
 
   function place(w: number) {
     if (answered) return;
@@ -81,6 +90,10 @@
   }
 </script>
 
+{#snippet how()}
+  {#if !answered}<HowTo {way} />{/if}
+{/snippet}
+
 {#snippet source()}
   {#if item.passage}<p class="source" lang="ar" dir="rtl">{item.passage.source}</p>{/if}
 {/snippet}
@@ -94,22 +107,28 @@
 {/snippet}
 
 {#snippet bankBlank(n: number)}{const w = $derived(placed[n])}<button
-    class={['blank', w !== null && 'full', answered && (marks[n] ? 'right' : 'wrong')]}
+    class={['blank', w !== null && 'full', n === next && 'next', answered && (marks[n] ? 'right' : 'wrong')]}
     dir="auto"
     disabled={answered || w === null}
     aria-label={w === null || w === undefined ? ui.emptyBlank : term(words[w]!)}
     onclick={() => (placed[n] = null)}>{w === null || w === undefined ? '' : term(words[w]!)}</button
   >{/snippet}
 
-{#snippet typedBlank()}<span
+{#snippet typedBlank()}<label
+    for={inputId}
     class={['blank', typed && 'full', answered && (typedRight ? 'right' : 'wrong')]}
-    dir="auto">{typed}</span
+    dir="auto">{typed}</label
   >{/snippet}
 
-{#if q.type === 'choice'}
+{#if q.type === 'label'}
+  <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
+  {@render how()}
+  <Labels question={q} onanswer={(correct) => finish(correct, '')} />
+{:else if q.type === 'choice'}
   <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
   {#if sentence}<Marked text={sentence} {quran} />{/if}
   {@render source()}
+  <div class="gap">{@render how()}</div>
   <ul class="options">
     {#each options as o, i}
       <li>
@@ -129,6 +148,7 @@
   {/if}
 {:else if q.type === 'find'}
   <h2 dir={dirOf(q.prompt)}><Mixed text={q.prompt} /></h2>
+  {@render how()}
   <div class="find" lang="ar" dir="rtl">
     {#each shown as o, i}
       {#if o.about}
@@ -144,6 +164,7 @@
   </div>
   {@render source()}
 {:else if q.type === 'cloze'}
+  {@render how()}
   {#if sentence}
     <Marked text={sentence} {quran} />
     {@render source()}
@@ -158,9 +179,11 @@
     <button class="button" disabled={placed.includes(null)} onclick={checkBank}>{ui.check}</button>
   {/if}
 {:else}
+  {@render how()}
   <form onsubmit={checkInput}>
     {@render blanksIn(typedBlank)}
     <input
+      id={inputId}
       bind:value={typed}
       readonly={answered}
       dir="rtl"
@@ -191,7 +214,9 @@
   .options {
     display: grid;
     gap: 0.625rem;
-    margin-top: 1.5rem;
+  }
+  .gap {
+    margin-top: 1.25rem;
   }
   .option {
     display: flex;
@@ -203,7 +228,7 @@
     padding: 0.6rem 1rem;
     border-radius: 0.75rem;
     background: var(--raised);
-    box-shadow: inset 0 0 0 1.5px var(--line);
+    box-shadow: inset 0 0 0 1.5px var(--control);
     font-size: 1.125rem;
   }
 
@@ -218,7 +243,7 @@
     padding: 0 0.4em;
     border-radius: 0.75rem;
     background: var(--raised);
-    box-shadow: inset 0 0 0 1.5px var(--line);
+    box-shadow: inset 0 0 0 1.5px var(--control);
   }
 
   .about {
@@ -254,6 +279,9 @@
   .full {
     background: var(--raised);
     box-shadow: inset 0 0 0 1.5px var(--ink);
+  }
+  .next {
+    box-shadow: inset 0 0 0 3px var(--ink);
   }
   .bank {
     display: flex;

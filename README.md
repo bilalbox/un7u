@@ -69,8 +69,8 @@ Two optional fields in `core.json` change how a lesson runs. `early` marks a les
 i'rab is taught, so no i'rab questions are built from its examples. `examplesFirst` shows the examples
 before the rule; each language file then has a question to think about for each one (`notice`, by example id).
 
-Write the genitive as خفض everywhere. Learners who choose الجر in the settings see it converted by
-`toJarr` in `src/lib/text.ts`; the matn stays as its author wrote it, and typed answers accept both.
+Write the genitive as خفض everywhere. The app says الجر unless the learner chooses الخفض in the settings:
+`toJarr` in `src/lib/text.ts` converts it. The matn stays as its author wrote it, and typed answers accept both.
 
 `src/content/types.ts` documents every field. Question types:
 
@@ -80,6 +80,14 @@ Write the genitive as خفض everywhere. Learners who choose الجر in the set
 | `find` | taps a word in the sentence | the word between `*…*`; `[…]` marks the word asked about |
 | `cloze` | fills blanks from a word bank | `{answer}`; `{^answer}` when blanks may be swapped |
 | `type` | types the word | `{answer/another accepted answer}` |
+
+Two more kinds are never written by hand: `src/lib/labels.ts` builds them from the examples (`LabelQuestion`).
+`roles` asks what each word of a sentence does, and `endings` asks for the final vowel of each word, given its role.
+A sentence is left out where a second answer could be defended, such as the verb after a «ما» that may be a condition
+or not. Each lesson quiz has one of each; before i'rab is taught, only the basic roles are asked.
+
+Every kind has one line on how to answer it (`how` in `src/ui/`) and a short animation (`src/components/HowTo.svelte`),
+which opens by itself until the learner has answered one question of that kind.
 
 Typed answers ignore vowel marks and hamza seats, but `ال` and the letters that carry i'rab must be
 right: `أخوك` is not `أخاك`.
@@ -115,7 +123,7 @@ new words. When the endings decide a question («من
 
 ## Showing the i'rab
 
-A word shows its i'rab as a dot at its end, or, by a setting, as its own sign in the colour of its state.
+A word shows the sign of its i'rab in the colour of its state.
 `partsOf` in `src/lib/signs.ts` reads the written i'rab and finds what to colour:
 
 - solid: the vowel mark or letter that is the sign
@@ -127,6 +135,19 @@ A phrase or clause that is في محل is left to the syntax trees. Browsers do 
 mark of a word, so `build/shapes.ts` shapes every word with HarfBuzz when the app is built and
 `src/components/Signed.svelte` draws the outlines over the real text. A word added to the content needs
 nothing more; `npm test` checks that each sign named in an i'rab is found and drawn apart from the rest.
+
+The colours are in `src/app.css`. On a light ground a coloured sign is also drawn a little thicker (`--sign-edge`),
+because a thin mark is hard to tell from the dark ink around it.
+
+## Searching the examples
+
+`src/screens/Examples.svelte` finds sentences of the lessons by a word, its translation or a grammar term, and starts
+practice on the ones it found (`practiceQuiz`). It is made not to answer the quizzes:
+
+- a result shows only the sentence and its lesson, never why it was found, and its i'rab appears word by word when tapped;
+- a sentence that a written question asks about stays closed until that lesson is complete (`askedIn`);
+- the passages of the i'rab drills are not searched;
+- only sentences of lessons that were opened are practised.
 
 ## I'rab drills
 
@@ -178,7 +199,9 @@ never refer to them as "the first" or "the second" in `why`.
 ## Storage
 
 - IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
-- localStorage (`nahw-settings`): theme, text size, explanation language and whether it was chosen.
+- localStorage (`nahw-settings`): theme, text size, term, explanation language and whether it was chosen. Raise `version`
+  when a default changes, because the defaults are saved too.
+- localStorage (`nahw-hints`): the kinds of question whose animation no longer opens by itself.
 - localStorage (`nahw-words`): which words of the warm-ups are known or missed. It is apart from IndexedDB so that
   an earlier version of the app can still open the progress.
 - Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a

@@ -105,8 +105,7 @@
             </div>
           {/if}
           {#if settings.terms === 'jarr' && lesson.matn && /خفض|مخفوض/.test(bare(lesson.matn))}
-            <!-- Not through Mixed, which would turn the term being explained into the other one. -->
-            <p class="test-out">{ui.matnTerm}</p>
+            <p class="test-out"><Mixed text={ui.matnTerm} raw /></p>
           {/if}
         {/if}
         {#if at > 0 && content.glossary}

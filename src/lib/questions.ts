@@ -3,6 +3,7 @@ import type {
   Collection,
   Explanation,
   FindQuestion,
+  LabelQuestion,
   Lesson,
   Passage,
   Question,
@@ -10,13 +11,14 @@ import type {
   Word,
 } from '../content/types';
 import { ui } from '../ui';
+import { endingsQuestion, rolesQuestion } from './labels';
 import { fadeWord, type Fade } from './harakat';
 import { bare, normalize, mixed, toJarr } from './text';
 
 /** A question as it is asked: tied to its lesson, with a key for progress. */
 export interface Item {
   key: string;
-  question: Question;
+  question: Question | LabelQuestion;
   lesson?: Lesson;
   /** Drill passage the question is about. */
   passage?: Passage;
@@ -174,8 +176,8 @@ const plain: LevelOf = () => 0;
  * construction.
  */
 export function derived(lesson: Lesson, levelOf: LevelOf = plain): Item[] {
-  if (lesson.early) return [];
-  const items: Item[] = [];
+  const items: Item[] = labels(lesson);
+  if (lesson.early) return items;
   const add = (key: string, word: Word, reveal: string, question: Question) =>
     items.push({ key: `${lesson.id}/${key}`, lesson, note: noteOf(word), reveal, question: { ...question, id: key } });
 
@@ -216,6 +218,18 @@ export function derived(lesson: Lesson, levelOf: LevelOf = plain): Item[] {
   return items;
 }
 
+/** Questions about each whole example: the role of every word, and the ending of every word that has one. */
+export function labels(lesson: Lesson): Item[] {
+  return lesson.examples.flatMap((example) =>
+    [rolesQuestion(lesson, example), endingsQuestion(lesson, example)].flatMap((q): Item[] => {
+      if (!q) return [];
+      const id = `${example.id}-${q.kind}`;
+      const note = example.words.filter((_, n) => q.words[n]!.answer).map(noteOf).join('\n');
+      return [{ key: `${lesson.id}/${id}`, lesson, note, question: { ...q, id } }];
+    }),
+  );
+}
+
 /** The i'rab quotes a word of the sentence, such as «لم». */
 function leaks(irab: string, example: Lesson['examples'][number]): boolean {
   return example.words.some((w) => bare(irab).includes(`«${bare(w.text)}»`));
@@ -227,16 +241,18 @@ export const authored = (lesson: Lesson): Item[] =>
   lesson.questions.map((question) => ({ key: `${lesson.id}/${question.id}`, lesson, question }));
 
 /**
- * A lesson quiz: every written question, up to two i'rab questions from the
- * examples, and one on the governor.
+ * A lesson quiz: every written question, and from the examples one question on
+ * i'rab, one on the governor, one on the roles of a sentence and one on its endings.
  */
 export function lessonQuiz(lesson: Lesson, levelOf?: LevelOf): Item[] {
   const extra = shuffle(derived(lesson, levelOf));
-  const isGovernor = (i: Item) => i.key.endsWith('-by');
+  const one = (kind: RegExp) => extra.filter((i) => kind.test(i.key)).slice(0, 1);
   return spread([
     ...authored(lesson),
-    ...extra.filter((i) => !isGovernor(i)).slice(0, 2),
-    ...extra.filter(isGovernor).slice(0, 1),
+    ...one(/-(irab|word)$/),
+    ...one(/-by$/),
+    ...one(/-roles$/),
+    ...one(/-endings$/),
   ]);
 }
 

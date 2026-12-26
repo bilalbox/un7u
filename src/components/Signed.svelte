@@ -1,15 +1,13 @@
 <script lang="ts">
   /**
-   * A word with its i'rab shown the way the learner chose: a coloured dot, or its
-   * sign in the colour of its state. In colour, solid is a sign that is there;
-   * hollow is a built word or pronoun that has none and only holds the place.
+   * A word with the sign of its i'rab in the colour of its state. Solid is a sign
+   * that is there; hollow is a built word or pronoun that has none and only holds
+   * the place. Until the outlines are loaded the word is plain.
    */
   import type { Word } from '../content/types';
-  import { stateOf, type State } from '../lib/irab';
-  import { settings } from '../lib/settings.svelte';
+  import type { State } from '../lib/irab';
   import { drawingOf, shapes, type Glyph } from '../lib/shapes.svelte';
   import { partsOf } from '../lib/signs';
-  import Dotted from './Dotted.svelte';
 
   let { word, shown = true }: { word: Pick<Word, 'text' | 'irab' | 'guide'>; shown?: boolean } = $props();
 
@@ -19,7 +17,7 @@
   const RING = 140;
   const GAP = 250;
 
-  const drawing = $derived(settings.marks === 'signs' ? drawingOf(word.text, shapes()) : undefined);
+  const drawing = $derived(drawingOf(word.text, shapes()));
   const parts = $derived(shown ? partsOf(word) : []);
   const inside = (g: Glyph, p: (typeof parts)[number]) => 'from' in p && g.at >= p.from && g.at < p.to;
 
@@ -71,7 +69,7 @@
     </svg>
   </span>
 {:else}
-  <Dotted text={word.text} state={shown ? stateOf(word.irab) : null} />
+  <span class="signed" lang="ar" dir="rtl">{word.text}</span>
 {/if}
 
 <style>
@@ -107,6 +105,9 @@
   }
   .sign {
     fill: var(--c);
+    stroke: var(--c);
+    stroke-width: var(--sign-edge);
+    stroke-linejoin: round;
   }
   .edge {
     fill: var(--c);

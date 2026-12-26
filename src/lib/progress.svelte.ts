@@ -1,10 +1,11 @@
 import { SvelteMap } from 'svelte/reactivity';
 import { drills, getLesson, lessons } from '../content';
-import type { Collection, DrillWord, Lesson, Passage } from '../content/types';
+import type { Collection, DrillWord, Example, Lesson, Passage } from '../content/types';
 import { clearAll, readAll, write } from './db';
 import { drillItem, drillKey } from './drills';
+import { askedIn } from './examples.svelte';
 import { fadeFor, type Fade } from './harakat';
-import { authored, findItem, lessonQuiz, shuffle, spread, type Item } from './questions';
+import { authored, derived, findItem, lessonQuiz, shuffle, spread, type Item } from './questions';
 import { MASTERED, grade, type QuestionRecord } from './schedule';
 import { settings } from './settings.svelte';
 import { clearWords, restoreWords, savedWords, type WordState } from './words.svelte';
@@ -124,8 +125,8 @@ function isRetired(key: string): boolean {
   if (id === 'drill') return false;
   const lesson = getLesson(id!);
   if (!lesson) return true;
-  // Ids of written questions start with "q"; the others are built from examples, which early lessons do not do.
-  return (!!lesson.early || question!.startsWith('q')) && !lesson.questions.some((q) => q.id === question);
+  // Ids of written questions start with "q"; the others are built from examples: in early lessons only the roles.
+  return ((!!lesson.early && !question!.endsWith('-roles')) || question!.startsWith('q')) && !lesson.questions.some((q) => q.id === question);
 }
 
 const dueRecords = () => {
@@ -150,6 +151,43 @@ export function reviewQuiz(): Item[] {
       .map((r) => findDrill(r.key) ?? findItem(r.key, getLesson, levelOf))
       .filter((i): i is Item => i !== undefined),
   );
+}
+
+// ------------------------------------------------- practice from examples
+
+const PRACTICE_SIZE = 10;
+
+/** Lessons still to complete before the search may show the i'rab of an example, which their quiz asks about. */
+export const closedBy = (key: string): Lesson | undefined => askedIn.get(key)?.find((l) => !isDone(l.id));
+
+/** An example can be practised once its lesson was opened, unless a quiz still to come asks about it. */
+export const canPractise = (lesson: Lesson, example: Example): boolean =>
+  visited.has(lesson.id) && !closedBy(`${lesson.id}/${example.id}`);
+
+/**
+ * One question from each example, on the whole sentence where there is one: due
+ * ones first, then new ones. `keys` are the examples found by a search; without
+ * them it takes from all opened lessons.
+ */
+export function practiceQuiz(keys: string[] | null): Item[] {
+  const now = Date.now();
+  const rank = (i: Item) => {
+    const r = questions.get(i.key);
+    return !r ? 1 : r.due <= now ? 0 : 2;
+  };
+  const wanted = keys && new Set(keys);
+  const picked = lessons.flatMap((lesson) => {
+    const items = derived(lesson, levelOf);
+    return lesson.examples
+      .filter((e) => canPractise(lesson, e) && (!wanted || wanted.has(`${lesson.id}/${e.id}`)))
+      .flatMap((e) => {
+        const own = shuffle(items.filter((i) => i.key.startsWith(`${lesson.id}/${e.id}-`)));
+        const whole = own.filter((i) => i.question.type === 'label');
+        const best = (whole.length ? whole : own).sort((a, b) => rank(a) - rank(b))[0];
+        return best ? [best] : [];
+      });
+  });
+  return spread(shuffle(picked).sort((a, b) => rank(a) - rank(b)).slice(0, PRACTICE_SIZE));
 }
 
 // --------------------------------------------------------------- drills

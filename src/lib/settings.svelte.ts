@@ -8,26 +8,29 @@ interface Settings {
   size: 0 | 1 | 2;
   /** Hide vowel marks little by little as questions become known, or never. */
   harakat: 'fade' | 'full';
-  /** Name of the genitive: the matn's خفض or the more common جر. */
+  /** Name of the genitive: the more common جر or the matn's خفض. */
   terms: 'khafd' | 'jarr';
-  /** How the i'rab of a word is shown: a dot at its end, or its sign in colour. */
-  marks: 'dots' | 'signs';
   /** Language of the interface, explanations and questions. */
   locale: Locale;
   /** The learner picked `locale`; otherwise it follows the device on every visit. */
   localeChosen: boolean;
+  /** Which defaults the saved settings were made with. */
+  version: 2;
 }
 
 const KEY = 'nahw-settings';
-const defaults: Omit<Settings, 'locale' | 'localeChosen'> = { theme: 'auto', size: 0, harakat: 'fade', terms: 'khafd', marks: 'dots' };
+const defaults: Omit<Settings, 'locale' | 'localeChosen'> = { theme: 'auto', size: 0, harakat: 'fade', terms: 'jarr', version: 2 };
 
-function read(): Settings {
-  let saved: Partial<Settings> = {};
+export function readSettings(): Settings {
+  let saved: Partial<Settings> & { marks?: unknown } = {};
   try {
     saved = (JSON.parse(localStorage.getItem(KEY) ?? '{}') ?? {}) as Partial<Settings>;
   } catch {
     // Storage is blocked or damaged; start from the defaults.
   }
+  // Version 1 had the dots to choose, and saved its default term, خفض, without being asked.
+  delete saved.marks;
+  if (saved.version !== 2) saved = { ...saved, terms: 'jarr', version: 2 };
   const { locale } = saved;
   // Early versions saved Arabic without being asked, so there only another language was a choice.
   const chosen = saved.localeChosen ?? (locale !== undefined && locale !== 'ar');
@@ -38,7 +41,7 @@ function read(): Settings {
 /** A theme chosen by a page that embeds the app; followed while ours is "auto". */
 const outerTheme = globalThis.document?.documentElement.dataset['theme'];
 
-export const settings = $state<Settings>(read());
+export const settings = $state<Settings>(readSettings());
 
 /** Sets the language for good, whatever the device's language is. */
 export function chooseLocale(locale: Locale): void {

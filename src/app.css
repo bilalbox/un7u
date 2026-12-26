@@ -36,8 +36,9 @@
 }
 
 /*
- * The four i'rab states carry the only strong colours in the app, after the
- * coloured dots early scribes used to mark word endings.
+ * The four i'rab states carry the only strong colours in the app. On a light ground
+ * they are as vivid as small text allows, and a coloured sign is drawn a little
+ * thicker (`--sign-edge`, in font units): a thin mark is hard to tell from dark ink.
  */
 :root {
   color-scheme: light;
@@ -50,10 +51,11 @@
   --tint: #e4ecef;
   --on-ink: #ffffff;
 
-  --raf: #b3205f;
-  --nasb: #1662c4;
-  --khafd: #a05800;
-  --jazm: #0b7a75;
+  --raf: #d6005a;
+  --nasb: #0a5cff;
+  --khafd: #c04c00;
+  --jazm: #00806a;
+  --sign-edge: 45;
 
   --right: #20733a;
   --right-tint: #e0f1e4;
@@ -80,6 +82,7 @@
     --nasb: #86b9ff;
     --khafd: #f2b259;
     --jazm: #5fd0c8;
+    --sign-edge: 0;
     --right: #7fd796;
     --right-tint: #1b4030;
     --wrong: #ff9f8a;
@@ -100,6 +103,7 @@
   --nasb: #86b9ff;
   --khafd: #f2b259;
   --jazm: #5fd0c8;
+  --sign-edge: 0;
   --right: #7fd796;
   --right-tint: #1b4030;
   --wrong: #ff9f8a;

@@ -118,6 +118,29 @@ export interface TypeQuestion extends QuestionBase {
 
 export type Question = ChoiceQuestion | FindQuestion | ClozeQuestion | TypeQuestion;
 
+export interface LabelWord {
+  /** The word; without its ending if that is what is asked. */
+  text: string;
+  /** The option that is right for it. Left out for a word that is shown but not asked. */
+  answer?: string;
+  /** What the word does in the sentence, shown below it when endings are asked. */
+  role?: string;
+  /** The word as it is written with each option. */
+  forms?: Record<string, string>;
+}
+
+/** Give each word of a sentence its role or its ending. Built from the examples, never written by hand. */
+export interface LabelQuestion {
+  id: string;
+  type: 'label';
+  kind: 'roles' | 'endings';
+  prompt: string;
+  sentence?: undefined;
+  words: LabelWord[];
+  /** An option may be right for more than one word. */
+  options: string[];
+}
+
 /** Fields of a question that a language may reword; blanks keep their answers. */
 export type QuestionWording = Partial<
   Pick<ChoiceQuestion, 'prompt' | 'correct' | 'wrong'> & Pick<ClozeQuestion, 'text' | 'extra'>
