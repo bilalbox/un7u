@@ -878,5 +878,65 @@
   "حرف امتناع لامتناع": {
     "en": "“if … had …” (but it did not)",
     "id": "“seandainya …” (padahal tidak)"
+  },
+  "اسم مخفوض بحرف": {
+    "en": "noun in خفض after a preposition",
+    "id": "kata benda yang مخفوض setelah حرف خفض"
+  },
+  "فعل مضارع مرفوع": {
+    "en": "present/future verb in the state of رفع",
+    "id": "فعل مضارع yang berstatus رفع"
+  },
+  "فعل مضارع منصوب": {
+    "en": "present/future verb in the state of نصب",
+    "id": "فعل مضارع yang berstatus نصب"
+  },
+  "فعل مضارع مجزوم": {
+    "en": "present/future verb in the state of جزم",
+    "id": "فعل مضارع yang berstatus جزم"
+  },
+  "اسم «كان» أو إحدى أخواتها": {
+    "en": "subject noun of كَانَ or one of its sisters",
+    "id": "subjek (اسم) dari كَانَ atau salah satu saudarinya"
+  },
+  "خبر «كان» أو إحدى أخواتها": {
+    "en": "predicate of كَانَ or one of its sisters",
+    "id": "predikat (خبر) dari كَانَ atau salah satu saudarinya"
+  },
+  "اسم «إنّ» أو إحدى أخواتها": {
+    "en": "subject noun of إِنَّ or one of its sisters",
+    "id": "subjek (اسم) dari إِنَّ atau salah satu saudarinya"
+  },
+  "خبر «إنّ» أو إحدى أخواتها": {
+    "en": "predicate of إِنَّ or one of its sisters",
+    "id": "predikat (خبر) dari إِنَّ atau salah satu saudarinya"
+  },
+  "اسم «لا» النافية للجنس": {
+    "en": "noun negated by لَا of categorical negation",
+    "id": "kata benda yang dinafikan oleh لَا penafi jenis"
+  },
+  "خبر «لا» النافية للجنس": {
+    "en": "predicate of لَا of categorical negation",
+    "id": "predikat (خبر) dari لَا penafi jenis"
+  },
+  "كسرة مقدرة": {
+    "en": "implied i vowel (not pronounced)",
+    "id": "harakat i yang dikira-kirakan (tidak diucapkan)"
+  },
+  "فتح": {
+    "en": "fixed a ending (بناء on ـَ)",
+    "id": "akhiran tetap a (بناء pada ـَ)"
+  },
+  "ضم": {
+    "en": "fixed u ending (بناء on ـُ)",
+    "id": "akhiran tetap u (بناء pada ـُ)"
+  },
+  "كسر": {
+    "en": "fixed i ending (بناء on ـِ)",
+    "id": "akhiran tetap i (بناء pada ـِ)"
+  },
+  "فتح مقدر": {
+    "en": "implied fixed a ending (not pronounced)",
+    "id": "akhiran tetap a yang dikira-kirakan (tidak diucapkan)"
   }
 }

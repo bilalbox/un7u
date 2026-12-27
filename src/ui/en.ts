@@ -28,6 +28,7 @@ export const en: Strings = {
   wordRole: 'Role',
   wordCase: 'Case',
   wordMarker: 'Marker',
+  wordBuiltOn: 'Built on',
   tapSentence: 'Tap a word to see how it works and what the sentence means.',
   tapWord: 'Tap a word to see its إعراب',
   tapGloss: 'Tap a word to see its إعراب and its translation',

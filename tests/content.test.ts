@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { drills, getLesson, glossary, lessons, loadExplanation, locales, resolveGlossary } from '../src/content';
 import type { Word, Branch, SummaryBlock } from '../src/content/types';
 import { catalog } from '../src/lib/catalog';
-import type { Fade } from '../src/lib/irab';
+import { wordBreakdown } from '../src/lib/glossary';
+import { analyze, type Fade } from '../src/lib/irab';
 import { createAttempt } from '../src/lib/question';
 import { bare, normalize, toJarr } from '../src/lib/text';
 import { layoutTree } from '../src/lib/tree';
@@ -324,4 +325,22 @@ describe.each(Object.entries(drills))('drills: %s', (collection, passages) => {
           }
       });
   });
+
+  it.each(['en', 'id'] as const)('resolves glossary breakdowns in %s for every askable word', (locale) => {
+    for (const p of passages) {
+      for (const w of p.words) {
+        if (!w.role) continue;
+        const b = wordBreakdown(w, locale);
+        expect(b, `${p.id} ${w.text}`).not.toBeNull();
+        expect(b!.role?.gloss, `${p.id} ${w.text} role`).toBeTruthy();
+        if (b!.status) expect(b!.status.gloss, `${p.id} ${w.text} status`).toBeTruthy();
+        if (b!.marker) expect(b!.marker.gloss, `${p.id} ${w.text} marker`).toBeTruthy();
+        if (b!.builtOn) expect(b!.builtOn.gloss, `${p.id} ${w.text} builtOn`).toBeTruthy();
+      }
+    }
+  });
+});
+
+it('recognizes الكسر in BUILT_ON analysis', () => {
+  expect(analyze({ text: 'هَذِهِ', irab: 'اسم إشارة مبني على الكسر في محل نصب مفعول به' }).builtOn).toBe('الكسر');
 });

@@ -28,6 +28,7 @@ export const id: Strings = {
   wordRole: 'Fungsi',
   wordCase: 'Status',
   wordMarker: 'Tanda',
+  wordBuiltOn: 'Bina',
   tapSentence: 'Ketuk satu kata untuk melihat fungsinya dan arti kalimat.',
   tapWord: 'Ketuk sebuah kata untuk melihat i‘rabnya',
   tapGloss: 'Ketuk sebuah kata untuk melihat إعراب dan artinya',
