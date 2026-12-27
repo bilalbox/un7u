@@ -13,7 +13,7 @@ The classical Arabic grammar text quoted verbatim for a **Lesson**, accompanied 
 _Avoid_: Rule text, passage (reserve **Drill Passage** for i'rab drills)
 
 **Example**:
-A parsed Arabic sentence belonging to a **Lesson**, with word-by-word **I'rab Analysis**, optional syntax tree, and word-by-word glosses.
+A parsed Arabic sentence belonging to a **Lesson**, with word-by-word **I'rab Analysis**, syntax tree, and word-by-word glosses.
 _Avoid_: Sample, sentence item
 
 **Drill Passage**:
@@ -21,7 +21,7 @@ A short passage from the Qur'an, hadith, or proverbs and wise sayings whose word
 _Avoid_: Exercise text, quote
 
 **Warm-Up**:
-An optional vocabulary pre-step before a **Lesson** that introduces new words and re-tests previously missed words in a non-Arabic locale.
+An optional vocabulary pre-step before a **Lesson** that introduces new words and re-tests previously missed words whenever a non-Arabic locale or **Help Language** is active.
 _Avoid_: Vocab quiz, pretest
 
 ## Grammar & Visualisation

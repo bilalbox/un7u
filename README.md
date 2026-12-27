@@ -9,7 +9,7 @@ parsed word by word, and 604 written questions, plus i'rab practice generated fr
 separate section drills i'rab on 262 passages from the Qur'an, hadith, and proverbs and wise sayings
 (895 words asked).
 
-Built with Svelte 5, TypeScript 7.1 and Vite 8. It has no runtime dependencies and no server.
+Built with Svelte 5, TypeScript 7.1 and Vite 8. It has no runtime dependencies and no server. Domain terms are defined in `GLOSSARY.md`.
 
 ## Run it
 
@@ -47,9 +47,8 @@ Any other static host works too, from a subfolder if needed: upload
 Each lesson is a folder in `src/content/lessons/`, numbered in teaching order:
 
 - `core.json` is **Arabic only**: title, matn, examples with i'rab, questions.
-- `ar.json`, `en.json` and `id.json` hold the **explanations**: goal, cards, and why each answer is right (`why`, by question id).
-- `en.json` and `id.json` also translate the examples word by word (`glosses`, by example id: one string for
-  each word, in order). The app shows them below the words. What Arabic leaves unsaid is in brackets: `(is) light`.
+- `ar.json`, `en.json` and `id.json` hold the **explanations**: goal, cards, summary, and why each answer is right (`why`, by question id).
+- `en.json` and `id.json` also provide word-by-word `glosses` (by example id: one string for each word, in order; what Arabic leaves unsaid is in brackets, e.g. `(is) light`), natural sentence `translations` (by example id, with `**…**` marking the focus word), a `glossary` defining every `word.guide` role, status, and marker, and a `questions` entry for every question id.
 
 Every example has a `tree`: the part of its syntax that shows the lesson's point, not a full parse. It
 follows the conventions of the NoorBayan Quranic treebank (words in a row with their kind below, an arc
@@ -81,7 +80,7 @@ Write the genitive as خفض everywhere. The app says الجر unless the learne
 | `cloze` | fills blanks from a word bank | `{answer}`; `{^answer}` when blanks may be swapped |
 | `type` | types the word | `{answer/another accepted answer}` |
 
-Two more kinds are never written by hand: `src/lib/labels.ts` builds them from the examples (`LabelQuestion`).
+Two more kinds are never written by hand: `labelsFor` in `src/lib/question/builders.ts` (exposed via `src/lib/question/catalog.ts`) builds them from the examples (`LabelQuestion`).
 `roles` asks what each word of a sentence does, and `endings` asks for the final vowel of each word, given its role.
 A sentence is left out where a second answer could be defended, such as the verb after a «ما» that may be a condition
 or not. Each lesson quiz has one of each; before i'rab is taught, only the basic roles are asked.
@@ -108,7 +107,7 @@ towards completing it. Arabic has no translations, so it has no warm-up unless a
 `src/content/words.json` lists the words, each under the lesson that uses it first: `text` as it is shown
 (no `ال`, no case ending), `forms` for the other forms the lessons use, and a `meaning` per language.
 Particles, names, and the rare words of a rule or a quoted verse are left out; `tests/not-asked.json` names them.
-`src/lib/words.svelte.ts` holds the rules:
+`src/lib/words.ts` holds the stateless lookup and selection rules (while `src/lib/progress.ts` persists `WordState`):
 
 - a word answered right at the first try is **known**, and its translation below the examples stays hidden
   until the word is tapped;
@@ -124,7 +123,7 @@ new words. When the endings decide a question («من
 ## Showing the i'rab
 
 A word shows the sign of its i'rab in the colour of its state.
-`partsOf` in `src/lib/signs.ts` reads the written i'rab and finds what to colour:
+`analyze()` in `src/lib/irab.ts` reads the written i'rab and finds what to colour, and `src/lib/signed.ts` computes the SVG layout:
 
 - solid: the vowel mark or letter that is the sign
 - hollow: a built word or attached pronoun that is only في محل
@@ -142,7 +141,7 @@ because a thin mark is hard to tell from the dark ink around it.
 ## Searching the examples
 
 `src/screens/Examples.svelte` finds sentences of the lessons by a word, its translation or a grammar term, and starts
-practice on the ones it found (`practiceQuiz`). It is made not to answer the quizzes:
+practice on the ones it found (`buildPracticeQuiz` / `{ kind: 'practice' }` in `src/lib/session.ts`). It is made not to answer the quizzes:
 
 - a result shows only the sentence and its lesson, never why it was found, and its i'rab appears word by word when tapped;
 - a sentence that a written question asks about stays closed until that lesson is complete (`askedIn`);
@@ -160,7 +159,7 @@ word that is asked also has:
 - `needs`: the lessons that must be complete before it is asked;
 - `by`: the index of the word that governs it, where one word does. Lesson examples use `by` too.
 
-`src/lib/drills.ts` turns a word into a question, and the kind changes each time it is seen: its place,
+`drillItemFor` in `src/lib/question/builders.ts` turns a word into a question (built into sessions by `buildDrillQuiz` in `src/lib/session.ts`), and the kind changes each time it is seen: its place,
 its governor, its sign, then the whole i'rab from a word bank. To add a passage, copy an existing one,
 give it a new id, and run `npm test`.
 
@@ -168,18 +167,18 @@ Qur'an passages were checked letter by letter and vowel by vowel against the Tan
 cases, moods and passives against the Quranic Arabic Corpus. Hadith wording was checked against the
 named collections. The full i'rab of each word was written for this app and is worth a teacher's review.
 
-Any passage can be tried before its lessons, from the drills page or from a search (`freeDrill`). A word whose `needs`
+Any passage can be tried before its lessons, from the drills page or from a search (`buildFreeDrill` / `{ kind: 'free' }` in `src/lib/session.ts`). A word whose `needs`
 are not complete is marked "Not covered yet", and the lessons it needs are named with its answer
 (`src/components/Caveat.svelte`), not before, because their titles would give it away. Such answers are not recorded.
 
-As a question becomes known its sentence loses vowel marks (`src/lib/harakat.ts`): first the word
+As a question becomes known its sentence loses vowel marks (`fadeWord` in `src/lib/irab.ts`): first the word
 endings, then everything but shadda. All marks come back after the answer. Learners can turn this off
 in the settings.
 
 ## Languages
 
 The app opens in the device's first language if it is translated into it, and otherwise in Arabic
-(`src/lib/locale.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
+(`normalizeSettings` / `deviceLocale` in `src/lib/display.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
 matn and i'rab stay in Arabic, and so do lesson and unit titles.
 
 ### Arabic with a help language
@@ -188,26 +187,24 @@ A learner in Arabic can choose English or Indonesian as a help language. A butto
 (`src/components/HelpToggle.svelte`, or Alt+L) then shows the whole page in it, until the next step, question or screen.
 Without a help language Arabic is as it always was, and the header scrolls away; with one it stays in view.
 
-`src/lib/settings.svelte.ts` keeps apart what is chosen and what is shown:
+`src/lib/display.svelte.ts` (over `src/lib/display.ts`) keeps apart what is chosen and what is shown:
 
 - `settings.locale` and `settings.help` are the choices, and are saved. Use them only to change them.
 - `shownLocale()` is the language of the page now. Text, digits and direction follow it; it is never saved.
-- `pageLocales()` are the languages to load (`loadExplanations`), so that a switch loads nothing.
+- `pageLocales()` are the languages the page may be shown in; both are loaded (`loadExplanations`), so that a switch loads nothing.
 - `meaningLocale()` is the language of the warm-up. The search looks in all of `pageLocales()`.
 
-A switch must not draw a question again, or what was picked, placed or typed would be lost. So `Question.svelte` shuffles
+A switch must not draw a question again, or what was picked, placed or typed would be lost. So `createAttempt` (`src/lib/question/attempt.ts`) shuffles
 places, not texts: the choices, blanks and bank words of a question stand in the same order in every language file.
-Questions built by the app give their `prompt` as a function, so that it follows the page.
+Questions built by the app use serializable `QuestionPrompt` unions (`src/lib/question/types.ts`) resolved by `resolvePrompt` (`src/ui/index.ts`), so that they follow the page.
 `npm test` checks the order as far as it can: the number of choices, the blanks, and any choice left in Arabic.
 
 To add another language, such as French (`fr`):
 
-1. Copy `en.json` to `fr.json` in each lesson folder and translate the values. Add the `meaning` of each word in
-   `src/content/words.json`. Keep the keys, the
-   number of cards, one gloss for each example word, and the shape of the summary. `questions` holds only what differs from `core.json`: a `prompt`, a `text` with the
-   same `{blanks}`, or reworded choices. A question that is pure i'rab needs no entry.
-2. Copy `src/ui/en.ts` to `fr.ts` and register it in `src/ui/index.ts`, with the language's name.
-3. Add it to `Locale` in `src/content/types.ts` and to the languages expected in `tests/content.test.ts`.
+1. Copy `en.json` to `<locale>.json` (e.g. `fr.json`) in each lesson folder and translate the values, keeping the keys, the number of cards, one gloss for each example word, and the shape of `summary`. Every non-Arabic lesson file must include `goal`, `cards`, `summary`, `glosses`, `translations` (with `**…**` focus markup), `glossary` (for every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question id. Add the `meaning` of each word in `src/content/words.json`.
+2. Update `src/content/index.ts`: add the new code to both the `import.meta.glob('./lessons/*/{ar,en,id}.json', ...)` pattern and the `locales` array.
+3. Copy `src/ui/en.ts` to the new locale file under `src/ui/` (e.g. `src/ui/<locale>.ts`), register it in `src/ui/index.ts` with the language's name, and add its `helpShow` entry to every file in `src/ui/`.
+4. Add the code to `Locale` in `src/content/types.ts` and to the expected locale lists in `tests/content.test.ts`, `tests/words.test.ts`, and `tests/help.test.ts`.
 
 The language joins the choices in the settings, also as a help language: add its `helpShow` name to every file in `src/ui/`.
 Keep the choices of a question in the order of `core.json`. Devices in that language start in it, as soon as one
@@ -223,7 +220,9 @@ never refer to them as "the first" or "the second" in `why`.
 
 ## Storage
 
-- IndexedDB (`nahw`): one record per question (spaced-repetition box, next due date) and per lesson.
+See `docs/adr/0001-split-browser-storage.md` for why browser persistence is split across IndexedDB v1 and `localStorage`:
+
+- IndexedDB (`nahw`, schema v1): one record per question (spaced-repetition box, next due date) and per lesson.
 - localStorage (`nahw-settings`): theme, text size, term, explanation language and whether it was chosen, help language. Raise `version`
   when a default changes, because the defaults are saved too.
 - localStorage (`nahw-hints`): the kinds of question whose animation no longer opens by itself, and the tips already given.
@@ -236,7 +235,7 @@ Missed questions are due at once. After each success the wait grows: 1, 3, 7, 16
 A lesson is complete at 80% right on the first try, whether it was read or tested out of, and mastered when its
 mastery is full.
 
-Mastery (`masteryOf` in `src/lib/progress.svelte.ts`) is worked out from the same records, so nothing more is saved.
+Mastery (`computeMastery` inside `openLearnerProgress` in `src/lib/progress.ts`) is worked out from the same records, so nothing more is saved.
 Each question or passage word counts a third for each step up to the 7-day one, and nothing again after a miss. Half
 of a lesson's mastery is the average of its written questions; the other half is its words in the i'rab drills (the
 words whose `needs` name it). It is full at 20 known words, or more words known less well, or all of them where
