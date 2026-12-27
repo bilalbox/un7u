@@ -1,11 +1,11 @@
 /**
- * Pure glossary lookup, bilingual word breakdown, and cross-lesson term search.
+ * Pure glossary resolution, bilingual word breakdown, and cross-lesson term search.
  * Zero Svelte runes and zero DOM coupling.
  */
 import { glossary } from '../content';
-import type { DrillWord, Locale, Word } from '../content/types';
+import type { DrillWord, Lesson, Locale, Word } from '../content/types';
 import { analyze, type State } from './irab';
-import { normalize, toJarr } from './text';
+import { normalizeArabicSearch, normalizeLatinSearch } from './text';
 
 export interface BreakdownField {
   readonly term: string;
@@ -64,9 +64,40 @@ export function normalizeBuiltOnKey(builtOn: string): string {
   return BUILT_ON_KEYS[builtOn] ?? builtOn;
 }
 
+function lookupGlossary(
+  key: string,
+  locale: Exclude<Locale, 'ar'>,
+  overrides?: Record<string, string>,
+): string | undefined {
+  return overrides?.[key] ?? glossary[key]?.[locale];
+}
+
+/**
+ * Resolves a lesson's ordered glossary entries for `locale`, merging optional
+ * per-lesson overrides on top of `glossary.json`. Returns `undefined` for `'ar'`
+ * or when `lesson.terms` is absent.
+ */
+export function resolveGlossary(
+  lesson: Lesson,
+  locale: Locale,
+  overrides?: Record<string, string>,
+): Record<string, string> | undefined {
+  if (locale === 'ar' || !lesson.terms) return undefined;
+  const resolved: Record<string, string> = {};
+  for (const term of lesson.terms) {
+    const def = lookupGlossary(term, locale, overrides);
+    if (def !== undefined) resolved[term] = def;
+  }
+  return resolved;
+}
+
 /**
  * Builds the non-Arabic grammatical breakdown for a lesson `Word` or Drill Passage
  * `DrillWord`, returning `null` in Arabic-only mode or when no field applies.
+ *
+ * Guided Lesson words (`word.guide`) carry a concise role gloss plus bare status/marker
+ * labels so Example cards stay uncluttered; unguided Drill Passage words carry full
+ * glossary glosses for every field.
  */
 export function wordBreakdown(
   word: Word | DrillWord,
@@ -74,7 +105,7 @@ export function wordBreakdown(
   overrides?: Record<string, string>,
 ): WordBreakdown | null {
   if (locale === 'ar') return null;
-  const lookup = (key: string): string | undefined => overrides?.[key] ?? glossary[key]?.[locale];
+  const lookup = (key: string): string | undefined => lookupGlossary(key, locale, overrides);
 
   if (word.guide) {
     const [roleTerm, statusTerm, markerTerm, detail] = word.guide;
@@ -82,8 +113,8 @@ export function wordBreakdown(
     if (word.guide.length !== 4 || !statusTerm || !markerTerm) return { role };
     return {
       role,
-      status: { term: statusTerm, gloss: lookup(statusTerm) },
-      marker: { term: markerTerm, detail, gloss: lookup(markerTerm) },
+      status: { term: statusTerm },
+      marker: { term: markerTerm, detail },
     };
   }
 
@@ -112,10 +143,6 @@ export function wordBreakdown(
   return { role, status, marker, builtOn };
 }
 
-const arabic = (s: string): string => normalize(toJarr(s));
-const latin = (s: string): string =>
-  s.normalize('NFD').replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-
 /**
  * Searches `glossary.json` by Arabic term or non-Arabic definition.
  * Returns `[]` when `locale === 'ar'` or `query` is blank.
@@ -129,13 +156,13 @@ export function searchGlossary(query: string, locale: Locale, limit = 5): Glossa
   const scored: { hit: GlossaryHit; rank: number }[] = [];
 
   if (/[\u0600-\u06ff]/.test(trimmed)) {
-    const asked = arabic(trimmed);
+    const asked = normalizeArabicSearch(trimmed);
     if (!asked) return [];
     const bareAl = asked.replace(/^ال(?=..)/, '');
 
     for (const [term, defs] of entries) {
       const definition = defs[locale];
-      const key = arabic(term);
+      const key = normalizeArabicSearch(term);
       const words = key.split(' ');
       let rank: number | null = null;
       if (key === asked || (bareAl !== asked && key === bareAl)) {
@@ -151,19 +178,19 @@ export function searchGlossary(query: string, locale: Locale, limit = 5): Glossa
       ) {
         rank = 1;
       } else {
-        const def = arabic(definition);
+        const def = normalizeArabicSearch(definition);
         if (def.includes(asked) || (bareAl !== asked && def.includes(bareAl))) rank = 2;
       }
       if (rank !== null) scored.push({ hit: { term, definition }, rank });
     }
   } else {
-    const parts = latin(trimmed).split(' ').filter(Boolean);
+    const parts = normalizeLatinSearch(trimmed).split(' ').filter(Boolean);
     if (!parts.length) return [];
     const phrase = parts.join(' ');
 
     for (const [term, defs] of entries) {
       const definition = defs[locale];
-      const normDef = latin(definition);
+      const normDef = normalizeLatinSearch(definition);
       if (!parts.every((p) => normDef.includes(p))) continue;
       const words = normDef.split(' ');
       const rank =

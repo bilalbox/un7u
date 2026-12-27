@@ -1,8 +1,10 @@
 <script lang="ts">
-  import { getLesson } from './content';
+  import { appCurriculum } from './lib/curriculum';
+  import { announcedLocale, helpLocale, settings, shownLocale, switchLocale, term } from './lib/display.svelte';
+  import { arrive } from './lib/focus';
   import { applyUpdate, pwa } from './lib/pwa.svelte';
+  import { HOME_ROUTE, href, routeToSessionMode } from './lib/route';
   import { route } from './lib/router.svelte';
-  import { announcedLocale, helpLocale, persistSettings, settings, shownLocale, switchLocale } from './lib/display.svelte';
   import Drills from './screens/Drills.svelte';
   import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
@@ -10,7 +12,6 @@
   import Quiz from './screens/Quiz.svelte';
   import Settings from './screens/Settings.svelte';
   import Words from './screens/Words.svelte';
-  import { arrive } from './lib/focus';
   import { LANGUAGE_NAMES, ui } from './ui';
   import { screenTitle } from './ui/title';
 
@@ -35,9 +36,6 @@
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
     root.dataset['size'] = String(settings.size);
-    // Track all persisted setting fields and save through the Storage seam.
-    void [settings.locale, settings.localeChosen, settings.help, settings.harakat, settings.terms];
-    persistSettings();
   });
 
   const at = $derived(route());
@@ -48,10 +46,11 @@
     if (!event.repeat) switchLocale();
   }
 
-  const lesson = $derived('id' in at ? getLesson(at.id) : undefined);
+  const lesson = $derived('id' in at ? appCurriculum.getLesson(at.id) : undefined);
+  const sessionMode = $derived(routeToSessionMode(at, appCurriculum.getLesson));
 
   $effect(() => {
-    document.title = screenTitle(at, lesson);
+    document.title = screenTitle(at, lesson, { ui, term });
   });
 </script>
 
@@ -74,31 +73,21 @@
     <Settings />
   {:else if at.name === 'drills'}
     <Drills />
-  {:else if at.name === 'drill'}
-    <Quiz mode={{ kind: 'drill', collection: at.collection }} />
-  {:else if at.name === 'try'}
-    <Quiz mode={{ kind: 'free', from: at.from, query: at.query }} />
   {:else if at.name === 'examples'}
     <Examples initialQuery={at.query} />
-  {:else if at.name === 'practice'}
-    <Quiz mode={{ kind: 'practice', query: at.query }} />
-  {:else if at.name === 'review'}
-    <Quiz mode={{ kind: 'review' }} />
   {:else if at.name === 'words'}
     <Words />
   {:else if at.name === 'words-review'}
     <Words review />
-  {:else if !lesson}
+  {:else if at.name === 'lesson' && lesson}
+    <Lesson {lesson} />
+  {:else if sessionMode}
+    <Quiz mode={sessionMode} />
+  {:else}
     <main class="page">
       <h1 tabindex="-1" {@attach arrive}>{ui.notFound}</h1>
-      <a class="button" href="#home">{ui.home}</a>
+      <a class="button" href={href(HOME_ROUTE)}>{ui.home}</a>
     </main>
-  {:else if at.name === 'lesson'}
-    <Lesson {lesson} />
-  {:else if at.name === 'lesson-drill'}
-    <Quiz mode={{ kind: 'lesson-drill', lesson }} />
-  {:else}
-    <Quiz mode={{ kind: 'lesson', lesson }} />
   {/if}
 {/key}
 

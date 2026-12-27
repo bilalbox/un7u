@@ -5,7 +5,7 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
-  import { chooseHelp, chooseLocale, settings, term, type Help } from '../lib/display.svelte';
+  import { chooseHelp, chooseLocale, settings, term, updateSettings, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
   import { progress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
@@ -99,11 +99,11 @@
       <p class="under"><Mixed text={ui.helpNote} /></p>
     {/if}
   {/if}
-  {@render choice(ui.theme, Object.entries(ui.themes), settings.theme, (v) => (settings.theme = v as typeof settings.theme))}
-  {@render choice(ui.textSize, ui.sizes.map((s, i) => [String(i), s]), String(settings.size), (v) => (settings.size = Number(v) as typeof settings.size))}
-  {@render choice(ui.harakat, Object.entries(ui.harakatChoices), settings.harakat, (v) => (settings.harakat = v as typeof settings.harakat))}
+  {@render choice(ui.theme, Object.entries(ui.themes), settings.theme, (v) => updateSettings({ theme: v as typeof settings.theme }))}
+  {@render choice(ui.textSize, ui.sizes.map((s, i) => [String(i), s]), String(settings.size), (v) => updateSettings({ size: Number(v) as typeof settings.size }))}
+  {@render choice(ui.harakat, Object.entries(ui.harakatChoices), settings.harakat, (v) => updateSettings({ harakat: v as typeof settings.harakat }))}
   <p class="under">{ui.harakatNote}</p>
-  {@render choice(ui.terms, Object.entries(ui.termChoices), settings.terms, (v) => (settings.terms = v as typeof settings.terms))}
+  {@render choice(ui.terms, Object.entries(ui.termChoices), settings.terms, (v) => updateSettings({ terms: v as typeof settings.terms }))}
   <p class="under"><Mixed text={ui.termsNote} raw /></p>
 
   <section>

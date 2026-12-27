@@ -121,3 +121,15 @@ const JARR: [RegExp, string][] = [
 ];
 
 export const toJarr = (s: string): string => JARR.reduce((t, [from, to]) => t.replace(from, to), s);
+
+/** Normalized Arabic text for search: either genitive term (خفض / جر) finds both. */
+export const normalizeArabicSearch = (s: string): string => normalize(toJarr(s));
+
+/** Normalized Latin text for search: strips diacritics and transliteration marks ("fāʿil" -> "fail"). */
+export const normalizeLatinSearch = (s: string): string =>
+  s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();

@@ -2,6 +2,7 @@
   /** Says that a word needs lessons the learner has not completed, and links to them. */
   import type { Lesson } from '../content/types';
   import { term } from '../lib/display.svelte';
+  import { href } from '../lib/route';
   import { ui } from '../ui';
   import Mixed from './Mixed.svelte';
 
@@ -10,7 +11,7 @@
 
 <p>
   <Mixed text={ui.notCovered(lessons.length)} />
-  {#each lessons as lesson, i}<a lang="ar" dir="rtl" href="#lesson-{lesson.id}">{term(lesson.title)}</a>{i < lessons.length - 1 ? ui.listComma : ''}{/each}
+  {#each lessons as lesson, i}<a lang="ar" dir="rtl" href={href({ name: 'lesson', id: lesson.id })}>{term(lesson.title)}</a>{i < lessons.length - 1 ? ui.listComma : ''}{/each}
 </p>
 
 <style>

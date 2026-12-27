@@ -1,16 +1,16 @@
 /**
- * Stateless Warm-Up vocabulary lookup and selection rules (plain TypeScript).
- * Persisted WordState lives in Learner Progress, not here.
+ * Stateless Warm-Up vocabulary lookup, selection rules, and single-pass
+ * vocabulary overview (plain TypeScript). Persisted WordState lives in Learner Progress.
  */
-import list from '../content/words.json';
 import type { Lesson, Locale, VocabWord } from '../content/types';
-import { catalog } from './catalog';
+import { appCurriculum, type Curriculum } from './curriculum';
+import type { HelpLocale } from './display';
 import type { LessonProgress } from './progress';
 import type { WordState } from './storage';
 import { bare } from './text';
 
 /** The words of the warm-ups, each under the first lesson that uses it. */
-export const vocabulary = list as VocabWord[];
+export const vocabulary: readonly VocabWord[] = appCurriculum.vocabulary;
 
 const byForm = new Map(vocabulary.flatMap((w) => [w.text, ...(w.forms ?? [])].map((f) => [bare(f), w] as const)));
 
@@ -26,10 +26,12 @@ export function findWord(text: string): VocabWord | undefined {
   return undefined;
 }
 
-const hasWarmUp = (lesson: Lesson): boolean => vocabulary.some((w) => w.lesson === lesson.id);
+const hasWarmUp = (lesson: Lesson, list: readonly VocabWord[] = vocabulary): boolean =>
+  list.some((w) => w.lesson === lesson.id);
 
 /** Every Arabic word of a lesson's examples and questions. */
-export const wordsIn = (lesson: Lesson): readonly string[] => catalog.arabicWords(lesson);
+export const wordsIn = (lesson: Lesson, curriculum: Pick<Curriculum, 'catalog'> = appCurriculum): readonly string[] =>
+  curriculum.catalog.arabicWords(lesson);
 
 /** The learner knows this word of a sentence, so its translation can be hidden. */
 export function isKnown(
@@ -50,10 +52,11 @@ export function wordsToAsk(
   lesson: Lesson,
   locale: Locale,
   wordStates: ReadonlyMap<string, WordState>,
+  curriculum: Pick<Curriculum, 'vocabulary' | 'catalog'> = appCurriculum,
 ): VocabWord[] {
-  if (locale === 'ar' || !hasWarmUp(lesson)) return [];
-  const used = new Set(wordsIn(lesson).map(findWord));
-  return vocabulary.filter((w) =>
+  if (locale === 'ar' || !hasWarmUp(lesson, curriculum.vocabulary)) return [];
+  const used = new Set(wordsIn(lesson, curriculum).map(findWord));
+  return curriculum.vocabulary.filter((w) =>
     w.lesson === lesson.id ? wordStates.get(w.id) !== 'known' : used.has(w) && wordStates.get(w.id) === 'missed',
   );
 }
@@ -62,12 +65,32 @@ export type WordFilter = 'all' | 'missed' | 'unseen' | 'known';
 
 export const REVIEW_WORD_LIMIT = 12;
 
+export interface VocabularyCounts {
+  readonly missed: number;
+  readonly unseen: number;
+  readonly known: number;
+  readonly all: number;
+}
+
+export interface VocabularyOverview {
+  /** Active non-Arabic meaning language, or `null` in Arabic-only mode. */
+  readonly locale: HelpLocale | null;
+  /** True when a non-Arabic meaning language is active and at least one word is in the learner's pool. */
+  readonly available: boolean;
+  readonly pool: readonly VocabWord[];
+  readonly counts: VocabularyCounts;
+  readonly defaultFilter: WordFilter;
+  readonly reviewBatch: readonly VocabWord[];
+  wordsFor(filter: WordFilter): readonly VocabWord[];
+}
+
 /** Words in the learner's active pool: from visited lessons or already recorded. */
 export function scopedVocabulary(
   lessonStates: ReadonlyMap<string, Pick<LessonProgress, 'visited'>>,
   wordStates: ReadonlyMap<string, WordState>,
+  list: readonly VocabWord[] = vocabulary,
 ): VocabWord[] {
-  return vocabulary.filter((w) => lessonStates.get(w.lesson)?.visited || wordStates.has(w.id));
+  return list.filter((w) => lessonStates.get(w.lesson)?.visited || wordStates.has(w.id));
 }
 
 /** Filters `pool` by persisted WordState (`'missed' | 'known' | undefined`). */
@@ -105,4 +128,57 @@ export function wordsToReview(
     return filterWords(pool, wordStates, options.filter).slice(0, limit);
   }
   return [...filterWords(pool, wordStates, 'missed'), ...filterWords(pool, wordStates, 'unseen')].slice(0, limit);
+}
+
+/**
+ * Single-pass Vocabulary overview shared by Home and Words screens:
+ * computes visibility, bucket counts, default filter, and the due review batch once.
+ */
+export function vocabularyOverview(
+  locale: Locale,
+  lessonStates: ReadonlyMap<string, Pick<LessonProgress, 'visited'>>,
+  wordStates: ReadonlyMap<string, WordState>,
+  list: readonly VocabWord[] = vocabulary,
+): VocabularyOverview {
+  const helpLang: HelpLocale | null = locale === 'ar' ? null : locale;
+  const pool = scopedVocabulary(lessonStates, wordStates, list);
+  const missed: VocabWord[] = [];
+  const unseen: VocabWord[] = [];
+  const known: VocabWord[] = [];
+
+  for (const w of pool) {
+    const state = wordStates.get(w.id);
+    if (state === 'missed') missed.push(w);
+    else if (state === 'known') known.push(w);
+    else unseen.push(w);
+  }
+
+  const defaultFilter: WordFilter = missed.length > 0 ? 'missed' : unseen.length > 0 ? 'unseen' : 'all';
+  const reviewBatch = helpLang ? [...missed, ...unseen].slice(0, REVIEW_WORD_LIMIT) : [];
+
+  return {
+    locale: helpLang,
+    available: helpLang !== null && pool.length > 0,
+    pool,
+    counts: {
+      missed: missed.length,
+      unseen: unseen.length,
+      known: known.length,
+      all: pool.length,
+    },
+    defaultFilter,
+    reviewBatch,
+    wordsFor(filter: WordFilter) {
+      switch (filter) {
+        case 'all':
+          return pool;
+        case 'missed':
+          return missed;
+        case 'unseen':
+          return unseen;
+        case 'known':
+          return known;
+      }
+    },
+  };
 }

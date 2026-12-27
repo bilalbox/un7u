@@ -1,6 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { lessons } from '../src/content';
-import { catalog } from '../src/lib/catalog';
+import { appCurriculum } from '../src/lib/curriculum';
 import { createIndexLoader } from '../src/lib/examples';
 import { searchGlossary, wordBreakdown } from '../src/lib/glossary';
 import { analyze, fadeWord, type Fade } from '../src/lib/irab';
@@ -8,6 +7,8 @@ import { deviceLocale } from '../src/lib/display';
 import { createAttempt, type Item } from '../src/lib/question';
 import { grade } from '../src/lib/progress';
 import { mixed, toJarr } from '../src/lib/text';
+
+const { catalog, lessons } = appCurriculum;
 
 const typed = (text: string): Item => ({
   key: 'test/t',
@@ -240,6 +241,20 @@ describe('glossary breakdown and lookup', () => {
       term: 'الكسرة المقدرة',
       gloss: 'implied i vowel (not pronounced)',
     });
+  });
+
+  it('omits status and marker glosses on guided lesson words while keeping them on unguided drill words', () => {
+    const guided = wordBreakdown(
+      {
+        text: 'الْوَلَدُ',
+        irab: 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة',
+        guide: ['فاعل', 'مرفوع', 'ضمة', 'ـُ'],
+      },
+      'en',
+    );
+    expect(guided?.role?.gloss).toBeTruthy();
+    expect(guided?.status).toEqual({ term: 'مرفوع' });
+    expect(guided?.marker).toEqual({ term: 'ضمة', detail: 'ـُ' });
   });
 
   it('searches glossary across Arabic (including جر/خفض), Latin, and hides in Arabic mode', () => {

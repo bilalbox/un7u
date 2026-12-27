@@ -1,11 +1,14 @@
 /**
- * Pure, cached Example and Drill Passage search index + quiz-spoiler gating
- * (`askedIn`). Zero Svelte runes and zero navigation side-channels.
+ * Deep Corpus Search module (plain TypeScript, zero Svelte runes):
+ * cached Example and Drill Passage indexing + unified corpus search across
+ * Examples, Drill Passages, and Glossary terms with practice/try eligibility.
  */
-import { drills, lessons, loadDrillTranslationsMany, loadExplanations, type Explanations } from '../content';
+import { createAsyncCache, loadDrillTranslationsMany, loadExplanations, type Explanations } from '../content';
 import type { Collection, DrillTranslations, Example, Lesson, Locale, Passage } from '../content/types';
-import { catalog } from './catalog';
-import { bare, normalize, toJarr } from './text';
+import { appCurriculum, type Curriculum } from './curriculum';
+import { searchGlossary, type GlossaryHit } from './glossary';
+import type { LearnerProgress } from './progress';
+import { normalizeArabicSearch, normalizeLatinSearch } from './text';
 
 export interface Found {
   readonly key: string;
@@ -23,7 +26,7 @@ interface Searchable {
   readonly translation: string;
 }
 
-type Entry = Found & Searchable;
+export type ExampleEntry = Found & Searchable;
 
 export interface FoundPassage extends Searchable {
   readonly key: string;
@@ -33,111 +36,106 @@ export interface FoundPassage extends Searchable {
   readonly translations?: Partial<Record<Locale, string>>;
 }
 
-/** Either term for the genitive finds both. */
-const arabic = (s: string): string => normalize(toJarr(s));
-/** Without the marks of a transliteration, so that "fāʿil" and "fa'il" are "fail". */
-const latin = (s: string): string =>
-  s.normalize('NFD').replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+export interface CorpusSearchResult {
+  readonly query: string;
+  readonly examples: readonly ExampleEntry[];
+  readonly passages: readonly FoundPassage[];
+  readonly glossaryHits: readonly GlossaryHit[];
+  readonly practiceableCount: number;
+  readonly practiceKeys: readonly string[];
+  readonly hasTryablePassages: boolean;
+}
 
-/** Creates a cached index loader that evicts failed loads so a subsequent attempt can retry. */
+const localeKey = (wanted: readonly Locale[]): string => [...new Set(wanted)].sort().join(',');
+
+/** Creates a cached Example index loader that evicts failed loads so retries succeed. */
 export function createIndexLoader(
-  load: (lessonId: string, wanted: Locale[]) => Promise<Explanations> = loadExplanations,
-): (...wanted: Locale[]) => Promise<Entry[]> {
-  const indexCache = new Map<string, Promise<Entry[]>>();
-  return (...wanted: Locale[]): Promise<Entry[]> => {
-    const cacheKey = [...new Set(wanted)].sort().join(',');
-    let pending = indexCache.get(cacheKey);
-    if (!pending) {
-      pending = Promise.all(
-        lessons.map(async (lesson) => {
+  load: (lessonId: string, wanted: readonly Locale[]) => Promise<Explanations> = loadExplanations,
+  curriculum: Pick<Curriculum, 'lessons'> = appCurriculum,
+): (...wanted: Locale[]) => Promise<ExampleEntry[]> {
+  const cache = createAsyncCache<ExampleEntry[]>();
+  return (...wanted: Locale[]): Promise<ExampleEntry[]> =>
+    cache.get(localeKey(wanted), () =>
+      Promise.all(
+        curriculum.lessons.map(async (lesson) => {
           const texts = await load(lesson.id, wanted);
-          return lesson.examples.map((example): Entry => ({
+          return lesson.examples.map((example): ExampleEntry => ({
             key: `${lesson.id}/${example.id}`,
             lesson,
             example,
             texts,
-            words: example.words.map((w) => arabic(w.text)),
+            words: example.words.map((w) => normalizeArabicSearch(w.text)),
             topic:
-              arabic(
-                [lesson.title, ...(example.source ? [example.source] : []), ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(
-                  ' ',
-                ),
-              ) + ` ${latin(lesson.id)}`,
-            irab: arabic(example.words.map((w) => w.irab).join(' ')),
-            translation: latin(
+              normalizeArabicSearch(
+                [
+                  lesson.title,
+                  ...(example.source ? [example.source] : []),
+                  ...example.words.filter((w) => w.focus).map((w) => w.irab),
+                ].join(' '),
+              ) + ` ${normalizeLatinSearch(lesson.id)}`,
+            irab: normalizeArabicSearch(example.words.map((w) => w.irab).join(' ')),
+            translation: normalizeLatinSearch(
               Object.values(texts)
                 .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
                 .join(' '),
             ),
           }));
         }),
-      )
-        .then((all) => all.flat())
-        .catch((err) => {
-          if (indexCache.get(cacheKey) === pending) indexCache.delete(cacheKey);
-          throw err;
-        });
-      indexCache.set(cacheKey, pending);
-    }
-    return pending;
-  };
+      ).then((all) => all.flat()),
+    );
 }
 
 const defaultIndexLoader = createIndexLoader();
 
 /** Finds translations in any of `wanted`. Cached per locale set so revisiting `#examples` is instant. */
-export function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
+export function loadIndex(...wanted: Locale[]): Promise<ExampleEntry[]> {
   return defaultIndexLoader(...wanted);
 }
 
-/** The passages, found by where they are from too (Arabic only). */
-export const passageIndex: readonly FoundPassage[] = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(
-  ([collection, list]) =>
+/** Builds the base Arabic-only Drill Passage index from `curriculum.drills`. */
+export function buildPassageIndex(
+  curriculum: Pick<Curriculum, 'drills'> = appCurriculum,
+): readonly FoundPassage[] {
+  return (Object.entries(curriculum.drills) as [Collection, readonly Passage[]][]).flatMap(([collection, list]) =>
     list.map((passage) => ({
       key: `drill/${passage.id}`,
       collection,
       passage,
-      words: passage.words.map((w) => arabic(w.text)),
-      topic: arabic(passage.source),
-      irab: arabic(passage.words.map((w) => w.irab).join(' ')),
+      words: passage.words.map((w) => normalizeArabicSearch(w.text)),
+      topic: normalizeArabicSearch(passage.source),
+      irab: normalizeArabicSearch(passage.words.map((w) => w.irab).join(' ')),
       translation: '',
     })),
-);
+  );
+}
+
+/** The passages, found by where they are from too (Arabic only). */
+export const passageIndex: readonly FoundPassage[] = buildPassageIndex();
 
 /** Creates a cached passage index loader that includes translations for `wanted` and evicts failures. */
 export function createPassageIndexLoader(
   load: (wanted: readonly Locale[]) => Promise<Partial<Record<Locale, DrillTranslations>>> = loadDrillTranslationsMany,
+  baseIndex: readonly FoundPassage[] = passageIndex,
 ): (...wanted: Locale[]) => Promise<FoundPassage[]> {
-  const indexCache = new Map<string, Promise<FoundPassage[]>>();
-  return (...wanted: Locale[]): Promise<FoundPassage[]> => {
-    const cacheKey = [...new Set(wanted)].sort().join(',');
-    let pending = indexCache.get(cacheKey);
-    if (!pending) {
-      pending = load(wanted)
-        .then((byLocale) => {
-          const entries = Object.entries(byLocale) as [Locale, DrillTranslations][];
-          return passageIndex.map((entry): FoundPassage => {
-            if (!entries.length) return entry;
-            const translations: Partial<Record<Locale, string>> = {};
-            for (const [loc, map] of entries) {
-              const t = map[entry.passage.id];
-              if (t) translations[loc] = t;
-            }
-            return {
-              ...entry,
-              translations,
-              translation: latin(Object.values(translations).join(' ')),
-            };
-          });
-        })
-        .catch((err) => {
-          if (indexCache.get(cacheKey) === pending) indexCache.delete(cacheKey);
-          throw err;
-        });
-      indexCache.set(cacheKey, pending);
-    }
-    return pending;
-  };
+  const cache = createAsyncCache<FoundPassage[]>();
+  return (...wanted: Locale[]): Promise<FoundPassage[]> =>
+    cache.get(localeKey(wanted), async () => {
+      const byLocale = await load(wanted);
+      const entries = Object.entries(byLocale) as [Locale, DrillTranslations][];
+      return baseIndex.map((entry): FoundPassage => {
+        if (!entries.length) return entry;
+        const translations: Partial<Record<Locale, string>> = {};
+        for (const [loc, map] of entries) {
+          const t = map[entry.passage.id];
+          if (t) translations[loc] = t;
+        }
+        return {
+          ...entry,
+          translations,
+          translation: normalizeLatinSearch(Object.values(translations).join(' ')),
+        };
+      });
+    });
 }
 
 const defaultPassageIndexLoader = createPassageIndexLoader();
@@ -155,7 +153,7 @@ const startsWord = (text: string, part: string): boolean => ` ${text} `.includes
 /** How well a sentence fits: 0 for its words, 1 for the lesson's topic, 2 for any other word's i'rab. */
 function rank(e: Searchable, query: string): number | null {
   if (/[\u0600-\u06ff]/.test(query)) {
-    const asked = arabic(query);
+    const asked = normalizeArabicSearch(query);
     if (!asked) return null;
     const parts = asked.split(' ');
     const said = (part: string) =>
@@ -168,7 +166,7 @@ function rank(e: Searchable, query: string): number | null {
     if (startsWord(e.topic, term)) return 1;
     return startsWord(e.irab, term) ? 2 : null;
   }
-  const parts = latin(query).split(' ').filter(Boolean);
+  const parts = normalizeLatinSearch(query).split(' ').filter(Boolean);
   if (!parts.length) return null;
   if (startsWord(e.topic, parts.join(' '))) return 1;
   return parts.every((p) => startsWord(e.translation, p)) ? 0 : null;
@@ -185,24 +183,38 @@ export function searchExamples<T extends Searchable>(index: readonly T[], query:
     .map(({ e }) => e);
 }
 
-const letters = (s: string): string => bare(s).split(/[^\u0621-\u064a]+/).filter(Boolean).join(' ');
-
 /**
- * Examples and passages whose very sentence a written question asks about, by the lessons that
- * ask. Their i'rab is not shown in the search before those lessons are complete.
+ * Unified corpus search across Examples, Drill Passages, and Glossary terms,
+ * including Learner Progress eligibility for practice and free drill launches.
  */
-export const askedIn: ReadonlyMap<string, readonly Lesson[]> = (() => {
-  const asked = lessons.map((lesson) => ({
-    lesson,
-    texts: catalog.plainTexts(lesson).map((t) => ` ${letters(t)} `),
-  }));
-  const map = new Map<string, Lesson[]>();
-  const look = (key: string, words: readonly { text: string }[]) => {
-    const sentence = ` ${letters(words.map((w) => w.text).join(' '))} `;
-    const found = asked.filter((a) => a.texts.some((t) => t.includes(sentence))).map((a) => a.lesson);
-    if (found.length) map.set(key, found);
+export function searchCorpus(
+  query: string,
+  options: {
+    readonly examples: readonly ExampleEntry[];
+    readonly passages: readonly FoundPassage[];
+    readonly locale: Locale;
+    readonly progress: Pick<LearnerProgress, 'canPractise' | 'closedBy'>;
+  },
+): CorpusSearchResult {
+  const asked = query.trim();
+  const examples = asked ? searchExamples(options.examples, asked) : [];
+  const passages = asked ? searchExamples(options.passages, asked) : [];
+  const glossaryHits = asked ? searchGlossary(asked, options.locale) : [];
+
+  const candidateExamples = asked ? examples : options.examples;
+  const practiceable = candidateExamples.filter((e) => !e.example.closing);
+  const practiceKeys = practiceable
+    .filter((e) => options.progress.canPractise(e.lesson, e.example.id))
+    .map((e) => e.key);
+  const hasTryablePassages = passages.some((p) => !options.progress.closedBy(p.key));
+
+  return {
+    query: asked,
+    examples,
+    passages,
+    glossaryHits,
+    practiceableCount: practiceable.length,
+    practiceKeys,
+    hasTryablePassages,
   };
-  for (const lesson of lessons) for (const example of lesson.examples) if (!example.closing) look(`${lesson.id}/${example.id}`, example.words);
-  for (const { key, passage } of passageIndex) look(key, passage.words);
-  return map;
-})();
+}

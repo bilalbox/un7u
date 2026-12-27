@@ -4,6 +4,10 @@ Offline-first Arabic grammar learning app covering *al-Ājurrūmiyyah* and Ibn H
 
 ## Curriculum & Content
 
+**Curriculum**:
+The complete ordered body of **Lessons**, **Drill Passages**, **Warm-Up** vocabulary, and the relationships between their questions and quiz spoilers.
+_Avoid_: Catalog, content store, dataset
+
 **Lesson**:
 A single grammar topic in teaching order, containing a classical **Matn**, parsed **Examples**, authored questions, and a structured summary.
 _Avoid_: Chapter, unit (a unit groups multiple **Lessons**)
@@ -35,6 +39,10 @@ An Arabic word rendered with its i'rab sign coloured by grammatical state — so
 _Avoid_: Highlighted word, glyph overlay
 
 ## Practice & Progress
+
+**Lesson Study**:
+A learner's step-by-step progression through a **Lesson** — opening goal, optional **Warm-Up**, explanation cards, **Examples**, **Matn**, and summary — before taking its quiz.
+_Avoid_: Lesson screen state, walkthrough wizard
 
 **Practice Session**:
 A single run through a queue of questions — whether a **Lesson** quiz, spaced review, **Drill Passage** drill, free drill, **Example** practice, or **Warm-Up** — where missed items return at the end until answered right.

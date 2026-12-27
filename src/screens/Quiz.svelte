@@ -1,7 +1,5 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import { loadDrillTranslationsMany, loadExplanations, nextLesson, type Explanations } from '../content';
-  import type { DrillTranslations, Locale } from '../content/types';
   import Bar from '../components/Bar.svelte';
   import Caveat from '../components/Caveat.svelte';
   import Example from '../components/Example.svelte';
@@ -10,11 +8,18 @@
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
+  import { backToArabic, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
-  import { openLessonDrillCount, openPracticeSession, type PracticeSession, type SessionMode } from '../lib/session';
-  import { backToArabic, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
+  import { HOME_ROUTE, href } from '../lib/route';
+  import {
+    openPracticeSession,
+    sessionTitleOf,
+    type PracticeSession,
+    type SessionMode,
+    type SessionTitle,
+  } from '../lib/session';
   import { dirOf } from '../lib/text';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
@@ -51,58 +56,33 @@
   }
   untrack(open);
 
-  const title = $derived.by(() => {
-    switch (mode.kind) {
+  function renderTitle(t: SessionTitle): string {
+    switch (t.kind) {
       case 'lesson':
-        return term(mode.lesson.title);
-      case 'lesson-drill':
-        return term(mode.lesson.title);
-      case 'drill':
-        return ui.collections[mode.collection];
-      case 'free':
-        return mode.from === 'found' ? ui.examples : ui.collections[mode.from];
-      case 'practice':
+        return term(t.lesson.title);
+      case 'collection':
+        return ui.collections[t.collection];
+      case 'examples':
         return ui.examples;
       case 'review':
         return ui.reviewTitle;
     }
-  });
+  }
 
-  const emptyNote = $derived.by(() => {
-    switch (mode.kind) {
-      case 'drill':
-        return ui.drillsLocked;
-      case 'lesson-drill':
-        return ui.lessonDrillLocked;
-      case 'practice':
-        return ui.practiseNone;
-      default:
-        return ui.reviewEmpty;
-    }
-  });
-
-  const doneNote = $derived.by(() => {
-    if (!session) return '';
-    switch (mode.kind) {
-      case 'drill':
-      case 'lesson-drill':
-        return ui.drillDone;
-      case 'free':
-        return ui.tryDone;
-      case 'practice':
-        return ui.practiceDone;
-      case 'review':
-        return ui.reviewDone;
-      case 'lesson':
-        return session.passed ? ui.passed : ui.notPassed;
-    }
-  });
-
+  const title = $derived(renderTitle(session ? session.presentation.title : sessionTitleOf(mode)));
   const queue = $derived(session?.queue);
   const item = $derived(queue?.current);
   const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
-  const following = $derived(mode.kind === 'lesson' ? nextLesson(mode.lesson.id) : undefined);
-  const openDrillCount = $derived(mode.kind === 'lesson' ? openLessonDrillCount(mode.lesson, progress) : 0);
+
+  const stepContent = $derived.by(() => {
+    void textAttempt;
+    return session ? session.loadStepContent(pageLocales()) : null;
+  });
+
+  const passageTranslations = $derived.by(() => {
+    void textAttempt;
+    return session ? session.loadPassageTranslations(pageLocales()) : null;
+  });
 
   async function onanswer(attempt: QuestionAttempt) {
     if (!session || !attempt.result) return;
@@ -129,33 +109,6 @@
       loadError = true;
     }
   }
-
-  /** Threshold above which a full verse/hadith translation starts collapsed in the quiz result panel. */
-  const LONG_TRANSLATION = 280;
-
-  // Derive primitives so immutable `session = session.answer(...)` updates do not
-  // recreate the promises below and remount `<Question>` (clearing submitted answers).
-  const lessonId = $derived(item?.lesson?.id ?? null);
-  const hasPassages = $derived(Boolean(session?.passages.length));
-  const localeKey = $derived(pageLocales().join(','));
-
-  /** The wording of the question and why its answer is right, in each language of the page. */
-  const texts = $derived.by(() => {
-    void textAttempt;
-    const wanted = localeKey.split(',') as Locale[];
-    return lessonId ? loadExplanations(lessonId, wanted) : Promise.resolve<Explanations>({});
-  });
-
-  /** Passage translations in each language of the page, loaded once for sessions with passages. */
-  const passageTexts = $derived.by(() => {
-    void textAttempt;
-    const wanted = localeKey.split(',') as Locale[];
-    return hasPassages
-      ? loadDrillTranslationsMany(wanted)
-      : Promise.resolve<Partial<Record<Locale, DrillTranslations>>>({});
-  });
-
-  const questionTexts = $derived(Promise.all([texts, passageTexts]));
 </script>
 
 {#if loadError}
@@ -164,24 +117,23 @@
     <h1 tabindex="-1" {@attach arrive}>{title}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={open}>{ui.tryAgain}</button>
-    <a class="button quiet" href="#home">{ui.home}</a>
+    <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
   </main>
 {:else if session && queue}
+  {const uiMeta = $derived(session.presentation)}
   <main class={['page', answered && 'answered']} style:--panel="{panelHeight}px">
     {#if queue.total === 0}
-      <TopBar label={title} done={0} total={1} back={session.backPath} />
+      <TopBar label={title} done={0} total={1} back={uiMeta.backRoute} />
       <h1 tabindex="-1" {@attach arrive}>{title}</h1>
-      <p class="note">{emptyNote}</p>
-      <a class="button" href={session.backPath ? `#${session.backPath}` : '#home'}>
-        {session.backPath.startsWith('examples') ? ui.backToExamples : session.backPath.startsWith('lesson-') ? ui.backToLesson : ui.home}
-      </a>
-    {:else if item}
-      <TopBar label={title} done={queue.solved} total={queue.total} back={session.backPath} />
+      <p class="note">{ui[uiMeta.emptyKey]}</p>
+      <a class="button" href={href(uiMeta.backRoute)}>{ui[uiMeta.backLabelKey]}</a>
+    {:else if item && stepContent}
+      <TopBar label={title} done={queue.solved} total={queue.total} back={uiMeta.backRoute} />
       <h1 class="visually-hidden">{title}</h1>
       {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
       {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
-      {#await questionTexts then [all, drillAll]}
-        {const active = $derived(all[shownLocale()])}
+      {#await stepContent then step}
+        {const active = $derived(step.explanations[shownLocale()])}
         {#key queue.at}
           <!-- A switch of language changes the question in place: what was picked or typed stays. -->
           <Question {item} wording={active?.content} {onanswer} />
@@ -190,33 +142,35 @@
         <!-- Always there, so that what appears in it is announced. -->
         <div aria-live="polite">
           {#if answered}
-            {const res = $derived(answered.localize(active?.content).result!)}
-            {const passageTranslation = $derived(item.passage ? drillAll[shownLocale()]?.[item.passage.id] : undefined)}
-            <section class={['result', res.correct ? 'right' : 'wrong']} bind:this={resultEl} bind:clientHeight={panelHeight}>
-              <div class="inner">
-                <p class="verdict">
-                  <Icon name={res.correct ? 'check' : 'close'} />
-                  {res.correct ? ui.right : ui.wrong}
-                </p>
-                {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
-                {#if res.note}<Rich text={res.note} />{/if}
-                {#if passageTranslation}
-                  {#if passageTranslation.length > LONG_TRANSLATION}
-                    <details class="translation-more" lang={shownLocale()} dir="ltr">
-                      <summary>{ui.fullTranslation}</summary>
-                      <p class="translation"><Mixed text={passageTranslation} raw /></p>
-                    </details>
-                  {:else}
-                    <p class="translation" lang={shownLocale()} dir="ltr"><Mixed text={passageTranslation} raw /></p>
+            {const loc = $derived(session.localizeAnswer(answered, step, shownLocale()))}
+            {#if loc}
+              {const res = $derived(loc.result)}
+              <section class={['result', res.correct ? 'right' : 'wrong']} bind:this={resultEl} bind:clientHeight={panelHeight}>
+                <div class="inner">
+                  <p class="verdict">
+                    <Icon name={res.correct ? 'check' : 'close'} />
+                    {res.correct ? ui.right : ui.wrong}
+                  </p>
+                  {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
+                  {#if res.note}<Rich text={res.note} />{/if}
+                  {#if loc.passageTranslation}
+                    {#if loc.collapseTranslation}
+                      <details class="translation-more" lang={shownLocale()} dir="ltr">
+                        <summary>{ui.fullTranslation}</summary>
+                        <p class="translation"><Mixed text={loc.passageTranslation} raw /></p>
+                      </details>
+                    {:else}
+                      <p class="translation" lang={shownLocale()} dir="ltr"><Mixed text={loc.passageTranslation} raw /></p>
+                    {/if}
                   {/if}
-                {/if}
-                {#if res.early.length}<Caveat lessons={res.early} />{/if}
-                {#if res.why}<div lang={active?.locale}><Rich text={res.why} /></div>{/if}
-                <button class="button" bind:this={nextButton} onclick={next}>
-                  {queue.isLast ? ui.finish : ui.next}
-                </button>
-              </div>
-            </section>
+                  {#if res.early.length}<Caveat lessons={res.early} />{/if}
+                  {#if res.why}<div lang={loc.whyLocale}><Rich text={res.why} /></div>{/if}
+                  <button class="button" bind:this={nextButton} onclick={next}>
+                    {queue.isLast ? ui.finish : ui.next}
+                  </button>
+                </div>
+              </section>
+            {/if}
           {/if}
         </div>
       {:catch}
@@ -228,7 +182,7 @@
         <h1 class="visually-hidden">{title}</h1>
         <p class="score">{ui.score(digits(queue.firstTry), digits(queue.total))}</p>
         <p>{ui.scoreLabel}</p>
-        <p class="note"><Mixed text={doneNote} /></p>
+        <p class="note"><Mixed text={ui[uiMeta.doneKey]} /></p>
         {#if grown.length}
           <section class="grown" aria-labelledby="grown-title">
             <h2 id="grown-title">{ui.masteryGrew}</h2>
@@ -242,28 +196,26 @@
             </ul>
           </section>
         {/if}
-        {#if mode.kind === 'lesson'}
-          {#if session.passed && following}
-            <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
+        {#each uiMeta.endActions as action}
+          {#if action.kind === 'restart'}
+            <button class={['button', !action.primary && 'quiet']} onclick={restart}>{ui[action.labelKey]}</button>
+          {:else if action.kind === 'next-lesson'}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}><span><Mixed text={ui.nextLesson(action.lesson.title)} /></span></a>
+          {:else if action.kind === 'practise-lesson'}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.practiseLesson}</a>
+          {:else if action.kind === 'lesson-again'}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.lessonAgain}</a>
+          {:else if action.kind === 'back-to-examples'}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.backToExamples}</a>
+          {:else if action.kind === 'back-to-lesson'}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.backToLesson}</a>
+          {:else}
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.home}</a>
           {/if}
-          {#if session.passed && openDrillCount > 0}
-            <a class="button quiet" href="#drill-lesson-{mode.lesson.id}">{ui.practiseLesson}</a>
-          {/if}
-          <button class={['button', session.passed && following && 'quiet']} onclick={restart}>{ui.again}</button>
-          {#if !session.passed}<a class="button quiet" href="#lesson-{mode.lesson.id}">{ui.lessonAgain}</a>{/if}
-        {:else if mode.kind === 'practice' || mode.kind === 'free'}
-          <button class="button" onclick={restart}>{ui.drillAgain}</button>
-          {#if session.backPath.startsWith('examples')}<a class="button quiet" href="#{session.backPath}">{ui.backToExamples}</a>{/if}
-        {:else if mode.kind === 'drill'}
-          <button class="button" onclick={restart}>{ui.drillAgain}</button>
-        {:else if mode.kind === 'lesson-drill'}
-          <button class="button" onclick={restart}>{ui.drillAgain}</button>
-          <a class="button quiet" href="#lesson-{mode.lesson.id}">{ui.backToLesson}</a>
-        {/if}
-        <a class={['button', mode.kind !== 'review' && 'quiet']} href="#home">{ui.home}</a>
-        {#if session.passages.length}
+        {/each}
+        {#if session.passages.length && passageTranslations}
           <h2><Mixed text={ui.readParsing} /></h2>
-          {#await passageTexts then drillAll}
+          {#await passageTranslations then drillAll}
             {#each session.passages as passage}
               <details>
                 <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>

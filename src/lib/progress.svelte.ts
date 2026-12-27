@@ -3,28 +3,13 @@
  * Exposes the exact same narrow LearnerProgress interface while keeping Svelte
  * runes out of domain logic and storage adapters.
  */
-import { drills, lessons } from '../content';
-import { catalog } from './catalog';
-import { askedIn } from './examples';
+import { appCurriculum } from './curriculum';
 import {
   openLearnerProgress,
   type LearnerProgress,
-  type ProgressCurriculum,
   type ProgressEvent,
 } from './progress';
 import { createBrowserStorage, type Storage } from './storage';
-
-export const appStorage: Storage = createBrowserStorage();
-
-export const appCurriculum: ProgressCurriculum = {
-  lessons,
-  drills,
-  askedIn,
-  authoredKeys: (id) => catalog.authoredKeys(id),
-  drillKeysForLesson: (id) => catalog.drillKeysForLesson(id),
-  drillKey: (passageId, wordIndex) => catalog.keyOf({ kind: 'drill', passageId, wordIndex }),
-  isActiveKey: (key) => catalog.isActiveKey(key),
-};
 
 export function createReactiveProgress(core: LearnerProgress): LearnerProgress {
   let qVer = $state(0);
@@ -90,9 +75,9 @@ let activeCore: LearnerProgress | null = null;
 let ready: Promise<LearnerProgress> | null = null;
 let boundVer = $state(0);
 
-export async function loadProgress(): Promise<LearnerProgress> {
+export async function loadProgress(storage: Storage = createBrowserStorage()): Promise<LearnerProgress> {
   if (!ready) {
-    ready = openLearnerProgress({ storage: appStorage, curriculum: appCurriculum }).then((core) => {
+    ready = openLearnerProgress({ storage, curriculum: appCurriculum }).then((core) => {
       activeCore = createReactiveProgress(core);
       boundVer++;
       return activeCore;

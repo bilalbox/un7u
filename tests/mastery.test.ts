@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { getLesson, lessons } from '../src/content';
-import { catalog } from '../src/lib/catalog';
+import { appCurriculum } from '../src/lib/curriculum';
 import { createClock, openLearnerProgress, PASS, type LearnerProgress, type ProgressCurriculum } from '../src/lib/progress';
-import { appCurriculum } from '../src/lib/progress.svelte';
 import { openPracticeSession } from '../src/lib/session';
 import { wholePercent } from '../src/ui';
+
+const { catalog, getLesson, lessons } = appCurriculum;
 
 const first = getLesson('fil-fail')!;
 const hal = getLesson('hal')!;

@@ -1,90 +1,92 @@
 /**
- * Thin Svelte 5 reactive Display Context adapter over `display.ts` and the
- * shared `appStorage` seam. Performs zero DOM reads or writes on import.
+ * Thin Svelte 5 reactive adapter over the plain-TypeScript Display Context core.
+ * Performs zero DOM reads or writes on import and never imports `progress.svelte.ts`.
  */
 import { locales } from '../content';
 import type { Locale } from '../content/types';
 import {
-  formatTerm,
-  loadSettingsFrom,
+  createDisplayContext,
   normalizeSettings,
+  openDisplayContext,
+  type DisplayContext,
   type Help,
   type HelpLocale,
   type Settings,
+  type SettingsPatch,
 } from './display';
-import { appStorage } from './progress.svelte';
-import type { Storage } from './storage';
+import { createBrowserStorage, type Storage } from './storage';
 
-export type { Help, HelpLocale, Settings };
+export type { DisplayContext, Help, HelpLocale, Settings, SettingsPatch };
 
-export const settings = $state<Settings>(
+let core: DisplayContext = createDisplayContext(
   normalizeSettings(undefined, locales, globalThis.navigator?.language),
 );
+let ver = $state(0);
+let unsub: (() => void) | null = null;
 
-let activeStorage: Storage = appStorage;
-let loaded = false;
-
-/** Hydrates Display Context settings through the Storage seam (called in `main.ts` before mount). */
-export async function loadDisplay(storage: Storage = appStorage): Promise<void> {
-  activeStorage = storage;
-  const next = await loadSettingsFrom(storage, locales, globalThis.navigator?.language);
-  Object.assign(settings, next);
-  loaded = true;
+function bind(next: DisplayContext): void {
+  unsub?.();
+  core = next;
+  unsub = core.subscribe(() => {
+    ver++;
+  });
+  ver++;
 }
 
-/** Persists the current settings snapshot through the Storage seam. */
-export function persistSettings(storage: Storage = activeStorage): void {
-  if (!loaded) return;
-  void storage.write({ replace: { settings: { ...settings } } }).catch(() => {});
+bind(core);
+
+/** Hydrates Display Context through the Storage seam (called in `main.ts` before mount). */
+export async function loadDisplay(storage: Storage = createBrowserStorage()): Promise<DisplayContext> {
+  const hydrated = await openDisplayContext({
+    storage,
+    available: locales,
+    deviceTag: globalThis.navigator?.language,
+  });
+  bind(hydrated);
+  return hydrated;
 }
 
-/** Sets the language for good, whatever the device's language is. */
-export function chooseLocale(locale: Locale): void {
-  settings.locale = locale;
-  settings.localeChosen = true;
-  backToArabic();
-}
+/** Reactive read-only view of persisted Display Context settings. */
+export const settings: Readonly<Settings> = new Proxy({} as Settings, {
+  get(_, prop: keyof Settings) {
+    void ver;
+    return core.settings[prop];
+  },
+});
 
-/** Sets the help language. It goes with Arabic, so Arabic is now chosen too. */
-export function chooseHelp(help: Help): void {
-  settings.help = help;
-  settings.localeChosen = true;
-  backToArabic();
-}
+export const chooseLocale = (locale: Locale): void => core.chooseLocale(locale);
+export const chooseHelp = (help: Help): void => core.chooseHelp(help);
+export const updateSettings = (patch: SettingsPatch): void => core.updateSettings(patch);
 
-// -------------------------------------------------------- language shown now
+export const helpLocale = (): HelpLocale | null => {
+  void ver;
+  return core.helpLocale();
+};
 
-/** Not saved: every step, question and screen starts in the chosen language. */
-const view = $state({ helping: false, announced: null as Locale | null });
+export const shownLocale = (): Locale => {
+  void ver;
+  return core.shownLocale();
+};
 
-/** The help language, if the learner has Arabic with one. */
-export const helpLocale = (): HelpLocale | null =>
-  settings.locale === 'ar' && settings.help !== 'none' ? settings.help : null;
+export const pageLocales = (): readonly Locale[] => {
+  void ver;
+  return core.pageLocales();
+};
 
-/** The language of the page as it is now. Everything that is drawn follows it. */
-export const shownLocale = (): Locale => (view.helping && helpLocale()) || settings.locale;
+export const meaningLocale = (): Locale => {
+  void ver;
+  return core.meaningLocale();
+};
 
-/** The languages the page may be shown in; both are loaded, so that a switch is instant. */
-export const pageLocales = (): Locale[] => [settings.locale, helpLocale()].filter((l) => l !== null);
+export const switchLocale = (): void => core.switchLocale();
+export const backToArabic = (): void => core.backToArabic();
 
-/** The language that meanings of words are given in; Arabic if there is none. */
-export const meaningLocale = (): Locale => helpLocale() ?? settings.locale;
+export const announcedLocale = (): Locale | null => {
+  void ver;
+  return core.announcedLocale();
+};
 
-/** Shows the page in the help language, or in Arabic again. */
-export function switchLocale(): void {
-  if (!helpLocale()) return;
-  view.helping = !view.helping;
-  view.announced = shownLocale();
-}
-
-/** For the next step, question or screen. */
-export function backToArabic(): void {
-  view.helping = false;
-  view.announced = null;
-}
-
-/** The language just switched to, for screen readers. */
-export const announcedLocale = (): Locale | null => view.announced;
-
-/** Text with the learner's choice of genitive term. Not for the matn or quoted sentences. */
-export const term = (s: string): string => formatTerm(s, settings.terms);
+export const term = (s: string): string => {
+  void ver;
+  return core.term(s);
+};

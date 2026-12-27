@@ -1,58 +1,84 @@
-import { afterEach, describe, expect, it } from 'vitest';
-import { drills, getLesson, lessons, loadExplanation, locales } from '../src/content';
-import { catalog } from '../src/lib/catalog';
-import { loadSettingsFrom } from '../src/lib/display';
-import { backToArabic, chooseHelp, chooseLocale, meaningLocale, pageLocales, settings, shownLocale, switchLocale } from '../src/lib/display.svelte';
+import { describe, expect, it } from 'vitest';
+import { loadExplanation, locales } from '../src/content';
+import { appCurriculum } from '../src/lib/curriculum';
+import { loadSettingsFrom, openDisplayContext } from '../src/lib/display';
 import { loadIndex, searchExamples } from '../src/lib/examples';
 import { createAttempt } from '../src/lib/question';
 import { createMemoryStorage } from '../src/lib/storage';
 import { wordsToAsk } from '../src/lib/words';
-import { digits, resolvePrompt, ui } from '../src/ui';
+import { resolvePrompt, stringsFor } from '../src/ui';
 
-afterEach(() => {
-  chooseHelp('none');
-  chooseLocale('ar');
-});
+const { catalog, drills, lessons } = appCurriculum;
 
-describe('the help language', () => {
-  it('is shown only when asked for, and only for a while', () => {
-    chooseLocale('ar');
-    chooseHelp('en');
-    expect([shownLocale(), ui.next, digits(3)]).toEqual(['ar', 'التالي', '٣']);
-    switchLocale();
-    expect([shownLocale(), ui.next, digits(3)]).toEqual(['en', 'Next', '3']);
-    // What is saved is the choice, not what is shown.
-    expect(settings.locale).toBe('ar');
-    backToArabic();
-    expect(shownLocale()).toBe('ar');
-    switchLocale();
-    switchLocale();
-    expect(shownLocale()).toBe('ar');
+describe('Display Context & Help Language', () => {
+  it('shows Help Language only when toggled, persists choices automatically, and never mutates globals', async () => {
+    const storage = createMemoryStorage();
+    const display = await openDisplayContext({ storage, available: locales, deviceTag: 'ar' });
+
+    display.chooseLocale('ar');
+    display.chooseHelp('en');
+    expect([display.shownLocale(), stringsFor(display.shownLocale()).next]).toEqual(['ar', 'التالي']);
+
+    display.switchLocale();
+    expect([display.shownLocale(), stringsFor(display.shownLocale()).next]).toEqual(['en', 'Next']);
+    // What is saved is the choice, not the temporary shown language.
+    expect(display.settings.locale).toBe('ar');
+    expect(display.announcedLocale()).toBe('en');
+
+    display.backToArabic();
+    expect(display.shownLocale()).toBe('ar');
+    expect(display.announcedLocale()).toBeNull();
+
+    display.switchLocale();
+    display.switchLocale();
+    expect(display.shownLocale()).toBe('ar');
+
+    // Every explicit setting update persists automatically behind the Storage seam.
+    display.updateSettings({ theme: 'dark', size: 2, harakat: 'full', terms: 'khafd' });
+    await display.flush();
+
+    const reopened = await openDisplayContext({ storage, available: locales, deviceTag: 'en' });
+    expect(reopened.settings).toMatchObject({
+      locale: 'ar',
+      localeChosen: true,
+      help: 'en',
+      theme: 'dark',
+      size: 2,
+      harakat: 'full',
+      terms: 'khafd',
+    });
   });
-  it('does nothing without one, or in another language', () => {
-    chooseLocale('ar');
-    chooseHelp('none');
-    switchLocale();
-    expect([shownLocale(), meaningLocale(), ...pageLocales()]).toEqual(['ar', 'ar', 'ar']);
-    chooseHelp('id');
-    chooseLocale('en');
-    switchLocale();
-    expect([shownLocale(), meaningLocale(), ...pageLocales()]).toEqual(['en', 'en', 'en']);
+
+  it('does nothing without a Help Language, or when the chosen locale is not Arabic', async () => {
+    const display = await openDisplayContext({ available: locales, deviceTag: 'ar' });
+    display.chooseLocale('ar');
+    display.chooseHelp('none');
+    display.switchLocale();
+    expect([display.shownLocale(), display.meaningLocale(), ...display.pageLocales()]).toEqual(['ar', 'ar', 'ar']);
+
+    display.chooseHelp('id');
+    display.chooseLocale('en');
+    display.switchLocale();
+    expect([display.shownLocale(), display.meaningLocale(), ...display.pageLocales()]).toEqual(['en', 'en', 'en']);
   });
+
   it('is none unless it was chosen', async () => {
     const read = async (saved: object) => (await loadSettingsFrom(createMemoryStorage({ settings: saved }), locales)).help;
     expect(await read({ version: 2, locale: 'ar', localeChosen: true })).toBe('none');
     expect(await read({ version: 2, locale: 'ar', localeChosen: true, help: 'id' })).toBe('id');
     for (const help of ['ar', 'fr', 3]) expect(await read({ version: 2, locale: 'ar', localeChosen: true, help })).toBe('none');
   });
-  it('asks the words of a lesson, which Arabic alone does not', () => {
+
+  it('asks the words of a lesson, which Arabic alone does not', async () => {
+    const display = await openDisplayContext({ available: locales, deviceTag: 'ar' });
     const empty = new Map();
-    const lesson = getLesson('fil-fail')!;
-    chooseLocale('ar');
-    expect(wordsToAsk(lesson, meaningLocale(), empty)).toEqual([]);
-    chooseHelp('en');
-    expect(wordsToAsk(lesson, meaningLocale(), empty).length).toBeGreaterThan(0);
+    const lesson = appCurriculum.getLesson('fil-fail')!;
+    display.chooseLocale('ar');
+    expect(wordsToAsk(lesson, display.meaningLocale(), empty)).toEqual([]);
+    display.chooseHelp('en');
+    expect(wordsToAsk(lesson, display.meaningLocale(), empty).length).toBeGreaterThan(0);
   });
+
   it('is searched beside Arabic, and leaves the Arabic without translations', async () => {
     const find = async (...wanted: ('ar' | 'en')[]) => searchExamples(await loadIndex(...wanted), 'student');
     expect(await find('ar')).toEqual([]);
@@ -94,22 +120,25 @@ describe('a question whose page switches language', () => {
       }
     }
   });
-  it('is reworded when the app built it, too', () => {
-    chooseLocale('ar');
-    chooseHelp('en');
+
+  it('is reworded when the app built it, too', async () => {
+    const display = await openDisplayContext({ available: locales, deviceTag: 'ar' });
+    display.chooseLocale('ar');
+    display.chooseHelp('en');
     const passage = drills.quran[0]!;
     const n = passage.words.findIndex((w) => w.role);
     const items = [
-      ...catalog.derived(getLesson('irab')!),
+      ...catalog.derived(appCurriculum.getLesson('irab')!),
       catalog.drillItem('quran', passage, n, { seen: 0, level: 0, knownRoles: new Set() }),
     ];
     const asked = items.flatMap(({ question: q }) => ('prompt' in q ? [q.prompt] : []));
     expect(asked.length).toBeGreaterThan(3);
-    const arabic = asked.map((p) => resolvePrompt(p));
-    switchLocale();
+    const arabic = asked.map((p) => resolvePrompt(p, stringsFor(display.shownLocale())));
+    display.switchLocale();
     for (const [i, prompt] of asked.entries()) {
-      expect(resolvePrompt(prompt)).toMatch(/[a-z]/i);
-      expect(resolvePrompt(prompt)).not.toBe(arabic[i]);
+      const translated = resolvePrompt(prompt, stringsFor(display.shownLocale()));
+      expect(translated).toMatch(/[a-z]/i);
+      expect(translated).not.toBe(arabic[i]);
     }
   });
 });

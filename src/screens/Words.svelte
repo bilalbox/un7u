@@ -2,44 +2,27 @@
   import { tick, untrack } from 'svelte';
   import Icon from '../components/Icon.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
-  import { getLesson } from '../content';
-  import { meaningLocale, term, type HelpLocale } from '../lib/display.svelte';
+  import { appCurriculum } from '../lib/curriculum';
+  import { meaningLocale, term } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
+  import { HOME_ROUTE, href } from '../lib/route';
   import { go } from '../lib/router.svelte';
-  import { filterWords, scopedVocabulary, wordsToReview, type WordFilter } from '../lib/words';
+  import { vocabularyOverview, type WordFilter } from '../lib/words';
   import { digits, ui } from '../ui';
   import WarmUp from './WarmUp.svelte';
 
   let { review = false }: { review?: boolean } = $props();
 
-  const rawLocale = $derived(meaningLocale());
-  const helpLang = $derived<HelpLocale | null>(rawLocale === 'ar' ? null : rawLocale);
   const snap = $derived(progress.snapshot());
+  const overview = $derived(vocabularyOverview(meaningLocale(), snap.lessons, snap.words));
 
-  const initialBatch = untrack(() =>
-    review ? wordsToReview(meaningLocale(), progress.snapshot().lessons, progress.snapshot().words) : [],
-  );
-
-  const pool = $derived(scopedVocabulary(snap.lessons, snap.words));
-  const counts = $derived({
-    missed: filterWords(pool, snap.words, 'missed').length,
-    unseen: filterWords(pool, snap.words, 'unseen').length,
-    known: filterWords(pool, snap.words, 'known').length,
-    all: pool.length,
+  const initialOverview = untrack(() => {
+    const s = progress.snapshot();
+    return vocabularyOverview(meaningLocale(), s.lessons, s.words);
   });
-  const reviewBatch = $derived(helpLang ? wordsToReview(rawLocale, snap.lessons, snap.words) : []);
 
-  let filter = $state<WordFilter>(
-    untrack(() => {
-      const s = progress.snapshot();
-      const p = scopedVocabulary(s.lessons, s.words);
-      if (filterWords(p, s.words, 'missed').length > 0) return 'missed';
-      if (filterWords(p, s.words, 'unseen').length > 0) return 'unseen';
-      return 'all';
-    }),
-  );
-
-  const shown = $derived(filterWords(pool, snap.words, filter));
+  let filter = $state<WordFilter>(initialOverview.defaultFilter);
+  const shown = $derived(overview.wordsFor(filter));
   let filters = $state<HTMLElement>();
 
   async function mark(wordId: string, known: boolean) {
@@ -50,14 +33,15 @@
   }
 </script>
 
-{#if review && helpLang && initialBatch.length}
+{#if review && initialOverview.locale && initialOverview.reviewBatch.length}
   <WarmUp
-    words={initialBatch}
-    ondone={() => go('words')}
+    words={initialOverview.reviewBatch}
+    locale={initialOverview.locale}
+    ondone={() => go({ name: 'words' })}
     title={ui.vocabReviewTitle}
     doneLabel={ui.vocabBack}
     skipLabel={ui.vocabBack}
-    back="words"
+    back={{ name: 'words' }}
   />
 {:else}
   <main class="page">
@@ -65,16 +49,16 @@
       {#snippet title()}<bdi>{ui.vocab}</bdi>{/snippet}
     </ScreenHeader>
 
-    {#if !helpLang}
+    {#if !overview.locale}
       <p class="note">{ui.vocabNeedHelp}</p>
-      <a class="button" href="#options">{ui.settings}</a>
-      <a class="button quiet" href="#home">{ui.home}</a>
-    {:else if !pool.length}
+      <a class="button" href={href({ name: 'options' })}>{ui.settings}</a>
+      <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
+    {:else if !overview.pool.length}
       <p class="note">{ui.vocabEmpty}</p>
-      <a class="button" href="#lesson-{snap.currentLesson.id}">{ui.start}</a>
+      <a class="button" href={href({ name: 'lesson', id: snap.currentLesson.id })}>{ui.start}</a>
     {:else}
-      {#if reviewBatch.length > 0}
-        <a class="button" href="#words-review">{ui.vocabReviewBtn(digits(reviewBatch.length))}</a>
+      {#if overview.reviewBatch.length > 0}
+        <a class="button" href={href({ name: 'words-review' })}>{ui.vocabReviewBtn(digits(overview.reviewBatch.length))}</a>
       {:else}
         <p class="note">{ui.vocabNothingDue}</p>
       {/if}
@@ -82,7 +66,7 @@
       <div class="filters" bind:this={filters} role="group" aria-label={ui.vocab}>
         {#each ['missed', 'unseen', 'known', 'all'] as const as key}
           <button aria-pressed={filter === key} onclick={() => (filter = key)}>
-            {ui.vocabFilters[key]} ({digits(counts[key])})
+            {ui.vocabFilters[key]} ({digits(overview.counts[key])})
           </button>
         {/each}
       </div>
@@ -93,8 +77,8 @@
           <li>
             <div class="info">
               <span class="word" id="word-{w.id}" lang="ar" dir="rtl">{w.text}</span>
-              <span class="meaning" lang={helpLang} dir="ltr">{w.meaning[helpLang]}</span>
-              <span class="from"><bdi lang="ar" dir="rtl">{term(getLesson(w.lesson)?.title ?? '')}</bdi></span>
+              <span class="meaning" lang={overview.locale} dir="ltr">{w.meaning[overview.locale]}</span>
+              <span class="from"><bdi lang="ar" dir="rtl">{term(appCurriculum.getLesson(w.lesson)?.title ?? '')}</bdi></span>
             </div>
             <button
               class="toggle"

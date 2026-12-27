@@ -1,14 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { drills, getLesson, lessons, locales } from '../src/content';
-import { catalog } from '../src/lib/catalog';
+import { locales } from '../src/content';
+import { appCurriculum } from '../src/lib/curriculum';
 import { loadSettingsFrom } from '../src/lib/display';
-import { askedIn, createPassageIndexLoader, loadIndex, loadPassageIndex, passageIndex, searchExamples } from '../src/lib/examples';
+import { createPassageIndexLoader, loadIndex, loadPassageIndex, passageIndex, searchCorpus, searchExamples } from '../src/lib/examples';
 import { analyze } from '../src/lib/irab';
 import { openLearnerProgress } from '../src/lib/progress';
-import { appCurriculum } from '../src/lib/progress.svelte';
 import { createAttempt, type AskedLabel, type Item } from '../src/lib/question';
 import { buildFreeDrill, buildPracticeQuiz } from '../src/lib/session';
 import { createMemoryStorage } from '../src/lib/storage';
+
+const { askedIn, catalog, drills, getLesson, lessons } = appCurriculum;
 
 const all = lessons.flatMap((lesson) => catalog.labels(lesson).map((item) => ({ lesson, key: item.key, item, q: item.question })));
 const ask = (key: string) => all.find((a) => a.key === key)?.q;
@@ -113,10 +114,23 @@ describe('what the search gives away', () => {
     expect(buildPracticeQuiz(null, deps)).toEqual([]);
     expect(buildPracticeQuiz(['hal/e2'], deps)).toEqual([]);
     progress.record({ type: 'step', lessonId: 'hal', step: 1 });
+    // Closing examples are rejected directly by LearnerProgress.canPractise
+    for (const closing of hal.examples.filter((e) => e.closing)) {
+      expect(progress.canPractise(hal, closing.id)).toBe(false);
+    }
     const items = buildPracticeQuiz(null, deps);
-    expect(items).toHaveLength(hal.examples.filter((e) => !e.closing && progress.canPractise(hal, e.id)).length);
+    expect(items).toHaveLength(hal.examples.filter((e) => progress.canPractise(hal, e.id)).length);
     expect(items.every((i) => i.question.type === 'label')).toBe(true);
     expect(buildPracticeQuiz(['hal/e2', 'fail/e1'], deps)).toHaveLength(1);
+
+    // Unified searchCorpus combines examples, passages, glossary hits, and practice eligibility
+    const [allExamples, allPassages] = await Promise.all([loadIndex('en'), loadPassageIndex('en')]);
+    const hit = searchCorpus('حال', { examples: allExamples, passages: allPassages, locale: 'en', progress });
+    expect(hit.examples.length).toBeGreaterThan(0);
+    expect(hit.passages.length).toBeGreaterThan(0);
+    expect(hit.glossaryHits.some((g) => g.term === 'حال')).toBe(true);
+    expect(hit.practiceKeys.length).toBeGreaterThan(0);
+    expect(hit.practiceKeys.length).toBeLessThanOrEqual(hit.practiceableCount);
   });
   it('keeps closing Qur\'an/Hadith examples out of derived quizzes while making them searchable', async () => {
     for (const lesson of lessons) {

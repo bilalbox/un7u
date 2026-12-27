@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { appCurriculum } from '../src/lib/curriculum';
 import { createClock, openLearnerProgress } from '../src/lib/progress';
-import { appCurriculum } from '../src/lib/progress.svelte';
 import { createBrowserStorage, createMemoryStorage, type StorageChange } from '../src/lib/storage';
 
 describe('Storage seam & Learner Progress durability', () => {

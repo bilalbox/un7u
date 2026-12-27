@@ -5,7 +5,7 @@
   import Mixed from './Mixed.svelte';
   import Rich from './Rich.svelte';
 
-  let { blocks, dir }: { blocks: SummaryBlock[]; dir: 'rtl' | 'ltr' } = $props();
+  let { blocks, dir }: { blocks: readonly SummaryBlock[]; dir: 'rtl' | 'ltr' } = $props();
 
   /** The four states keep their colours where a cell or branch is just their name. */
   const STATES: Record<string, string> = { الرفع: 'raf', النصب: 'nasb', الخفض: 'khafd', الجزم: 'jazm' };

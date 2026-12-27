@@ -6,20 +6,21 @@
   import type { Snippet } from 'svelte';
   import { helpLocale } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
+  import { HOME_ROUTE, href, type Route } from '../lib/route';
   import { ui } from '../ui';
   import HelpToggle from './HelpToggle.svelte';
   import Icon from './Icon.svelte';
 
   let {
     title,
-    backHref = '#home',
+    back = HOME_ROUTE,
     gap = 'compact',
     align = 'center',
     children,
     trailing,
   }: {
     title?: Snippet;
-    backHref?: string;
+    back?: Route;
     gap?: 'compact' | 'wide' | 'none';
     align?: 'center' | 'start';
     children?: Snippet;
@@ -33,7 +34,7 @@
     <HelpToggle />
     {#if trailing}{@render trailing()}{/if}
   {:else}
-    <a class="back" href={backHref} aria-label={ui.home}><Icon name="close" /></a>
+    <a class="back" href={href(back)} aria-label={ui.home}><Icon name="close" /></a>
     {#if title}<h1 tabindex="-1" {@attach arrive}>{@render title()}</h1>{/if}
     <HelpToggle />
   {/if}

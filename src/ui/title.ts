@@ -1,15 +1,19 @@
 import type { Lesson } from '../content/types';
-import { term } from '../lib/display.svelte';
-import type { Route } from '../lib/router.svelte';
-import { ui } from '.';
+import type { Route } from '../lib/route';
+import type { Strings } from '.';
 
-/** What the browser tab and screen readers call the screen; every screen has its own. */
-export function screenTitle(at: Route, lesson: Lesson | undefined): string {
-  const name = screenName(at, lesson);
-  return name ? `${name} | ${ui.appName}` : ui.appName;
+export interface TitleContext {
+  readonly ui: Strings;
+  readonly term: (s: string) => string;
 }
 
-function screenName(at: Route, lesson: Lesson | undefined): string {
+/** What the browser tab and screen readers call the screen; every screen has its own. */
+export function screenTitle(at: Route, lesson: Lesson | undefined, ctx: TitleContext): string {
+  const name = screenName(at, lesson, ctx);
+  return name ? `${name} | ${ctx.ui.appName}` : ctx.ui.appName;
+}
+
+function screenName(at: Route, lesson: Lesson | undefined, { ui, term }: TitleContext): string {
   switch (at.name) {
     case 'home':
       return '';

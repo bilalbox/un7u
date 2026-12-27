@@ -1,10 +1,11 @@
 /**
- * Pure Display Context core (plain TypeScript, zero DOM, zero browser globals, zero Svelte runes).
+ * Deep Display Context module (plain TypeScript, zero DOM, zero browser globals, zero Svelte runes).
  * Owns device-locale resolution, settings normalization/migration (v1 -> v2),
- * Storage-seam loading, and genitive terminology formatting.
+ * Help Language transitions, genitive terminology formatting, and automatic
+ * persistence through the Storage seam (preserving ADR-0001).
  */
 import type { Locale } from '../content/types';
-import type { Storage } from './storage';
+import { createMemoryStorage, type Storage } from './storage';
 import { toJarr } from './text';
 
 /** A language to turn to while learning in Arabic. */
@@ -27,6 +28,31 @@ export interface Settings {
   help: Help;
   /** Which defaults the saved settings were made with. */
   version: 2;
+}
+
+export type SettingsPatch = Partial<Pick<Settings, 'theme' | 'size' | 'harakat' | 'terms'>>;
+
+export interface DisplayContext {
+  readonly settings: Readonly<Settings>;
+  helpLocale(): HelpLocale | null;
+  shownLocale(): Locale;
+  pageLocales(): readonly Locale[];
+  meaningLocale(): Locale;
+  announcedLocale(): Locale | null;
+  term(s: string): string;
+  chooseLocale(locale: Locale): void;
+  chooseHelp(help: Help): void;
+  updateSettings(patch: SettingsPatch): void;
+  switchLocale(): void;
+  backToArabic(): void;
+  flush(): Promise<void>;
+  subscribe(listener: () => void): () => void;
+}
+
+export interface OpenDisplayOptions {
+  readonly storage?: Storage;
+  readonly available: readonly Locale[];
+  readonly deviceTag?: string;
 }
 
 const DEFAULTS: Omit<Settings, 'locale' | 'localeChosen'> = {
@@ -84,3 +110,89 @@ export async function loadSettingsFrom(
 /** Formats Arabic grammar text using the learner's choice of genitive term. */
 export const formatTerm = (s: string, terms: Settings['terms']): string =>
   terms === 'jarr' ? toJarr(s) : s;
+
+/** Builds an in-memory DisplayContext backed by `storage` (no initial async read). */
+export function createDisplayContext(
+  initial: Settings,
+  storage?: Storage,
+): DisplayContext {
+  let current: Settings = { ...initial };
+  let helping = false;
+  let announced: Locale | null = null;
+  let queue: Promise<void> = Promise.resolve();
+  const listeners = new Set<() => void>();
+
+  const emit = () => {
+    for (const listener of listeners) listener();
+  };
+
+  const persist = () => {
+    if (!storage) return;
+    const snapshot: Settings = { ...current };
+    queue = queue
+      .then(() => storage.write({ replace: { settings: snapshot } }))
+      .catch(() => {});
+  };
+
+  const helpLocale = (): HelpLocale | null =>
+    current.locale === 'ar' && current.help !== 'none' ? current.help : null;
+
+  const shownLocale = (): Locale => (helping && helpLocale()) || current.locale;
+
+  const backToArabic = () => {
+    if (!helping && announced === null) return;
+    helping = false;
+    announced = null;
+    emit();
+  };
+
+  return {
+    get settings(): Readonly<Settings> {
+      return current;
+    },
+    helpLocale,
+    shownLocale,
+    pageLocales: () => [current.locale, helpLocale()].filter((l): l is Locale => l !== null),
+    meaningLocale: () => helpLocale() ?? current.locale,
+    announcedLocale: () => announced,
+    term: (s: string) => formatTerm(s, current.terms),
+    chooseLocale(locale: Locale) {
+      current = { ...current, locale, localeChosen: true };
+      helping = false;
+      announced = null;
+      persist();
+      emit();
+    },
+    chooseHelp(help: Help) {
+      current = { ...current, help, localeChosen: true };
+      helping = false;
+      announced = null;
+      persist();
+      emit();
+    },
+    updateSettings(patch: SettingsPatch) {
+      current = { ...current, ...patch };
+      persist();
+      emit();
+    },
+    switchLocale() {
+      if (!helpLocale()) return;
+      helping = !helping;
+      announced = shownLocale();
+      emit();
+    },
+    backToArabic,
+    flush: () => queue,
+    subscribe(listener: () => void) {
+      listeners.add(listener);
+      return () => listeners.delete(listener);
+    },
+  };
+}
+
+/** Hydrates and opens a plain-TS Display Context behind the Storage seam. */
+export async function openDisplayContext(options: OpenDisplayOptions): Promise<DisplayContext> {
+  const storage = options.storage ?? createMemoryStorage();
+  const initial = await loadSettingsFrom(storage, options.available, options.deviceTag);
+  return createDisplayContext(initial, storage);
+}

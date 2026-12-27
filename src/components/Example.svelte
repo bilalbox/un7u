@@ -14,11 +14,11 @@
   let { example, glosses, translation, glossary, known, glossLang, closed = false, explain = false, missing }: {
     example: Pick<Example, 'source'> & { words: readonly (Word | DrillWord)[] } & Partial<Pick<Example, 'tree'>>;
     /** The meaning of each word, shown below it. */
-    glosses?: string[];
+    glosses?: readonly string[];
     translation?: string;
-    glossary?: Record<string, string>;
+    glossary?: Readonly<Record<string, string>>;
     /** Words the learner knows: their meaning is hidden until they are tapped. */
-    known?: boolean[];
+    known?: readonly boolean[];
     glossLang?: Locale;
     closed?: boolean;
     /** The first example of a lesson: says how to use it and how to read the tree. */
@@ -68,13 +68,13 @@
         {#if breakdown.status}
           <dt>{ui.wordCase}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.status.term)}</bdi>{#if !word.guide && breakdown.status.gloss}{' — '}<Mixed text={breakdown.status.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.status.term)}</bdi>{#if breakdown.status.gloss}{' — '}<Mixed text={breakdown.status.gloss} />{/if}
           </dd>
         {/if}
         {#if breakdown.marker}
           <dt>{ui.wordMarker}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.marker.term)}{breakdown.marker.detail ? ` · ${breakdown.marker.detail}` : ''}</bdi>{#if !word.guide && breakdown.marker.gloss}{' — '}<Mixed text={breakdown.marker.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.marker.term)}{breakdown.marker.detail ? ` · ${breakdown.marker.detail}` : ''}</bdi>{#if breakdown.marker.gloss}{' — '}<Mixed text={breakdown.marker.gloss} />{/if}
           </dd>
         {/if}
         {#if breakdown.builtOn}

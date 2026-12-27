@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { drills, getLesson, glossary, lessons, loadDrillTranslations, loadExplanation, locales, resolveGlossary } from '../src/content';
+import { glossary, loadDrillTranslations, loadExplanation, locales } from '../src/content';
 import type { Word, Branch, SummaryBlock } from '../src/content/types';
-import { catalog } from '../src/lib/catalog';
-import { wordBreakdown } from '../src/lib/glossary';
+import { appCurriculum } from '../src/lib/curriculum';
+import { resolveGlossary, wordBreakdown } from '../src/lib/glossary';
 import { analyze, type Fade } from '../src/lib/irab';
 import { createAttempt } from '../src/lib/question';
 import { bare, normalize, toJarr } from '../src/lib/text';
 import { layoutTree } from '../src/lib/tree';
+
+const { catalog, drills, getLesson, lessons } = appCurriculum;
 
 /** Final vowel marks, ignoring shadda, silent alif and punctuation. */
 const ending = (word: string) =>

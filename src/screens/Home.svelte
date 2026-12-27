@@ -1,18 +1,21 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { UNITS, lessonNumber, lessons } from '../content';
+  import { UNITS } from '../content';
   import Bar from '../components/Bar.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Icon from '../components/Icon.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
+  import { appCurriculum } from '../lib/curriculum';
   import { helpLocale, meaningLocale, settings, term } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
-  import { filterWords, scopedVocabulary } from '../lib/words';
+  import { href } from '../lib/route';
+  import { vocabularyOverview } from '../lib/words';
   import { digits, percent, ui } from '../ui';
 
   const snap = $derived(progress.snapshot());
+  const { lessons } = appCurriculum;
 
   /** Said on one visit only, to learners in Arabic who began before they could know of it. */
   let tellHelp = $state(
@@ -31,12 +34,7 @@
   const current = $derived(snap.currentLesson);
   const example = $derived(current.examples[0]!);
   const due = $derived(snap.dueKeys.length);
-  const showVocab = $derived(
-    meaningLocale() !== 'ar' && (snap.words.size > 0 || [...snap.lessons.values()].some((l) => l.visited)),
-  );
-  const missedWords = $derived(
-    showVocab ? filterWords(scopedVocabulary(snap.lessons, snap.words), snap.words, 'missed').length : 0,
-  );
+  const vocab = $derived(vocabularyOverview(meaningLocale(), snap.lessons, snap.words));
   const units = Object.entries(UNITS).map(([n, name]) => ({
     n: Number(n),
     name,
@@ -57,7 +55,7 @@
       {#if !helpLocale()}<p class="tagline"><Mixed text={ui.appLine} /></p>{/if}
     </div>
     {#snippet trailing()}
-      <a class="settings" href="#options" aria-label={ui.settings}><Icon name="settings" /></a>
+      <a class="settings" href={href({ name: 'options' })} aria-label={ui.settings}><Icon name="settings" /></a>
     {/snippet}
   </ScreenHeader>
   <!-- Below the header, not in it, where the header stays in view: it would take too much of the screen. -->
@@ -66,7 +64,7 @@
   {#if tellHelp}
     <aside class="tip">
       <p>{ui.helpExists}</p>
-      <a class="button quiet" href="#options">{ui.helpChoose}</a>
+      <a class="button quiet" href={href({ name: 'options' })}>{ui.helpChoose}</a>
       <button class="dismiss" onclick={() => (tellHelp = false)}>{ui.dismiss}</button>
     </aside>
   {/if}
@@ -75,15 +73,15 @@
     <p class="sample" lang="ar" dir="rtl" aria-hidden="true">
       {#each example.words as w}<Signed word={w} />{' '}{/each}
     </p>
-    <p class="count">{ui.lessonOf(digits(lessonNumber(current.id)), digits(lessons.length))}</p>
+    <p class="count">{ui.lessonOf(digits(appCurriculum.lessonNumber(current.id)), digits(lessons.length))}</p>
     <h2 id="now-title" lang="ar" dir="rtl">{term(current.title)}</h2>
-    <a class="button" href="#lesson-{current.id}">{snap.lessons.get(current.id)?.step ? ui.resume : ui.start}</a>
+    <a class="button" href={href({ name: 'lesson', id: current.id })}>{snap.lessons.get(current.id)?.step ? ui.resume : ui.start}</a>
     {#if due > 0}
-      <a class="button quiet" href="#review">{ui.reviewDue(digits(due))}</a>
+      <a class="button quiet" href={href({ name: 'review' })}>{ui.reviewDue(digits(due))}</a>
     {/if}
   </section>
 
-  <a class="drills" href="#drills">
+  <a class="drills" href={href({ name: 'drills' })}>
     <span>
       <b><Mixed text={ui.drills} /></b>
       <Mixed text={ui.drillsLine} />
@@ -91,7 +89,7 @@
     <span class="sample-small" aria-hidden="true">أَعْرِبْ</span>
   </a>
 
-  <a class="drills" href="#examples">
+  <a class="drills" href={href({ name: 'examples', query: '' })}>
     <span>
       <b>{ui.examples}</b>
       <Mixed text={ui.examplesLine} />
@@ -99,11 +97,11 @@
     <Icon name="search" />
   </a>
 
-  {#if showVocab}
-    <a class="drills" href="#words">
+  {#if vocab.available}
+    <a class="drills" href={href({ name: 'words' })}>
       <span>
         <b>{ui.vocab}</b>
-        <Mixed text={missedWords > 0 ? ui.vocabMissedNote(digits(missedWords)) : ui.vocabLine} />
+        <Mixed text={vocab.counts.missed > 0 ? ui.vocabMissedNote(digits(vocab.counts.missed)) : ui.vocabLine} />
       </span>
       <span class="sample-small" aria-hidden="true">كَلِمَات</span>
     </a>
@@ -135,8 +133,8 @@
           {const status = $derived(lp.status)}
           {const mastery = $derived(lp.mastery)}
           <li>
-            <a href="#lesson-{lesson.id}">
-              <span class="n">{digits(lessonNumber(lesson.id))}</span>
+            <a href={href({ name: 'lesson', id: lesson.id })}>
+              <span class="n">{digits(appCurriculum.lessonNumber(lesson.id))}</span>
               <span class="about">
                 <span class="title" lang="ar" dir="rtl">{term(lesson.title)}</span>
                 {#if mastery > 0}<span class="meter"><Bar value={mastery} /><span class="percent">{percent(mastery)}</span></span>{/if}

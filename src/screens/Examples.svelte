@@ -1,14 +1,14 @@
 <script lang="ts">
   import { untrack } from 'svelte';
-  import { resolveGlossary } from '../content';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { helpLocale, pageLocales, shownLocale, term } from '../lib/display.svelte';
-  import { loadIndex, loadPassageIndex, searchExamples } from '../lib/examples';
-  import { searchGlossary } from '../lib/glossary';
+  import { loadIndex, loadPassageIndex, searchCorpus } from '../lib/examples';
+  import { resolveGlossary, searchGlossary } from '../lib/glossary';
   import { progress } from '../lib/progress.svelte';
-  import { examplesPath, go, practicePath, replaceHash, tryFoundPath } from '../lib/router.svelte';
+  import { href } from '../lib/route';
+  import { go, replaceHash } from '../lib/router.svelte';
   import { isKnown } from '../lib/words';
   import { digits, ui } from '../ui';
 
@@ -37,15 +37,15 @@
   function look(next: string) {
     query = next;
     limit = passageLimit = PAGE;
-    replaceHash(examplesPath(next));
+    replaceHash({ name: 'examples', query: next });
   }
 
   function tryPassages() {
-    go(tryFoundPath(asked));
+    go({ name: 'try', from: 'found', query: asked });
   }
 
   function practise(filtered: boolean) {
-    go(practicePath(filtered ? asked : ''));
+    go({ name: 'practice', query: filtered ? asked : '' });
   }
 </script>
 
@@ -86,16 +86,16 @@
   {/if}
 
   {#await data then [all, allPassages]}
-    {const found = $derived(asked ? searchExamples(all, asked) : [])}
-    {const passages = $derived(asked ? searchExamples(allPassages, asked) : [])}
-    {const practiceable = $derived((asked ? found : all).filter((e) => !e.example.closing))}
-    {const pool = $derived(practiceable.filter((e) => progress.canPractise(e.lesson, e.example.id)))}
-    <p class="count" role="status">{asked ? (found.length + passages.length ? ui.found(digits(found.length + passages.length)) : ui.foundNone) : ''}</p>
+    {const result = $derived(searchCorpus(query, { examples: all, passages: allPassages, locale: shownLocale(), progress }))}
+    {const found = $derived(result.examples)}
+    {const passages = $derived(result.passages)}
+    {const totalFound = $derived(found.length + passages.length)}
+    <p class="count" role="status">{asked ? (totalFound ? ui.found(digits(totalFound)) : ui.foundNone) : ''}</p>
 
-    {#if pool.length}
+    {#if result.practiceKeys.length}
       <button class="button" onclick={() => practise(Boolean(asked))}>{asked ? ui.practiseFound : ui.practiseAll}</button>
     {/if}
-    {#if asked && pool.length < practiceable.length}<p class="note">{pool.length ? ui.practiseSome : ui.practiseNone}</p>{/if}
+    {#if asked && result.practiceKeys.length < result.practiceableCount}<p class="note">{result.practiceKeys.length ? ui.practiseSome : ui.practiseNone}</p>{/if}
 
     <ul>
       {#each found.slice(0, limit) as { key, lesson, example, texts } (key)}
@@ -112,7 +112,7 @@
             {#if open[key]}
               <div class="inside">
                 {#if closed}
-                  <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href="#lesson-{closed.id}">{term(closed.title)}</a></p>
+                  <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href={href({ name: 'lesson', id: closed.id })}>{term(closed.title)}</a></p>
                 {:else}
                   <p class="try">{ui.tryFirst}</p>
                   <Example
@@ -135,7 +135,7 @@
 
     {#if passages.length}
       <h2>{ui.passagesFound(digits(passages.length))}</h2>
-      {#if passages.some((p) => !progress.closedBy(p.key))}<button class="button quiet" onclick={tryPassages}>{ui.tryFound}</button>{/if}
+      {#if result.hasTryablePassages}<button class="button quiet" onclick={tryPassages}>{ui.tryFound}</button>{/if}
       <ul>
         {#each passages.slice(0, passageLimit) as { key, collection, passage, translations } (key)}
           {const closed = $derived(progress.closedBy(key))}
@@ -149,7 +149,7 @@
               {#if open[key]}
                 <div class="inside">
                   {#if closed}
-                    <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href="#lesson-{closed.id}">{term(closed.title)}</a></p>
+                    <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href={href({ name: 'lesson', id: closed.id })}>{term(closed.title)}</a></p>
                   {:else}
                     <p class="try">{ui.tryFirst}</p>
                     <Example

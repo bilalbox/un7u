@@ -4,6 +4,7 @@
   import type { Collection } from '../content/types';
   import { term } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
+  import { href } from '../lib/route';
   import { dirOf } from '../lib/text';
   import { digits, ui } from '../ui';
 
@@ -24,7 +25,7 @@
     <p class="note"><Mixed text={ui.tryNote} /></p>
     <p class="unlock">
       {ui.unlock(digits(unlock.words))}
-      {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a lang="ar" dir="rtl" href="#lesson-{lesson.id}">{term(lesson.title)}</a>{/each}
+      {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a lang="ar" dir="rtl" href={href({ name: 'lesson', id: lesson.id })}>{term(lesson.title)}</a>{/each}
     </p>
   {/if}
 
@@ -34,11 +35,11 @@
       {#if row.open}
         <p>{ui.wordsOpen(digits(row.open), digits(row.total))}</p>
         <p>{ui.wordsKnown(digits(row.known))}</p>
-        <a class="button" href="#drill-{row.id}">{ui.practise}</a>
+        <a class="button" href={href({ name: 'drill', collection: row.id })}>{ui.practise}</a>
       {:else}
         <p>{ui.drillsLocked}</p>
       {/if}
-      {#if row.open < row.total}<a class="button quiet" href="#try-{row.id}">{ui.tryAny}</a>{/if}
+      {#if row.open < row.total}<a class="button quiet" href={href({ name: 'try', from: row.id, query: '' })}>{ui.tryAny}</a>{/if}
     </section>
   {/each}
 </main>

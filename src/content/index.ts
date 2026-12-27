@@ -50,58 +50,125 @@ export const locales: Locale[] = (['ar', 'en', 'id'] as const).filter((l) =>
   Object.keys(explanations).some((path) => path.endsWith(`/${l}.json`)),
 );
 
-/** Explanations in `locale`, or in Arabic where the lesson is not translated yet. */
-export async function loadExplanation(
-  id: string,
-  locale: Locale,
-): Promise<{ locale: Locale; content: Explanation }> {
-  const path = (l: Locale) => `./lessons/${folders.get(id)}/${l}.json`;
-  const used = explanations[path(locale)] ? locale : 'ar';
-  return { locale: used, content: await explanations[path(used)]!() };
+/**
+ * Shared failure-evicting async cache: concurrent callers share one in-flight
+ * Promise, settled values return the exact same Promise (preventing UI remounts),
+ * and rejections evict themselves so subsequent retries succeed.
+ */
+export function createAsyncCache<T>(): {
+  get(key: string, load: () => Promise<T>): Promise<T>;
+  clear(): void;
+} {
+  const cache = new Map<string, Promise<T>>();
+  return {
+    get(key: string, load: () => Promise<T>): Promise<T> {
+      let pending = cache.get(key);
+      if (!pending) {
+        pending = Promise.resolve()
+          .then(load)
+          .catch((err) => {
+            if (cache.get(key) === pending) cache.delete(key);
+            throw err;
+          });
+        cache.set(key, pending);
+      }
+      return pending;
+    },
+    clear() {
+      cache.clear();
+    },
+  };
 }
 
-export type Explained = Awaited<ReturnType<typeof loadExplanation>>;
+export interface Explained {
+  readonly locale: Locale;
+  readonly content: Explanation;
+}
+
 /** One lesson's explanations, by the language asked for. */
 export type Explanations = Partial<Record<Locale, Explained>>;
 
-/** Explanations in several languages at once, so that a page can switch without loading. */
-export const loadExplanations = async (id: string, wanted: Locale[]): Promise<Explanations> =>
-  Object.fromEntries(await Promise.all(wanted.map(async (l) => [l, await loadExplanation(id, l)] as const)));
-
-/** Drill passage translations in `locale`, or `undefined` when none exist (e.g. Arabic). */
-export async function loadDrillTranslations(locale: Locale): Promise<DrillTranslations | undefined> {
-  const load = drillTranslations[`./drills/${locale}.json`];
-  return load ? await load() : undefined;
+export interface ContentLoader {
+  loadExplanation(id: string, locale: Locale): Promise<Explained>;
+  loadExplanations(id: string, wanted: readonly Locale[]): Promise<Explanations>;
+  loadDrillTranslations(locale: Locale): Promise<DrillTranslations | undefined>;
+  loadDrillTranslationsMany(wanted: readonly Locale[]): Promise<Partial<Record<Locale, DrillTranslations>>>;
 }
 
-/** Drill passage translations by locale, for every translated language in `wanted`. */
-export async function loadDrillTranslationsMany(
+const localeKey = (wanted: readonly Locale[]): string => [...new Set(wanted)].sort().join(',');
+
+/** Creates a cached, failure-evicting content loader over raw lesson and drill translation fetchers. */
+export function createContentLoader(raw: {
+  fetchExplanation(id: string, locale: Locale): Promise<Explained>;
+  fetchDrillTranslations(locale: Locale): Promise<DrillTranslations | undefined>;
+}): ContentLoader {
+  const oneExplanation = createAsyncCache<Explained>();
+  const manyExplanations = createAsyncCache<Explanations>();
+  const oneDrill = createAsyncCache<DrillTranslations | undefined>();
+  const manyDrills = createAsyncCache<Partial<Record<Locale, DrillTranslations>>>();
+
+  const loadExplanation = (id: string, locale: Locale): Promise<Explained> =>
+    oneExplanation.get(`${id}:${locale}`, () => raw.fetchExplanation(id, locale));
+
+  const loadExplanations = (id: string, wanted: readonly Locale[]): Promise<Explanations> => {
+    const unique = [...new Set(wanted)].sort();
+    return manyExplanations.get(`${id}:${unique.join(',')}`, async () =>
+      Object.fromEntries(await Promise.all(unique.map(async (l) => [l, await loadExplanation(id, l)] as const))),
+    );
+  };
+
+  const loadDrillTranslations = (locale: Locale): Promise<DrillTranslations | undefined> =>
+    oneDrill.get(locale, () => raw.fetchDrillTranslations(locale));
+
+  const loadDrillTranslationsMany = (
+    wanted: readonly Locale[],
+  ): Promise<Partial<Record<Locale, DrillTranslations>>> => {
+    const unique = [...new Set(wanted)].sort();
+    return manyDrills.get(localeKey(unique), async () => {
+      const loaded = await Promise.all(
+        unique.map(async (l) => {
+          const map = await loadDrillTranslations(l);
+          return map ? ([l, map] as const) : null;
+        }),
+      );
+      return Object.fromEntries(loaded.filter((e): e is readonly [Locale, DrillTranslations] => e !== null));
+    });
+  };
+
+  return {
+    loadExplanation,
+    loadExplanations,
+    loadDrillTranslations,
+    loadDrillTranslationsMany,
+  };
+}
+
+export const defaultContentLoader: ContentLoader = createContentLoader({
+  async fetchExplanation(id: string, locale: Locale): Promise<Explained> {
+    const path = (l: Locale) => `./lessons/${folders.get(id)}/${l}.json`;
+    const used = explanations[path(locale)] ? locale : 'ar';
+    return { locale: used, content: await explanations[path(used)]!() };
+  },
+  async fetchDrillTranslations(locale: Locale): Promise<DrillTranslations | undefined> {
+    const load = drillTranslations[`./drills/${locale}.json`];
+    return load ? await load() : undefined;
+  },
+});
+
+/** Explanations in `locale`, or in Arabic where the lesson is not translated yet. Cached with failure eviction. */
+export const loadExplanation = (id: string, locale: Locale): Promise<Explained> =>
+  defaultContentLoader.loadExplanation(id, locale);
+
+/** Explanations in several languages at once, so that a page can switch without loading. Cached with failure eviction. */
+export const loadExplanations = (id: string, wanted: readonly Locale[]): Promise<Explanations> =>
+  defaultContentLoader.loadExplanations(id, wanted);
+
+/** Drill passage translations in `locale`, or `undefined` when none exist (e.g. Arabic). Cached with failure eviction. */
+export const loadDrillTranslations = (locale: Locale): Promise<DrillTranslations | undefined> =>
+  defaultContentLoader.loadDrillTranslations(locale);
+
+/** Drill passage translations by locale, for every translated language in `wanted`. Cached with failure eviction. */
+export const loadDrillTranslationsMany = (
   wanted: readonly Locale[],
-): Promise<Partial<Record<Locale, DrillTranslations>>> {
-  const loaded = await Promise.all(
-    wanted.map(async (l) => {
-      const map = await loadDrillTranslations(l);
-      return map ? ([l, map] as const) : null;
-    }),
-  );
-  return Object.fromEntries(loaded.filter((e): e is readonly [Locale, DrillTranslations] => e !== null));
-}
-
-/**
- * Resolves a lesson's ordered glossary entries for `locale`, merging optional
- * per-lesson overrides on top of `glossary.json`. Returns `undefined` for `'ar'`
- * or when `lesson.terms` is absent.
- */
-export function resolveGlossary(
-  lesson: Lesson,
-  locale: Locale,
-  overrides?: Record<string, string>,
-): Record<string, string> | undefined {
-  if (locale === 'ar' || !lesson.terms) return undefined;
-  const resolved: Record<string, string> = {};
-  for (const term of lesson.terms) {
-    const def = overrides?.[term] ?? glossary[term]?.[locale];
-    if (def !== undefined) resolved[term] = def;
-  }
-  return resolved;
-}
+): Promise<Partial<Record<Locale, DrillTranslations>>> =>
+  defaultContentLoader.loadDrillTranslationsMany(wanted);

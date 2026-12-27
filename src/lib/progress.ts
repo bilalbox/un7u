@@ -436,7 +436,8 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
     },
     closedBy,
     canPractise(lesson: Lesson, exampleId: string): boolean {
-      return lessons.has(lesson.id) && !closedBy(`${lesson.id}/${exampleId}`);
+      const example = lesson.examples.find((e) => e.id === exampleId);
+      return Boolean(example && !example.closing) && lessons.has(lesson.id) && !closedBy(`${lesson.id}/${exampleId}`);
     },
     record(event: ProgressEvent): void {
       if (pendingReplace === 0) {

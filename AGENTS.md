@@ -21,8 +21,8 @@ npm run build:single  # self-contained single HTML build -> dist-single/
 
 - **Plain-TypeScript domain cores** in `src/lib/` MUST contain zero Svelte runes (`$state`, `$derived`, `$effect`) and no unnecessary DOM/browser coupling:
   - `src/lib/irab.ts`, `src/lib/signed.ts`, `src/lib/tree.ts`, `src/lib/text.ts`
-  - `src/lib/storage.ts`, `src/lib/progress.ts`, `src/lib/session.ts`, `src/lib/display.ts`
-  - `src/lib/words.ts`, `src/lib/examples.ts`, `src/lib/catalog.ts`
+  - `src/lib/storage.ts`, `src/lib/progress.ts`, `src/lib/session.ts`, `src/lib/lesson.ts`, `src/lib/display.ts`, `src/lib/route.ts`
+  - `src/lib/curriculum.ts`, `src/lib/words.ts`, `src/lib/examples.ts`, `src/lib/glossary.ts`
   - `src/lib/question/attempt.ts`, `src/lib/question/builders.ts`, `src/lib/question/catalog.ts`, `src/lib/question/markup.ts`, `src/lib/question/types.ts`, `src/lib/question/index.ts`
 - **Thin reactive adapters** live in `*.svelte.ts`: `src/lib/progress.svelte.ts`, `src/lib/display.svelte.ts`, `src/lib/router.svelte.ts`, `src/lib/pwa.svelte.ts`, `src/lib/shapes.svelte.ts`. Keep business logic in the plain-TS modules and subscribe/proxy via these adapters.
 - **Classic service worker**: `src/sw.ts` is bundled as a classic service worker (no runtime `export` statements) and type-checked separately via `tsconfig.sw.json`.
@@ -39,7 +39,7 @@ Read `docs/adr/0001-split-browser-storage.md` before touching persistence:
 ## Domain vocabulary
 
 Follow `GLOSSARY.md` for naming in code, docs, and comments:
-**Lesson**, **Matn**, **Example**, **Drill Passage**, **Warm-Up**, **I'rab Analysis**, **Signed Word**, **Practice Session**, **Question Attempt**, **Learner Progress**, **Mastery**, **Display Context**, and **Help Language**.
+**Curriculum**, **Lesson**, **Matn**, **Example**, **Drill Passage**, **Warm-Up**, **I'rab Analysis**, **Signed Word**, **Lesson Study**, **Practice Session**, **Question Attempt**, **Learner Progress**, **Mastery**, **Display Context**, and **Help Language**.
 
 ## Content & localization invariants
 

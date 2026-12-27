@@ -15,9 +15,11 @@ export const LANGUAGE_NAMES: Record<Locale, string> = {
   id: 'Bahasa Indonesia',
 };
 
+export const stringsFor = (locale: Locale): Strings => dictionaries[locale] ?? ar;
+
 /** Interface text in the language shown now; Arabic where there is no dictionary. */
 export const ui = new Proxy({} as Strings, {
-  get: (_, key) => (dictionaries[shownLocale()] ?? ar)[key as keyof Strings],
+  get: (_, key) => stringsFor(shownLocale())[key as keyof Strings],
 });
 
 /** Resolves a typed QuestionPrompt against the active Display Context language. */

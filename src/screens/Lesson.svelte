@@ -1,19 +1,18 @@
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte';
-  import { loadExplanations, resolveGlossary } from '../content';
+  import { loadExplanations } from '../content';
   import type { Lesson } from '../content/types';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { arrive } from '../lib/focus';
-  import { progress } from '../lib/progress.svelte';
-  import { go } from '../lib/router.svelte';
-  import { openLessonDrillCount } from '../lib/session';
   import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
-  import { bare } from '../lib/text';
-  import { isKnown, wordsToAsk } from '../lib/words';
+  import { arrive } from '../lib/focus';
+  import { createLessonStudy, type LessonStudy } from '../lib/lesson';
+  import { progress } from '../lib/progress.svelte';
+  import { HOME_ROUTE, href } from '../lib/route';
+  import { go } from '../lib/router.svelte';
   import { digits, ui } from '../ui';
   import WarmUp from './WarmUp.svelte';
 
@@ -23,129 +22,109 @@
     void attempt;
     return loadExplanations(lesson.id, pageLocales());
   });
-  const snap = $derived(progress.snapshot());
-  const lessonProgress = $derived(snap.lessons.get(lesson.id));
-  const canDrillLesson = $derived(
-    Boolean(lessonProgress?.done && lessonProgress.mastery < 1 && openLessonDrillCount(lesson, progress) > 0),
-  );
 
-  let step = $state(untrack(() => progress.snapshot().lessons.get(lesson.id)?.step ?? 0));
+  let study = $state.raw<LessonStudy>(
+    untrack(() =>
+      createLessonStudy(lesson, {
+        progress,
+        meaningLocale: meaningLocale(),
+        hasHelpLocale: helpLocale() !== null,
+        onStep: backToArabic,
+      }),
+    ),
+  );
   let area = $state<HTMLElement>();
 
-  /** New words are asked once, between the opening and the first step. */
-  const words = $derived(wordsToAsk(lesson, meaningLocale(), snap.words));
-  let warmUp = $state<'before' | 'on' | 'over'>('before');
-
-  /** Said on the first page of the first lesson opened with a help language. */
-  let hint = $state(untrack(() => helpLocale() !== null && !progress.snapshot().hints.has('help-toggle')));
   onMount(() => {
-    if (hint) progress.record({ type: 'hint', hint: 'help-toggle' });
+    study.acknowledgeHelpHint();
   });
 
-  /** Centralized step/phase transition: resets Help Language, clears tip, scrolls to top. */
-  function transition(apply: () => void) {
-    apply();
-    hint = false;
-    backToArabic();
-    window.scrollTo(0, 0);
-  }
-
   function start() {
-    if (warmUp === 'before' && words.length) {
-      transition(() => {
-        warmUp = 'on';
-      });
-    } else move(1);
+    const wasStudying = study.phase === 'studying';
+    study = study.start();
+    window.scrollTo(0, 0);
+    if (wasStudying && study.phase === 'studying') area?.focus({ preventScroll: true });
   }
 
-  async function begin() {
-    transition(() => {
-      warmUp = 'over';
-    });
+  async function finishWarmUp() {
+    study = study.finishWarmUp();
+    window.scrollTo(0, 0);
     // The lesson is drawn again first, so that its step can take the focus.
     await tick();
-    move(1);
+    area?.focus({ preventScroll: true });
   }
 
-  function move(to: number) {
-    transition(() => {
-      step = to;
-      progress.record({ type: 'step', lessonId: lesson.id, step: to });
-    });
+  function next(total: number) {
+    study = study.next(total);
+    window.scrollTo(0, 0);
+    area?.focus({ preventScroll: true });
+  }
+
+  function back() {
+    study = study.back();
+    window.scrollTo(0, 0);
     area?.focus({ preventScroll: true });
   }
 </script>
 
-{#if warmUp === 'on'}
-  <WarmUp words={untrack(() => words)} ondone={begin} />
+{#if study.phase === 'warmup' && study.warmUpLocale}
+  <WarmUp words={study.warmUpWords} locale={study.warmUpLocale} ondone={finishWarmUp} />
 {:else}
 {#await explanation then texts}
-  {const { content, locale } = $derived(texts[shownLocale()]!)}
-  {const lessonGlossary = $derived(resolveGlossary(lesson, locale, content.glossary))}
-  {const cards = $derived(content.cards.length)}
-  {const examples = $derived(lesson.examples.length)}
-  <!-- One idea per step: opening, cards and examples in either order, the matn, then the summary. -->
-  {const total = $derived(1 + cards + examples + (lesson.matn ? 1 : 0) + 1)}
-  {const at = $derived(Math.max(0, Math.min(Math.floor(step), total - 1)))}
-  {const last = $derived(at === total - 1)}
-  <!-- Positions of this step among the cards and among the examples, from 1. -->
-  {const cardAt = $derived(lesson.examplesFirst ? at - examples : at)}
-  {const exampleAt = $derived(lesson.examplesFirst ? at : at - cards)}
+  {const stepView = $derived(study.view(texts[shownLocale()]!, settings.terms))}
+  {const current = $derived(stepView.current)}
 
   <main class="page">
-    <TopBar label={term(lesson.title)} done={at + 1} {total} />
+    <TopBar label={term(lesson.title)} done={stepView.at + 1} total={stepView.total} />
 
-    {#if hint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
+    {#if study.showHelpHint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
 
     <div class="step" bind:this={area} tabindex="-1" {@attach arrive}>
-      {#if at > 0}<h1 class="visually-hidden" lang="ar" dir="rtl">{term(lesson.title)}</h1>{/if}
-      {#key at}
-        {#if at === 0}
+      {#if !stepView.isFirst}<h1 class="visually-hidden" lang="ar" dir="rtl">{term(lesson.title)}</h1>{/if}
+      {#key stepView.at}
+        {#if current.kind === 'intro'}
           <h1 lang="ar" dir="rtl">{term(lesson.title)}</h1>
-          <div class="goal" lang={locale}><Rich text={content.goal} /></div>
-          {#if warmUp === 'before' && words.length}<p class="words">{ui.wordsFirst(digits(words.length))}</p>{/if}
-        {:else if cardAt >= 1 && cardAt <= cards}
-          {const card = $derived(content.cards[cardAt - 1]!)}
-          <div lang={locale}>
-            <h2><Mixed text={card.title} /></h2>
-            <Rich text={card.body} />
+          <div class="goal" lang={stepView.locale}><Rich text={current.goal} /></div>
+          {#if current.warmUpWordCount > 0}<p class="words">{ui.wordsFirst(digits(current.warmUpWordCount))}</p>{/if}
+        {:else if current.kind === 'card'}
+          <div lang={stepView.locale}>
+            <h2><Mixed text={current.title} /></h2>
+            <Rich text={current.body} />
           </div>
-        {:else if exampleAt >= 1 && exampleAt <= examples}
-          {const example = $derived(lesson.examples[exampleAt - 1]!)}
-          {const notice = $derived(content.notice?.[example.id])}
-          <h2 class="small">{ui.exampleOf(digits(exampleAt), digits(examples))}</h2>
-          {#if notice}<div class="notice" lang={locale}><Rich text={notice} /></div>{/if}
+        {:else if current.kind === 'example'}
+          <h2 class="small">{ui.exampleOf(digits(current.index), digits(current.total))}</h2>
+          {#if current.notice}<div class="notice" lang={stepView.locale}><Rich text={current.notice} /></div>{/if}
           <Example
-            {example}
-            glosses={content.glosses?.[example.id]}
-            translation={content.translations?.[example.id]}
-            glossary={lessonGlossary}
-            known={example.words.map((w) => isKnown(lesson, w.text, snap.words))}
-            glossLang={locale}
-            closed={!!notice}
-            explain={exampleAt === 1}
+            example={current.example}
+            glosses={current.glosses}
+            translation={current.translation}
+            glossary={stepView.glossary}
+            known={current.known}
+            glossLang={stepView.locale}
+            closed={current.closed}
+            explain={current.explain}
           />
-        {:else if last}
+        {:else if current.kind === 'summary'}
           <h2>{ui.summary}</h2>
-          <Summary blocks={content.summary} dir={locale === 'ar' ? 'rtl' : 'ltr'} />
+          <Summary blocks={current.blocks} dir={current.dir} />
         {:else}
-          <h2><Mixed text={lesson.matnSource ? ui.matnOf(lesson.matnSource) : ui.matn} /></h2>
-          <blockquote lang="ar" dir="rtl">{lesson.matn}</blockquote>
-          {#if content.matn}
-            <div class="matn-meaning" lang={locale}>
-              <Rich text={content.matn} />
-              {#if content.matnNote}<div class="matn-note"><Rich text={content.matnNote} /></div>{/if}
+          <h2><Mixed text={current.source ? ui.matnOf(current.source) : ui.matn} /></h2>
+          <blockquote lang="ar" dir="rtl">{current.text}</blockquote>
+          {#if current.translation}
+            <div class="matn-meaning" lang={stepView.locale}>
+              <Rich text={current.translation} />
+              {#if current.note}<div class="matn-note"><Rich text={current.note} /></div>{/if}
             </div>
           {/if}
-          {#if settings.terms === 'jarr' && lesson.matn && /خفض|مخفوض/.test(bare(lesson.matn))}
+          {#if current.showKufanTermNote}
             <p class="test-out"><Mixed text={ui.matnTerm} raw /></p>
           {/if}
         {/if}
-        {#if at > 0 && lessonGlossary}
-          <details lang={locale} dir="ltr">
+        {#if stepView.showGlossary && stepView.glossary}
+          <details lang={stepView.locale} dir="ltr">
             <summary>{ui.lessonTerms}</summary>
             <dl>
-              {#each Object.entries(lessonGlossary) as [name, meaning] (name)}
+              {#each Object.entries(stepView.glossary) as [name, meaning] (name)}
                 <dt lang="ar" dir="rtl">{term(name)}</dt>
                 <dd><Mixed text={meaning} /></dd>
               {/each}
@@ -156,21 +135,23 @@
     </div>
 
     <nav class="sticky-nav">
-      {#if last}
-        <button class="button" onclick={() => go(`quiz-${lesson.id}`)}>{ui.startQuiz}</button>
+      {#if stepView.isLast}
+        <button class="button" onclick={() => go(study.quizRoute)}>{ui.startQuiz}</button>
       {:else}
-        <button class="button" onclick={() => (at === 0 ? start() : move(at + 1))}>{at === 0 ? ui.start : ui.next}</button>
+        <button class="button" onclick={() => (stepView.isFirst ? start() : next(stepView.total))}>
+          {stepView.isFirst ? ui.start : ui.next}
+        </button>
       {/if}
-      {#if at === 0}
-        {#if canDrillLesson}
-          <a class="button quiet" href="#drill-lesson-{lesson.id}">{ui.practiseLesson}</a>
+      {#if stepView.isFirst}
+        {#if study.canDrillLesson}
+          <a class="button quiet" href={href(study.drillRoute)}>{ui.practiseLesson}</a>
         {/if}
-        <button class="button quiet" onclick={() => go(`quiz-${lesson.id}`)}>{ui.testOut}</button>
+        <button class="button quiet" onclick={() => go(study.quizRoute)}>{ui.testOut}</button>
         <p class="test-out">{ui.testOutNote}</p>
       {:else}
         <div class="more">
-          <button onclick={() => move(at - 1)}>{ui.back}</button>
-          {#if !last}<button onclick={() => go(`quiz-${lesson.id}`)}>{ui.toQuiz}</button>{/if}
+          <button onclick={back}>{ui.back}</button>
+          {#if !stepView.isLast}<button onclick={() => go(study.quizRoute)}>{ui.toQuiz}</button>{/if}
         </div>
       {/if}
     </nav>
@@ -181,7 +162,7 @@
     <h1 class="visually-hidden" tabindex="-1" {@attach arrive}>{term(lesson.title)}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
-    <a class="button quiet" href="#home">{ui.home}</a>
+    <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
   </main>
 {/await}
 {/if}

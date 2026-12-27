@@ -4,7 +4,9 @@ import App from './App.svelte';
 import { loadDisplay } from './lib/display.svelte';
 import { loadProgress } from './lib/progress.svelte';
 import { startPwa } from './lib/pwa.svelte';
+import { createBrowserStorage } from './lib/storage';
 
-await Promise.all([loadDisplay(), loadProgress()]);
+const storage = createBrowserStorage();
+await Promise.all([loadDisplay(storage), loadProgress(storage)]);
 mount(App, { target: document.getElementById('app')! });
 void startPwa();

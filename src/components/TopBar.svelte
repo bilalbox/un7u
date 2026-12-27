@@ -1,9 +1,10 @@
 <script lang="ts">
-  import { go, type Path } from '../lib/router.svelte';
+  import { HOME_ROUTE, type Route } from '../lib/route';
+  import { go } from '../lib/router.svelte';
   import { digits, ui } from '../ui';
   import Icon from './Icon.svelte';
   import ScreenHeader from './ScreenHeader.svelte';
-  let { label, done, total, back = '' }: { label: string; done: number; total: number; back?: Path } = $props();
+  let { label, done, total, back = HOME_ROUTE }: { label: string; done: number; total: number; back?: Route } = $props();
 </script>
 
 <ScreenHeader gap="wide">

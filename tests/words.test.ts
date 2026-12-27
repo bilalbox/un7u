@@ -1,8 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { getLesson, lessons, loadExplanation } from '../src/content';
-import { catalog } from '../src/lib/catalog';
+import { loadExplanation } from '../src/content';
+import { appCurriculum } from '../src/lib/curriculum';
 import { openLearnerProgress } from '../src/lib/progress';
-import { appCurriculum } from '../src/lib/progress.svelte';
 import { bare } from '../src/lib/text';
 import exempt from './not-asked.json';
 import {
@@ -12,9 +11,12 @@ import {
   REVIEW_WORD_LIMIT,
   scopedVocabulary,
   vocabulary,
+  vocabularyOverview,
   wordsToAsk,
   wordsToReview,
 } from '../src/lib/words';
+
+const { catalog, getLesson, lessons } = appCurriculum;
 
 /** Words a warm-up asks at most. */
 const LIMIT = 12;
@@ -222,5 +224,39 @@ describe('vocabulary review helpers', () => {
       if (q.type !== 'choice') throw new Error('not a choice');
       expect(new Set([q.correct, ...q.wrong]).size).toBe(4);
     }
+  });
+
+  it('computes single-pass vocabularyOverview with consistent availability, counts, and default filter', async () => {
+    const progress = await fresh();
+    const emptySnap = progress.snapshot();
+    expect(vocabularyOverview('en', emptySnap.lessons, emptySnap.words).available).toBe(false);
+    expect(vocabularyOverview('ar', emptySnap.lessons, emptySnap.words).available).toBe(false);
+
+    progress.record({ type: 'step', lessonId: first.id, step: 0 });
+    const firstWords = vocabulary.filter((w) => w.lesson === first.id);
+    const unseenOverview = vocabularyOverview('en', progress.snapshot().lessons, progress.snapshot().words);
+    expect(unseenOverview.available).toBe(true);
+    expect(unseenOverview.locale).toBe('en');
+    expect(unseenOverview.defaultFilter).toBe('unseen');
+    expect(unseenOverview.counts).toEqual({
+      missed: 0,
+      unseen: firstWords.length,
+      known: 0,
+      all: firstWords.length,
+    });
+
+    progress.record({ type: 'word', wordId: firstWords[0]!.id, correct: false });
+    const missedOverview = vocabularyOverview('en', progress.snapshot().lessons, progress.snapshot().words);
+    expect(missedOverview.defaultFilter).toBe('missed');
+    expect(missedOverview.counts.missed).toBe(1);
+    expect(missedOverview.wordsFor('missed').map((w) => w.id)).toEqual([firstWords[0]!.id]);
+    expect(missedOverview.reviewBatch[0]?.id).toBe(firstWords[0]!.id);
+
+    // Mark every word in the pool known -> defaultFilter falls back to 'all' and reviewBatch is empty
+    for (const w of firstWords) progress.record({ type: 'word', wordId: w.id, correct: true });
+    const allKnown = vocabularyOverview('en', progress.snapshot().lessons, progress.snapshot().words);
+    expect(allKnown.defaultFilter).toBe('all');
+    expect(allKnown.reviewBatch).toEqual([]);
+    expect(allKnown.counts.known).toBe(firstWords.length);
   });
 });
