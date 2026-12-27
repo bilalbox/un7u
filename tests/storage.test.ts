@@ -284,7 +284,14 @@ function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
 }
 
 describe('Browser Adapter (createBrowserStorage)', () => {
+  const prevLocalStorageDesc = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+
   afterEach(() => {
+    if (prevLocalStorageDesc) {
+      Object.defineProperty(globalThis, 'localStorage', prevLocalStorageDesc);
+    } else {
+      delete (globalThis as { localStorage?: unknown }).localStorage;
+    }
     vi.unstubAllGlobals();
   });
 
@@ -416,6 +423,34 @@ describe('Browser Adapter (createBrowserStorage)', () => {
     expect(idb.dumpStore('questions')).toEqual(seedQuestions);
     expect(idb.dumpStore('lessons')).toEqual(seedLessons);
   });
+
+  it('degrades gracefully when accessing globalThis.localStorage throws SecurityError', async () => {
+    vi.stubGlobal('indexedDB', createFakeIndexedDB().factory);
+    Object.defineProperty(globalThis, 'localStorage', {
+      configurable: true,
+      get() {
+        throw new DOMException('Blocked', 'SecurityError');
+      },
+    });
+
+    const storage = createBrowserStorage();
+    await expect(storage.write({ replace: { settings: { version: 2 } } })).resolves.toBeUndefined();
+    expect(storage.durable).toBe(false);
+  });
+
+  it('rejects multi-substrate replace without touching localStorage when IndexedDB is unavailable', async () => {
+    const ls = createFakeLocalStorage({ seed: { 'nahw-words': '{"talib":"known"}' } });
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', undefined);
+
+    const storage = createBrowserStorage();
+    await expect(
+      storage.write({ replace: { questions: [], lessons: [], words: { bab: 'known' }, hints: [] } }),
+    ).rejects.toThrow('IndexedDB unavailable');
+
+    expect(ls.dump()['nahw-words']).toBe('{"talib":"known"}');
+    expect(storage.durable).toBe(false);
+  });
 });
 
 describe('LearnerProgress backup validation & queue ordering', () => {
@@ -528,5 +563,96 @@ describe('LearnerProgress backup validation & queue ordering', () => {
     expect(storage.peek().questions).toEqual([]);
     expect(progress.question('fil-fail/q3')).toMatchObject({ box: 0, seen: 0, right: 0 });
     expect(progress.snapshot().dueKeys).toEqual([]);
+  });
+
+  it('hardens backup schema: rejects negative/fractional/out-of-range values, clamps box, strips extra keys, ignores array/proto words and unknown hints', async () => {
+    const storage = createMemoryStorage();
+    const progress = await openLearnerProgress({ storage, curriculum: appCurriculum });
+
+    const invalidQuestionsAndLessons = JSON.stringify({
+      app: 'nahw',
+      version: 1,
+      questions: [
+        { key: 'fil-fail/q3', box: 99, due: 0, seen: 5, right: 7, extra: 'evil' },
+        { key: 'fil-fail/q4', box: -1, due: 100, seen: 1, right: 1 },
+        { key: 'fil-fail/q5', box: 1.5, due: 100, seen: 1, right: 1 },
+        { key: 'fil-fail/q6', box: 1, due: 100, seen: -2, right: 0 },
+      ],
+      lessons: [
+        { key: 'fil-fail', best: 0.9, step: 2, updated: 50, extra: 'evil' },
+        { key: 'hal', best: 1.5, step: 0, updated: 1 },
+        { key: 'fail', best: -0.1, step: 0, updated: 1 },
+        { key: 'khabar', best: 0.5, step: 1.5, updated: 1 },
+        { key: 'mubtada', best: 0.5, step: -1, updated: 1 },
+      ],
+      words: ['known'],
+      hints: ['choice', 'not-a-hint'],
+    });
+
+    await expect(progress.importBackup(invalidQuestionsAndLessons)).resolves.toBe(true);
+
+    expect(storage.peek().questions).toEqual([{ key: 'fil-fail/q3', box: 5, due: 0, seen: 5, right: 5 }]);
+    expect(storage.peek().lessons).toEqual([{ key: 'fil-fail', best: 0.9, step: 2, updated: 50 }]);
+    expect(storage.peek().words).toEqual({});
+    expect(storage.peek().hints).toEqual(['choice']);
+
+    // Advancing an imported clamped box=5 question must produce a finite due timestamp, never NaN.
+    progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+    expect(Number.isFinite(progress.question('fil-fail/q3').due)).toBe(true);
+    expect(progress.question('fil-fail/q3').box).toBe(5);
+
+    // Rejects __proto__ keys while keeping valid word entries.
+    const protoWordsJson =
+      '{"app":"nahw","version":1,"questions":[],"lessons":[],"words":{"__proto__":"known","bab":"known"}}';
+    await expect(progress.importBackup(protoWordsJson)).resolves.toBe(true);
+    expect(Object.keys(storage.peek().words)).toEqual(['bab']);
+    expect(Object.fromEntries(progress.snapshot().words)).toEqual({ bab: 'known' });
+  });
+
+  it('keeps memory and storage aligned when record() fires while reset() or importBackup() is pending', async () => {
+    for (const op of ['reset', 'import'] as const) {
+      const inner = createMemoryStorage();
+      let releaseReplace!: () => void;
+      let replaceGate = new Promise<void>((resolve) => {
+        releaseReplace = resolve;
+      });
+      let gateActive = true;
+
+      const storage: typeof inner = {
+        get durable() {
+          return inner.durable;
+        },
+        onDurabilityChange: (listener) => inner.onDurabilityChange(listener),
+        read: (buckets) => inner.read(buckets),
+        requestPersistence: () => inner.requestPersistence(),
+        peek: () => inner.peek(),
+        failNext: (kind, err) => inner.failNext(kind, err),
+        setDurable: (d) => inner.setDurable(d),
+        async write(change: StorageChange): Promise<void> {
+          if ('replace' in change && gateActive) {
+            gateActive = false;
+            await replaceGate;
+          }
+          return inner.write(change);
+        },
+      };
+
+      const progress = await openLearnerProgress({ storage, curriculum: appCurriculum });
+      const pending =
+        op === 'reset'
+          ? progress.reset()
+          : progress.importBackup(
+              JSON.stringify({ app: 'nahw', version: 1, questions: [], lessons: [], words: {}, hints: [] }),
+            );
+
+      progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+      releaseReplace();
+      await pending;
+      await progress.flush();
+
+      expect(progress.question('fil-fail/q3').seen).toBe(1);
+      expect(storage.peek().questions).toHaveLength(1);
+      expect(storage.peek().questions[0]).toMatchObject({ key: 'fil-fail/q3', seen: 1, right: 1, box: 1 });
+    }
   });
 });

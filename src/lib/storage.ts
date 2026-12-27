@@ -73,9 +73,23 @@ const txDone = (tx: IDBTransaction): Promise<void> =>
     tx.onerror = tx.onabort = () => reject(tx.error ?? new Error('IndexedDB transaction aborted'));
   });
 
-function readLocalJson(key: string): { ok: boolean; value: unknown } {
+const isPlainRecord = (v: unknown): v is Record<string, unknown> =>
+  Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+
+function getLocalStorage(): { ok: boolean; storage: globalThis.Storage | undefined } {
   try {
-    const raw = globalThis.localStorage?.getItem(key);
+    const storage = globalThis.localStorage;
+    return storage ? { ok: true, storage } : { ok: false, storage: undefined };
+  } catch {
+    return { ok: false, storage: undefined };
+  }
+}
+
+function readLocalJson(key: string): { ok: boolean; value: unknown } {
+  const { ok, storage } = getLocalStorage();
+  if (!ok || !storage) return { ok: false, value: undefined };
+  try {
+    const raw = storage.getItem(key);
     if (raw === null || raw === undefined) return { ok: true, value: undefined };
     return { ok: true, value: JSON.parse(raw) as unknown };
   } catch (err) {
@@ -159,8 +173,9 @@ export function createBrowserStorage(): Storage {
           const { ok, value } = readLocalJson(LS_KEYS.words);
           if (!ok) markUnavailable();
           const words: Record<string, WordState> = {};
-          if (value && typeof value === 'object') {
+          if (isPlainRecord(value)) {
             for (const [id, st] of Object.entries(value)) {
+              if (id === '__proto__' || id === 'constructor' || id === 'prototype') continue;
               if (st === 'known' || st === 'missed') words[id] = st;
             }
           }
@@ -209,30 +224,48 @@ export function createBrowserStorage(): Storage {
       if ('questions' in rep) idbTargets.push('questions');
       if ('lessons' in rep) idbTargets.push('lessons');
 
+      // Open IndexedDB before touching localStorage so an unavailable IDB never leaves split-brain state.
+      const db = idbTargets.length ? await openDb() : null;
+      if (idbTargets.length && !db) {
+        if (lsTargets.length) throw new Error('IndexedDB unavailable');
+        return;
+      }
+
       // Capture previous localStorage values so a failed cross-substrate replace can roll back.
       const prevLs = new Map<string, string | null>();
       const restoreLs = () => {
+        const { ok, storage } = getLocalStorage();
+        if (!ok || !storage) {
+          markUnavailable();
+          return;
+        }
         for (const [k, v] of prevLs) {
           try {
-            if (v === null) globalThis.localStorage?.removeItem(k);
-            else globalThis.localStorage?.setItem(k, v);
+            if (v === null) storage.removeItem(k);
+            else storage.setItem(k, v);
           } catch {
             markUnavailable();
           }
         }
       };
 
-      if (lsTargets.length && typeof globalThis.localStorage !== 'undefined') {
+      if (lsTargets.length) {
+        const { ok, storage } = getLocalStorage();
+        if (!ok || !storage) {
+          markUnavailable();
+          if (idbTargets.length === 0) return;
+          throw new Error('localStorage unavailable');
+        }
         try {
           for (const bucket of lsTargets) {
             const lsKey = LS_KEYS[bucket];
-            prevLs.set(lsKey, globalThis.localStorage.getItem(lsKey));
+            prevLs.set(lsKey, storage.getItem(lsKey));
           }
           for (const bucket of lsTargets) {
             const lsKey = LS_KEYS[bucket];
             const val = rep[bucket];
-            if (val === undefined) globalThis.localStorage.removeItem(lsKey);
-            else globalThis.localStorage.setItem(lsKey, JSON.stringify(val));
+            if (val === undefined) storage.removeItem(lsKey);
+            else storage.setItem(lsKey, JSON.stringify(val));
           }
         } catch (err) {
           restoreLs();
@@ -245,9 +278,7 @@ export function createBrowserStorage(): Storage {
         }
       }
 
-      if (idbTargets.length) {
-        const db = await openDb();
-        if (!db) return;
+      if (idbTargets.length && db) {
         try {
           const tx = db.transaction(idbTargets, 'readwrite');
           if ('questions' in rep) {

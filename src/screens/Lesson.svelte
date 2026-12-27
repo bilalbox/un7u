@@ -75,7 +75,7 @@
   {const examples = $derived(lesson.examples.length)}
   <!-- One idea per step: opening, cards and examples in either order, the matn, then the summary. -->
   {const total = $derived(1 + cards + examples + (lesson.matn ? 1 : 0) + 1)}
-  {const at = $derived(Math.min(step, total - 1))}
+  {const at = $derived(Math.max(0, Math.min(Math.floor(step), total - 1)))}
   {const last = $derived(at === total - 1)}
   <!-- Positions of this step among the cards and among the examples, from 1. -->
   {const cardAt = $derived(lesson.examplesFirst ? at - examples : at)}

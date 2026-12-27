@@ -17,7 +17,10 @@
   /** The single-file build may run in a frame that blocks downloads. */
   const canExport = import.meta.env.MODE !== 'single';
 
-  let message = $state<'imported' | 'importFailed'>();
+  const MAX_BACKUP_BYTES = 5 * 1024 * 1024;
+
+  let message = $state<'imported' | 'importFailed' | 'resetFailed'>();
+  let busy = $state(false);
   let confirming = $state(false);
   let picker = $state<HTMLInputElement>();
 
@@ -30,14 +33,34 @@
 
   async function restore() {
     const file = picker?.files?.[0];
-    if (!file) return;
-    message = (await progress.importBackup(await file.text())) ? 'imported' : 'importFailed';
-    picker!.value = '';
+    if (!file || busy) return;
+    busy = true;
+    try {
+      if (file.size > MAX_BACKUP_BYTES) {
+        message = 'importFailed';
+        return;
+      }
+      message = (await progress.importBackup(await file.text())) ? 'imported' : 'importFailed';
+    } catch {
+      message = 'importFailed';
+    } finally {
+      busy = false;
+      if (picker) picker.value = '';
+    }
   }
 
   async function reset() {
-    await progress.reset();
-    confirming = false;
+    if (busy) return;
+    busy = true;
+    try {
+      await progress.reset();
+      confirming = false;
+      message = undefined;
+    } catch {
+      message = 'resetFailed';
+    } finally {
+      busy = false;
+    }
   }
 </script>
 
@@ -106,18 +129,18 @@
     <div class="stack">
       {#if canExport}
         <button class="button quiet" onclick={save}>{ui.export}</button>
-        <button class="button quiet" onclick={() => picker?.click()}>{ui.import}</button>
+        <button class="button quiet" disabled={busy} onclick={() => picker?.click()}>{ui.import}</button>
         <input bind:this={picker} type="file" accept="application/json,.json" hidden onchange={restore} />
-        <p role="status">{message ? ui[message] : ''}</p>
       {/if}
+      <p role="status">{message ? ui[message] : ''}</p>
       {#if confirming}
         <p>{ui.resetSure}</p>
         <div class="row">
-          <button onclick={reset}>{ui.resetYes}</button>
-          <button onclick={() => (confirming = false)}>{ui.cancel}</button>
+          <button disabled={busy} onclick={reset}>{ui.resetYes}</button>
+          <button disabled={busy} onclick={() => (confirming = false)}>{ui.cancel}</button>
         </div>
       {:else}
-        <button class="danger" onclick={() => (confirming = true)}>{ui.reset}</button>
+        <button class="danger" disabled={busy} onclick={() => (confirming = true)}>{ui.reset}</button>
       {/if}
     </div>
   </section>

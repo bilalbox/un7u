@@ -31,6 +31,47 @@ export type Way = 'choice' | 'find' | 'cloze' | 'type' | 'roles' | 'endings';
 export type Tip = 'help-exists' | 'help-toggle';
 export type Hint = Way | Tip;
 
+const KNOWN_HINT_MAP: Record<Hint, true> = {
+  choice: true,
+  find: true,
+  cloze: true,
+  type: true,
+  roles: true,
+  endings: true,
+  'help-exists': true,
+  'help-toggle': true,
+};
+const KNOWN_HINTS: ReadonlySet<string> = new Set(Object.keys(KNOWN_HINT_MAP));
+
+const isPlainObject = (v: unknown): v is Record<string, unknown> =>
+  Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+
+const isNonNegInt = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v) && v >= 0;
+
+function sanitizeQuestion(raw: unknown): QuestionRecord | null {
+  if (!isPlainObject(raw)) return null;
+  const { key, box, due, seen, right } = raw;
+  if (typeof key !== 'string' || key.length === 0) return null;
+  if (!isNonNegInt(box) || typeof due !== 'number' || !Number.isFinite(due)) return null;
+  if (!isNonNegInt(seen) || !isNonNegInt(right)) return null;
+  return {
+    key,
+    box: Math.min(box, WAIT.length - 1),
+    due,
+    seen,
+    right: Math.min(right, seen),
+  };
+}
+
+function sanitizeLesson(raw: unknown): LessonRecord | null {
+  if (!isPlainObject(raw)) return null;
+  const { key, best, step, updated } = raw;
+  if (typeof key !== 'string' || key.length === 0) return null;
+  if (typeof best !== 'number' || !Number.isFinite(best) || best < 0 || best > 1) return null;
+  if (!isNonNegInt(step) || typeof updated !== 'number' || !Number.isFinite(updated) || updated < 0) return null;
+  return { key, best, step, updated };
+}
+
 function startOfDay(ms: number): number {
   const d = new Date(ms);
   d.setHours(0, 0, 0, 0);
@@ -219,6 +260,7 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
 
   // Serialized FIFO write queue so fire-and-forget writes never race with import/reset.
   let queue: Promise<void> = Promise.resolve();
+  let pendingReplace = 0;
   function enqueue(op: () => Promise<void>, swallowError: boolean): Promise<void> {
     const next = queue.then(op);
     queue = next.catch(() => {});
@@ -327,13 +369,45 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
     return cachedStatic;
   }
 
-  function touchLesson(lessonId: string, change: Partial<LessonRecord>): LessonRecord {
+  function touchLesson(lessonId: string, change: Partial<LessonRecord>): () => Promise<void> {
     const old = lessons.get(lessonId) ?? { key: lessonId, best: 0, step: 0, updated: 0 };
     const next: LessonRecord = { ...old, ...change, updated: clock() };
     lessons.set(lessonId, next);
-    void enqueue(() => storage.write({ put: { lessons: [next] } }), true);
     notify('lessons');
-    return next;
+    return () => storage.write({ put: { lessons: [next] } });
+  }
+
+  function applyRecord(event: ProgressEvent): (() => Promise<void>) | null {
+    switch (event.type) {
+      case 'answer': {
+        const next = grade(questions.get(event.key), event.key, event.correct, clock());
+        questions.set(event.key, next);
+        notify('questions');
+        return () => storage.write({ put: { questions: [next] } });
+      }
+      case 'step': {
+        return touchLesson(event.lessonId, { step: event.step });
+      }
+      case 'quiz': {
+        const best = Math.max(lessons.get(event.lessonId)?.best ?? 0, event.share);
+        const write = touchLesson(event.lessonId, { best, step: 0 });
+        storage.requestPersistence();
+        return write;
+      }
+      case 'word': {
+        words.set(event.wordId, event.correct ? 'known' : 'missed');
+        const snapshotWords = Object.fromEntries(words);
+        notify('words');
+        return () => storage.write({ replace: { words: snapshotWords } });
+      }
+      case 'hint': {
+        if (hints.has(event.hint)) return null;
+        hints.add(event.hint);
+        const snapshotHints = [...hints];
+        notify('hints');
+        return () => storage.write({ replace: { hints: snapshotHints } });
+      }
+    }
   }
 
   const closedBy = (sentenceKey: string): Lesson | undefined =>
@@ -365,40 +439,15 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
       return lessons.has(lesson.id) && !closedBy(`${lesson.id}/${exampleId}`);
     },
     record(event: ProgressEvent): void {
-      switch (event.type) {
-        case 'answer': {
-          const next = grade(questions.get(event.key), event.key, event.correct, clock());
-          questions.set(event.key, next);
-          void enqueue(() => storage.write({ put: { questions: [next] } }), true);
-          notify('questions');
-          return;
-        }
-        case 'step': {
-          touchLesson(event.lessonId, { step: event.step });
-          return;
-        }
-        case 'quiz': {
-          const best = Math.max(lessons.get(event.lessonId)?.best ?? 0, event.share);
-          touchLesson(event.lessonId, { best, step: 0 });
-          storage.requestPersistence();
-          return;
-        }
-        case 'word': {
-          words.set(event.wordId, event.correct ? 'known' : 'missed');
-          const snapshotWords = Object.fromEntries(words);
-          void enqueue(() => storage.write({ replace: { words: snapshotWords } }), true);
-          notify('words');
-          return;
-        }
-        case 'hint': {
-          if (hints.has(event.hint)) return;
-          hints.add(event.hint);
-          const snapshotHints = [...hints];
-          void enqueue(() => storage.write({ replace: { hints: snapshotHints } }), true);
-          notify('hints');
-          return;
-        }
+      if (pendingReplace === 0) {
+        const write = applyRecord(event);
+        if (write) void enqueue(write, true);
+        return;
       }
+      void enqueue(async () => {
+        const write = applyRecord(event);
+        if (write) await write();
+      }, true);
     },
     flush(): Promise<void> {
       return queue;
@@ -414,64 +463,70 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
       } satisfies BackupV1);
     },
     async importBackup(json: string): Promise<boolean> {
-      let data: Partial<BackupV1>;
+      let data: unknown;
       try {
-        data = JSON.parse(json) as Partial<BackupV1>;
+        data = JSON.parse(json) as unknown;
       } catch {
         return false;
       }
-      if (data?.app !== 'nahw' || data.version !== 1 || !Array.isArray(data.questions) || !Array.isArray(data.lessons)) {
+      if (!isPlainObject(data) || data.app !== 'nahw' || data.version !== 1 || !Array.isArray(data.questions) || !Array.isArray(data.lessons)) {
         return false;
       }
-      const num = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
-      const qs = data.questions.filter(
-        (r): r is QuestionRecord => typeof r?.key === 'string' && [r.box, r.due, r.seen, r.right].every(num),
-      );
-      const ls = data.lessons.filter(
-        (r): r is LessonRecord => typeof r?.key === 'string' && [r.best, r.step, r.updated].every(num),
-      );
+      const qs = data.questions.map(sanitizeQuestion).filter((r): r is QuestionRecord => r !== null);
+      const ls = data.lessons.map(sanitizeLesson).filter((r): r is LessonRecord => r !== null);
       const nextWords: Record<string, WordState> = {};
-      if (data.words && typeof data.words === 'object') {
+      if (isPlainObject(data.words)) {
         for (const [id, st] of Object.entries(data.words)) {
+          if (id === '__proto__' || id === 'constructor' || id === 'prototype') continue;
           if (st === 'known' || st === 'missed') nextWords[id] = st;
         }
       }
-      const nextHints = Array.isArray(data.hints) ? [...new Set(data.hints.map(String))] : [];
+      const nextHints: Hint[] = Array.isArray(data.hints)
+        ? [...new Set(data.hints.filter((h): h is Hint => typeof h === 'string' && KNOWN_HINTS.has(h)))]
+        : [];
 
+      pendingReplace++;
       try {
-        await enqueue(
-          () =>
-            storage.write({
+        await enqueue(async () => {
+          try {
+            await storage.write({
               replace: { questions: qs, lessons: ls, words: nextWords, hints: nextHints },
-            }),
-          false,
-        );
+            });
+            questions.clear();
+            for (const r of qs) questions.set(r.key, r);
+            lessons.clear();
+            for (const r of ls) lessons.set(r.key, r);
+            words.clear();
+            for (const [id, st] of Object.entries(nextWords)) words.set(id, st);
+            hints.clear();
+            for (const h of nextHints) hints.add(h);
+            notify('all');
+          } finally {
+            pendingReplace--;
+          }
+        }, false);
       } catch (err) {
         onWriteError(err);
         return false;
       }
-
-      questions.clear();
-      for (const r of qs) questions.set(r.key, { ...r });
-      lessons.clear();
-      for (const r of ls) lessons.set(r.key, { ...r });
-      words.clear();
-      for (const [id, st] of Object.entries(nextWords)) words.set(id, st);
-      hints.clear();
-      for (const h of nextHints) hints.add(h as Hint);
-      notify('all');
       return true;
     },
     async reset(): Promise<void> {
-      await enqueue(
-        () => storage.write({ replace: { questions: [], lessons: [], words: {}, hints: [] } }),
-        false,
-      );
-      questions.clear();
-      lessons.clear();
-      words.clear();
-      hints.clear();
-      notify('all');
+      pendingReplace++;
+      await enqueue(async () => {
+        try {
+          if (storage.durable) {
+            await storage.write({ replace: { questions: [], lessons: [], words: {}, hints: [] } });
+          }
+          questions.clear();
+          lessons.clear();
+          words.clear();
+          hints.clear();
+          notify('all');
+        } finally {
+          pendingReplace--;
+        }
+      }, false);
     },
     subscribe(listener) {
       listeners.add(listener);
