@@ -5,7 +5,16 @@ import { openLearnerProgress } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
 import { bare } from '../src/lib/text';
 import exempt from './not-asked.json';
-import { findWord, isKnown, vocabulary, wordsToAsk } from '../src/lib/words';
+import {
+  filterWords,
+  findWord,
+  isKnown,
+  REVIEW_WORD_LIMIT,
+  scopedVocabulary,
+  vocabulary,
+  wordsToAsk,
+  wordsToReview,
+} from '../src/lib/words';
 
 /** Words a warm-up asks at most. */
 const LIMIT = 12;
@@ -142,5 +151,76 @@ describe('copy of the progress', () => {
     expect(progress.snapshot().words.size).toBe(0);
     expect(await progress.importBackup(JSON.stringify({ ...old, words: { talib: 'x', bab: 'known' } }))).toBe(true);
     expect(Object.fromEntries(progress.snapshot().words)).toEqual({ bab: 'known' });
+  });
+});
+
+describe('vocabulary review helpers', () => {
+  const first = getLesson('fil-fail')!;
+  const second = getLesson('fail-maful')!;
+  const fresh = () => openLearnerProgress({ curriculum: appCurriculum });
+
+  it('scopes vocabulary to visited lessons unioned with already recorded words', async () => {
+    const progress = await fresh();
+    expect(scopedVocabulary(progress.snapshot().lessons, progress.snapshot().words)).toEqual([]);
+
+    progress.record({ type: 'step', lessonId: first.id, step: 0 });
+    const afterVisit = scopedVocabulary(progress.snapshot().lessons, progress.snapshot().words);
+    expect(afterVisit.length).toBeGreaterThan(0);
+    expect(afterVisit.every((w) => w.lesson === first.id)).toBe(true);
+
+    const unvisitedWord = vocabulary.find((w) => w.lesson === second.id)!;
+    progress.record({ type: 'word', wordId: unvisitedWord.id, correct: false });
+    const afterRecord = scopedVocabulary(progress.snapshot().lessons, progress.snapshot().words);
+    expect(afterRecord.map((w) => w.id)).toContain(unvisitedWord.id);
+  });
+
+  it('filters scoped words into missed, unseen, known, and all', async () => {
+    const progress = await fresh();
+    progress.record({ type: 'step', lessonId: first.id, step: 0 });
+    const firstWords = vocabulary.filter((w) => w.lesson === first.id);
+    const [missedWord, knownWord] = [firstWords[0]!, firstWords[1]!];
+    progress.record({ type: 'word', wordId: missedWord.id, correct: false });
+    progress.record({ type: 'word', wordId: knownWord.id, correct: true });
+
+    const snap = progress.snapshot();
+    const pool = scopedVocabulary(snap.lessons, snap.words);
+    expect(filterWords(pool, snap.words, 'all').length).toBe(firstWords.length);
+    expect(filterWords(pool, snap.words, 'missed').map((w) => w.id)).toEqual([missedWord.id]);
+    expect(filterWords(pool, snap.words, 'known').map((w) => w.id)).toEqual([knownWord.id]);
+    const unseen = filterWords(pool, snap.words, 'unseen');
+    expect(unseen.length).toBe(firstWords.length - 2);
+    expect(unseen.every((w) => w.id !== missedWord.id && w.id !== knownWord.id)).toBe(true);
+  });
+
+  it('returns [] in Arabic, prioritizes missed before unseen, excludes known, and caps at 12', async () => {
+    const progress = await fresh();
+    progress.record({ type: 'step', lessonId: first.id, step: 0 });
+    progress.record({ type: 'step', lessonId: second.id, step: 0 });
+
+    const firstWords = vocabulary.filter((w) => w.lesson === first.id);
+    const secondWords = vocabulary.filter((w) => w.lesson === second.id);
+    const knownWord = firstWords[0]!;
+    const missedLater = secondWords[secondWords.length - 1]!;
+    progress.record({ type: 'word', wordId: knownWord.id, correct: true });
+    progress.record({ type: 'word', wordId: missedLater.id, correct: false });
+
+    const snap = progress.snapshot();
+    expect(wordsToReview('ar', snap.lessons, snap.words)).toEqual([]);
+
+    const batch = wordsToReview('en', snap.lessons, snap.words);
+    expect(batch.length).toBe(REVIEW_WORD_LIMIT);
+    expect(batch[0]?.id).toBe(missedLater.id);
+    expect(batch.map((w) => w.id)).not.toContain(knownWord.id);
+  });
+
+  it('builds 4 unique choices for a single dead-end Unit 9 word in en and id', () => {
+    const deadEnd = word('amal2');
+    expect(deadEnd.lesson).toBe('adawat-idha');
+    expect(getLesson(deadEnd.lesson)?.unit).toBe(9);
+    for (const locale of ['en', 'id'] as const) {
+      const { question: q } = catalog.wordItem(deadEnd, locale);
+      if (q.type !== 'choice') throw new Error('not a choice');
+      expect(new Set([q.correct, ...q.wrong]).size).toBe(4);
+    }
   });
 });

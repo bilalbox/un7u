@@ -5,6 +5,7 @@
 import list from '../content/words.json';
 import type { Lesson, Locale, VocabWord } from '../content/types';
 import { catalog } from './catalog';
+import type { LessonProgress } from './progress';
 import type { WordState } from './storage';
 import { bare } from './text';
 
@@ -55,4 +56,53 @@ export function wordsToAsk(
   return vocabulary.filter((w) =>
     w.lesson === lesson.id ? wordStates.get(w.id) !== 'known' : used.has(w) && wordStates.get(w.id) === 'missed',
   );
+}
+
+export type WordFilter = 'all' | 'missed' | 'unseen' | 'known';
+
+export const REVIEW_WORD_LIMIT = 12;
+
+/** Words in the learner's active pool: from visited lessons or already recorded. */
+export function scopedVocabulary(
+  lessonStates: ReadonlyMap<string, Pick<LessonProgress, 'visited'>>,
+  wordStates: ReadonlyMap<string, WordState>,
+): VocabWord[] {
+  return vocabulary.filter((w) => lessonStates.get(w.lesson)?.visited || wordStates.has(w.id));
+}
+
+/** Filters `pool` by persisted WordState (`'missed' | 'known' | undefined`). */
+export function filterWords(
+  pool: readonly VocabWord[],
+  wordStates: ReadonlyMap<string, WordState>,
+  filter: WordFilter,
+): VocabWord[] {
+  switch (filter) {
+    case 'all':
+      return [...pool];
+    case 'missed':
+      return pool.filter((w) => wordStates.get(w.id) === 'missed');
+    case 'unseen':
+      return pool.filter((w) => !wordStates.has(w.id));
+    case 'known':
+      return pool.filter((w) => wordStates.get(w.id) === 'known');
+  }
+}
+
+/**
+ * Selects up to `limit` (default 12) words to review: missed words first, then
+ * unseen words, preserving curriculum order before `createWarmUpSession` shuffles them.
+ */
+export function wordsToReview(
+  locale: Locale,
+  lessonStates: ReadonlyMap<string, Pick<LessonProgress, 'visited'>>,
+  wordStates: ReadonlyMap<string, WordState>,
+  options: { readonly filter?: Exclude<WordFilter, 'all'>; readonly limit?: number } = {},
+): VocabWord[] {
+  if (locale === 'ar') return [];
+  const pool = scopedVocabulary(lessonStates, wordStates);
+  const limit = options.limit ?? REVIEW_WORD_LIMIT;
+  if (options.filter) {
+    return filterWords(pool, wordStates, options.filter).slice(0, limit);
+  }
+  return [...filterWords(pool, wordStates, 'missed'), ...filterWords(pool, wordStates, 'unseen')].slice(0, limit);
 }

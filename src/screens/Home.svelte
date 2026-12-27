@@ -6,8 +6,9 @@
   import Icon from '../components/Icon.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
-  import { helpLocale, settings, term } from '../lib/display.svelte';
+  import { helpLocale, meaningLocale, settings, term } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
+  import { filterWords, scopedVocabulary } from '../lib/words';
   import { digits, percent, ui } from '../ui';
 
   const snap = $derived(progress.snapshot());
@@ -29,6 +30,12 @@
   const current = $derived(snap.currentLesson);
   const example = $derived(current.examples[0]!);
   const due = $derived(snap.dueKeys.length);
+  const showVocab = $derived(
+    meaningLocale() !== 'ar' && (snap.words.size > 0 || [...snap.lessons.values()].some((l) => l.visited)),
+  );
+  const missedWords = $derived(
+    showVocab ? filterWords(scopedVocabulary(snap.lessons, snap.words), snap.words, 'missed').length : 0,
+  );
   const units = Object.entries(UNITS).map(([n, name]) => ({
     n: Number(n),
     name,
@@ -85,6 +92,16 @@
     </span>
     <Icon name="search" />
   </a>
+
+  {#if showVocab}
+    <a class="drills" href="#words">
+      <span>
+        <b>{ui.vocab}</b>
+        <Mixed text={missedWords > 0 ? ui.vocabMissedNote(digits(missedWords)) : ui.vocabLine} />
+      </span>
+      <span class="sample-small" aria-hidden="true">كَلِمَات</span>
+    </a>
+  {/if}
 
   {const overall = $derived(snap.overallMastery)}
   <section class="mastery" aria-labelledby="mastery-title">

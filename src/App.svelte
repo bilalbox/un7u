@@ -9,6 +9,7 @@
   import Lesson from './screens/Lesson.svelte';
   import Quiz from './screens/Quiz.svelte';
   import Settings from './screens/Settings.svelte';
+  import Words from './screens/Words.svelte';
   import { LANGUAGE_NAMES, ui } from './ui';
 
   /** A theme chosen by a page that embeds the app; followed while ours is "auto". */
@@ -68,6 +69,10 @@
     <Quiz mode={{ kind: 'practice', query: at.query }} />
   {:else if at.name === 'review'}
     <Quiz mode={{ kind: 'review' }} />
+  {:else if at.name === 'words'}
+    <Words />
+  {:else if at.name === 'words-review'}
+    <Words review />
   {:else if !lesson}
     <main class="page">
       <p>{ui.notFound}</p>

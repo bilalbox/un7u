@@ -6,20 +6,36 @@
   import { catalog } from '../lib/catalog';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
+  import type { Path } from '../lib/router.svelte';
   import { createWarmUpSession } from '../lib/session';
   import { backToArabic, meaningLocale, type HelpLocale } from '../lib/display.svelte';
   import { ui } from '../ui';
 
   /** Asks the words of a lesson before it, in any language but Arabic, or in the help language. It can be skipped, and gives no score. */
-  let { words, ondone }: { words: VocabWord[]; ondone: () => void } = $props();
+  let {
+    words,
+    ondone,
+    title = ui.wordsTitle,
+    doneLabel = ui.toLesson,
+    skipLabel = ui.skipWords,
+    back = '',
+  }: {
+    words: VocabWord[];
+    ondone: () => void;
+    title?: string;
+    doneLabel?: string;
+    skipLabel?: string;
+    back?: Path;
+  } = $props();
 
   let session = $state.raw(untrack(() => createWarmUpSession(words, { progress, onStep: backToArabic })));
   let nextButton = $state<HTMLButtonElement>();
 
   const queue = $derived(session.queue);
-  const word = $derived(queue.current!);
-  const locale = $derived(meaningLocale() as HelpLocale);
-  const item = $derived(catalog.wordItem(word, locale));
+  const rawLocale = $derived(meaningLocale());
+  const helpLang = $derived<HelpLocale | null>(rawLocale === 'ar' ? null : rawLocale);
+  const word = $derived(queue.current);
+  const item = $derived(word && helpLang ? catalog.wordItem(word, helpLang) : null);
 
   async function onanswer(attempt: QuestionAttempt) {
     session = session.answer(Boolean(attempt.result?.correct));
@@ -35,21 +51,29 @@
 </script>
 
 <main class="page">
-  <TopBar label={ui.wordsTitle} done={queue.solved} total={queue.total} />
-  <div class="step">
-    <p class="note">{queue.isRetry ? ui.wordRetry : ui.wordsTitle}</p>
-    {#key queue.at}<Question {item} {onanswer} unsure />{/key}
-  </div>
+  {#if helpLang && word && item}
+    <TopBar label={title} done={queue.solved} total={queue.total} {back} />
+    <div class="step">
+      <p class="note">{queue.isRetry ? ui.wordRetry : title}</p>
+      {#key queue.at}<Question {item} {onanswer} unsure />{/key}
+    </div>
 
-  <nav>
-    <p class={['verdict', queue.lastCorrect ? 'right' : 'wrong']} aria-live="polite">
-      {#if queue.lastCorrect}{ui.right}{:else if queue.lastCorrect === false}{ui.answerIs} {word.meaning[locale]}{/if}
-    </p>
-    {#if queue.answered}
-      <button class="button" bind:this={nextButton} onclick={next}>{queue.isLast ? ui.toLesson : ui.next}</button>
-    {/if}
-    <button class="skip" onclick={ondone}>{ui.skipWords}</button>
-  </nav>
+    <nav>
+      <p class={['verdict', queue.lastCorrect ? 'right' : 'wrong']} aria-live="polite">
+        {#if queue.lastCorrect}{ui.right}{:else if queue.lastCorrect === false}{ui.answerIs} {word.meaning[helpLang]}{/if}
+      </p>
+      {#if queue.answered}
+        <button class="button" bind:this={nextButton} onclick={next}>{queue.isLast ? doneLabel : ui.next}</button>
+      {/if}
+      <button class="skip" onclick={ondone}>{skipLabel}</button>
+    </nav>
+  {:else}
+    <TopBar label={title} done={0} total={1} {back} />
+    <div class="step"></div>
+    <nav>
+      <button class="button" onclick={ondone}>{skipLabel}</button>
+    </nav>
+  {/if}
 </main>
 
 <style>
