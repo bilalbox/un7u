@@ -27,10 +27,25 @@
 
   let session = $state.raw<PracticeSession | null>(null);
   let answered = $state.raw<QuestionAttempt | null>(null);
+  let loadError = $state(false);
+  let textAttempt = $state(0);
   let nextButton = $state<HTMLButtonElement>();
 
-  const opening = untrack(() => openPracticeSession(mode, deps()));
-  opening.then((s) => (session = s));
+  let runId = 0;
+  function open() {
+    const id = ++runId;
+    loadError = false;
+    session = null;
+    answered = null;
+    openPracticeSession(mode, deps())
+      .then((s) => {
+        if (id === runId) session = s;
+      })
+      .catch(() => {
+        if (id === runId) loadError = true;
+      });
+  }
+  untrack(open);
 
   const title = $derived.by(() => {
     switch (mode.kind) {
@@ -90,16 +105,29 @@
   async function restart() {
     if (!session) return;
     answered = null;
-    session = await session.restart();
+    try {
+      session = await session.restart();
+    } catch {
+      loadError = true;
+    }
   }
 
   /** The wording of the question and why its answer is right, in each language of the page. */
-  const texts = $derived(
-    item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({}),
-  );
+  const texts = $derived.by(() => {
+    void textAttempt;
+    return item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({});
+  });
 </script>
 
-{#if session && queue}
+{#if loadError}
+  <main class="page">
+    <TopBar label={title} done={0} total={1} />
+    <h1>{title}</h1>
+    <p class="note">{ui.loadFailed}</p>
+    <button class="button" onclick={open}>{ui.tryAgain}</button>
+    <a class="button quiet" href="#home">{ui.home}</a>
+  </main>
+{:else if session && queue}
   <main class={['page', answered && 'answered']}>
     {#if queue.total === 0}
       <TopBar label={title} done={0} total={1} back={session.backPath} />
@@ -137,6 +165,9 @@
             </div>
           </section>
         {/if}
+      {:catch}
+        <p class="note">{ui.loadFailed}</p>
+        <button class="button" onclick={() => textAttempt++}>{ui.tryAgain}</button>
       {/await}
     {:else}
       <div class="end">
@@ -295,7 +326,7 @@
     font: 400 1.6rem/1.9 var(--naskh);
     cursor: pointer;
   }
-  .end .button + .button {
+  .button + .button {
     margin-top: 0.625rem;
   }
 </style>

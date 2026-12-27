@@ -1,6 +1,7 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { lessons } from '../src/content';
 import { catalog } from '../src/lib/catalog';
+import { createIndexLoader } from '../src/lib/examples';
 import { analyze, fadeWord, type Fade } from '../src/lib/irab';
 import { deviceLocale } from '../src/lib/display';
 import { createAttempt, type Item } from '../src/lib/question';
@@ -173,5 +174,33 @@ describe('Arabic inside another language', () => {
   });
   it('changes the term there too', () => {
     expect(toJarr('Ketuk اسم yang مخفوض')).toBe('Ketuk اسم yang مجرور');
+  });
+});
+
+describe('examples index cache', () => {
+  it('evicts failed loads so a retry can succeed and cache', async () => {
+    let shouldFail = true;
+    const loader = vi.fn(async () => {
+      if (shouldFail) throw new Error('network');
+      return {};
+    });
+    const load = createIndexLoader(loader);
+
+    await expect(load('en')).rejects.toThrow('network');
+
+    shouldFail = false;
+    const second = load('en');
+    const entries = await second;
+    const expectedCount = lessons.reduce((sum, l) => sum + l.examples.length, 0);
+    expect(entries).toHaveLength(expectedCount);
+    expect(entries[0]?.key).toBe(`${lessons[0]!.id}/${lessons[0]!.examples[0]!.id}`);
+
+    const callsAfterSecond = loader.mock.calls.length;
+    expect(callsAfterSecond).toBeGreaterThan(lessons.length);
+
+    const third = load('en');
+    expect(third).toBe(second);
+    await third;
+    expect(loader).toHaveBeenCalledTimes(callsAfterSecond);
   });
 });

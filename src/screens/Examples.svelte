@@ -18,7 +18,11 @@
   const TERMS = ['فاعل', 'مفعول به', 'مبتدأ', 'مضاف إليه', 'نعت', 'حال', 'مخفوض', 'مجزوم'];
   const PAGE = 20;
 
-  const index = $derived(loadIndex(...pageLocales()));
+  let attempt = $state(0);
+  const index = $derived.by(() => {
+    void attempt;
+    return loadIndex(...pageLocales());
+  });
   let query = $state(untrack(() => initialQuery));
   let limit = $state(PAGE);
   let passageLimit = $state(PAGE);
@@ -141,6 +145,9 @@
       </ul>
       {#if passages.length > passageLimit}<button class="button quiet" onclick={() => (passageLimit += PAGE)}>{ui.showMore}</button>{/if}
     {/if}
+  {:catch}
+    <p class="note">{ui.loadFailed}</p>
+    <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
   {/await}
 </main>
 
@@ -191,6 +198,9 @@
     margin-top: 0.625rem;
     color: var(--muted);
     font-size: 0.9375rem;
+  }
+  .note + .button {
+    margin-top: 1rem;
   }
   .note a {
     display: inline-block;

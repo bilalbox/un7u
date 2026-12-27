@@ -173,4 +173,6 @@ export const id: Strings = {
   update: 'Versi baru aplikasi sudah diunduh.',
   updateNow: 'Perbarui sekarang',
   notFound: 'Tidak ada pelajaran dengan alamat ini.',
+  loadFailed: 'Halaman ini gagal dimuat. Periksa koneksi Anda lalu coba lagi.',
+  tryAgain: 'Coba lagi',
 };

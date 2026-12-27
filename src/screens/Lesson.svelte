@@ -16,7 +16,11 @@
   import WarmUp from './WarmUp.svelte';
 
   let { lesson }: { lesson: Lesson } = $props();
-  const explanation = $derived(loadExplanations(lesson.id, pageLocales()));
+  let attempt = $state(0);
+  const explanation = $derived.by(() => {
+    void attempt;
+    return loadExplanations(lesson.id, pageLocales());
+  });
   const snap = $derived(progress.snapshot());
 
   let step = $state(untrack(() => progress.snapshot().lessons.get(lesson.id)?.step ?? 0));
@@ -160,6 +164,13 @@
       {/if}
     </nav>
   </main>
+{:catch}
+  <main class="page">
+    <TopBar label={term(lesson.title)} done={0} total={1} />
+    <p class="note">{ui.loadFailed}</p>
+    <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
+    <a class="button quiet" href="#home">{ui.home}</a>
+  </main>
 {/await}
 {/if}
 
@@ -264,6 +275,10 @@
   }
   .button.quiet {
     margin-top: 0.625rem;
+  }
+  .note {
+    margin: 0.75rem 0 1.75rem;
+    color: var(--muted);
   }
   .test-out {
     padding: 0.5rem 0;
