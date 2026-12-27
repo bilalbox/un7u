@@ -170,7 +170,7 @@
 <style>
   h2 {
     margin: 2rem 0 0.75rem;
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   label {
@@ -184,7 +184,7 @@
     border: 1.5px solid var(--control);
     border-radius: 0.75rem;
     background: var(--raised);
-    font-size: 1.1875rem;
+    font-size: var(--text-lead);
   }
   .terms {
     display: flex;
@@ -212,7 +212,7 @@
   }
   .glossary-hits h2 {
     margin: 0 0 0.5rem;
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     font-weight: 600;
     color: var(--muted);
   }
@@ -221,10 +221,10 @@
     grid-template-columns: fit-content(38%) 1fr;
     gap: 0.5rem 1rem;
     margin: 0;
-    font: 400 1rem/1.55 var(--sans);
+    font: 400 var(--text-body)/1.55 var(--sans);
   }
   .glossary-hits dt {
-    font: 700 1.2rem/1.5 var(--naskh);
+    font: 700 var(--naskh-term)/1.5 var(--naskh);
   }
   .glossary-hits dd {
     margin: 0;
@@ -239,7 +239,7 @@
   .note {
     margin-top: 0.625rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .note + .button {
     margin-top: 1rem;
@@ -271,14 +271,14 @@
     display: none;
   }
   .sentence {
-    font: 400 1.75rem/1.9 var(--naskh);
+    font: 400 var(--naskh-verse)/1.9 var(--naskh);
   }
   :global(:root[dir='ltr']) .sentence {
     text-align: left;
   }
   .from {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .inside {
     padding-bottom: 1.25rem;

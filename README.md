@@ -246,3 +246,6 @@ raised most.
 ## Fonts
 
 Scheherazade New and IBM Plex Sans Arabic, both under the SIL Open Font License.
+
+Plex is for the interface and Scheherazade for the Arabic that is studied. Sizes are roles in `src/app.css`: `--text-*`
+for the first and `--naskh-*` for the second. `src/components/Tree.svelte` measures its words, so it repeats two of them.

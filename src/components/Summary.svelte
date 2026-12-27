@@ -53,7 +53,7 @@
 
 <style>
   .summary {
-    font-size: 1rem;
+    font-size: var(--text-body);
     line-height: 1.75;
   }
   .summary > * + * {
@@ -66,6 +66,7 @@
   table {
     width: 100%;
     border-collapse: collapse;
+    font-size: var(--text-small);
     text-align: start;
   }
   th,
@@ -78,7 +79,7 @@
   }
   thead th {
     border-bottom: 2px solid var(--control);
-    font-size: 0.875rem;
+    font-size: var(--text-small);
     color: var(--c, var(--muted));
   }
   tbody th {
@@ -89,7 +90,7 @@
   /* A branching diagram: a trunk along the starting side, a twig to each item. */
   .root {
     font-weight: 600;
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
   }
   .diagram ul {
     margin-inline-start: 0.5rem;

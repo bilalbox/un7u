@@ -42,4 +42,12 @@
     background: var(--ink);
     transition: width 0.25s ease-out;
   }
+  @media (forced-colors: active) {
+    .track {
+      outline: 1px solid;
+    }
+    .fill {
+      background: CanvasText;
+    }
+  }
 </style>

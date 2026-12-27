@@ -10,16 +10,27 @@
   import Quiz from './screens/Quiz.svelte';
   import Settings from './screens/Settings.svelte';
   import Words from './screens/Words.svelte';
+  import { arrive } from './lib/focus';
   import { LANGUAGE_NAMES, ui } from './ui';
+  import { screenTitle } from './ui/title';
 
   /** A theme chosen by a page that embeds the app; followed while ours is "auto". */
   const outerTheme = document.documentElement.dataset['theme'];
+
+  /** The bars of the browser, by the device's theme. */
+  const barColours = [...document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')].map((meta) => ({
+    meta,
+    own: meta.content,
+  }));
 
   $effect.pre(() => {
     const root = document.documentElement;
     const theme = settings.theme === 'auto' ? outerTheme : settings.theme;
     if (theme) root.dataset['theme'] = theme;
     else delete root.dataset['theme'];
+    // A theme that was chosen holds for the browser's bars too, whatever the device's is.
+    const ground = theme && getComputedStyle(root).getPropertyValue('--ground').trim();
+    for (const { meta, own } of barColours) meta.content = ground || own;
     const lang = shownLocale();
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -38,6 +49,10 @@
   }
 
   const lesson = $derived('id' in at ? getLesson(at.id) : undefined);
+
+  $effect(() => {
+    document.title = screenTitle(at, lesson);
+  });
 </script>
 
 <svelte:window {onkeydown} />
@@ -75,7 +90,7 @@
     <Words review />
   {:else if !lesson}
     <main class="page">
-      <p>{ui.notFound}</p>
+      <h1 tabindex="-1" {@attach arrive}>{ui.notFound}</h1>
       <a class="button" href="#home">{ui.home}</a>
     </main>
   {:else if at.name === 'lesson'}
@@ -88,6 +103,11 @@
 {/key}
 
 <style>
+  h1 {
+    margin-bottom: 1rem;
+    font-size: var(--text-title);
+    font-weight: 600;
+  }
   .update {
     display: flex;
     justify-content: center;

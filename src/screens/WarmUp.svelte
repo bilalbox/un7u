@@ -54,6 +54,7 @@
   {#if helpLang && word && item}
     <TopBar label={title} done={queue.solved} total={queue.total} {back} />
     <div class="step">
+      <h1 class="visually-hidden">{title}</h1>
       <p class="note">{queue.isRetry ? ui.wordRetry : title}</p>
       {#key queue.at}<Question {item} {onanswer} unsure />{/key}
     </div>
@@ -88,7 +89,7 @@
   }
   .note {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   nav {
     position: sticky;

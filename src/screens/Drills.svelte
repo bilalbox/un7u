@@ -69,7 +69,7 @@
     border-top: 1px solid var(--line);
   }
   h2 {
-    font: 700 1.9rem/1.7 var(--naskh);
+    font: 700 var(--naskh-verse)/1.7 var(--naskh);
   }
   section p {
     color: var(--muted);

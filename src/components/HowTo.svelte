@@ -79,7 +79,7 @@
     column-gap: 1rem;
     margin-bottom: 1.25rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     line-height: 1.6;
   }
   .open {
@@ -89,10 +89,17 @@
     color: var(--ink);
   }
   .toggle {
+    min-width: 2.75rem;
     min-height: 2.75rem;
     margin-block: -0.6rem;
+    text-align: end;
     text-decoration: underline;
     text-underline-offset: 0.3em;
+  }
+  @media (forced-colors: active) {
+    .toggle {
+      padding-inline: 0.5rem;
+    }
   }
   .stage {
     grid-column: 1 / -1;

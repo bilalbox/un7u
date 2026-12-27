@@ -4,6 +4,7 @@
   import { progress } from '../lib/progress.svelte';
   import { createAttempt, type ClozeGroup, type Item, type QuestionAttempt } from '../lib/question';
   import { term } from '../lib/display.svelte';
+  import { arrive } from '../lib/focus';
   import { dirOf } from '../lib/text';
   import { resolvePrompt, ui } from '../ui';
   import HowTo from './HowTo.svelte';
@@ -57,6 +58,12 @@
   </p>
 {/snippet}
 
+{#snippet badge(state: 'right' | 'wrong')}
+  <span class="badge {state}"><Icon name={state === 'right' ? 'check' : 'close'} /></span>
+{/snippet}
+
+<!-- Named by what is asked, or by how to answer where the text itself is the question. -->
+<div class="question" role="group" aria-label={prompt || ui.how[attempt.way]} tabindex="-1" {@attach arrive}>
 {#if attempt.kind === 'label'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
@@ -94,7 +101,7 @@
         <button
           class={[w.state !== 'idle' && w.state]}
           disabled={attempt.answered}
-          onclick={() => commit(attempt.pick(w.index))}>{w.text}</button
+          onclick={() => commit(attempt.pick(w.index))}>{w.text}{#if w.state !== 'idle'}{@render badge(w.state)}<span class="visually-hidden">{w.state === 'right' ? ui.right : ui.wrong}</span>{/if}</button
         >
       {/if}
     {/each}
@@ -110,8 +117,8 @@
       class={['blank', b.text !== null && 'full', b.active && 'next', attempt.answered && (b.state === 'right' ? 'right' : 'wrong')]}
       dir="auto"
       disabled={attempt.answered || b.text === null}
-      aria-label={b.text === null ? ui.emptyBlank : term(b.text)}
-      onclick={() => commit(attempt.clearBlank(n))}>{b.text === null ? '' : term(b.text)}</button
+      aria-label="{b.text === null ? ui.emptyBlank : term(b.text)}{attempt.answered ? `. ${b.state === 'right' ? ui.right : ui.wrong}` : ''}"
+      onclick={() => commit(attempt.clearBlank(n))}>{b.text === null ? '' : term(b.text)}{#if attempt.answered}{@render badge(b.state === 'right' ? 'right' : 'wrong')}{/if}</button
     >{/snippet}
   {@render blanksIn(attempt.text, attempt.groups, bankBlank)}
   <div class="bank" dir={dirOf(attempt.text)}>
@@ -133,7 +140,7 @@
   {#snippet typedBlank()}<label
       for={inputId}
       class={['blank', attempt.typed && 'full', attempt.answered && (attempt.blankState === 'right' ? 'right' : 'wrong')]}
-      dir="auto">{attempt.typed}</label
+      dir="auto">{attempt.typed}{#if attempt.answered}{@render badge(attempt.blankState === 'right' ? 'right' : 'wrong')}{/if}</label
     >{/snippet}
   <form onsubmit={(e) => { e.preventDefault(); commit(attempt.submit()); }}>
     {@render blanksIn(attempt.text, attempt.groups, typedBlank)}
@@ -157,11 +164,15 @@
     {/if}
   </form>
 {/if}
+</div>
 
 <style>
+  .question {
+    outline: none;
+  }
   h2 {
     white-space: pre-line;
-    font-size: 1.1875rem;
+    font-size: var(--text-lead);
     font-weight: 600;
     line-height: 1.8;
     margin-bottom: 0.75rem;
@@ -185,7 +196,7 @@
     border-radius: 0.75rem;
     background: var(--raised);
     box-shadow: inset 0 0 0 1.5px var(--control);
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
   }
 
   .find {
@@ -193,9 +204,10 @@
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 1rem;
-    font: 400 2.1rem/1.75 var(--naskh);
+    font: 400 var(--naskh-sentence)/1.75 var(--naskh);
   }
   .find button {
+    position: relative;
     padding: 0 0.4em;
     border-radius: 0.75rem;
     background: var(--raised);
@@ -211,15 +223,16 @@
   .source {
     margin-top: 0.6rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
 
   .blanks {
-    font-size: 1.3125rem;
+    font-size: var(--text-lead);
     line-height: 2.5;
     white-space: pre-line;
   }
   .blank {
+    position: relative;
     display: inline-block;
     min-width: 4.5rem;
     min-height: 2.6rem;
@@ -251,7 +264,7 @@
     border-radius: 0.75rem;
     background: var(--raised);
     box-shadow: inset 0 0 0 1.5px var(--control);
-    font-size: 1.1875rem;
+    font-size: var(--text-lead);
   }
   .chip[aria-pressed='true'] {
     background: none;
@@ -267,11 +280,11 @@
     border: 1.5px solid var(--control);
     border-radius: 0.75rem;
     background: var(--raised);
-    font-size: 1.1875rem;
+    font-size: var(--text-lead);
   }
   input::placeholder {
     color: var(--muted);
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   .skip {
     display: block;
@@ -280,6 +293,45 @@
     margin-top: 0.25rem;
     text-align: center;
     color: var(--muted);
+  }
+
+  /* On the corner, so that the sentence does not move when the answer is marked. */
+  .badge {
+    position: absolute;
+    top: -0.5rem;
+    inset-inline-end: -0.4rem;
+    display: grid;
+    place-items: center;
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 50%;
+    line-height: 1;
+  }
+  .badge :global(svg) {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  @media (forced-colors: active) {
+    .next {
+      border-width: 3px;
+    }
+    /* Tall letters: the ground that is forced behind text would cut the border. */
+    .find button {
+      forced-color-adjust: none;
+      background: Canvas;
+      box-shadow: none;
+      color: CanvasText;
+    }
+    .badge {
+      forced-color-adjust: none;
+    }
+    /* A word already used, not a choice. */
+    .chip[aria-pressed='true'] {
+      border: 1px dashed GrayText;
+      background: Canvas;
+      color: GrayText;
+    }
   }
 
   /* After the class rules above, so the result always shows. */
@@ -292,5 +344,15 @@
     background: var(--wrong-tint);
     box-shadow: inset 0 0 0 2px var(--wrong);
     color: var(--wrong);
+  }
+  .badge.badge.right {
+    background: var(--right);
+    box-shadow: none;
+    color: var(--ground);
+  }
+  .badge.badge.wrong {
+    background: var(--wrong);
+    box-shadow: none;
+    color: var(--ground);
   }
 </style>

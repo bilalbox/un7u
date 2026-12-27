@@ -9,6 +9,7 @@
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
   import TopBar from '../components/TopBar.svelte';
+  import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
   import { openLessonDrillCount, openPracticeSession, type PracticeSession, type SessionMode } from '../lib/session';
@@ -30,6 +31,7 @@
   let loadError = $state(false);
   let textAttempt = $state(0);
   let nextButton = $state<HTMLButtonElement>();
+  let panelHeight = $state(0);
 
   let runId = 0;
   function open() {
@@ -135,22 +137,23 @@
 {#if loadError}
   <main class="page">
     <TopBar label={title} done={0} total={1} />
-    <h1>{title}</h1>
+    <h1 tabindex="-1" {@attach arrive}>{title}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={open}>{ui.tryAgain}</button>
     <a class="button quiet" href="#home">{ui.home}</a>
   </main>
 {:else if session && queue}
-  <main class={['page', answered && 'answered']}>
+  <main class={['page', answered && 'answered']} style:--panel="{panelHeight}px">
     {#if queue.total === 0}
       <TopBar label={title} done={0} total={1} back={session.backPath} />
-      <h1>{title}</h1>
+      <h1 tabindex="-1" {@attach arrive}>{title}</h1>
       <p class="note">{emptyNote}</p>
       <a class="button" href={session.backPath ? `#${session.backPath}` : '#home'}>
         {session.backPath.startsWith('examples') ? ui.backToExamples : session.backPath.startsWith('lesson-') ? ui.backToLesson : ui.home}
       </a>
     {:else if item}
       <TopBar label={title} done={queue.solved} total={queue.total} back={session.backPath} />
+      <h1 class="visually-hidden">{title}</h1>
       {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
       {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
       {#await texts then all}
@@ -160,30 +163,34 @@
           <Question {item} wording={active?.content} {onanswer} />
         {/key}
 
-        {#if answered}
-          {const res = $derived(answered.localize(active?.content).result!)}
-          <section class={['result', res.correct ? 'right' : 'wrong']} aria-live="polite">
-            <div class="inner">
-              <p class="verdict">
-                <Icon name={res.correct ? 'check' : 'close'} />
-                {res.correct ? ui.right : ui.wrong}
-              </p>
-              {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
-              {#if res.note}<Rich text={res.note} />{/if}
-              {#if res.early.length}<Caveat lessons={res.early} />{/if}
-              {#if res.why}<div lang={active?.locale}><Rich text={res.why} /></div>{/if}
-              <button class="button" bind:this={nextButton} onclick={next}>
-                {queue.isLast ? ui.finish : ui.next}
-              </button>
-            </div>
-          </section>
-        {/if}
+        <!-- Always there, so that what appears in it is announced. -->
+        <div aria-live="polite">
+          {#if answered}
+            {const res = $derived(answered.localize(active?.content).result!)}
+            <section class={['result', res.correct ? 'right' : 'wrong']} bind:clientHeight={panelHeight}>
+              <div class="inner">
+                <p class="verdict">
+                  <Icon name={res.correct ? 'check' : 'close'} />
+                  {res.correct ? ui.right : ui.wrong}
+                </p>
+                {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
+                {#if res.note}<Rich text={res.note} />{/if}
+                {#if res.early.length}<Caveat lessons={res.early} />{/if}
+                {#if res.why}<div lang={active?.locale}><Rich text={res.why} /></div>{/if}
+                <button class="button" bind:this={nextButton} onclick={next}>
+                  {queue.isLast ? ui.finish : ui.next}
+                </button>
+              </div>
+            </section>
+          {/if}
+        </div>
       {:catch}
         <p class="note">{ui.loadFailed}</p>
         <button class="button" onclick={() => textAttempt++}>{ui.tryAgain}</button>
       {/await}
     {:else}
-      <div class="end">
+      <div class="end" tabindex="-1" {@attach arrive}>
+        <h1 class="visually-hidden">{title}</h1>
         <p class="score">{ui.score(digits(queue.firstTry), digits(queue.total))}</p>
         <p>{ui.scoreLabel}</p>
         <p class="note"><Mixed text={doneNote} /></p>
@@ -239,10 +246,10 @@
   }
   .answered {
     /* Room to scroll the question above the result panel. */
-    padding-bottom: 19rem;
+    padding-bottom: calc(var(--panel) + 1.5rem);
   }
-  h1 {
-    font: 700 2.5rem/1.7 var(--naskh);
+  h1:not(.visually-hidden) {
+    font: 700 var(--naskh-sentence)/1.7 var(--naskh);
   }
   .note {
     margin: 0.75rem 0 1.75rem;
@@ -250,7 +257,7 @@
   }
   .retry {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
 
   .early {
@@ -259,7 +266,7 @@
     padding: 0.1rem 0.8rem;
     border-radius: 1rem;
     background: var(--tint);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
 
   .result {
@@ -289,7 +296,7 @@
     align-items: center;
     gap: 0.5rem;
     color: var(--tone);
-    font-size: 1.1875rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   .result .button {
@@ -306,11 +313,11 @@
     padding-top: 14vh;
   }
   .score {
-    font: 700 3.25rem/1.6 var(--naskh);
+    font: 700 var(--naskh-display)/1.6 var(--naskh);
   }
   .end h2 {
     margin: 2rem 0 0.5rem;
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   .grown {
@@ -334,7 +341,7 @@
   }
   .title {
     padding-bottom: 0.25rem;
-    font: 400 1.375rem/1.7 var(--naskh);
+    font: 400 var(--naskh-item)/1.7 var(--naskh);
   }
 
   details {
@@ -342,7 +349,7 @@
   }
   summary {
     padding: 0.35rem 0;
-    font: 400 1.6rem/1.9 var(--naskh);
+    font: 400 var(--naskh-item)/1.9 var(--naskh);
     cursor: pointer;
   }
   .button + .button {

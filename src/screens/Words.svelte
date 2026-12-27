@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { untrack } from 'svelte';
+  import { tick, untrack } from 'svelte';
+  import Icon from '../components/Icon.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { getLesson } from '../content';
   import { meaningLocale, term, type HelpLocale } from '../lib/display.svelte';
@@ -39,6 +40,14 @@
   );
 
   const shown = $derived(filterWords(pool, snap.words, filter));
+  let filters = $state<HTMLElement>();
+
+  async function mark(wordId: string, known: boolean) {
+    progress.record({ type: 'word', wordId, correct: known });
+    await tick();
+    // The word may have left the list, with the button that had the focus.
+    if (document.activeElement === document.body) filters?.querySelector<HTMLElement>('[aria-pressed="true"]')?.focus();
+  }
 </script>
 
 {#if review && helpLang && initialBatch.length}
@@ -70,7 +79,7 @@
         <p class="note">{ui.vocabNothingDue}</p>
       {/if}
 
-      <div class="filters" role="group" aria-label={ui.vocab}>
+      <div class="filters" bind:this={filters} role="group" aria-label={ui.vocab}>
         {#each ['missed', 'unseen', 'known', 'all'] as const as key}
           <button aria-pressed={filter === key} onclick={() => (filter = key)}>
             {ui.vocabFilters[key]} ({digits(counts[key])})
@@ -83,16 +92,17 @@
           {const state = $derived(snap.words.get(w.id))}
           <li>
             <div class="info">
-              <span class="word" lang="ar" dir="rtl">{w.text}</span>
+              <span class="word" id="word-{w.id}" lang="ar" dir="rtl">{w.text}</span>
               <span class="meaning" lang={helpLang} dir="ltr">{w.meaning[helpLang]}</span>
               <span class="from"><bdi lang="ar" dir="rtl">{term(getLesson(w.lesson)?.title ?? '')}</bdi></span>
             </div>
             <button
               class="toggle"
               aria-pressed={state === 'known'}
-              onclick={() => progress.record({ type: 'word', wordId: w.id, correct: state !== 'known' })}
+              aria-describedby="word-{w.id}"
+              onclick={() => mark(w.id, state !== 'known')}
             >
-              {state === 'known' ? ui.vocabMarkKnown : ui.vocabMarkMissed}
+              {#if state === 'known'}<Icon name="check" />{/if}{ui.vocabMarkKnown}
             </button>
           </li>
         {/each}
@@ -105,7 +115,7 @@
   .note {
     margin-bottom: 1rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .button + .button {
     margin-top: 0.625rem;
@@ -150,22 +160,29 @@
     flex: 1;
   }
   .word {
-    font: 400 1.625rem/1.6 var(--naskh);
+    font: 400 var(--naskh-item)/1.6 var(--naskh);
   }
   .meaning {
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   .from {
     color: var(--muted);
-    font-size: 0.875rem;
+    font-size: var(--text-small);
   }
   .toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
     flex: none;
     min-height: 2.75rem;
     padding-inline: 0.9rem;
     border-radius: 0.75rem;
     box-shadow: inset 0 0 0 1.5px var(--control);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
+  }
+  .toggle :global(svg) {
+    width: 1.125rem;
+    height: 1.125rem;
   }
   .toggle[aria-pressed='true'] {
     background: var(--ink);

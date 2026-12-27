@@ -7,6 +7,10 @@
 
   let { tree }: { tree: SyntaxTree } = $props();
 
+  /** `--naskh-item` and `--text-micro`, in rem: what is measured is what is drawn. */
+  const WORD = 1.5;
+  const SMALL = 0.875;
+
   /** The tree with the learner's choice of term. */
   const shown = $derived<SyntaxTree>({
     nodes: tree.nodes.map((n) => ({ ...n, tag: term(n.tag), ...(n.sign && { sign: term(n.sign) }) })),
@@ -38,8 +42,8 @@
     const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
     const layout = layoutTree(shown, {
       rem,
-      word: width(`400 ${1.65 * rem}px "Scheherazade New"`),
-      small: width(`600 ${0.8125 * rem}px "Plex Arabic"`),
+      word: width(`400 ${WORD * rem}px "Scheherazade New"`),
+      small: width(`600 ${SMALL * rem}px "Plex Arabic"`),
     });
     return { rem, layout };
   });
@@ -91,7 +95,7 @@
 <style>
   h3 {
     margin-top: 1.25rem;
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     font-weight: 400;
     color: var(--muted);
   }
@@ -109,10 +113,10 @@
     fill: var(--ink);
   }
   .word {
-    font: 400 1.65rem var(--naskh);
+    font: 400 var(--naskh-item) var(--naskh);
   }
   .small {
-    font: 400 0.8125rem var(--sans);
+    font: 400 var(--text-micro) var(--sans);
   }
   .sign {
     font-weight: 600;

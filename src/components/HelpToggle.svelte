@@ -23,7 +23,7 @@
     padding-inline: 0.5rem;
     border-radius: 0.75rem;
     box-shadow: inset 0 0 0 1.5px var(--control);
-    font-size: 1rem;
+    font-size: var(--text-body);
     font-weight: 600;
     line-height: 1.5;
     text-align: center;

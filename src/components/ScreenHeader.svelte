@@ -5,6 +5,7 @@
    */
   import type { Snippet } from 'svelte';
   import { helpLocale } from '../lib/display.svelte';
+  import { arrive } from '../lib/focus';
   import { ui } from '../ui';
   import HelpToggle from './HelpToggle.svelte';
   import Icon from './Icon.svelte';
@@ -33,7 +34,7 @@
     {#if trailing}{@render trailing()}{/if}
   {:else}
     <a class="back" href={backHref} aria-label={ui.home}><Icon name="close" /></a>
-    {#if title}<h1>{@render title()}</h1>{/if}
+    {#if title}<h1 tabindex="-1" {@attach arrive}>{@render title()}</h1>{/if}
     <HelpToggle />
   {/if}
 </header>
@@ -66,7 +67,7 @@
   }
   h1 {
     flex: 1;
-    font-size: 1.375rem;
+    font-size: var(--text-title);
     font-weight: 600;
   }
 </style>

@@ -11,7 +11,7 @@
 
 <style>
   .sentence {
-    font: 400 2.1rem/1.95 var(--naskh);
+    font: 400 var(--naskh-sentence)/1.95 var(--naskh);
   }
   mark {
     background: none;

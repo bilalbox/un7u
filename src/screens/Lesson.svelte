@@ -7,6 +7,7 @@
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import TopBar from '../components/TopBar.svelte';
+  import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
   import { openLessonDrillCount } from '../lib/session';
@@ -96,7 +97,8 @@
 
     {#if hint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
 
-    <div class="step" bind:this={area} tabindex="-1">
+    <div class="step" bind:this={area} tabindex="-1" {@attach arrive}>
+      {#if at > 0}<h1 class="visually-hidden" lang="ar" dir="rtl">{term(lesson.title)}</h1>{/if}
       {#key at}
         {#if at === 0}
           <h1 lang="ar" dir="rtl">{term(lesson.title)}</h1>
@@ -176,6 +178,7 @@
 {:catch}
   <main class="page">
     <TopBar label={term(lesson.title)} done={0} total={1} />
+    <h1 class="visually-hidden" tabindex="-1" {@attach arrive}>{term(lesson.title)}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
     <a class="button quiet" href="#home">{ui.home}</a>
@@ -192,37 +195,37 @@
   }
   .step {
     flex: 1;
-    font-size: 1.1875rem;
-    line-height: 2;
+    font-size: var(--text-lead);
+    line-height: var(--leading-lesson);
     outline: none;
   }
-  h1 {
+  h1:not(.visually-hidden) {
     margin-top: 12vh;
-    font: 700 3.25rem/1.7 var(--naskh);
+    font: 700 var(--naskh-display)/1.7 var(--naskh);
   }
   .goal {
     margin-top: 0.75rem;
     color: var(--muted);
-    font-size: 1.25rem;
+    font-size: var(--text-lead);
   }
   .words {
     margin-top: 0.75rem;
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   h2 {
-    font-size: 1.5rem;
+    font-size: var(--text-title);
     font-weight: 600;
     margin-bottom: 0.75rem;
   }
   .notice {
     margin-top: 0.5rem;
-    font-size: 1.25rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   details {
     margin-top: 1rem;
     border-top: 1px solid var(--control);
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   summary {
     padding-block: 0.5rem;
@@ -236,34 +239,34 @@
     line-height: 1.55;
   }
   dt {
-    font: 700 1.25rem/1.5 var(--naskh);
+    font: 700 var(--naskh-term)/1.5 var(--naskh);
   }
   dd {
     margin: 0;
   }
   h2.small {
-    font-size: 1rem;
+    font-size: var(--text-body);
     font-weight: 400;
     color: var(--muted);
     margin: 0;
   }
   blockquote {
     margin: 0;
-    font: 400 1.75rem/2.15 var(--naskh);
+    font: 400 var(--naskh-verse)/2.15 var(--naskh);
   }
   .matn-meaning {
     margin-top: 1rem;
     padding-top: 1rem;
     border-top: 1px solid var(--line);
-    font-size: 1.0625rem;
-    line-height: 1.85;
+    font-size: var(--text-body);
+    line-height: var(--leading);
   }
   .matn-note {
     margin-top: 1rem;
     padding: 0.75rem 1rem;
     border-radius: 0.75rem;
     background: var(--tint);
-    font-size: 1rem;
+    font-size: var(--text-body);
     line-height: 1.7;
   }
   nav {
@@ -292,7 +295,8 @@
   .test-out {
     padding: 0.5rem 0;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     text-align: center;
+    margin-inline: auto;
   }
 </style>

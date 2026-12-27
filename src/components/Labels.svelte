@@ -54,7 +54,7 @@
     margin-top: 1rem;
   }
   .word {
-    font: 400 2.1rem/1.75 var(--naskh);
+    font: 400 var(--naskh-sentence)/1.75 var(--naskh);
   }
   .plain {
     display: grid;
@@ -78,7 +78,7 @@
   }
   .role {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     line-height: 1.6;
   }
   .given {
@@ -131,12 +131,12 @@
     border-radius: 0.75rem;
     background: var(--raised);
     box-shadow: inset 0 0 0 1.5px var(--control);
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
     text-align: center;
   }
   .endings .chip {
     padding-inline: 0.25rem;
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   .chip[aria-pressed='true'] {
     background: var(--tint);
@@ -144,6 +144,6 @@
   }
   .mark {
     display: block;
-    font: 700 2rem/1.5 var(--naskh);
+    font: 700 var(--naskh-sentence)/1.5 var(--naskh);
   }
 </style>

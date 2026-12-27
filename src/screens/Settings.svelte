@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tick } from 'svelte';
   import { locales } from '../content';
   import samples from '../content/samples.json';
   import Mixed from '../components/Mixed.svelte';
@@ -23,6 +24,15 @@
   let busy = $state(false);
   let confirming = $state(false);
   let picker = $state<HTMLInputElement>();
+  let resetButton = $state<HTMLButtonElement>();
+  let cancelButton = $state<HTMLButtonElement>();
+
+  /** The buttons change places, so the focus goes to the one that is there now. */
+  async function confirm(on: boolean) {
+    confirming = on;
+    await tick();
+    (on ? cancelButton : resetButton)?.focus();
+  }
 
   function save() {
     const url = URL.createObjectURL(new Blob([progress.exportBackup()], { type: 'application/json' }));
@@ -52,15 +62,17 @@
   async function reset() {
     if (busy) return;
     busy = true;
+    let done = false;
     try {
       await progress.reset();
-      confirming = false;
       message = undefined;
+      done = true;
     } catch {
       message = 'resetFailed';
     } finally {
       busy = false;
     }
+    await confirm(!done);
   }
 </script>
 
@@ -134,13 +146,13 @@
       {/if}
       <p role="status">{message ? ui[message] : ''}</p>
       {#if confirming}
-        <p>{ui.resetSure}</p>
-        <div class="row">
+        <p id="reset-sure">{ui.resetSure}</p>
+        <div class="row" role="group" aria-labelledby="reset-sure">
           <button disabled={busy} onclick={reset}>{ui.resetYes}</button>
-          <button disabled={busy} onclick={() => (confirming = false)}>{ui.cancel}</button>
+          <button bind:this={cancelButton} disabled={busy} onclick={() => confirm(false)}>{ui.cancel}</button>
         </div>
       {:else}
-        <button class="danger" disabled={busy} onclick={() => (confirming = true)}>{ui.reset}</button>
+        <button bind:this={resetButton} class="danger" disabled={busy} onclick={() => confirm(true)}>{ui.reset}</button>
       {/if}
     </div>
   </section>
@@ -150,7 +162,7 @@
   h2,
   legend {
     padding: 0;
-    font-size: 1.0625rem;
+    font-size: var(--text-body);
     font-weight: 600;
     margin-bottom: 0.5rem;
   }
@@ -163,7 +175,7 @@
   .under {
     margin: -1rem 0 1.75rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   section {
     padding: 1.25rem 0;
@@ -174,6 +186,7 @@
   }
   .row {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.5rem;
   }
   .row button {
@@ -195,7 +208,7 @@
     margin: 0 0 0.75rem;
   }
   dt {
-    font: 400 2rem/2 var(--naskh);
+    font: 400 var(--naskh-verse)/2 var(--naskh);
   }
   dd {
     margin: 0;

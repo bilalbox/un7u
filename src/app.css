@@ -22,6 +22,21 @@
   font-display: swap;
   src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-600-normal.woff2') format('woff2');
 }
+/* The long vowels and dotted letters of transliteration, loaded where there are any. */
+@font-face {
+  font-family: 'Plex Latin';
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+1E00-1E9F;
+}
+@font-face {
+  font-family: 'Plex Latin';
+  font-weight: 600;
+  font-display: swap;
+  src: url('@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-ext-600-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+1E00-1E9F;
+}
 @font-face {
   font-family: 'Scheherazade New';
   font-weight: 400;
@@ -47,7 +62,7 @@
   --ink: #14303f;
   --muted: #546b77;
   --line: #d3dde1;
-  --control: #8ba0aa;
+  --control: #6e8592;
   --tint: #e4ecef;
   --on-ink: #ffffff;
 
@@ -63,7 +78,26 @@
   --wrong-tint: #fbe7e2;
 
   --sans: 'Plex Arabic', 'Plex Latin', system-ui, sans-serif;
-  --naskh: 'Scheherazade New', 'Traditional Arabic', serif;
+  /* Only the Arabic of Scheherazade is loaded: Latin words and digits set in it are Plex. */
+  --naskh: 'Scheherazade New', 'Plex Latin', 'Traditional Arabic', serif;
+
+  /* The interface. */
+  --text-micro: 0.875rem; /* below or inside a drawing of a sentence */
+  --text-small: 0.9375rem; /* notes and figures beside something else */
+  --text-body: 1.0625rem;
+  --text-lead: 1.1875rem; /* lesson text, questions, answers, headings of sections */
+  --text-title: 1.5rem;
+
+  /* Arabic that is studied. */
+  --naskh-term: 1.25rem; /* in a line of interface text */
+  --naskh-item: 1.5rem; /* in a list */
+  --naskh-verse: 1.75rem; /* to read: matn, passages, results */
+  --naskh-sentence: 2.25rem; /* to work on */
+  --naskh-display: 3.25rem;
+
+  /* Vowel marks need room between lines; Latin text with a few Arabic words needs less. */
+  --leading: 1.85;
+  --leading-lesson: 2;
   --gutter: 1.25rem;
 }
 
@@ -75,7 +109,7 @@
     --ink: #eaf1f4;
     --muted: #a3b7c1;
     --line: #2f4552;
-    --control: #6d8693;
+    --control: #738c99;
     --tint: #263d4a;
     --on-ink: #13222c;
     --raf: #ff8fbb;
@@ -96,7 +130,7 @@
   --ink: #eaf1f4;
   --muted: #a3b7c1;
   --line: #2f4552;
-  --control: #6d8693;
+  --control: #738c99;
   --tint: #263d4a;
   --on-ink: #13222c;
   --raf: #ff8fbb;
@@ -127,7 +161,7 @@ body {
   margin: 0;
   background: var(--ground);
   color: var(--ink);
-  font: 400 1.0625rem/1.85 var(--sans);
+  font: 400 var(--text-body)/var(--leading) var(--sans);
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
 }
@@ -147,6 +181,25 @@ ol {
 }
 b {
   font-weight: 600;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+/* About 75 letters; boxes and centred lines set their own. */
+p {
+  max-width: 30em;
+}
+:root[dir='ltr'] {
+  --leading: 1.7;
+  --leading-lesson: 1.8;
 }
 
 /* In a left-to-right interface Arabic titles start where the other text does. */
@@ -176,6 +229,10 @@ a {
 :focus-visible {
   outline: 3px solid var(--nasb);
   outline-offset: 2px;
+}
+/* These only take the focus from the app, to say where the learner now is. */
+[tabindex='-1']:focus {
+  outline: none;
 }
 
 .button {
@@ -209,11 +266,12 @@ a {
 
 /* Something said once. */
 .tip {
+  max-width: none;
   margin-block: 1rem;
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
   background: var(--tint);
-  font-size: 1rem;
+  font-size: var(--text-body);
   line-height: 1.7;
 }
 .tip .button {
@@ -258,5 +316,24 @@ a {
   * {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/*
+ * With forced colours the shadows that outline controls are not drawn, so they get a
+ * border, and what is chosen keeps the look it has in the app.
+ */
+@media (forced-colors: active) {
+  button,
+  .button {
+    border: 1px solid ButtonBorder;
+  }
+  button:disabled,
+  .button:disabled {
+    border-color: GrayText;
+  }
+  button[aria-pressed='true'] {
+    forced-color-adjust: none;
+    border-color: Highlight;
   }
 }

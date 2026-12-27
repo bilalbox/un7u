@@ -15,12 +15,13 @@
 
 <style>
   p {
+    max-width: none;
     margin-top: 0.75rem;
     padding: 0.6rem 0.9rem;
     border-radius: 0.75rem;
     background: var(--raised);
     color: var(--ink);
-    font: 400 0.9375rem/1.7 var(--sans);
+    font: 400 var(--text-small)/1.7 var(--sans);
   }
   a {
     /* Inline, so that the comma stays on its line. */

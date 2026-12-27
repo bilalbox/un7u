@@ -62,25 +62,25 @@
         {#if breakdown.role}
           <dt>{ui.wordRole}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.role.term)}</bdi>{#if breakdown.role.gloss} — <Mixed text={breakdown.role.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.role.term)}</bdi>{#if breakdown.role.gloss}{' — '}<Mixed text={breakdown.role.gloss} />{/if}
           </dd>
         {/if}
         {#if breakdown.status}
           <dt>{ui.wordCase}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.status.term)}</bdi>{#if !word.guide && breakdown.status.gloss} — <Mixed text={breakdown.status.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.status.term)}</bdi>{#if !word.guide && breakdown.status.gloss}{' — '}<Mixed text={breakdown.status.gloss} />{/if}
           </dd>
         {/if}
         {#if breakdown.marker}
           <dt>{ui.wordMarker}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.marker.term)}{breakdown.marker.detail ? ` · ${breakdown.marker.detail}` : ''}</bdi>{#if !word.guide && breakdown.marker.gloss} — <Mixed text={breakdown.marker.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.marker.term)}{breakdown.marker.detail ? ` · ${breakdown.marker.detail}` : ''}</bdi>{#if !word.guide && breakdown.marker.gloss}{' — '}<Mixed text={breakdown.marker.gloss} />{/if}
           </dd>
         {/if}
         {#if breakdown.builtOn}
           <dt>{ui.wordBuiltOn}</dt>
           <dd>
-            <bdi lang="ar" dir="rtl">{term(breakdown.builtOn.term)}</bdi>{#if breakdown.builtOn.gloss} — <Mixed text={breakdown.builtOn.gloss} />{/if}
+            <bdi lang="ar" dir="rtl">{term(breakdown.builtOn.term)}</bdi>{#if breakdown.builtOn.gloss}{' — '}<Mixed text={breakdown.builtOn.gloss} />{/if}
           </dd>
         {/if}
       </dl>
@@ -102,7 +102,7 @@
     flex-wrap: wrap;
     gap: 0.25rem 0.1rem;
     margin: 0.5rem -0.6rem 1.25rem;
-    font: 400 2.4rem/1.95 var(--naskh);
+    font: 400 var(--naskh-sentence)/1.95 var(--naskh);
   }
   button {
     padding: 0 0.34em;
@@ -114,7 +114,7 @@
     max-width: 7.5rem;
     margin: -0.5rem auto 0;
     padding-bottom: 0.5rem;
-    font: 400 0.8125rem/1.35 var(--sans);
+    font: 400 var(--text-micro)/1.35 var(--sans);
     color: var(--muted);
     text-align: center;
     text-wrap: balance;
@@ -126,6 +126,18 @@
   button[aria-pressed='true'] {
     --behind: var(--tint);
     background: var(--tint);
+  }
+  @media (forced-colors: active) {
+    /* Tall letters: the ground that is forced behind text would cut the border. */
+    button {
+      forced-color-adjust: none;
+      color: CanvasText;
+    }
+    button[aria-pressed='true'] {
+      --behind: Canvas;
+      border: 3px solid Highlight;
+      background: Canvas;
+    }
   }
   .raf {
     --c: var(--raf);
@@ -145,7 +157,7 @@
     border-top: 3px solid var(--c, var(--control));
   }
   .word {
-    font: 700 1.75rem/1.8 var(--naskh);
+    font: 700 var(--naskh-verse)/1.8 var(--naskh);
   }
   .translation {
     margin-bottom: 0.75rem;
@@ -156,7 +168,7 @@
     grid-template-columns: auto 1fr;
     gap: 0.25rem 1rem;
     margin: 0.5rem 0;
-    font: 400 1rem/1.6 var(--sans);
+    font: 400 var(--text-body)/1.6 var(--sans);
   }
   dt {
     color: var(--muted);
@@ -165,7 +177,7 @@
     margin: 0;
   }
   bdi {
-    font: 700 1.25rem/1.5 var(--naskh);
+    font: 700 var(--naskh-term)/1.5 var(--naskh);
   }
   .caveat {
     margin-bottom: 0.75rem;
@@ -175,6 +187,6 @@
   }
   .hint {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
 </style>

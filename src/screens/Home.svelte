@@ -7,6 +7,7 @@
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
   import { helpLocale, meaningLocale, settings, term } from '../lib/display.svelte';
+  import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import { filterWords, scopedVocabulary } from '../lib/words';
   import { digits, percent, ui } from '../ui';
@@ -47,7 +48,7 @@
 <main class="page">
   <ScreenHeader gap="none" align="start">
     <div>
-      <h1 lang="ar" dir="rtl">{ui.appName}</h1>
+      <h1 lang="ar" dir="rtl" tabindex="-1" {@attach arrive}>{ui.appName}</h1>
       {#if !helpLocale()}<p class="tagline"><Mixed text={ui.appLine} /></p>{/if}
     </div>
     {#snippet trailing()}
@@ -149,7 +150,7 @@
 
 <style>
   h1 {
-    font: 700 2.25rem/1.5 var(--naskh);
+    font: 700 var(--naskh-sentence)/1.5 var(--naskh);
     margin-bottom: 0.375rem;
   }
   :global(header.none button) {
@@ -159,7 +160,7 @@
   .tagline,
   .line-below {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .settings {
     display: grid;
@@ -180,10 +181,10 @@
   .count {
     margin-top: 0.75rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .now h2 {
-    font-size: 1.375rem;
+    font-size: var(--text-title);
     font-weight: 600;
     margin-bottom: 1rem;
   }
@@ -200,31 +201,31 @@
     padding: 1rem 1.25rem;
     border-radius: 0.75rem;
     background: var(--tint);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   .drills b {
     display: block;
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
   }
   .sample-small {
-    font: 700 1.9rem/1.5 var(--naskh);
+    font: 700 var(--naskh-verse)/1.5 var(--naskh);
   }
 
   .mastery {
     margin: 2rem 0 1.5rem;
   }
   .mastery h2 {
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   .mastery .line span {
-    font-size: 1.375rem;
+    font-size: var(--text-title);
     font-weight: 600;
   }
   .mastery p {
     margin-top: 0.625rem;
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
     line-height: 1.6;
   }
   .line {
@@ -241,7 +242,7 @@
   }
   .percent {
     color: var(--muted);
-    font-size: 0.875rem;
+    font-size: var(--text-small);
     line-height: 1.4;
     text-align: end;
   }
@@ -262,12 +263,12 @@
     display: none;
   }
   summary h2 {
-    font-size: 1.125rem;
+    font-size: var(--text-lead);
     font-weight: 600;
   }
   summary .line span {
     color: var(--muted);
-    font-size: 0.9375rem;
+    font-size: var(--text-small);
   }
   ol {
     padding-bottom: 0.75rem;
@@ -281,7 +282,7 @@
   .n {
     width: 1.75rem;
     color: var(--muted);
-    font-size: 1rem;
+    font-size: var(--text-body);
   }
   .about {
     flex: 1;
@@ -289,7 +290,7 @@
   }
   .title {
     display: block;
-    font: 400 1.5rem/1.7 var(--naskh);
+    font: 400 var(--naskh-item)/1.7 var(--naskh);
   }
   .status {
     display: grid;
@@ -298,6 +299,11 @@
     height: 1.625rem;
     border-radius: 50%;
     box-shadow: inset 0 0 0 1.5px var(--control);
+  }
+  @media (forced-colors: active) {
+    .status {
+      border: 1px solid;
+    }
   }
   .status :global(svg) {
     width: 1rem;
