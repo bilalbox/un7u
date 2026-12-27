@@ -48,6 +48,16 @@
       "and killed",
       "David",
       "Goliath"
+    ],
+    "e7": [
+      "taught",
+      "the Qur'an"
+    ],
+    "e8": [
+      "not",
+      "enters",
+      "Paradise",
+      "a scandalmonger"
     ]
   },
   "why": {
@@ -72,7 +82,9 @@
     "e3": "What does the man drink? Compare the last marks on الرَّجُلُ and المَاءَ.",
     "e4": "Who asked, and who did they ask? Compare the marks on م and ب.",
     "e5": "The words are in the same order. Which endings changed? Who asked this time?",
-    "e6": "Who killed whom? Which name ends in a short a?"
+    "e6": "Who killed whom? Which name ends in a short a?",
+    "e7": "What did He teach? Notice the a mark (فتحة) on the direct object (مفعول به); the doer here is understood.",
+    "e8": "Who does not enter, and what is not entered? Notice that the direct object (مفعول به) comes before the doer (فاعل), just like in the earlier pair."
   },
   "questions": {
     "q13": {
@@ -181,7 +193,9 @@
     "e3": "The man drinks **the water**.",
     "e4": "The teacher asked **the student**.",
     "e5": "The student asked **the teacher**.",
-    "e6": "And David killed **Goliath**."
+    "e6": "And David killed **Goliath**.",
+    "e7": "Taught the Qur’ān,",
+    "e8": "Hudhayfah (may Allah be pleased with him) reported: I heard the Prophet (may Allah's peace and blessings be upon him) say: \"A scandalmonger will not enter Paradise.\""
   },
   "glossary": {
     "فعل": "verb: tells what happens",

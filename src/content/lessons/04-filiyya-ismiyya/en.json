@@ -44,6 +44,15 @@
       "and Allah",
       "All-Forgiving",
       "Most Merciful"
+    ],
+    "e7": [
+      "created",
+      "man"
+    ],
+    "e8": [
+      "every",
+      "intoxicant",
+      "(is) prohibited"
     ]
   },
   "why": {
@@ -67,7 +76,9 @@
     "e3": "Find the action (فعل). Who is writing (فاعل)? What is being written (مفعول به)?",
     "e4": "Compare الدَّرْسَ above with الدَّرْسُ here. Is the lesson still the object, or is it now the topic (مبتدأ)?",
     "e5": "اقْتَرَبَتِ means “has drawn near”. Does the Arabic start with a verb or a noun?",
-    "e6": "Skip the connecting وَ (“and”). Which noun is the topic? Both غَفُورٌ and رَحِيمٌ tell us about Allah, so each is a predicate (خبر)."
+    "e6": "Skip the connecting وَ (“and”). Which noun is the topic? Both غَفُورٌ and رَحِيمٌ tell us about Allah, so each is a predicate (خبر).",
+    "e7": "Does this verse start with a verb or a noun? The doer is understood, and the sentence is a جملة فعلية.",
+    "e8": "This hadith starts with a noun, making it a جملة اسمية. Which word at the end is the predicate (خبر)?"
   },
   "questions": {
     "q13": {
@@ -179,6 +190,8 @@
     "e3": "The student **is writing** the lesson.",
     "e4": "**The lesson** is written down.",
     "e5": "The Hour **has drawn near**.",
-    "e6": "And **Allah** is **All-Forgiving**, **Most Merciful**."
+    "e6": "And **Allah** is **All-Forgiving**, **Most Merciful**.",
+    "e7": "Created man,",
+    "e8": "Abu Burdah reported from his father Abu Mūsa al-Ash‘ari (may Allah be pleased with him) that the Prophet (ﷺ) had sent him to Yemen, and he asked him about certain drinks that used to be prepared there. He said: What are they? He said: \"Al-Bit‘ and Al-Mizr?\" It was said to Abu Burdah: What is Al-Bit‘? He said: An alcoholic drink made from honey, and Al-Mizr is an alcoholic drink made from barley. Thereupon, he said: \"Every intoxicant is prohibited\" [Narrated by Al-Bukhāri] Muslim narrated it with the following wording: He said: The Messenger of Allah sent me and Mu‘ādh to Yemen. I said: O Messenger of Allah, there is a drink made in our land called 'Al-Mizr' from barley and a drink called 'Al-Bit‘' from honey. He said: \"Every intoxicant is prohibited.\" Another version by Muslim reads: \"Thereupon, he said: Every intoxicant that detains one from prayer is forbidden.\" Another version by him reads: \"The Messenger of Allah is gifted with the most eloquent and concise speech. He said: I forbid every intoxicant that keeps one away from prayer.\""
   }
 }

@@ -63,6 +63,18 @@
       "the manager",
       "(upon)",
       "the (female) students"
+    ],
+    "e8": [
+      "purify (you two)",
+      "My House",
+      "for those performing tawaf",
+      "and those staying in devotion"
+    ],
+    "e9": [
+      "and We revealed",
+      "to",
+      "Abraham",
+      "and Ishmael"
     ]
   },
   "why": {
@@ -169,6 +181,8 @@
     "e4": "The child took the food **from the Muslims**.",
     "e5": "I prayed **in many mosques**.",
     "e6": "I prayed **in the mosques**.",
-    "e7": "The manager greeted **the female students**."
+    "e7": "The manager greeted **the female students**.",
+    "e8": "And [mention] when We made the House [i.e., the Kaʿbah] a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform ṭawāf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"",
+    "e9": "Indeed, We have revealed to you, [O Muḥammad], as We revealed to Noah and the prophets after him. And We revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants, Jesus, Job, Jonah, Aaron, and Solomon; and to David We gave the book [of Psalms]."
   }
 }

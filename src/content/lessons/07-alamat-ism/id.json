@@ -46,6 +46,13 @@
       "pintu",
       "rumah itu",
       "terbuka"
+    ],
+    "e7": [
+      "demi matahari",
+      "dan sinarnya"
+    ],
+    "e8": [
+      "demi masa"
     ]
   },
   "why": {
@@ -154,6 +161,8 @@
     "e3": "**Demi Allah**, siswa itu berhasil!",
     "e4": "Saudaraku kembali **dari masjid**.",
     "e5": "Anak laki-laki itu menulis **dengan sebuah pena**.",
-    "e6": "Pintu **rumah itu** terbuka."
+    "e6": "Pintu **rumah itu** terbuka.",
+    "e7": "Demi matahari dan sinarnya pada pagi hari.",
+    "e8": "Demi masa."
   }
 }

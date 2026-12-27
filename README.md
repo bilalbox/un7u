@@ -4,8 +4,8 @@ A minimal, offline-first PWA for learning Arabic grammar, in Arabic or with
 English or Indonesian explanations. It opens with a
 unit of simple sentences, examples first, then follows the chapter order of *al-Ājurrūmiyyah* (with
 definite and indefinite nouns, and inflected and fixed words, brought forward), and ends with a unit on
-sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 292 examples
-parsed word by word, and 604 written questions, plus i'rab practice generated from the examples. A
+sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 394 examples
+parsed word by word (including 102 closing Qur'an and hadith examples), and 604 written questions, plus i'rab practice generated from the examples. A
 separate section drills i'rab on 262 passages from the Qur'an, hadith, and proverbs and wise sayings
 (895 words asked).
 
@@ -48,7 +48,7 @@ Each lesson is a folder in `src/content/lessons/`, numbered in teaching order:
 
 - `core.json` is **Arabic only**: title, matn, examples with i'rab, questions.
 - `ar.json`, `en.json` and `id.json` hold the **explanations**: goal, cards, summary, and why each answer is right (`why`, by question id).
-- `en.json` and `id.json` also provide word-by-word `glosses` (by example id: one string for each word, in order; what Arabic leaves unsaid is in brackets, e.g. `(is) light`), natural sentence `translations` (by example id, with `**…**` marking the focus word), a `glossary` defining every `word.guide` role, status, and marker, and a `questions` entry for every question id.
+- `en.json` and `id.json` also provide word-by-word `glosses` (by example id: one string for each word, in order; what Arabic leaves unsaid is in brackets, e.g. `(is) light`), natural sentence `translations` (by example id, with `**…**` marking the focus word on authored examples, and verbatim QuranEnc / HadeethEnc translations on `closing: true` Qur'an and hadith examples), a `glossary` defining every `word.guide` role, status, and marker, and a `questions` entry for every question id.
 
 Every example has a `tree`: the part of its syntax that shows the lesson's point, not a full parse. It
 follows the conventions of the NoorBayan Quranic treebank (words in a row with their kind below, an arc
@@ -147,8 +147,7 @@ practice on the ones it found (`buildPracticeQuiz` / `{ kind: 'practice' }` in `
 - a sentence that a written question asks about stays closed until that lesson is complete (`askedIn`);
 - only sentences of lessons that were opened are practised.
 
-The passages of the i'rab drills are listed after the sentences, and have no translation to search. Their i'rab, too, appears
-only for a word that is tapped.
+The passages of the i'rab drills are listed after the sentences, and their translations (when an English or Indonesian language is active or chosen as Help Language) are searched too. Both their i'rab and their translation stay hidden until a word is tapped.
 
 ## I'rab drills
 
@@ -166,6 +165,15 @@ give it a new id, and run `npm test`.
 Qur'an passages were checked letter by letter and vowel by vowel against the Tanzil text, and their
 cases, moods and passives against the Quranic Arabic Corpus. Hadith wording was checked against the
 named collections. The full i'rab of each word was written for this app and is worth a teacher's review.
+
+`src/content/drills/{en,id}.json` hold the English and Indonesian translations of all 262 passages, keyed by passage `id` and shown only after answering (or in "See the إعراب of the passages" and after tapping a word in `#examples`). All translations are bundled offline:
+
+- **Qur'an (English)**: Saheeh International / Noor International Center via [QuranEnc.com](https://quranenc.com/) (`english_saheeh` v1.1.2, verbatim via `?without_footnotes_symbols=1`).
+- **Qur'an (Indonesian)**: Kementerian Agama RI via [QuranEnc.com](https://quranenc.com/) (`indonesian_affairs` v1.0.1, verbatim via `?without_footnotes_symbols=1`).
+- **Hadith (English & Indonesian)**: 49 passages verbatim from [HadeethEnc.com](https://hadeethenc.com/) (`en` and `id`); the 7 passages not yet translated into both languages on HadeethEnc (`h6`, `h13`, `h17`, `h38`, `h40`, `h47`, `h55`) use published translations from *Sahih al-Bukhari* (tr. Muhammad Muhsin Khan), *Sahih Muslim* (tr. Abdul Hamid Siddiqui), and *Jāmiʿ at-Tirmidhī* (tr. Abu Khaliyl) via Sunnah.com, and *Ensiklopedi Hadits Kitab 9 Imam* (Lidwa Pustaka) / *Sunan at-Tirmidzi* in Indonesian.
+- **Proverbs, wise sayings & poetry (`hikam`)**: app-authored passage-level translations.
+
+QuranEnc and HadeethEnc translations are stored and displayed verbatim (no modification, addition, or deletion), kept free to end users, and credited here and in Settings.
 
 Any passage can be tried before its lessons, from the drills page or from a search (`buildFreeDrill` / `{ kind: 'free' }` in `src/lib/session.ts`). A word whose `needs`
 are not complete is marked "Not covered yet", and the lessons it needs are named with its answer
@@ -201,8 +209,8 @@ Questions built by the app use serializable `QuestionPrompt` unions (`src/lib/qu
 
 To add another language, such as French (`fr`):
 
-1. Copy `en.json` to `<locale>.json` (e.g. `fr.json`) in each lesson folder and translate the values, keeping the keys, the number of cards, one gloss for each example word, and the shape of `summary`. Every non-Arabic lesson file must include `goal`, `cards`, `summary`, `glosses`, `translations` (with `**…**` focus markup), `glossary` (for every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question id. Add the `meaning` of each word in `src/content/words.json`.
-2. Update `src/content/index.ts`: add the new code to both the `import.meta.glob('./lessons/*/{ar,en,id}.json', ...)` pattern and the `locales` array.
+1. Copy `en.json` to `<locale>.json` (e.g. `fr.json`) in each lesson folder and translate the values, keeping the keys, the number of cards, one gloss for each example word, and the shape of `summary`. Every non-Arabic lesson file must include `goal`, `cards`, `summary`, `glosses`, `translations` (with `**…**` focus markup), `glossary` (for every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question id. Add the `meaning` of each word in `src/content/words.json`, and add `src/content/drills/<locale>.json` with translations for every drill passage id.
+2. Update `src/content/index.ts`: add the new code to the `import.meta.glob('./lessons/*/{ar,en,id}.json', ...)` and `import.meta.glob('./drills/{en,id}.json', ...)` patterns and to the `locales` array.
 3. Copy `src/ui/en.ts` to the new locale file under `src/ui/` (e.g. `src/ui/<locale>.ts`), register it in `src/ui/index.ts` with the language's name, and add its `helpShow` entry to every file in `src/ui/`.
 4. Add the code to `Locale` in `src/content/types.ts` and to the expected locale lists in `tests/content.test.ts`, `tests/words.test.ts`, and `tests/help.test.ts`.
 

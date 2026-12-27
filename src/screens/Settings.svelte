@@ -133,6 +133,7 @@
   <section>
     <h2>{ui.sources}</h2>
     <p><Mixed text={ui.sourcesNote} /></p>
+    <p><Mixed text={ui.sourcesDrills} /></p>
   </section>
 
   <section>
@@ -183,6 +184,9 @@
   }
   section p {
     color: var(--muted);
+  }
+  section p + p {
+    margin-top: 0.625rem;
   }
   .row {
     display: flex;

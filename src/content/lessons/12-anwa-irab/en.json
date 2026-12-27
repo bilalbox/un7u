@@ -48,6 +48,19 @@
       "the teacher",
       "the lesson",
       "to the students"
+    ],
+    "e7": [
+      "did not",
+      "He make",
+      "their plan",
+      "into",
+      "misguidance"
+    ],
+    "e8": [
+      "for indeed",
+      "with",
+      "hardship",
+      "is ease"
     ]
   },
   "why": {
@@ -148,6 +161,8 @@
     "e3": "The boy **did not understand** the lesson.",
     "e4": "The people went **to the mosque**.",
     "e5": "**The teacher’s** book is useful.",
-    "e6": "**The teacher is explaining the lesson** to the students."
+    "e6": "**The teacher is explaining the lesson** to the students.",
+    "e7": "Did He not make their plan into misguidance?",
+    "e8": "For indeed, with hardship [will be] ease [i.e., relief]."
   }
 }

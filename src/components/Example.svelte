@@ -52,7 +52,7 @@
 
 {#if example.source}<p class="hint source" lang="ar" dir="rtl">{example.source}</p>{/if}
 {#if translation && selected >= 0}
-  <p class="translation" lang={glossLang} dir="ltr"><Mixed text={translation} /></p>
+  <p class="translation" lang={activeLang} dir="ltr"><Mixed text={translation} raw /></p>
 {/if}
 <div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
   {#if word}

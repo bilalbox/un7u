@@ -13,6 +13,9 @@ export type Locale = 'ar' | 'en' | 'id';
 /** Canonical non-Arabic glossary keyed by Arabic grammar term (Kufan `خفض` keys). */
 export type Glossary = Readonly<Record<string, Readonly<Record<Exclude<Locale, 'ar'>, string>>>>;
 
+/** Full-verse, full-hadith, or full-saying translations keyed by `Passage.id`. */
+export type DrillTranslations = Readonly<Record<string, string>>;
+
 export interface Word {
   text: string;
   /** Full i'rab of the word as it is taught. */
@@ -59,6 +62,8 @@ export interface Example {
   words: Word[];
   /** Set for a quotation, such as "الكوثر ١". */
   source?: string;
+  /** Closing Qur'an/Hadith showcase example: excluded from derived quiz questions. */
+  closing?: boolean;
   tree: SyntaxTree;
 }
 

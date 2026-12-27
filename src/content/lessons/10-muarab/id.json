@@ -48,6 +48,19 @@
       "aku pergi",
       "kepada",
       "mereka ini"
+    ],
+    "e7": [
+      "katakanlah!",
+      "aku berlindung",
+      "kepada Tuhan",
+      "manusia"
+    ],
+    "e8": [
+      "dia berkata",
+      "ini",
+      "Tuhanku",
+      "ini",
+      "lebih besar"
     ]
   },
   "notice": {
@@ -56,7 +69,9 @@
     "e3": "Sudah berapa akhiran berbeda yang dimiliki kata ini?",
     "e4": "Sekarang هَؤُلَاءِ (mereka ini) menggantikan tamu itu. Lihat akhirannya.",
     "e5": "Apakah هَؤُلَاءِ berubah seperti الضَّيْفَ di tempat yang sama?",
-    "e6": "Jadi, apa perbedaan الضَّيْف dan هَؤُلَاءِ?"
+    "e6": "Jadi, apa perbedaan الضَّيْف dan هَؤُلَاءِ?",
+    "e7": "Bandingkan kata perintah dan kata kerja kini di sini: mana yang مبني, dan kata mana saja yang معرب?",
+    "e8": "Sebuah kata tunjuk (اسم إشارة) berdiri di samping kata benda yang berubah: mana yang مبني dan mana yang معرب?"
   },
   "why": {
     "q1": "Kita mengatakan كِتَابٌ, كِتَابًا, كِتَابٍ (sebuah buku) sesuai fungsinya. هَذَا (ini), الَّذِي (yang), dan نَحْنُ (kami) selalu sama.",
@@ -167,6 +182,8 @@
     "e3": "Aku pergi **kepada tamu itu**.",
     "e4": "**Mereka ini** tiba.",
     "e5": "Aku melihat **mereka ini**.",
-    "e6": "Aku pergi **kepada mereka ini**."
+    "e6": "Aku pergi **kepada mereka ini**.",
+    "e7": "Katakanlah, \"Aku berlindung kepada Tuhannya manusia,",
+    "e8": "Kemudian ketika dia melihat matahari terbit, dia berkata, \"Inilah Tuhanku, ini lebih besar.\"Tetapi ketika matahari terbenam, dia berkata, \"Wahai kaumku! Sungguh, aku berlepas diri dari apa yang kamu persekutukan.\""
   }
 }

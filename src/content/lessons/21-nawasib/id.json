@@ -53,6 +53,18 @@
       "meninggalkan",
       "salat",
       "nanti kamu menyesal"
+    ],
+    "e7": [
+      "tidak akan pernah",
+      "mereka menciptakan",
+      "seekor lalat"
+    ],
+    "e8": [
+      "hanyalah",
+      "aku diutus",
+      "untuk menyempurnakan",
+      "kemuliaan",
+      "akhlak"
     ]
   },
   "why": {
@@ -187,6 +199,8 @@
     "e3": "Aku datang **untuk mengunjungimu**.",
     "e4": "Orang mukmin itu **tidak mungkin berbohong**.",
     "e5": "Tunggulah **sampai ayahmu kembali**.",
-    "e6": "Jangan tinggalkan salat, **nanti kamu menyesal**."
+    "e6": "Jangan tinggalkan salat, **nanti kamu menyesal**.",
+    "e7": "Wahai manusia! Telah dibuat suatu perumpamaan. Maka dengarkanlah! Sesungguhnya segala yang kamu seru selain Allah tidak dapat menciptakan seekor lalat pun, walaupun mereka bersatu untuk menciptakannya. Dan jika lalat itu merampas sesuatu dari mereka, mereka tidak akan dapat merebutnya kembali dari lalat itu. Sama lemahnya yang menyembah dan yang di sembah.",
+    "e8": "Abu Hurairah -raḍiyallāhu 'anhu- meriwayatkan, Rasulullah ﷺ bersabda, \"Sesungguhnya aku diutus hanya untuk menyempurnakan akhlak mulia.\""
   }
 }

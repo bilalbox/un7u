@@ -58,6 +58,20 @@
       "did not",
       "he eat",
       "and (did not) drink"
+    ],
+    "e7": [
+      "He",
+      "(is) the First",
+      "and the Last",
+      "and the Ascendant",
+      "and the Intimate"
+    ],
+    "e8": [
+      "the Jews",
+      "(are) objects of wrath",
+      "upon them",
+      "and the Christians",
+      "(are) astray"
     ]
   },
   "why": {
@@ -209,6 +223,8 @@
     "e3": "Eat bread **or dates**.",
     "e4": "I greeted the teachers **and the students**.",
     "e5": "It was not Khalid who came **but his brother**.",
-    "e6": "He did not eat **or drink**."
+    "e6": "He did not eat **or drink**.",
+    "e7": "He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing.",
+    "e8": "‘Adiyy ibn Hātim reported that the Prophet (may Allah's peace and blessings be upon him) said: \"The Jews incurred Allah's wrath, and the Christians went astray.\""
   }
 }

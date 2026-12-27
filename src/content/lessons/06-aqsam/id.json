@@ -41,6 +41,21 @@
       "tidak",
       "keluar",
       "Zaid"
+    ],
+    "e6": [
+      "tidakkah",
+      "engkau lihat",
+      "bagaimana",
+      "bertindak",
+      "Tuhanmu",
+      "terhadap pasukan",
+      "bergajah"
+    ],
+    "e7": [
+      "seseorang itu",
+      "di atas",
+      "agama",
+      "teman dekatnya"
     ]
   },
   "why": {
@@ -159,6 +174,8 @@
     "e2": "Anak kecil itu **sedang bermain di** rumah itu.",
     "e3": "**Apakah** anak laki-laki itu berhasil?",
     "e4": "**Tulislah** pelajaran itu!",
-    "e5": "Zaid **tidak** keluar."
+    "e5": "Zaid **tidak** keluar.",
+    "e6": "Tidakkah engkau (Muhammad) perhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?",
+    "e7": "Abu Hurairah -raḍiyallāhu 'anhu- meriwayatkan bahwa Nabi ﷺ bersabda, \"Seseorang itu tergantung agama teman dekatnya. Oleh karena itu, hendaklah kalian memperhatikan siapa yang dijadikan sebagai teman dekat.\""
   }
 }

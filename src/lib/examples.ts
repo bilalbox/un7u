@@ -2,8 +2,8 @@
  * Pure, cached Example and Drill Passage search index + quiz-spoiler gating
  * (`askedIn`). Zero Svelte runes and zero navigation side-channels.
  */
-import { drills, lessons, loadExplanations, type Explanations } from '../content';
-import type { Collection, Example, Lesson, Locale, Passage } from '../content/types';
+import { drills, lessons, loadDrillTranslationsMany, loadExplanations, type Explanations } from '../content';
+import type { Collection, DrillTranslations, Example, Lesson, Locale, Passage } from '../content/types';
 import { catalog } from './catalog';
 import { bare, normalize, toJarr } from './text';
 
@@ -29,6 +29,8 @@ export interface FoundPassage extends Searchable {
   readonly key: string;
   readonly collection: Collection;
   readonly passage: Passage;
+  /** Passage translations by locale (omitted for Arabic). */
+  readonly translations?: Partial<Record<Locale, string>>;
 }
 
 /** Either term for the genitive finds both. */
@@ -55,7 +57,12 @@ export function createIndexLoader(
             example,
             texts,
             words: example.words.map((w) => arabic(w.text)),
-            topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
+            topic:
+              arabic(
+                [lesson.title, ...(example.source ? [example.source] : []), ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(
+                  ' ',
+                ),
+              ) + ` ${latin(lesson.id)}`,
             irab: arabic(example.words.map((w) => w.irab).join(' ')),
             translation: latin(
               Object.values(texts)
@@ -83,7 +90,7 @@ export function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
   return defaultIndexLoader(...wanted);
 }
 
-/** The passages, found by where they are from too. */
+/** The passages, found by where they are from too (Arabic only). */
 export const passageIndex: readonly FoundPassage[] = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(
   ([collection, list]) =>
     list.map((passage) => ({
@@ -96,6 +103,49 @@ export const passageIndex: readonly FoundPassage[] = (Object.entries(drills) as 
       translation: '',
     })),
 );
+
+/** Creates a cached passage index loader that includes translations for `wanted` and evicts failures. */
+export function createPassageIndexLoader(
+  load: (wanted: readonly Locale[]) => Promise<Partial<Record<Locale, DrillTranslations>>> = loadDrillTranslationsMany,
+): (...wanted: Locale[]) => Promise<FoundPassage[]> {
+  const indexCache = new Map<string, Promise<FoundPassage[]>>();
+  return (...wanted: Locale[]): Promise<FoundPassage[]> => {
+    const cacheKey = [...new Set(wanted)].sort().join(',');
+    let pending = indexCache.get(cacheKey);
+    if (!pending) {
+      pending = load(wanted)
+        .then((byLocale) => {
+          const entries = Object.entries(byLocale) as [Locale, DrillTranslations][];
+          return passageIndex.map((entry): FoundPassage => {
+            if (!entries.length) return entry;
+            const translations: Partial<Record<Locale, string>> = {};
+            for (const [loc, map] of entries) {
+              const t = map[entry.passage.id];
+              if (t) translations[loc] = t;
+            }
+            return {
+              ...entry,
+              translations,
+              translation: latin(Object.values(translations).join(' ')),
+            };
+          });
+        })
+        .catch((err) => {
+          if (indexCache.get(cacheKey) === pending) indexCache.delete(cacheKey);
+          throw err;
+        });
+      indexCache.set(cacheKey, pending);
+    }
+    return pending;
+  };
+}
+
+const defaultPassageIndexLoader = createPassageIndexLoader();
+
+/** Finds drill passages including translations in any of `wanted`. Cached per locale set. */
+export function loadPassageIndex(...wanted: Locale[]): Promise<FoundPassage[]> {
+  return defaultPassageIndexLoader(...wanted);
+}
 
 /** What may stand before a word without being part of it. */
 const PREFIX = /^(?:[وف]?(?:[بك]?ال|لل)|[وفبلك])(?=..)/;
@@ -152,7 +202,7 @@ export const askedIn: ReadonlyMap<string, readonly Lesson[]> = (() => {
     const found = asked.filter((a) => a.texts.some((t) => t.includes(sentence))).map((a) => a.lesson);
     if (found.length) map.set(key, found);
   };
-  for (const lesson of lessons) for (const example of lesson.examples) look(`${lesson.id}/${example.id}`, example.words);
+  for (const lesson of lessons) for (const example of lesson.examples) if (!example.closing) look(`${lesson.id}/${example.id}`, example.words);
   for (const { key, passage } of passageIndex) look(key, passage.words);
   return map;
 })();

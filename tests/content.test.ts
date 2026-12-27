@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { drills, getLesson, glossary, lessons, loadExplanation, locales, resolveGlossary } from '../src/content';
+import { drills, getLesson, glossary, lessons, loadDrillTranslations, loadExplanation, locales, resolveGlossary } from '../src/content';
 import type { Word, Branch, SummaryBlock } from '../src/content/types';
 import { catalog } from '../src/lib/catalog';
 import { wordBreakdown } from '../src/lib/glossary';
@@ -44,7 +44,10 @@ it('is translated into every language of the app', () => {
 
 describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
   it('has enough material', () => {
-    expect(lesson.examples.length).toBeGreaterThanOrEqual(5);
+    expect(lesson.examples.length).toBeGreaterThanOrEqual(7);
+    const closing = lesson.examples.filter((e) => e.closing);
+    expect(closing.length).toBeGreaterThanOrEqual(2);
+    for (const e of closing) expect(e.source, e.id).toBeTruthy();
     expect(lesson.questions.length).toBeGreaterThanOrEqual(10);
     expect(new Set(lesson.questions.map((q) => q.type)).size).toBe(4);
     // This lesson is about whole sentences, so it marks no word.
@@ -182,8 +185,15 @@ describe.each(['en', 'id'] as const)('explanations in %s', (locale) => {
       }
     }
     for (const { id } of lesson.questions) expect(content.questions?.[id], id).toBeDefined();
-    for (const { id, words } of lesson.examples) {
-      expect(content.translations?.[id], id).toMatch(/\*\*.+\*\*/);
+    for (const { id, words, closing } of lesson.examples) {
+      if (closing) {
+        expect(content.translations?.[id], id).toMatch(/[a-z]/i);
+        expect(content.translations?.[id], id).not.toMatch(/\[\d+\]/);
+        expect(content.translations?.[id], id).not.toMatch(/[\u0600-\u06ff]/);
+        expect(content.translations?.[id], id).not.toContain('**');
+      } else {
+        expect(content.translations?.[id], id).toMatch(/\*\*.+\*\*/);
+      }
       for (const word of words) {
         const guide = word.guide!;
         expect(lesson.terms, word.text).toContain(guide[0]);
@@ -343,4 +353,29 @@ describe.each(Object.entries(drills))('drills: %s', (collection, passages) => {
 
 it('recognizes الكسر in BUILT_ON analysis', () => {
   expect(analyze({ text: 'هَذِهِ', irab: 'اسم إشارة مبني على الكسر في محل نصب مفعول به' }).builtOn).toBe('الكسر');
+});
+
+describe('drill passage translations', () => {
+  const allPassageIds = Object.values(drills)
+    .flat()
+    .map((p) => p.id)
+    .toSorted();
+
+  it('has no translation file for Arabic', async () => {
+    expect(await loadDrillTranslations('ar')).toBeUndefined();
+  });
+
+  it.each(['en', 'id'] as const)('translates every drill passage cleanly in %s', async (locale) => {
+    const map = await loadDrillTranslations(locale);
+    expect(map).toBeDefined();
+    expect(Object.keys(map!).toSorted()).toEqual(allPassageIds);
+    for (const id of allPassageIds) {
+      const text = map![id]!;
+      expect(text.trim(), `${locale}/${id}`).toBe(text);
+      expect(text, `${locale}/${id}`).toMatch(/[a-z]/i);
+      expect(text, `${locale}/${id} stray footnote`).not.toMatch(/\[\d+\]/);
+      expect(text, `${locale}/${id} Arabic script`).not.toMatch(/[\u0600-\u06ff]/);
+      expect(text, `${locale}/${id} markdown bold`).not.toContain('**');
+    }
+  });
 });

@@ -59,6 +59,23 @@
       "I read",
       "this",
       "book"
+    ],
+    "e7": [
+      "the path",
+      "(of) those whom",
+      "You favored",
+      "upon them",
+      "not (those)",
+      "(of) wrath",
+      "upon them"
+    ],
+    "e8": [
+      "indeed",
+      "Allah",
+      "elevates",
+      "by this",
+      "Book",
+      "some peoples"
     ]
   },
   "why": {
@@ -192,6 +209,8 @@
     "e3": "The student pleased me: **his good manners**.",
     "e4": "I bought a book, **I mean a pen**.",
     "e5": "I greeted your brother **Muhammad**.",
-    "e6": "I read this **book**."
+    "e6": "I read this **book**.",
+    "e7": "The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.",
+    "e8": "‘Umar ibn al-Khattāb (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: “Indeed, Allah elevates some people with this Book and degrades others.”"
   }
 }

@@ -45,6 +45,21 @@
       "a man",
       "and recognised me",
       "the man"
+    ],
+    "e6": [
+      "make",
+      "this",
+      "a city",
+      "secure"
+    ],
+    "e7": [
+      "only",
+      "I was commanded",
+      "to",
+      "worship",
+      "the Lord",
+      "(of) this",
+      "city"
     ]
   },
   "why": {
@@ -166,6 +181,8 @@
     "e2": "**Makkah** is **a beautiful city**.",
     "e3": "**This** is **the manager’s car**.",
     "e4": "**The one who** succeeded came.",
-    "e5": "I saw **a man**, and **the man** recognised me."
+    "e5": "I saw **a man**, and **the man** recognised me.",
+    "e6": "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allāh and the Last Day.\" [Allāh] said, \"And whoever disbelieves - I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\"",
+    "e7": "[Say, O Muḥammad], \"I have only been commanded to worship the Lord of this city, who made it sacred and to whom [belongs] all things. And I am commanded to be of the Muslims [i.e., those who submit to Allāh]"
   }
 }

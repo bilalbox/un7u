@@ -51,6 +51,19 @@
       "menyukai",
       "orang-orang",
       "kezaliman"
+    ],
+    "e7": [
+      "Dia menciptakan",
+      "manusia",
+      "dari",
+      "segumpal darah"
+    ],
+    "e8": [
+      "dan jauhkanlah aku",
+      "dan anak cucuku",
+      "dari",
+      "menyembah",
+      "berhala-berhala"
     ]
   },
   "why": {
@@ -143,6 +156,8 @@
     "e3": "Aku tidak akan **melupakan** temanku.",
     "e4": "Aku ingin **mengundang** teman-temanku.",
     "e5": "Orang-orang mukmin berterima kasih **kepada hakim itu**.",
-    "e6": "Orang-orang **tidak akan menyukai kezaliman**."
+    "e6": "Orang-orang **tidak akan menyukai kezaliman**.",
+    "e7": "Dia telah menciptakan manusia dari segumpal darah.",
+    "e8": "Dan (ingatlah), ketika Ibrahim berdoa, \"Ya Tuhan, jadikanlah negeri ini (Mekkah), negeri yang aman, dan jauhkanlah aku beserta anak cucuku agar tidak menyembah berhala."
   }
 }

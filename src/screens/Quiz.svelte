@@ -1,6 +1,7 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
-  import { loadExplanations, nextLesson, type Explanations } from '../content';
+  import { loadDrillTranslationsMany, loadExplanations, nextLesson, type Explanations } from '../content';
+  import type { DrillTranslations, Locale } from '../content/types';
   import Bar from '../components/Bar.svelte';
   import Caveat from '../components/Caveat.svelte';
   import Example from '../components/Example.svelte';
@@ -129,11 +130,32 @@
     }
   }
 
+  /** Threshold above which a full verse/hadith translation starts collapsed in the quiz result panel. */
+  const LONG_TRANSLATION = 280;
+
+  // Derive primitives so immutable `session = session.answer(...)` updates do not
+  // recreate the promises below and remount `<Question>` (clearing submitted answers).
+  const lessonId = $derived(item?.lesson?.id ?? null);
+  const hasPassages = $derived(Boolean(session?.passages.length));
+  const localeKey = $derived(pageLocales().join(','));
+
   /** The wording of the question and why its answer is right, in each language of the page. */
   const texts = $derived.by(() => {
     void textAttempt;
-    return item?.lesson ? loadExplanations(item.lesson.id, pageLocales()) : Promise.resolve<Explanations>({});
+    const wanted = localeKey.split(',') as Locale[];
+    return lessonId ? loadExplanations(lessonId, wanted) : Promise.resolve<Explanations>({});
   });
+
+  /** Passage translations in each language of the page, loaded once for sessions with passages. */
+  const passageTexts = $derived.by(() => {
+    void textAttempt;
+    const wanted = localeKey.split(',') as Locale[];
+    return hasPassages
+      ? loadDrillTranslationsMany(wanted)
+      : Promise.resolve<Partial<Record<Locale, DrillTranslations>>>({});
+  });
+
+  const questionTexts = $derived(Promise.all([texts, passageTexts]));
 </script>
 
 {#if loadError}
@@ -158,7 +180,7 @@
       <h1 class="visually-hidden">{title}</h1>
       {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
       {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
-      {#await texts then all}
+      {#await questionTexts then [all, drillAll]}
         {const active = $derived(all[shownLocale()])}
         {#key queue.at}
           <!-- A switch of language changes the question in place: what was picked or typed stays. -->
@@ -169,6 +191,7 @@
         <div aria-live="polite">
           {#if answered}
             {const res = $derived(answered.localize(active?.content).result!)}
+            {const passageTranslation = $derived(item.passage ? drillAll[shownLocale()]?.[item.passage.id] : undefined)}
             <section class={['result', res.correct ? 'right' : 'wrong']} bind:this={resultEl} bind:clientHeight={panelHeight}>
               <div class="inner">
                 <p class="verdict">
@@ -177,6 +200,16 @@
                 </p>
                 {#if res.solution}<p><b>{ui.answerIs}</b> <bdi dir={dirOf(res.solution)}><Mixed text={res.solution} /></bdi></p>{/if}
                 {#if res.note}<Rich text={res.note} />{/if}
+                {#if passageTranslation}
+                  {#if passageTranslation.length > LONG_TRANSLATION}
+                    <details class="translation-more" lang={shownLocale()} dir="ltr">
+                      <summary>{ui.fullTranslation}</summary>
+                      <p class="translation"><Mixed text={passageTranslation} raw /></p>
+                    </details>
+                  {:else}
+                    <p class="translation" lang={shownLocale()} dir="ltr"><Mixed text={passageTranslation} raw /></p>
+                  {/if}
+                {/if}
                 {#if res.early.length}<Caveat lessons={res.early} />{/if}
                 {#if res.why}<div lang={active?.locale}><Rich text={res.why} /></div>{/if}
                 <button class="button" bind:this={nextButton} onclick={next}>
@@ -230,12 +263,19 @@
         <a class={['button', mode.kind !== 'review' && 'quiet']} href="#home">{ui.home}</a>
         {#if session.passages.length}
           <h2><Mixed text={ui.readParsing} /></h2>
-          {#each session.passages as passage}
-            <details>
-              <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
-              <Example example={passage} missing={passage.words.map((w) => progress.missingFor(w))} />
-            </details>
-          {/each}
+          {#await passageTexts then drillAll}
+            {#each session.passages as passage}
+              <details>
+                <summary lang="ar" dir="rtl">{passage.words.map((w) => w.text).join(' ')}</summary>
+                <Example
+                  example={passage}
+                  translation={drillAll[shownLocale()]?.[passage.id]}
+                  glossLang={shownLocale()}
+                  missing={passage.words.map((w) => progress.missingFor(w))}
+                />
+              </details>
+            {/each}
+          {/await}
         {/if}
       </div>
     {/if}
@@ -304,6 +344,21 @@
   .result .button {
     margin-top: 1rem;
   }
+  .result .translation {
+    margin-top: 0.625rem;
+    line-height: 1.55;
+  }
+  .result .translation-more {
+    margin-top: 0.5rem;
+  }
+  .result .translation-more summary {
+    padding-block: 0.75rem;
+    font: 600 var(--text-small)/1.5 var(--sans);
+    cursor: pointer;
+  }
+  .result .translation-more .translation {
+    margin-top: 0.25rem;
+  }
   @media (max-height: 30rem) {
     .answered {
       padding-bottom: 0;
@@ -359,10 +414,10 @@
     font: 400 var(--naskh-item)/1.7 var(--naskh);
   }
 
-  details {
+  .end details {
     border-top: 1px solid var(--line);
   }
-  summary {
+  .end summary {
     padding: 0.35rem 0;
     font: 400 var(--naskh-item)/1.9 var(--naskh);
     cursor: pointer;

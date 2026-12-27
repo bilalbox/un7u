@@ -48,6 +48,22 @@
       "did …?",
       "come back",
       "your brother"
+    ],
+    "e7": [
+      "certainly",
+      "has succeeded",
+      "who",
+      "purifies himself"
+    ],
+    "e8": [
+      "whoever",
+      "swears",
+      "by other than",
+      "Allah",
+      "then certainly",
+      "has disbelieved",
+      "or",
+      "associated partners"
     ]
   },
   "why": {
@@ -156,6 +172,8 @@
     "e3": "The sun **will rise**.",
     "e4": "The student **(she) memorised** the Qur’an.",
     "e5": "A liar **sometimes tells the truth**.",
-    "e6": "**Did** your brother come back?"
+    "e6": "**Did** your brother come back?",
+    "e7": "He has certainly succeeded who purifies himself",
+    "e8": "Ibn ‘Umar (may Allah be pleased with him) reported that he heard a man saying: “No, by the Ka‘bah.” He said to him: \"Do not swear by other than Allah, for I heard the Messenger of Allah (may Allah’s peace and blessings be upon him) say: 'Whoever swears by other than Allah has disbelieved or associated partners with Allah.'\""
   }
 }

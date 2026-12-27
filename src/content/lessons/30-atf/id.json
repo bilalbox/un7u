@@ -58,6 +58,20 @@
       "tidak",
       "dia makan",
       "dan (tidak) minum"
+    ],
+    "e7": [
+      "Dialah",
+      "Yang Awal",
+      "dan Yang Akhir",
+      "dan Yang Zahir",
+      "dan Yang Batin"
+    ],
+    "e8": [
+      "kaum Yahudi",
+      "dimurkai",
+      "atas mereka",
+      "dan kaum Nasrani",
+      "tersesat"
     ]
   },
   "why": {
@@ -209,6 +223,8 @@
     "e3": "Makanlah roti **atau kurma**.",
     "e4": "Aku memberi salam kepada para guru **dan para siswa**.",
     "e5": "Bukan Khalid yang datang, **melainkan saudaranya**.",
-    "e6": "Dia tidak makan **dan tidak minum**."
+    "e6": "Dia tidak makan **dan tidak minum**.",
+    "e7": "Dialah Yang Awal, Yang Akhir, Yang Zahir dan Yang Batin; dan Dia Maha Mengetahui segala sesuatu.",
+    "e8": "'Adiy bin Ḥātim meriwayatkan bahwa Nabi ﷺ bersabda, \"Kaum Yahudi itu orang-orang yang dimurkai, sedangkan kaum Nasrani adalah orang-orang yang tersesat.\""
   }
 }

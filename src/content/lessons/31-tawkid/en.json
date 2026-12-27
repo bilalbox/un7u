@@ -52,6 +52,18 @@
       "yes",
       "I understood",
       "the lesson"
+    ],
+    "e7": [
+      "was pounded",
+      "the earth",
+      "pounding",
+      "pounding"
+    ],
+    "e8": [
+      "so prostrated",
+      "the angels",
+      "all of them",
+      "entirely"
     ]
   },
   "why": {
@@ -173,6 +185,8 @@
     "e3": "I greeted the guests, **every one of them**.",
     "e4": "Invite your brother, **your brother**!",
     "e5": "The king **himself** wrote the letter.",
-    "e6": "Yes, **yes**, I understood the lesson."
+    "e6": "Yes, **yes**, I understood the lesson.",
+    "e7": "No! When the earth has been leveled - pounded and crushed",
+    "e8": "So the angels prostrated - all of them entirely,"
   }
 }

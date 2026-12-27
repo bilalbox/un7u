@@ -75,6 +75,7 @@ export const id: Strings = {
   practiseLesson: 'Latih dalam teks',
   backToLesson: 'Kembali ke pelajaran',
   readParsing: 'Lihat إعراب teks-teksnya',
+  fullTranslation: 'Terjemahan lengkap',
   prompts: {
     irab: 'Apa إعراب kata yang ditandai?',
     findIrab: (irab) => `Ketuk kata yang i‘rabnya: «${irab}»`,
@@ -176,6 +177,8 @@ export const id: Strings = {
   sources: 'Sumber',
   sourcesNote:
     'Matannya dari الآجرومية dan, di unit terakhir, dari قواعد الإعراب karya Ibnu Hisyam. Terjemahan bahasa Indonesianya adalah terjemahan mesin (AI) yang belum diperiksa oleh guru, jadi mungkin ada kesalahan.',
+  sourcesDrills:
+    'Terjemahan ayat Al-Qur’an dalam latihan diambil secara utuh tanpa perubahan dari QuranEnc.com: bahasa Indonesia dari Kementerian Agama RI (indonesian_affairs v1.0.1) dan bahasa Inggris dari Saheeh International / Noor International Center (english_saheeh v1.1.2). Terjemahan hadis diambil secara utuh dari HadeethEnc.com; tujuh hadis yang belum diterjemahkan di sana diambil dari terjemahan terbitan Ensiklopedi Hadits Kitab 9 Imam (Lidwa Pustaka), Sunan at-Tirmidzi, serta Shahih al-Bukhari, Shahih Muslim, dan Jami‘ at-Tirmidzi melalui Sunnah.com. Terjemahan peribahasa, kata bijak, dan syair ditulis khusus untuk aplikasi ini.',
   progress: 'Kemajuan Anda',
   progressNote:
     'Kemajuan Anda hanya tersimpan di perangkat ini. Unduh salinannya untuk memindahkannya ke perangkat lain.',

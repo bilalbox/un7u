@@ -46,6 +46,19 @@
       "lupa",
       "anak kecil itu",
       "pelajaran itu"
+    ],
+    "e7": [
+      "dan apakah",
+      "telah sampai kepadamu",
+      "kisah",
+      "Musa"
+    ],
+    "e8": [
+      "dia berkata",
+      "ya Tuhanku",
+      "lapangkanlah",
+      "untukku",
+      "dadaku"
     ]
   },
   "why": {
@@ -171,6 +184,8 @@
     "e3": "Aku melihat **hakim itu**.",
     "e4": "Ini **bukuku**.",
     "e5": "Aku memberi salam **kepada mereka ini**.",
-    "e6": "Anak kecil itu **lupa** pelajarannya."
+    "e6": "Anak kecil itu **lupa** pelajarannya.",
+    "e7": "Dan apakah telah sampai kepadamu kisah Musa?",
+    "e8": "Dia (Musa) berkata, \"Ya Tuhanku, lapangkanlah dadaku,"
   }
 }

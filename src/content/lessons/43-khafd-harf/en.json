@@ -51,6 +51,21 @@
       "I have slept",
       "for",
       "two days"
+    ],
+    "e7": [
+      "peace",
+      "it (is)",
+      "until",
+      "the rising",
+      "(of) dawn"
+    ],
+    "e8": [
+      "then he",
+      "(is) in",
+      "the path",
+      "(of) Allah",
+      "until",
+      "he returns"
     ]
   },
   "why": {
@@ -187,6 +202,8 @@
     "e3": "Praise **belongs to Allah**.",
     "e4": "I wrote **with the pen**.",
     "e5": "**By the pen**, knowledge is an honour!",
-    "e6": "I haven’t slept **for two days**."
+    "e6": "I haven’t slept **for two days**.",
+    "e7": "Peace it is until the emergence of dawn.",
+    "e8": "Anas (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: “Whoever goes out to seek knowledge is in the cause of Allah until he returns.”"
   }
 }

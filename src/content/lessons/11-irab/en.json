@@ -46,6 +46,19 @@
       "forgets",
       "the child",
       "the lesson"
+    ],
+    "e7": [
+      "and has",
+      "reached you",
+      "the story of",
+      "Moses"
+    ],
+    "e8": [
+      "he said",
+      "my Lord",
+      "expand",
+      "for me",
+      "my breast"
     ]
   },
   "why": {
@@ -171,6 +184,8 @@
     "e3": "I saw **the judge**.",
     "e4": "This is **my book**.",
     "e5": "I greeted **these people**.",
-    "e6": "The child **forgets** the lesson."
+    "e6": "The child **forgets** the lesson.",
+    "e7": "And has the story of Moses reached you? -",
+    "e8": "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]"
   }
 }

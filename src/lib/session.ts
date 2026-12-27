@@ -8,7 +8,7 @@
 import { drills, lessons } from '../content';
 import type { Collection, DrillWord, Lesson, Locale, Passage, VocabWord } from '../content/types';
 import { catalog } from './catalog';
-import { loadIndex, passageIndex, searchExamples } from './examples';
+import { loadIndex, loadPassageIndex, searchExamples } from './examples';
 import type { Fade } from './irab';
 import { PASS, type LearnerProgress, type ProgressSnapshot } from './progress';
 import type { Item, QuestionCatalog, Rng } from './question';
@@ -314,7 +314,8 @@ async function buildItemsForMode(mode: SessionMode, deps: PracticeSessionDeps): 
     case 'free': {
       const q = mode.query?.trim() ?? '';
       if (mode.from === 'found' && q) {
-        const ids = searchExamples(passageIndex, q)
+        const passages = await loadPassageIndex(...deps.locales);
+        const ids = searchExamples(passages, q)
           .filter((p) => !deps.progress.closedBy(p.key))
           .map((p) => p.passage.id);
         return buildFreeDrill('found', ids, deps);

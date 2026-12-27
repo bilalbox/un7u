@@ -5,7 +5,7 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { helpLocale, pageLocales, shownLocale, term } from '../lib/display.svelte';
-  import { loadIndex, passageIndex, searchExamples } from '../lib/examples';
+  import { loadIndex, loadPassageIndex, searchExamples } from '../lib/examples';
   import { searchGlossary } from '../lib/glossary';
   import { progress } from '../lib/progress.svelte';
   import { examplesPath, go, practicePath, replaceHash, tryFoundPath } from '../lib/router.svelte';
@@ -21,9 +21,10 @@
   const PAGE = 20;
 
   let attempt = $state(0);
-  const index = $derived.by(() => {
+  const data = $derived.by(() => {
     void attempt;
-    return loadIndex(...pageLocales());
+    const wanted = pageLocales();
+    return Promise.all([loadIndex(...wanted), loadPassageIndex(...wanted)]);
   });
   let query = $state(untrack(() => initialQuery));
   let limit = $state(PAGE);
@@ -32,8 +33,6 @@
   let open = $state<Record<string, boolean>>({});
   const asked = $derived(query.trim());
   const matchedTerms = $derived(asked ? searchGlossary(asked, shownLocale()) : []);
-
-  const passages = $derived(asked ? searchExamples(passageIndex, asked) : []);
 
   function look(next: string) {
     query = next;
@@ -86,15 +85,17 @@
     </section>
   {/if}
 
-  {#await index then all}
+  {#await data then [all, allPassages]}
     {const found = $derived(asked ? searchExamples(all, asked) : [])}
-    {const pool = $derived((asked ? found : all).filter((e) => progress.canPractise(e.lesson, e.example.id)))}
+    {const passages = $derived(asked ? searchExamples(allPassages, asked) : [])}
+    {const practiceable = $derived((asked ? found : all).filter((e) => !e.example.closing))}
+    {const pool = $derived(practiceable.filter((e) => progress.canPractise(e.lesson, e.example.id)))}
     <p class="count" role="status">{asked ? (found.length + passages.length ? ui.found(digits(found.length + passages.length)) : ui.foundNone) : ''}</p>
 
     {#if pool.length}
       <button class="button" onclick={() => practise(Boolean(asked))}>{asked ? ui.practiseFound : ui.practiseAll}</button>
     {/if}
-    {#if asked && pool.length < found.length}<p class="note">{pool.length ? ui.practiseSome : ui.practiseNone}</p>{/if}
+    {#if asked && pool.length < practiceable.length}<p class="note">{pool.length ? ui.practiseSome : ui.practiseNone}</p>{/if}
 
     <ul>
       {#each found.slice(0, limit) as { key, lesson, example, texts } (key)}
@@ -136,7 +137,7 @@
       <h2>{ui.passagesFound(digits(passages.length))}</h2>
       {#if passages.some((p) => !progress.closedBy(p.key))}<button class="button quiet" onclick={tryPassages}>{ui.tryFound}</button>{/if}
       <ul>
-        {#each passages.slice(0, passageLimit) as { key, collection, passage } (key)}
+        {#each passages.slice(0, passageLimit) as { key, collection, passage, translations } (key)}
           {const closed = $derived(progress.closedBy(key))}
           {const said = $derived(passage.words.map((w) => w.text).join(' '))}
           <li>
@@ -151,7 +152,13 @@
                     <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href="#lesson-{closed.id}">{term(closed.title)}</a></p>
                   {:else}
                     <p class="try">{ui.tryFirst}</p>
-                    <Example example={{ words: passage.words }} missing={passage.words.map((w) => progress.missingFor(w))} closed />
+                    <Example
+                      example={{ words: passage.words }}
+                      translation={translations?.[shownLocale()]}
+                      glossLang={shownLocale()}
+                      missing={passage.words.map((w) => progress.missingFor(w))}
+                      closed
+                    />
                   {/if}
                 </div>
               {/if}

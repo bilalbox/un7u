@@ -52,6 +52,18 @@
       "ya",
       "aku memahami",
       "pelajaran itu"
+    ],
+    "e7": [
+      "diguncangkan",
+      "bumi",
+      "guncangan",
+      "demi guncangan"
+    ],
+    "e8": [
+      "lalu bersujud",
+      "para malaikat",
+      "semuanya",
+      "seluruhnya"
     ]
   },
   "why": {
@@ -173,6 +185,8 @@
     "e3": "Aku memberi salam kepada para tamu **semuanya**.",
     "e4": "Undanglah saudaramu, **saudaramu**!",
     "e5": "Raja itu **sendiri** menulis surat itu.",
-    "e6": "Ya, **ya**, aku memahami pelajaran itu."
+    "e6": "Ya, **ya**, aku memahami pelajaran itu.",
+    "e7": "Sekali-kali tidak! Apabila bumi diguncangkan berturut-turut (berbenturan),",
+    "e8": "Lalu para malaikat itu bersujud semuanya,"
   }
 }

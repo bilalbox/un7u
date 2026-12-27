@@ -51,6 +51,18 @@
       "the moon",
       "among",
       "the clouds"
+    ],
+    "e6": [
+      "indeed",
+      "with",
+      "hardship",
+      "(will be) ease"
+    ],
+    "e7": [
+      "then for them",
+      "(is) a reward",
+      "not",
+      "interrupted"
     ]
   },
   "why": {
@@ -172,6 +184,8 @@
     "e2": "The water is **in the sea**.",
     "e3": "I took an apple **from the tree**.",
     "e4": "I am patient **under injustice**.",
-    "e5": "I saw the moon **among the clouds**."
+    "e5": "I saw the moon **among the clouds**.",
+    "e6": "Indeed, with hardship [will be] ease.",
+    "e7": "Except for those who believe and do righteous deeds, for they will have a reward uninterrupted."
   }
 }

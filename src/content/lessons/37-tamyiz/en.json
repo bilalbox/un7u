@@ -47,6 +47,21 @@
       "the man",
       "the land",
       "(with) trees"
+    ],
+    "e6": [
+      "I",
+      "(am) greater",
+      "than you",
+      "(in) wealth",
+      "and mightier",
+      "(in) men"
+    ],
+    "e7": [
+      "and who",
+      "(is) more truthful",
+      "than",
+      "Allah",
+      "(in) speech"
     ]
   },
   "why": {
@@ -155,6 +170,8 @@
     "e2": "The believer grew **in faith**.",
     "e3": "I drank a litre **of milk**.",
     "e4": "Zayd has better **manners** than you.",
-    "e5": "The man planted the land **with trees**."
+    "e5": "The man planted the land **with trees**.",
+    "e6": "And he had fruit, so he said to his companion while he was conversing with him, \"I am greater than you in wealth and mightier in [numbers of] men.\"",
+    "e7": "But the ones who believe and do righteous deeds - We will admit them to gardens beneath which rivers flow, wherein they will abide forever. [It is] the promise of Allāh, [which is] truth, and who is more truthful than Allāh in statement."
   }
 }

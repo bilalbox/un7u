@@ -44,6 +44,15 @@
     "e6": [
       "has come",
       "the truth"
+    ],
+    "e7": [
+      "and spoke the truth",
+      "Allah",
+      "and His Messenger"
+    ],
+    "e8": [
+      "are ruined",
+      "the extremists"
     ]
   },
   "why": {
@@ -66,7 +75,9 @@
     "e3": "Who is laughing? Which word tells you what he is doing?",
     "e4": "Who slept? What mark do you see above the last letter of that word?",
     "e5": "Who went out? Which words tell you where he came from?",
-    "e6": "What has come? The doer need not be a person."
+    "e6": "What has come? The doer need not be a person.",
+    "e7": "Who spoke the truth? Look at the u mark on the doer (فاعل) right after the verb.",
+    "e8": "Who is ruined? Here the doer (فاعل) is plural, so its sign of رفع is the letter و instead of ضمة."
   },
   "questions": {
     "q22": {
@@ -151,7 +162,9 @@
     "e3": "**The boy** is laughing.",
     "e4": "**The mother** slept.",
     "e5": "**The man** went out of the house.",
-    "e6": "**The truth** has come."
+    "e6": "**The truth** has come.",
+    "e7": "And when the believers saw the companies, they said, \"This is what Allāh and His Messenger had promised us, and Allāh and His Messenger spoke the truth.\" And it increased them only in faith and acceptance.",
+    "e8": "‘Abdullāh ibn Mas‘ūd (may Allah be pleased with him) reported: The Messenger of Allah (may Allah’s peace and blessings be upon him) said: \"Ruined are the extremists.\" He said it thrice."
   },
   "glossary": {
     "فعل": "verb: tells what happens",

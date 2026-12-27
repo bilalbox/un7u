@@ -53,6 +53,24 @@
       "(who is) generous",
       "helping",
       "the poor"
+    ],
+    "e6": [
+      "and fear",
+      "a Day",
+      "not",
+      "will suffice",
+      "a soul",
+      "for",
+      "a soul",
+      "at all"
+    ],
+    "e7": [
+      "and those who",
+      "give",
+      "what",
+      "they give",
+      "while their hearts",
+      "(are) fearful"
     ]
   },
   "why": {
@@ -158,6 +176,8 @@
     "e2": "I heard the teacher **explaining the lesson**.",
     "e3": "My father came back **while the child was asleep**.",
     "e4": "I have a friend **who lives in the village**.",
-    "e5": "I saw a generous man **helping the poor**."
+    "e5": "I saw a generous man **helping the poor**.",
+    "e6": "And fear a Day when no soul will suffice for another soul at all, nor will intercession be accepted from it, nor will compensation be taken from it, nor will they be aided.",
+    "e7": "And they who give what they give while their hearts are fearful because they will be returning to their Lord -"
   }
 }

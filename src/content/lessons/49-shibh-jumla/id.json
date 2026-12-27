@@ -51,6 +51,18 @@
       "bulan itu",
       "di antara",
       "awan"
+    ],
+    "e6": [
+      "sesungguhnya",
+      "bersama",
+      "kesulitan",
+      "(ada) kemudahan"
+    ],
+    "e7": [
+      "maka bagi mereka",
+      "pahala",
+      "yang tidak",
+      "terputus"
     ]
   },
   "why": {
@@ -172,6 +184,8 @@
     "e2": "Air itu **di laut**.",
     "e3": "Aku mengambil sebuah apel **dari pohon itu**.",
     "e4": "Aku bersabar **atas kezaliman**.",
-    "e5": "Aku melihat bulan **di antara awan**."
+    "e5": "Aku melihat bulan **di antara awan**.",
+    "e6": "sesungguhnya bersama kesulitan ada kemudahan.",
+    "e7": "kecuali orang-orang yang beriman dan mengerjakan kebajikan; maka mereka akan mendapat pahala yang tidak ada putus-putusnya."
   }
 }

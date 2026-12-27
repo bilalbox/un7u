@@ -42,6 +42,15 @@
     "e6": [
       "dan perdamaian",
       "lebih baik"
+    ],
+    "e7": [
+      "maka Dia",
+      "mencukupkannya"
+    ],
+    "e8": [
+      "doa itu",
+      "adalah",
+      "ibadah"
     ]
   },
   "why": {
@@ -64,7 +73,9 @@
     "e3": "Jika kita hanya mengatakan “buku itu”, apa yang belum kita jelaskan?",
     "e4": "Dalam bahasa Arab ada bentuk feminin dan maskulin. Bisakah kamu menemukan ة pada kedua kata yang berbentuk feminin di sini?",
     "e5": "Apakah kalimat ini menceritakan seseorang membuka pintu atau menjelaskan keadaan pintu?",
-    "e6": "Di awal kalimat, وَ berarti “dan”. Apa yang Allah firmankan tentang perdamaian (الصُّلْحُ)?"
+    "e6": "Di awal kalimat, وَ berarti “dan”. Apa yang Allah firmankan tentang perdamaian (الصُّلْحُ)?",
+    "e7": "Di sini pokok pembicaraannya (مبتدأ) adalah kata ganti “Dia”, dan keterangannya (خبر) membawa harakat u tepat sebelum kata ganti yang menempel.",
+    "e8": "Apa yang dibicarakan hadis ini, dan apa yang dikatakan tentangnya? Baik pokok pembicaraan (مبتدأ) maupun keterangannya (خبر) berakhir dengan bunyi u."
   },
   "questions": {
     "q22": {
@@ -162,6 +173,8 @@
     "e3": "**Buku itu** **bermanfaat**.",
     "e4": "**Siswi itu** **rajin**.",
     "e5": "**Pintu itu** **terbuka**.",
-    "e6": "Dan **perdamaian** itu **lebih baik**."
+    "e6": "Dan **perdamaian** itu **lebih baik**.",
+    "e7": "Dan Dia memberinya rezeki dari arah yang tidak disangka-sangkanya. Dan barangsiapa bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan-Nya. Sungguh, Allah telah mengadakan ketentuan bagi setiap sesuatu.",
+    "e8": "An-Nu'mān bin Basyīr -raḍiyallāhu 'anhu- meriwayatkan, Aku mendengar Nabi ﷺ bersabda, “Doa itu adalah ibadah.” Kemudian beliau membaca ayat: “Tuhanmu berfirman, ‘Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu. Sesungguhnya orang-orang sombong yang tidak mau menyembah-Ku akan masuk ke neraka Jahanam dalam keadaan hina dina.’” [QS. Gāfir: 60]"
   }
 }

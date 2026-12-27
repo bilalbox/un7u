@@ -50,6 +50,21 @@
       "seandainya",
       "kamu mengunjungiku",
       "pasti aku memuliakanmu"
+    ],
+    "e6": [
+      "tahukah kamu",
+      "orang yang",
+      "mendustakan",
+      "agama"
+    ],
+    "e7": [
+      "orang muslim",
+      "(adalah) orang yang",
+      "selamat",
+      "kaum muslimin",
+      "dari",
+      "lisannya",
+      "dan tangannya"
     ]
   },
   "why": {
@@ -187,6 +202,8 @@
     "e2": "Orang yang **bersungguh-sungguh** berhasil.",
     "e3": "Kakekku, **semoga Allah merahmatinya**, adalah orang alim.",
     "e4": "Demi Allah, **sungguh aku akan membantu** orang miskin itu!",
-    "e5": "Seandainya kamu mengunjungiku, **pasti aku memuliakanmu**."
+    "e5": "Seandainya kamu mengunjungiku, **pasti aku memuliakanmu**.",
+    "e6": "Tahukah kamu (orang) yang mendustakan agama?",
+    "e7": "Abdullah bin 'Amr -raḍiyallāhu 'anhumā- meriwayatkan, Nabi ﷺ bersabda, \"Seorang muslim adalah orang yang tidak menyakiti kaum muslimin lainnya, entah dengan lisan ataupun tangannya. Orang yang berhijrah itu adalah yang meninggalkan apa yang dilarang oleh Allah.\""
   }
 }

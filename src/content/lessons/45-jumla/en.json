@@ -44,6 +44,17 @@
       "the man",
       "help",
       "people"
+    ],
+    "e6": [
+      "indeed",
+      "the religion",
+      "(in the) sight of",
+      "Allah",
+      "(is) Islam"
+    ],
+    "e7": [
+      "and give good tidings",
+      "(to) the believers"
     ]
   },
   "why": {
@@ -154,6 +165,8 @@
     "e2": "The father **builds his house**.",
     "e3": "Has the traveller **arrived**?",
     "e4": "It was **the truth that I said**.",
-    "e5": "The man used to **help people**."
+    "e5": "The man used to **help people**.",
+    "e6": "Indeed, the religion in the sight of Allāh is Islām. And those who were given the Scripture did not differ except after knowledge had come to them - out of jealous animosity between themselves. And whoever disbelieves in the verses of Allāh, then indeed, Allāh is swift in [taking] account.",
+    "e7": "And [you will obtain] another [favor] that you love - victory from Allāh and an imminent conquest; and give good tidings to the believers."
   }
 }

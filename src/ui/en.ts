@@ -75,6 +75,7 @@ export const en: Strings = {
   practiseLesson: 'Practise in passages',
   backToLesson: 'Back to the lesson',
   readParsing: 'See the إعراب of the passages',
+  fullTranslation: 'Full translation',
   prompts: {
     irab: 'What is the إعراب of the marked word?',
     findIrab: (irab) => `Tap the word whose إعراب is: «${irab}»`,
@@ -179,6 +180,8 @@ export const en: Strings = {
   sources: 'Sources',
   sourcesNote:
     'The matn is from الآجرومية and, in the last unit, from قواعد الإعراب by Ibn Hisham. Its English translation is a machine translation (AI) that no teacher has reviewed yet, so it may contain mistakes.',
+  sourcesDrills:
+    'Qur’an passage translations are reproduced verbatim from QuranEnc.com: English from Saheeh International / Noor International Center (english_saheeh v1.1.2) and Indonesian from Kementerian Agama RI (indonesian_affairs v1.0.1). Hadith translations are reproduced verbatim from HadeethEnc.com, with seven hadiths not yet translated there taken from published editions of Sahih al-Bukhari (tr. Muhammad Muhsin Khan), Sahih Muslim (tr. Abdul Hamid Siddiqui), and Jami‘ at-Tirmidhi (tr. Abu Khaliyl) via Sunnah.com, and Indonesian Ensiklopedi Hadits Kitab 9 Imam (Lidwa Pustaka). Translations of proverbs, wise sayings, and poetry are app-authored.',
   progress: 'Your progress',
   progressNote:
     'Your progress is kept only on this device. Download a copy to move it to another device.',

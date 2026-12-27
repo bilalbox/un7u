@@ -44,6 +44,15 @@
     "e6": [
       "telah datang",
       "kebenaran"
+    ],
+    "e7": [
+      "dan benarlah",
+      "Allah",
+      "dan Rasul-Nya"
+    ],
+    "e8": [
+      "binasalah",
+      "orang-orang yang berlebih-lebihan"
     ]
   },
   "why": {
@@ -66,7 +75,9 @@
     "e3": "Siapa yang sedang tertawa? Kata mana yang menunjukkan tindakannya?",
     "e4": "Siapa yang tidur? Apa harakat akhir kata yang menunjukkan pelaku?",
     "e5": "Siapa yang keluar? Kata-kata mana yang menunjukkan dari mana ia keluar?",
-    "e6": "Apa yang telah datang? Pelaku tidak harus berupa orang."
+    "e6": "Apa yang telah datang? Pelaku tidak harus berupa orang.",
+    "e7": "Siapa yang berkata benar? Perhatikan harakat u pada pelaku (فاعل) tepat setelah kata kerja.",
+    "e8": "Siapa yang binasa? Di sini pelakunya (فاعل) berbentuk jamak, sehingga tanda رفع adalah huruf و, bukan ضمة."
   },
   "questions": {
     "q22": {
@@ -151,7 +162,9 @@
     "e3": "**Anak laki-laki itu** sedang tertawa.",
     "e4": "**Ibu itu** tidur.",
     "e5": "**Lelaki itu** keluar dari rumah itu.",
-    "e6": "**Kebenaran** telah datang."
+    "e6": "**Kebenaran** telah datang.",
+    "e7": "Dan ketika orang-orang mukmin melihat golongan-golongan (yang bersekutu) itu, mereka berkata, \"Inilah yang dijanjikan Allah dan Rasul-Nya kepada kita.\" Dan benarlah Allah dan Rasul-Nya. Dan yang demikian itu menambah keimanan dan keislaman mereka.",
+    "e8": "Abdullah bin Mas'ūd -raḍiyallāhu 'anhu- meriwayatkan, ia berkata, Rasulullah ﷺ bersabda, \"Binasalah orang-orang yang berlebih-lebihan.\" Beliau mengucapkannya tiga kali."
   },
   "glossary": {
     "فعل": "kata kerja: menunjukkan apa yang terjadi",

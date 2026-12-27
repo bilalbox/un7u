@@ -50,6 +50,21 @@
       "if",
       "you had visited me",
       "I would have honoured you"
+    ],
+    "e6": [
+      "have you seen",
+      "the one who",
+      "denies",
+      "the Recompense"
+    ],
+    "e7": [
+      "the Muslim",
+      "(is) the one who",
+      "are safe",
+      "the Muslims",
+      "from",
+      "his tongue",
+      "and his hand"
     ]
   },
   "why": {
@@ -187,6 +202,8 @@
     "e2": "The one who **worked hard** succeeded.",
     "e3": "My grandfather, **may Allah have mercy on him**, was a scholar.",
     "e4": "By Allah, **I will surely help** the poor man!",
-    "e5": "If you had visited me, **I would have honoured you**."
+    "e5": "If you had visited me, **I would have honoured you**.",
+    "e6": "Have you seen the one who denies the Recompense?",
+    "e7": "‘Abdullah ibn ‘Amr (may Allah be pleased with him and his father) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"A Muslim is the one from whose tongue and hand Muslims are safe, and a Muhājir (emigrant) is the one who abandons what Allah has forbidden.\""
   }
 }

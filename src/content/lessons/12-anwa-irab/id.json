@@ -48,6 +48,19 @@
       "guru itu",
       "pelajaran itu",
       "kepada para siswa"
+    ],
+    "e7": [
+      "bukankah tidak",
+      "Dia menjadikan",
+      "tipu daya mereka",
+      "dalam",
+      "kesia-siaan"
+    ],
+    "e8": [
+      "maka sesungguhnya",
+      "bersama",
+      "kesulitan",
+      "ada kemudahan"
     ]
   },
   "why": {
@@ -148,6 +161,8 @@
     "e3": "Anak laki-laki itu **tidak memahami** pelajaran itu.",
     "e4": "Orang-orang pergi **ke masjid**.",
     "e5": "Buku **guru itu** bermanfaat.",
-    "e6": "**Guru itu sedang menjelaskan pelajaran** kepada para siswa."
+    "e6": "**Guru itu sedang menjelaskan pelajaran** kepada para siswa.",
+    "e7": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?",
+    "e8": "Maka sesungguhnya bersama kesulitan ada kemudahan,"
   }
 }

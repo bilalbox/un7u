@@ -51,6 +51,21 @@
       "aku tidur",
       "selama",
       "dua hari"
+    ],
+    "e7": [
+      "sejahtera",
+      "malam itu",
+      "sampai",
+      "terbit",
+      "fajar"
+    ],
+    "e8": [
+      "maka dia",
+      "(berada) di",
+      "jalan",
+      "Allah",
+      "sampai",
+      "dia kembali"
     ]
   },
   "why": {
@@ -187,6 +202,8 @@
     "e3": "Segala puji **bagi Allah**.",
     "e4": "Aku menulis **dengan pena**.",
     "e5": "**Demi pena**, sesungguhnya ilmu adalah kemuliaan!",
-    "e6": "Aku tidak tidur **selama dua hari**."
+    "e6": "Aku tidak tidur **selama dua hari**.",
+    "e7": "Sejahteralah (malam itu) sampai terbit fajar.",
+    "e8": "Anas -raḍiyallāhu 'anhu- meriwayatkan secara marfū': \"Siapa yang keluar dalam rangka mencari ilmu, maka dia berada di jalan Allah sampai ia kembali.\""
   }
 }

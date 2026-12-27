@@ -41,6 +41,21 @@
       "did not",
       "go out",
       "Zayd"
+    ],
+    "e6": [
+      "did not",
+      "you see",
+      "how",
+      "dealt",
+      "your Lord",
+      "with the companions",
+      "(of) the elephant"
+    ],
+    "e7": [
+      "a man",
+      "(is) upon",
+      "the religion",
+      "(of) his close friend"
     ]
   },
   "why": {
@@ -159,6 +174,8 @@
     "e2": "The child **is playing in** the house.",
     "e3": "**Did** the boy succeed?",
     "e4": "**Write** the lesson!",
-    "e5": "Zayd **did not** go out."
+    "e5": "Zayd **did not** go out.",
+    "e6": "Have you not considered, [O Muḥammad], how your Lord dealt with the companions of the elephant?",
+    "e7": "Abu Hurayrah (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"A man follows the religion (i.e. ways and manners) of his close friend. So, each of you should carefully consider whom he takes as his intimate friend.\""
   }
 }

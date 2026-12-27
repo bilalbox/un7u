@@ -51,6 +51,19 @@
     "e6": [
       "aku mencuci",
       "kedua tanganku"
+    ],
+    "e7": [
+      "Pemilik",
+      "hari",
+      "pembalasan"
+    ],
+    "e8": [
+      "sungguh",
+      "Kami menciptakan",
+      "manusia",
+      "dalam",
+      "sebaik-baik",
+      "bentuk"
     ]
   },
   "why": {
@@ -169,6 +182,8 @@
     "e3": "**Para guru sekolah itu** tiba.",
     "e4": "Aku menyukai salat **malam**.",
     "e5": "Aku melewati rumah **saudaramu yang sakit**.",
-    "e6": "Aku mencuci **kedua tanganku**."
+    "e6": "Aku mencuci **kedua tanganku**.",
+    "e7": "Pemilik hari pembalasan.",
+    "e8": "Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya,"
   }
 }

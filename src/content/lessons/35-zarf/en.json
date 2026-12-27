@@ -50,6 +50,18 @@
     "e6": [
       "I will visit you",
       "tomorrow"
+    ],
+    "e7": [
+      "exalted is",
+      "He who",
+      "took by night",
+      "His servant",
+      "by night"
+    ],
+    "e8": [
+      "they pledge allegiance to you",
+      "under",
+      "the tree"
     ]
   },
   "why": {
@@ -145,6 +157,8 @@
     "e3": "People come home **in the evening**.",
     "e4": "The lion slept **in front of** the river.",
     "e5": "Sit **here for an hour**.",
-    "e6": "I will visit you **tomorrow**."
+    "e6": "I will visit you **tomorrow**.",
+    "e7": "Exalted is He who took His Servant [i.e., Prophet Muḥammad (ﷺ)] by night from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā, whose surroundings We have blessed, to show him of Our signs. Indeed, He is the Hearing, the Seeing.",
+    "e8": "Certainly was Allāh pleased with the believers when they pledged allegiance to you, [O Muḥammad], under the tree, and He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest"
   }
 }

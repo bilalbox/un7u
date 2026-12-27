@@ -2,7 +2,7 @@ import hadith from './drills/hadith.json';
 import hikam from './drills/hikam.json';
 import rawGlossary from './glossary.json';
 import quran from './drills/quran.json';
-import type { Collection, Explanation, Glossary, Lesson, Locale, Passage } from './types';
+import type { Collection, DrillTranslations, Explanation, Glossary, Lesson, Locale, Passage } from './types';
 
 export const glossary: Glossary = rawGlossary;
 
@@ -22,6 +22,9 @@ export const drills: Record<Collection, Passage[]> = { quran, hadith, hikam };
 
 const core = import.meta.glob<Lesson>('./lessons/*/core.json', { eager: true, import: 'default' });
 const explanations = import.meta.glob<Explanation>('./lessons/*/{ar,en,id}.json', {
+  import: 'default',
+});
+const drillTranslations = import.meta.glob<DrillTranslations>('./drills/{en,id}.json', {
   import: 'default',
 });
 
@@ -64,6 +67,25 @@ export type Explanations = Partial<Record<Locale, Explained>>;
 /** Explanations in several languages at once, so that a page can switch without loading. */
 export const loadExplanations = async (id: string, wanted: Locale[]): Promise<Explanations> =>
   Object.fromEntries(await Promise.all(wanted.map(async (l) => [l, await loadExplanation(id, l)] as const)));
+
+/** Drill passage translations in `locale`, or `undefined` when none exist (e.g. Arabic). */
+export async function loadDrillTranslations(locale: Locale): Promise<DrillTranslations | undefined> {
+  const load = drillTranslations[`./drills/${locale}.json`];
+  return load ? await load() : undefined;
+}
+
+/** Drill passage translations by locale, for every translated language in `wanted`. */
+export async function loadDrillTranslationsMany(
+  wanted: readonly Locale[],
+): Promise<Partial<Record<Locale, DrillTranslations>>> {
+  const loaded = await Promise.all(
+    wanted.map(async (l) => {
+      const map = await loadDrillTranslations(l);
+      return map ? ([l, map] as const) : null;
+    }),
+  );
+  return Object.fromEntries(loaded.filter((e): e is readonly [Locale, DrillTranslations] => e !== null));
+}
 
 /**
  * Resolves a lesson's ordered glossary entries for `locale`, merging optional

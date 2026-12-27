@@ -48,6 +48,19 @@
       "I went",
       "to",
       "these (people)"
+    ],
+    "e7": [
+      "say!",
+      "I seek refuge",
+      "in the Lord of",
+      "mankind"
+    ],
+    "e8": [
+      "he said",
+      "this",
+      "my Lord",
+      "this",
+      "is greater"
     ]
   },
   "notice": {
@@ -56,7 +69,9 @@
     "e3": "How many different endings has this word had so far?",
     "e4": "Now هَؤُلَاءِ (these people) takes the guest’s place. Look at its ending.",
     "e5": "Did هَؤُلَاءِ change, as الضَّيْفَ did in the same place?",
-    "e6": "So how do الضَّيْف and هَؤُلَاءِ differ?"
+    "e6": "So how do الضَّيْف and هَؤُلَاءِ differ?",
+    "e7": "Compare the command verb with the present verb here: which one is مبني, and which words are معرب?",
+    "e8": "A pointing word (اسم إشارة) stands beside an inflected noun: which stays fixed (مبني) and which can change (معرب)?"
   },
   "why": {
     "q1": "We say كِتَابٌ, كِتَابًا, كِتَابٍ (a book), depending on its job. هَذَا (this), الَّذِي (who) and نَحْنُ (we) look the same everywhere.",
@@ -167,6 +182,8 @@
     "e3": "I went **to the guest**.",
     "e4": "**These people** arrived.",
     "e5": "I saw **these people**.",
-    "e6": "I went **to these people**."
+    "e6": "I went **to these people**.",
+    "e7": "Say, \"I seek refuge in the Lord of mankind,",
+    "e8": "And when he saw the sun rising, he said, \"This is my lord; this is greater.\" But when it set, he said, \"O my people, indeed I am free from what you associate with Allāh."
   }
 }

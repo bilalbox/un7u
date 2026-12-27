@@ -144,7 +144,9 @@ export function labelsFor(
   met: ReadonlySet<string>,
   rng: Rng = Math.random,
 ): Item<AskedLabel>[] {
-  return lesson.examples.flatMap((example) =>
+  return lesson.examples
+    .filter((example) => !example.closing)
+    .flatMap((example) =>
     [rolesQuestion(lesson, example, met, rng), endingsQuestion(lesson, example)].flatMap((q): Item<AskedLabel>[] => {
       if (!q) return [];
       const id = `${example.id}-${q.kind}`;
@@ -200,6 +202,7 @@ export function derivedFor(
     });
 
   for (const example of lesson.examples) {
+    if (example.closing) continue;
     const { words } = example;
     const usable = words.filter((w) => !w.irab.includes(':') && !leaks(w.irab, example));
     const distinct = new Set(usable.map((w) => w.irab)).size === usable.length;

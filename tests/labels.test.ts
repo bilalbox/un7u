@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { drills, getLesson, lessons, locales } from '../src/content';
 import { catalog } from '../src/lib/catalog';
 import { loadSettingsFrom } from '../src/lib/display';
-import { askedIn, loadIndex, passageIndex, searchExamples } from '../src/lib/examples';
+import { askedIn, createPassageIndexLoader, loadIndex, loadPassageIndex, passageIndex, searchExamples } from '../src/lib/examples';
 import { analyze } from '../src/lib/irab';
 import { openLearnerProgress } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
@@ -114,9 +114,27 @@ describe('what the search gives away', () => {
     expect(buildPracticeQuiz(['hal/e2'], deps)).toEqual([]);
     progress.record({ type: 'step', lessonId: 'hal', step: 1 });
     const items = buildPracticeQuiz(null, deps);
-    expect(items).toHaveLength(hal.examples.filter((e) => progress.canPractise(hal, e.id)).length);
+    expect(items).toHaveLength(hal.examples.filter((e) => !e.closing && progress.canPractise(hal, e.id)).length);
     expect(items.every((i) => i.question.type === 'label')).toBe(true);
     expect(buildPracticeQuiz(['hal/e2', 'fail/e1'], deps)).toHaveLength(1);
+  });
+  it('keeps closing Qur\'an/Hadith examples out of derived quizzes while making them searchable', async () => {
+    for (const lesson of lessons) {
+      const closingIds = new Set(lesson.examples.filter((e) => e.closing).map((e) => e.id));
+      expect(closingIds.size, lesson.id).toBeGreaterThanOrEqual(2);
+      for (const item of catalog.derived(lesson)) {
+        expect(closingIds.has(item.exampleId ?? ''), `${lesson.id}/${item.key}`).toBe(false);
+      }
+      for (const id of closingIds) {
+        expect(askedIn.has(`${lesson.id}/${id}`), `${lesson.id}/${id}`).toBe(false);
+      }
+    }
+    const enIndex = await loadIndex('en');
+    // Search by English translation and by Arabic source name
+    expect(searchExamples(enIndex, 'extremists').map((f) => f.key)).toContain('fil-fail/e8');
+    expect(searchExamples(enIndex, 'الرحمن').some((f) => f.example.closing)).toBe(true);
+    const idIndex = await loadIndex('id');
+    expect(searchExamples(idIndex, 'binasalah').map((f) => f.key)).toContain('fil-fail/e8');
   });
 });
 
@@ -128,6 +146,32 @@ describe('passages before their lessons', () => {
     expect(find('حال').length).toBeGreaterThan(0);
     const { source } = drills.quran[0]!;
     expect(find(source).map((p) => p.passage.source)).toContain(source);
+  });
+  it('are found by English and Indonesian translation when loaded, and leave Arabic without translations', async () => {
+    const ar = await loadPassageIndex('ar');
+    expect(searchExamples(ar, 'sword')).toEqual([]);
+    expect(ar.every((p) => p.translations === undefined)).toBe(true);
+
+    const en = await loadPassageIndex('en');
+    expect(searchExamples(en, 'sword').map((p) => p.passage.id)).toContain('m1');
+    expect(en.find((p) => p.passage.id === 'q1-2')?.translations?.en).toMatch(/praise/i);
+
+    const both = await loadPassageIndex('ar', 'id');
+    expect(searchExamples(both, 'pedang').map((p) => p.passage.id)).toContain('m1');
+    expect(both.find((p) => p.passage.id === 'q1-2')?.translations?.ar).toBeUndefined();
+    expect(both.find((p) => p.passage.id === 'q1-2')?.translations?.id).toMatch(/Segala puji/i);
+  });
+  it('evicts failed passage index loads so a retry can succeed', async () => {
+    let calls = 0;
+    const loader = createPassageIndexLoader(async () => {
+      calls++;
+      if (calls === 1) throw new Error('offline');
+      return { en: { 'q1-2': 'All praise is due to Allah.' } };
+    });
+    await expect(loader('en')).rejects.toThrow('offline');
+    const loaded = await loader('en');
+    expect(calls).toBe(2);
+    expect(loaded.find((p) => p.passage.id === 'q1-2')?.translations?.en).toBe('All praise is due to Allah.');
   });
   it('can be tried from the start, each word naming the lessons it needs', async () => {
     const progress = await fresh();

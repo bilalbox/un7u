@@ -51,6 +51,18 @@
     "e6": [
       "tell the truth (all of you)",
       "always"
+    ],
+    "e7": [
+      "recite",
+      "in the name (of)",
+      "your Lord",
+      "who",
+      "created"
+    ],
+    "e8": [
+      "adorn (all of you)",
+      "the Quran",
+      "with your voices"
     ]
   },
   "why": {
@@ -167,6 +179,8 @@
     "e3": "**Call upon** your Lord.",
     "e4": "**We worship** Allah.",
     "e5": "The mothers **love** their children.",
-    "e6": "**Tell the truth**, all of you, always."
+    "e6": "**Tell the truth**, all of you, always.",
+    "e7": "Recite in the name of your Lord who created –",
+    "e8": "Al-Barā' ibn ‘Āzib (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Adorn the Qur'an with your voices.\""
   }
 }

@@ -44,6 +44,15 @@
       "dan Allah",
       "Maha Pengampun",
       "Maha Penyayang"
+    ],
+    "e7": [
+      "menciptakan",
+      "manusia"
+    ],
+    "e8": [
+      "setiap",
+      "yang memabukkan",
+      "(adalah) haram"
     ]
   },
   "why": {
@@ -67,7 +76,9 @@
     "e3": "Temukan kata kerja (فعل). Siapa yang menulis (فاعل)? Apa yang ditulis (مفعول به)?",
     "e4": "Bandingkan الدَّرْسَ tadi dengan الدَّرْسُ di sini. Apakah pelajaran itu masih menjadi objek atau sekarang menjadi pokok pembicaraan (مبتدأ)?",
     "e5": "اقْتَرَبَتِ berarti “telah mendekat”. Apakah kalimat Arab ini diawali kata kerja atau kata benda?",
-    "e6": "Lewati kata penghubung وَ (“dan”). Kata benda mana yang menjadi pokok pembicaraan? غَفُورٌ dan رَحِيمٌ sama-sama menerangkan Allah, jadi masing-masing menjadi خبر."
+    "e6": "Lewati kata penghubung وَ (“dan”). Kata benda mana yang menjadi pokok pembicaraan? غَفُورٌ dan رَحِيمٌ sama-sama menerangkan Allah, jadi masing-masing menjadi خبر.",
+    "e7": "Apakah ayat ini diawali kata kerja atau kata benda? Pelakunya tersirat, dan kalimat ini adalah جملة فعلية.",
+    "e8": "Hadis ini diawali kata benda sehingga termasuk جملة اسمية. Kata mana di akhir yang menjadi keterangan (خبر)?"
   },
   "questions": {
     "q13": {
@@ -178,6 +189,8 @@
     "e3": "Siswa itu **sedang menulis** pelajaran itu.",
     "e4": "**Pelajaran itu** sudah tertulis.",
     "e5": "Hari Kiamat **telah dekat**.",
-    "e6": "Dan **Allah** **Maha Pengampun** lagi **Maha Penyayang**."
+    "e6": "Dan **Allah** **Maha Pengampun** lagi **Maha Penyayang**.",
+    "e7": "Dia menciptakan manusia,",
+    "e8": "Abu Burdah meriwayatkan dari ayahnya, Abu Mūsā al-Asy'ariy -raḍiyallāhu 'anhu-, bahwa ia menceritakan: Nabi ﷺ telah mengutusnya ke Yaman, lalu ia bertanya kepada beliau perihal suatu minuman olahan di sana. Beliau bertanya, \"Apa nama minuman itu?\" Ia menjawab, \"Al-Bit'u dan al-Mizru.\" Lalu Abu Burdah ditanya, \"Apa itu al-Bit'u?\" Ia menjawab, \"Fermentasi madu, sedangkan al-Mizru fermentasi  gandum.\" Lantas beliau menjawab, \"Setiap yang memabukkan adalah haram.\" (HR. Bukhari) Muslim meriwayatkan dengan lafaz: \"Rasulullah ﷺ mengutusku bersama Mu'aż ke negeri Yaman, lalu aku berkata, \"Wahai Rasulullah, di negeri kami ada suatu minuman olahan, disebut al-Mizru, yang bahan bakunya gandum, dan ada juga minuman lain bernama al-Bit'u yang berbahan baku madu.\" Lantas beliau bersabda, \"Setiap yang memabukkan adalah haram.\" Dalam riwayat Muslim lain juga disebutkan: Lalu beliau bersabda, \"Segala yang memabukkan saat salat, hukumnya haram.\" Juga dalam riwayatnya yang lain disebutkan: Rasulullah telah diberikan (oleh Allah) kemampuan jawāmi' al-kalim bi khawātimihi (sedikit kata sarat makna dan lengkap). Beliau bersabda, \"Aku melarang setiap yang memabukkan dan yang membuat seseorang mabuk saat salat.\""
   }
 }

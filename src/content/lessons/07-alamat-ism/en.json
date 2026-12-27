@@ -46,6 +46,13 @@
       "the door",
       "(of) the house",
       "(is) open"
+    ],
+    "e7": [
+      "by the sun",
+      "and its brightness"
+    ],
+    "e8": [
+      "by time"
     ]
   },
   "why": {
@@ -154,6 +161,8 @@
     "e3": "**By Allah**, the student succeeded!",
     "e4": "My brother came back **from the mosque**.",
     "e5": "The boy wrote **with a pen**.",
-    "e6": "The door **of the house** is open."
+    "e6": "The door **of the house** is open.",
+    "e7": "By the sun and its brightness",
+    "e8": "By time,"
   }
 }

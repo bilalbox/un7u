@@ -42,6 +42,16 @@
       "the sun",
       "go out",
       "the people"
+    ],
+    "e7": [
+      "he frowned",
+      "and turned away"
+    ],
+    "e8": [
+      "injustice",
+      "(is) darknesses",
+      "(on) the Day",
+      "(of) Resurrection"
     ]
   },
   "why": {
@@ -161,6 +171,8 @@
     "e3": "The student **read the book**.",
     "e4": "The house **is new**.",
     "e5": "**Sit down!** (you)",
-    "e6": "When the sun rises, **people go out**."
+    "e6": "When the sun rises, **people go out**.",
+    "e7": "He [i.e., the Prophet (ﷺ) ] frowned and turned away",
+    "e8": "Ibn ‘Umar (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: ‘Injustice will be excessive darkness on the Day of Judgment.’\" Jābir (may Allah be pleased with him) reported: “The Prophet (may Allah's peace and blessings be upon him) said: ‘Fear injustice, for indeed, injustice will be excessive darkness on the Day of Judgment. And fear miserliness, for it destroyed those who were before you.'\""
   }
 }

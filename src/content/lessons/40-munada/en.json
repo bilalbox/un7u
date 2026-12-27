@@ -51,6 +51,19 @@
       "O",
       "Muslims",
       "be patient"
+    ],
+    "e7": [
+      "O",
+      "my dear son",
+      "do not",
+      "associate partners",
+      "with Allah"
+    ],
+    "e8": [
+      "O",
+      "Noah",
+      "disembark",
+      "in peace"
     ]
   },
   "why": {
@@ -172,6 +185,8 @@
     "e3": "**You there, boy**, wash for prayer!",
     "e4": "**O anyone who is lazy**, be careful!",
     "e5": "**O you who are reading** a book, come here!",
-    "e6": "**O Muslims**, be patient!"
+    "e6": "**O Muslims**, be patient!",
+    "e7": "And [mention, O Muḥammad], when Luqmān said to his son while he was instructing him, \"O my son, do not associate [anything] with Allāh. Indeed, association [with Him] is great injustice.\"",
+    "e8": "It was said, \"O Noah, disembark in security from Us and blessings upon you and upon nations [descending] from those with you. But other nations [of them] We will grant enjoyment; then there will touch them from Us a painful punishment.\""
   }
 }

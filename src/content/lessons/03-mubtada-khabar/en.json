@@ -42,6 +42,15 @@
     "e6": [
       "and reconciliation",
       "better"
+    ],
+    "e7": [
+      "then He",
+      "(is) sufficient for him"
+    ],
+    "e8": [
+      "supplication",
+      "it (is)",
+      "worship"
     ]
   },
   "why": {
@@ -64,7 +73,9 @@
     "e3": "If we said only “the book”, what would you still need to know?",
     "e4": "Arabic has feminine and masculine forms. Can you spot ة on both “female student” and “hardworking” here?",
     "e5": "Does this say someone opened the door, or describe the door as open?",
-    "e6": "The opening وَ means “and”. What does Allah say about reconciliation (الصُّلْحُ)?"
+    "e6": "The opening وَ means “and”. What does Allah say about reconciliation (الصُّلْحُ)?",
+    "e7": "Here the topic (مبتدأ) is a pronoun meaning “He”, and the predicate (خبر) carries its u mark just before the attached pronoun.",
+    "e8": "What is the hadith talking about, and what does it say about it? Both the topic (مبتدأ) and the predicate (خبر) end in u."
   },
   "questions": {
     "q22": {
@@ -162,6 +173,8 @@
     "e3": "**The book** is **useful**.",
     "e4": "**The female student** is **hardworking**.",
     "e5": "**The door** is **open**.",
-    "e6": "And **reconciliation** is **better**."
+    "e6": "And **reconciliation** is **better**.",
+    "e7": "And will provide for him from where he does not expect. And whoever relies upon Allāh - then He is sufficient for him. Indeed, Allāh will accomplish His purpose. Allāh has already set for everything a [decreed] extent.",
+    "e8": "An-Nu‘mān ibn Bashīr (may Allah be pleased with him) reported: I heard the Prophet (may Allah's peace and blessings be upon him) say: \"Supplication is worship.\" Then, he recited: {Your Lord says: \"Call upon Me; I will respond to you. Those who are too proud to worship Me will enter Hell, utterly debased.\"} [Surat Ghāfir: 60]"
   }
 }

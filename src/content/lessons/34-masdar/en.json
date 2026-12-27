@@ -45,6 +45,20 @@
       "the sick man",
       "(with) patience",
       "beautiful"
+    ],
+    "e6": [
+      "remember",
+      "Allah",
+      "remembrance",
+      "much"
+    ],
+    "e7": [
+      "indeed We",
+      "We",
+      "sent down",
+      "upon you",
+      "the Quran",
+      "progressively"
     ]
   },
   "why": {
@@ -152,6 +166,8 @@
     "e2": "The commander walked **like a lion**.",
     "e3": "The Muslim bowed down **twice**.",
     "e4": "I **sat right** down.",
-    "e5": "The sick man was patient, **with beautiful patience**."
+    "e5": "The sick man was patient, **with beautiful patience**.",
+    "e6": "O you who have believed, remember Allāh with much remembrance",
+    "e7": "Indeed, it is We who have sent down to you, [O Muḥammad], the Qur’ān progressively."
   }
 }

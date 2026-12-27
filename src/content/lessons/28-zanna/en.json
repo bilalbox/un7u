@@ -52,6 +52,17 @@
       "I think",
       "the two students",
       "(are) ill"
+    ],
+    "e7": [
+      "made",
+      "for you",
+      "the earth",
+      "a bed"
+    ],
+    "e8": [
+      "so We made it",
+      "dust",
+      "dispersed"
     ]
   },
   "why": {
@@ -168,6 +179,8 @@
     "e3": "**I found the book useful.**",
     "e4": "The man **made the house into a school**.",
     "e5": "Salim **took your brother as a companion**.",
-    "e6": "**I think the two students are ill.**"
+    "e6": "**I think the two students are ill.**",
+    "e7": "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allāh equals while you know [that there is nothing similar to Him].",
+    "e8": "And We will approach [i.e., regard] what they have done of deeds and make them as dust dispersed."
   }
 }

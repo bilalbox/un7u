@@ -51,6 +51,19 @@
     "e6": [
       "I washed",
       "my (two) hands"
+    ],
+    "e7": [
+      "Sovereign",
+      "(of) the Day",
+      "(of) Recompense"
+    ],
+    "e8": [
+      "certainly",
+      "We created",
+      "man",
+      "in",
+      "(the) best",
+      "(of) stature"
     ]
   },
   "why": {
@@ -169,6 +182,8 @@
     "e3": "**The school’s teachers** arrived.",
     "e4": "I love the **night** prayer.",
     "e5": "I passed by the house of **your sick brother**.",
-    "e6": "I washed **my hands**."
+    "e6": "I washed **my hands**.",
+    "e7": "Sovereign of the Day of Recompense.",
+    "e8": "We have certainly created man in the best of stature;"
   }
 }

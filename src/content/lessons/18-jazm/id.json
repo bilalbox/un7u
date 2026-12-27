@@ -50,6 +50,21 @@
     "e6": [
       "tidak",
       "kamu (perempuan) berbohong"
+    ],
+    "e7": [
+      "sekali-kali tidak!",
+      "janganlah",
+      "kamu menaatinya",
+      "dan sujudlah",
+      "dan dekatkanlah diri"
+    ],
+    "e8": [
+      "siapa yang",
+      "tidak",
+      "memperindah bacaan",
+      "Al-Qur'an",
+      "maka ia bukan",
+      "golongan kami"
     ]
   },
   "why": {
@@ -173,6 +188,8 @@
     "e3": "Direktur itu **tidak mengundang** seorang pun.",
     "e4": "**Jangan berjalan** ke pasar.",
     "e5": "**Janganlah kalian takut**.",
-    "e6": "Kamu (perempuan) **tidak berbohong**."
+    "e6": "Kamu (perempuan) **tidak berbohong**.",
+    "e7": "Sekali-kali tidak! Janganlah kamu patuh kepadanya; dan sujudlah serta dekatkanlah (dirimu kepada Allah).",
+    "e8": "Dari Abu Lubābah Basyīr bin 'Abdil-Munżir -raḍiyallāhu 'anhu-, bahwa Nabi -ṣallallāhu 'alaihi wa sallam- bersabda, “Siapa yang tidak memperindah suaranya membaca Al-Qur`ān, maka bukan termasuk golongan kami.\""
   }
 }

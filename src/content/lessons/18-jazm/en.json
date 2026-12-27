@@ -50,6 +50,21 @@
     "e6": [
       "did not",
       "you (female) lie"
+    ],
+    "e7": [
+      "no!",
+      "do not",
+      "obey him",
+      "and prostrate",
+      "and draw near"
+    ],
+    "e8": [
+      "whoever",
+      "does not",
+      "chant melodiously",
+      "the Qur'an",
+      "then he is not",
+      "of us"
     ]
   },
   "why": {
@@ -173,6 +188,8 @@
     "e3": "The manager **did not invite** anyone.",
     "e4": "**Don’t walk** to the market.",
     "e5": "**Don’t be afraid**, all of you.",
-    "e6": "You (a woman) **did not lie**."
+    "e6": "You (a woman) **did not lie**.",
+    "e7": "No! Do not obey him. But prostrate and draw near [to Allāh].",
+    "e8": "Abu Lubābah Bashīr ibn ‘Abd al-Mundhir (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Whoever does not recite the Qur’an with a melodious voice is not one of us.\""
   }
 }

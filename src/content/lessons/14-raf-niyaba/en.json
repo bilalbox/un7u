@@ -46,6 +46,17 @@
       "Muhammad",
       "(is) one who has",
       "knowledge"
+    ],
+    "e7": [
+      "so when",
+      "you enter it",
+      "then indeed you",
+      "(will be) victorious"
+    ],
+    "e8": [
+      "and the stars",
+      "and the trees",
+      "prostrate"
     ]
   },
   "why": {
@@ -152,6 +163,8 @@
     "e3": "**The two boys** are **hardworking**.",
     "e4": "The students **are writing** the lesson.",
     "e5": "You (a woman) **tell** the truth.",
-    "e6": "Muhammad **is a man of** knowledge."
+    "e6": "Muhammad **is a man of** knowledge.",
+    "e7": "Said two men from those who feared [to disobey] upon whom Allāh had bestowed favor, \"Enter upon them through the gate, for when you have entered it, you will be predominant. And upon Allāh rely, if you should be believers.\"",
+    "e8": "And the stars and trees prostrate."
   }
 }

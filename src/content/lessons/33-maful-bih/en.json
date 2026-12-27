@@ -52,6 +52,19 @@
       "helped",
       "the doctor",
       "the young man"
+    ],
+    "e7": [
+      "worship",
+      "your Lord",
+      "who",
+      "created you"
+    ],
+    "e8": [
+      "not",
+      "enters",
+      "Paradise",
+      "the severer",
+      "(of) kinship"
     ]
   },
   "why": {
@@ -157,6 +170,8 @@
     "e3": "**You alone** we worship.",
     "e4": "The father thanked **his two sons**.",
     "e5": "The manager read **the letter**.",
-    "e6": "The doctor helped **the young man**."
+    "e6": "The doctor helped **the young man**.",
+    "e7": "O mankind, worship your Lord, who created you and those before you, that you may become righteous -",
+    "e8": "Jubayr ibn Mut‘im (may Allah be pleased with him) reported: I heard the Prophet (may Allah's peace and blessings be upon him) say: \"The one who severs the ties of kinship will not enter Paradise.\""
   }
 }

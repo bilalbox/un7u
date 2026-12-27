@@ -48,6 +48,16 @@
       "dan membunuh",
       "Dawud",
       "Jalut"
+    ],
+    "e7": [
+      "mengajarkan",
+      "Al-Qur'an"
+    ],
+    "e8": [
+      "tidak",
+      "masuk",
+      "surga",
+      "pengadu domba"
     ]
   },
   "why": {
@@ -72,7 +82,9 @@
     "e3": "Apa yang diminum lelaki itu? Bandingkan harakat akhir pada الرَّجُلُ dan المَاءَ.",
     "e4": "Siapa yang bertanya dan kepada siapa? Bandingkan harakat pada م dan ب.",
     "e5": "Urutan katanya sama. Harakat akhir mana yang berubah? Siapa yang bertanya kali ini?",
-    "e6": "Siapa yang membunuh siapa? Nama mana yang berakhir dengan bunyi a pendek?"
+    "e6": "Siapa yang membunuh siapa? Nama mana yang berakhir dengan bunyi a pendek?",
+    "e7": "Apa yang Dia ajarkan? Perhatikan harakat a (فتحة) pada objek (مفعول به); pelakunya di sini tersirat.",
+    "e8": "Siapa yang tidak masuk, dan apa yang tidak dimasuki? Perhatikan bahwa objek (مفعول به) mendahului pelaku (فاعل), seperti contoh sebelumnya."
   },
   "questions": {
     "q13": {
@@ -181,7 +193,9 @@
     "e3": "Lelaki itu minum **air itu**.",
     "e4": "Guru itu bertanya kepada **siswa itu**.",
     "e5": "Siswa itu bertanya kepada **guru itu**.",
-    "e6": "Dan Dawud membunuh **Jalut**."
+    "e6": "Dan Dawud membunuh **Jalut**.",
+    "e7": "Yang telah mengajarkan Al-Qur`an.",
+    "e8": "Ḥużaifah -raḍiyallāhu 'anhu- meriwayatkan, Aku mendengar Nabi ﷺ bersabda, \"Tidak akan masuk surga orang yang suka mengadu domba.\""
   },
   "glossary": {
     "فعل": "kata kerja: menunjukkan apa yang terjadi",
