@@ -30,6 +30,7 @@
 
   let session = $state.raw(untrack(() => createWarmUpSession(words, { progress, onStep: backToArabic })));
   let nextButton = $state<HTMLButtonElement>();
+  let navEl = $state<HTMLElement>();
 
   const queue = $derived(session.queue);
   const rawLocale = $derived(meaningLocale());
@@ -40,7 +41,8 @@
   async function onanswer(attempt: QuestionAttempt) {
     session = session.answer(Boolean(attempt.result?.correct));
     await tick();
-    nextButton?.focus({ preventScroll: true });
+    const pinned = navEl ? getComputedStyle(navEl).position === 'sticky' : true;
+    nextButton?.focus({ preventScroll: pinned });
   }
 
   function next() {
@@ -59,7 +61,7 @@
       {#key queue.at}<Question {item} {onanswer} unsure />{/key}
     </div>
 
-    <nav>
+    <nav class="sticky-nav" bind:this={navEl}>
       <p class={['verdict', queue.lastCorrect ? 'right' : 'wrong']} aria-live="polite">
         {#if queue.lastCorrect}{ui.right}{:else if queue.lastCorrect === false}{ui.answerIs} {word.meaning[helpLang]}{/if}
       </p>
@@ -71,7 +73,7 @@
   {:else}
     <TopBar label={title} done={0} total={1} {back} />
     <div class="step"></div>
-    <nav>
+    <nav class="sticky-nav" bind:this={navEl}>
       <button class="button" onclick={ondone}>{skipLabel}</button>
     </nav>
   {/if}
@@ -94,8 +96,14 @@
   nav {
     position: sticky;
     bottom: 0;
+    z-index: 2;
     padding-top: 0.5rem;
     background: var(--ground);
+  }
+  @media (max-height: 30rem) {
+    nav {
+      position: static;
+    }
   }
   .verdict {
     margin-bottom: 0.5rem;

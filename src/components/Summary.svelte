@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Branch, SummaryBlock } from '../content/types';
   import { bare, dirOf } from '../lib/text';
+  import { ui } from '../ui';
   import Mixed from './Mixed.svelte';
   import Rich from './Rich.svelte';
 
@@ -21,7 +22,9 @@
 <div class="summary" {dir}>
   {#each blocks as block}
     {#if 'table' in block}
-      <div class="scroll">
+      <!-- Keyboard-scrollable overflow region (WCAG 2.1.1). -->
+      <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+      <div class="scroll" tabindex="0" role="region" aria-label={ui.summary}>
         <table>
           <thead>
             <tr>{#each block.table.head as cell}<th scope="col" class={stateOf(cell)}><Mixed text={cell} /></th>{/each}</tr>
@@ -60,13 +63,12 @@
     margin-top: 1.5rem;
   }
 
-  .scroll {
-    overflow-x: auto;
-  }
   table {
+    flex: 1 0 100%;
     width: 100%;
     border-collapse: collapse;
     font-size: var(--text-small);
+    font-variant-numeric: tabular-nums;
     text-align: start;
   }
   th,

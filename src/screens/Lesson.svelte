@@ -155,7 +155,7 @@
       {/key}
     </div>
 
-    <nav>
+    <nav class="sticky-nav">
       {#if last}
         <button class="button" onclick={() => go(`quiz-${lesson.id}`)}>{ui.startQuiz}</button>
       {:else}
@@ -272,8 +272,14 @@
   nav {
     position: sticky;
     bottom: 0;
+    z-index: 2;
     padding-top: 1rem;
     background: var(--ground);
+  }
+  @media (max-height: 30rem) {
+    nav {
+      position: static;
+    }
   }
   .more {
     display: flex;

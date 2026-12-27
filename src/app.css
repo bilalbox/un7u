@@ -50,36 +50,121 @@
   src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-700-normal.woff2') format('woff2');
 }
 
+  /* Metric-matched fallbacks so text stays in place while the web fonts load. */
+@font-face {
+  font-family: 'Plex Fallback';
+  font-weight: 400;
+  src: local('Arial'), local('Segoe UI'), local('Geeza Pro'), local('Noto Sans Arabic'), local('Liberation Sans');
+  ascent-override: 108.5%;
+  descent-override: 41.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Fallback';
+  font-weight: 600;
+  src: local('Arial Bold'), local('Segoe UI Semibold'), local('Geeza Pro Bold'), local('Noto Sans Arabic SemiBold'), local('Liberation Sans Bold');
+  size-adjust: 97%;
+  ascent-override: 111.9%;
+  descent-override: 42.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Latin Fallback';
+  font-weight: 400;
+  src: local('Roboto'), local('Helvetica Neue');
+  ascent-override: 108.5%;
+  descent-override: 41.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Latin Fallback';
+  font-weight: 600;
+  src: local('Roboto Medium'), local('Helvetica Neue Bold');
+  size-adjust: 97%;
+  ascent-override: 111.9%;
+  descent-override: 42.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Fallback DejaVu';
+  font-weight: 400;
+  src: local('DejaVu Sans');
+  size-adjust: 86%;
+  ascent-override: 126.2%;
+  descent-override: 48.3%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Plex Fallback DejaVu';
+  font-weight: 600;
+  src: local('DejaVu Sans Bold');
+  size-adjust: 77%;
+  ascent-override: 140.9%;
+  descent-override: 53.9%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Scheherazade Fallback';
+  font-weight: 400 700;
+  src: local('Traditional Arabic'), local('Times New Roman'), local('Geeza Pro'), local('Noto Naskh Arabic');
+  ascent-override: 134.3%;
+  descent-override: 69.7%;
+  line-gap-override: 0%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: 'Scheherazade Fallback Serif';
+  font-weight: 400 700;
+  src: local('FreeSerif');
+  size-adjust: 107%;
+  ascent-override: 125.5%;
+  descent-override: 65.1%;
+  line-gap-override: 0%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: 'Scheherazade Fallback Sans';
+  font-weight: 400 700;
+  src: local('DejaVu Sans');
+  size-adjust: 86%;
+  ascent-override: 156.1%;
+  descent-override: 81%;
+  line-gap-override: 0%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 /*
  * The four i'rab states carry the only strong colours in the app. On a light ground
  * they are as vivid as small text allows, and a coloured sign is drawn a little
  * thicker (`--sign-edge`, in font units): a thin mark is hard to tell from dark ink.
  */
 :root {
-  color-scheme: light;
-  --ground: #f3f6f7;
-  --raised: #ffffff;
-  --ink: #14303f;
-  --muted: #546b77;
-  --line: #d3dde1;
-  --control: #6e8592;
-  --tint: #e4ecef;
-  --on-ink: #ffffff;
+  color-scheme: light dark;
+  --ground: light-dark(#f3f6f7, #13222c);
+  --raised: light-dark(#ffffff, #1c303c);
+  --ink: light-dark(#14303f, #eaf1f4);
+  --muted: light-dark(#546b77, #a3b7c1);
+  --line: light-dark(#d3dde1, #2f4552);
+  --control: light-dark(#6e8592, #738c99);
+  --tint: light-dark(#e4ecef, #263d4a);
+  --on-ink: light-dark(#ffffff, #13222c);
 
-  --raf: #d6005a;
-  --nasb: #0a5cff;
-  --khafd: #c04c00;
-  --jazm: #00806a;
+  --raf: light-dark(#d6005a, #ff8fbb);
+  --nasb: light-dark(#0a5cff, #86b9ff);
+  --khafd: light-dark(#c04c00, #f2b259);
+  --jazm: light-dark(#00806a, #5fd0c8);
   --sign-edge: 45;
 
-  --right: #20733a;
-  --right-tint: #e0f1e4;
-  --wrong: #b8321a;
-  --wrong-tint: #fbe7e2;
+  --right: light-dark(#20733a, #7fd796);
+  --right-tint: light-dark(#e0f1e4, #1b4030);
+  --wrong: light-dark(#b8321a, #ff9f8a);
+  --wrong-tint: light-dark(#fbe7e2, #4a2a28);
 
-  --sans: 'Plex Arabic', 'Plex Latin', system-ui, sans-serif;
+  --scroll-shadow: light-dark(rgb(20 48 63 / 0.18), rgb(0 0 0 / 0.5));
+
+  --sans: 'Plex Arabic', 'Plex Latin', 'Plex Fallback', 'Plex Latin Fallback', 'Plex Fallback DejaVu', system-ui, sans-serif;
   /* Only the Arabic of Scheherazade is loaded: Latin words and digits set in it are Plex. */
-  --naskh: 'Scheherazade New', 'Plex Latin', 'Traditional Arabic', serif;
+  --naskh: 'Scheherazade New', 'Plex Latin', 'Scheherazade Fallback', 'Scheherazade Fallback Serif', 'Scheherazade Fallback Sans', 'Plex Fallback', 'Traditional Arabic', serif;
 
   /* The interface. */
   --text-micro: 0.875rem; /* below or inside a drawing of a sentence */
@@ -99,49 +184,16 @@
   --leading: 1.85;
   --leading-lesson: 2;
   --gutter: 1.25rem;
+
+  accent-color: var(--nasb);
+  scrollbar-color: var(--control) transparent;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    color-scheme: dark;
-    --ground: #13222c;
-    --raised: #1c303c;
-    --ink: #eaf1f4;
-    --muted: #a3b7c1;
-    --line: #2f4552;
-    --control: #738c99;
-    --tint: #263d4a;
-    --on-ink: #13222c;
-    --raf: #ff8fbb;
-    --nasb: #86b9ff;
-    --khafd: #f2b259;
-    --jazm: #5fd0c8;
-    --sign-edge: 0;
-    --right: #7fd796;
-    --right-tint: #1b4030;
-    --wrong: #ff9f8a;
-    --wrong-tint: #4a2a28;
-  }
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --ground: #13222c;
-  --raised: #1c303c;
-  --ink: #eaf1f4;
-  --muted: #a3b7c1;
-  --line: #2f4552;
-  --control: #738c99;
-  --tint: #263d4a;
-  --on-ink: #13222c;
-  --raf: #ff8fbb;
-  --nasb: #86b9ff;
-  --khafd: #f2b259;
-  --jazm: #5fd0c8;
-  --sign-edge: 0;
-  --right: #7fd796;
-  --right-tint: #1b4030;
-  --wrong: #ff9f8a;
-  --wrong-tint: #4a2a28;
 }
 
 :root[data-size='1'] {
@@ -164,6 +216,10 @@ body {
   font: 400 var(--text-body)/var(--leading) var(--sans);
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
+}
+::selection {
+  background: var(--ink);
+  color: var(--on-ink);
 }
 
 h1,
@@ -301,6 +357,104 @@ a {
 /* What takes the focus is not left behind it. */
 :root:has(.pinned) {
   scroll-padding-top: calc(4rem + env(safe-area-inset-top));
+}
+:root:has(.sticky-nav) {
+  scroll-padding-bottom: calc(8rem + env(safe-area-inset-bottom));
+}
+
+@media (max-height: 30rem) {
+  .pinned {
+    position: static;
+    margin-top: 0;
+    margin-inline: 0;
+    padding: 0;
+  }
+  :root:has(.pinned) {
+    scroll-padding-top: 0;
+  }
+  :root:has(.sticky-nav) {
+    scroll-padding-bottom: 0;
+  }
+}
+
+/*
+ * Wide tables and syntax trees scroll horizontally inside their own region,
+ * with subtle edge shadows wherever more content lies beyond the fold.
+ */
+.scroll {
+  display: flex;
+  overflow-x: auto;
+  isolation: isolate;
+  border-radius: 0.375rem;
+  container-type: scroll-state;
+}
+.scroll::before,
+.scroll::after {
+  content: '';
+  flex: 0 0 1rem;
+  position: sticky;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.scroll::before {
+  inset-inline-start: 0;
+  margin-inline-end: -1rem;
+  background: radial-gradient(farthest-side at 0 50%, var(--scroll-shadow), transparent);
+}
+.scroll::after {
+  inset-inline-end: 0;
+  margin-inline-start: -1rem;
+  background: radial-gradient(farthest-side at 100% 50%, var(--scroll-shadow), transparent);
+}
+.scroll:dir(rtl)::before {
+  background: radial-gradient(farthest-side at 100% 50%, var(--scroll-shadow), transparent);
+}
+.scroll:dir(rtl)::after {
+  background: radial-gradient(farthest-side at 0 50%, var(--scroll-shadow), transparent);
+}
+
+@container scroll-state(scrollable: inline-start) {
+  .scroll::before {
+    opacity: 1;
+  }
+}
+@container scroll-state(scrollable: inline-end) {
+  .scroll::after {
+    opacity: 1;
+  }
+}
+
+@supports not (container-type: scroll-state) {
+  .scroll::before,
+  .scroll::after {
+    animation: scroll-hint linear both;
+    animation-timeline: scroll(self inline);
+  }
+  .scroll::before {
+    animation-range: 0 1.25rem;
+  }
+  .scroll::after {
+    animation-direction: reverse;
+    animation-range: calc(100% - 1.25rem) 100%;
+  }
+}
+
+@keyframes scroll-hint {
+  to {
+    opacity: 1;
+  }
+}
+
+@supports not ((container-type: scroll-state) or (animation-timeline: scroll())) {
+  .scroll {
+    background:
+      linear-gradient(to right, var(--ground) 30%, transparent) left center / 2rem 100% no-repeat local,
+      linear-gradient(to left, var(--ground) 30%, transparent) right center / 2rem 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, var(--scroll-shadow), transparent) left center / 0.75rem 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, var(--scroll-shadow), transparent) right center / 0.75rem 100% no-repeat scroll;
+  }
 }
 
 .visually-hidden {

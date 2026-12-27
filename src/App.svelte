@@ -29,7 +29,7 @@
     if (theme) root.dataset['theme'] = theme;
     else delete root.dataset['theme'];
     // A theme that was chosen holds for the browser's bars too, whatever the device's is.
-    const ground = theme && getComputedStyle(root).getPropertyValue('--ground').trim();
+    const ground = theme && getComputedStyle(document.body).backgroundColor;
     for (const { meta, own } of barColours) meta.content = ground || own;
     const lang = shownLocale();
     root.lang = lang;

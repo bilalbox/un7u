@@ -6,6 +6,7 @@
   import { ui } from '../ui';
 
   let { tree }: { tree: SyntaxTree } = $props();
+  const headingId = $props.id();
 
   /** `--naskh-item` and `--text-micro`, in rem: what is measured is what is drawn. */
   const WORD = 1.5;
@@ -49,12 +50,13 @@
   });
 </script>
 
-<h3>{ui.tree}</h3>
+<h3 id={headingId}>{ui.tree}</h3>
 {#if drawn}
   {const { rem, layout } = $derived(drawn)}
   {const pad = $derived(0.25 * rem)}
   <!-- A tree much wider than the screen scrolls, so that its words stay readable. -->
-  <div class="scroll" dir="rtl">
+  <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+  <div class="scroll" dir="rtl" tabindex="0" role="region" aria-labelledby={headingId}>
   <svg
     viewBox="{-pad} 0 {layout.width + 2 * pad} {layout.height}"
     style:width="{layout.width + 2 * pad}px"
@@ -99,11 +101,9 @@
     font-weight: 400;
     color: var(--muted);
   }
-  .scroll {
-    overflow-x: auto;
-  }
   svg {
     display: block;
+    flex: 0 0 auto;
     max-width: 100%;
     height: auto;
     margin: 0.25rem auto 0.75rem;

@@ -72,7 +72,7 @@
   }
   .sign {
     fill: var(--c);
-    stroke: var(--c);
+    stroke: light-dark(var(--c), transparent);
     stroke-width: var(--sign-edge);
     stroke-linejoin: round;
   }

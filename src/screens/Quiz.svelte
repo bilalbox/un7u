@@ -31,6 +31,7 @@
   let loadError = $state(false);
   let textAttempt = $state(0);
   let nextButton = $state<HTMLButtonElement>();
+  let resultEl = $state<HTMLElement>();
   let panelHeight = $state(0);
 
   let runId = 0;
@@ -107,7 +108,8 @@
     answered = attempt;
     session = session.answer(attempt.result.correct);
     await tick();
-    nextButton?.focus({ preventScroll: true });
+    const fixed = resultEl ? getComputedStyle(resultEl).position === 'fixed' : true;
+    nextButton?.focus({ preventScroll: fixed });
   }
 
   function next() {
@@ -167,7 +169,7 @@
         <div aria-live="polite">
           {#if answered}
             {const res = $derived(answered.localize(active?.content).result!)}
-            <section class={['result', res.correct ? 'right' : 'wrong']} bind:clientHeight={panelHeight}>
+            <section class={['result', res.correct ? 'right' : 'wrong']} bind:this={resultEl} bind:clientHeight={panelHeight}>
               <div class="inner">
                 <p class="verdict">
                   <Icon name={res.correct ? 'check' : 'close'} />
@@ -302,6 +304,17 @@
   .result .button {
     margin-top: 1rem;
   }
+  @media (max-height: 30rem) {
+    .answered {
+      padding-bottom: 0;
+    }
+    .result {
+      position: static;
+      max-height: none;
+      overflow: visible;
+      margin: 1.25rem calc(-1 * var(--gutter)) 0;
+    }
+  }
   @keyframes rise {
     from {
       transform: translateY(1rem);
@@ -314,6 +327,7 @@
   }
   .score {
     font: 700 var(--naskh-display)/1.6 var(--naskh);
+    font-variant-numeric: tabular-nums;
   }
   .end h2 {
     margin: 2rem 0 0.5rem;
@@ -334,6 +348,7 @@
     align-items: baseline;
     justify-content: space-between;
     gap: 1rem;
+    font-variant-numeric: tabular-nums;
   }
   .line b {
     margin-inline-end: 0.5rem;

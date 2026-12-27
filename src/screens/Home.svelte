@@ -221,6 +221,7 @@
   .mastery .line span {
     font-size: var(--text-title);
     font-weight: 600;
+    font-variant-numeric: tabular-nums;
   }
   .mastery p {
     margin-top: 0.625rem;
@@ -243,6 +244,7 @@
   .percent {
     color: var(--muted);
     font-size: var(--text-small);
+    font-variant-numeric: tabular-nums;
     line-height: 1.4;
     text-align: end;
   }
@@ -269,6 +271,7 @@
   summary .line span {
     color: var(--muted);
     font-size: var(--text-small);
+    font-variant-numeric: tabular-nums;
   }
   ol {
     padding-bottom: 0.75rem;
@@ -283,6 +286,7 @@
     width: 1.75rem;
     color: var(--muted);
     font-size: var(--text-body);
+    font-variant-numeric: tabular-nums;
   }
   .about {
     flex: 1;
