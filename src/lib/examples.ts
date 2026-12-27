@@ -37,35 +37,50 @@ const arabic = (s: string): string => normalize(toJarr(s));
 const latin = (s: string): string =>
   s.normalize('NFD').replace(/[\u0300-\u036f'’‘ʿʾ*]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-const indexCache = new Map<string, Promise<Entry[]>>();
+/** Creates a cached index loader that evicts failed loads so a subsequent attempt can retry. */
+export function createIndexLoader(
+  load: (lessonId: string, wanted: Locale[]) => Promise<Explanations> = loadExplanations,
+): (...wanted: Locale[]) => Promise<Entry[]> {
+  const indexCache = new Map<string, Promise<Entry[]>>();
+  return (...wanted: Locale[]): Promise<Entry[]> => {
+    const cacheKey = [...new Set(wanted)].sort().join(',');
+    let pending = indexCache.get(cacheKey);
+    if (!pending) {
+      pending = Promise.all(
+        lessons.map(async (lesson) => {
+          const texts = await load(lesson.id, wanted);
+          return lesson.examples.map((example): Entry => ({
+            key: `${lesson.id}/${example.id}`,
+            lesson,
+            example,
+            texts,
+            words: example.words.map((w) => arabic(w.text)),
+            topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
+            irab: arabic(example.words.map((w) => w.irab).join(' ')),
+            translation: latin(
+              Object.values(texts)
+                .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
+                .join(' '),
+            ),
+          }));
+        }),
+      )
+        .then((all) => all.flat())
+        .catch((err) => {
+          if (indexCache.get(cacheKey) === pending) indexCache.delete(cacheKey);
+          throw err;
+        });
+      indexCache.set(cacheKey, pending);
+    }
+    return pending;
+  };
+}
+
+const defaultIndexLoader = createIndexLoader();
 
 /** Finds translations in any of `wanted`. Cached per locale set so revisiting `#examples` is instant. */
 export function loadIndex(...wanted: Locale[]): Promise<Entry[]> {
-  const cacheKey = [...new Set(wanted)].sort().join(',');
-  let pending = indexCache.get(cacheKey);
-  if (!pending) {
-    pending = Promise.all(
-      lessons.map(async (lesson) => {
-        const texts = await loadExplanations(lesson.id, wanted);
-        return lesson.examples.map((example): Entry => ({
-          key: `${lesson.id}/${example.id}`,
-          lesson,
-          example,
-          texts,
-          words: example.words.map((w) => arabic(w.text)),
-          topic: arabic([lesson.title, ...example.words.filter((w) => w.focus).map((w) => w.irab)].join(' ')) + ` ${latin(lesson.id)}`,
-          irab: arabic(example.words.map((w) => w.irab).join(' ')),
-          translation: latin(
-            Object.values(texts)
-              .flatMap(({ content }) => [content.translations?.[example.id], ...(content.glosses?.[example.id] ?? [])])
-              .join(' '),
-          ),
-        }));
-      }),
-    ).then((all) => all.flat());
-    indexCache.set(cacheKey, pending);
-  }
-  return pending;
+  return defaultIndexLoader(...wanted);
 }
 
 /** The passages, found by where they are from too. */
