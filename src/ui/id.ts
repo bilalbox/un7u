@@ -3,6 +3,8 @@ import type { Strings } from '.';
 /** Indonesian interface. Grammar terms stay in Arabic. */
 export const id: Strings = {
   appName: 'اُنْحُ',
+  appRest: 'هَذَا النَّحْوَ',
+  appGloss: 'Ikuti arah ini',
   appLine: 'Dari kalimat sederhana sampai bab-bab الآجرومية',
   settings: 'Pengaturan',
   start: 'Mulai pelajaran',

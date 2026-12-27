@@ -3,6 +3,8 @@ import type { Strings } from '.';
 /** English interface. Grammar terms stay in Arabic. */
 export const en: Strings = {
   appName: 'اُنْحُ',
+  appRest: 'هَذَا النَّحْوَ',
+  appGloss: 'Follow this way',
   appLine: 'From simple sentences to the chapters of الآجرومية',
   settings: 'Settings',
   start: 'Start the lesson',

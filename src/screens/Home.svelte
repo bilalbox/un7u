@@ -47,8 +47,13 @@
 
 <main class="page">
   <ScreenHeader gap="none" align="start">
-    <div>
-      <h1 lang="ar" dir="rtl" tabindex="-1" {@attach arrive}>{ui.appName}</h1>
+    <div class="brand">
+      <div class="heading">
+        <h1 lang="ar" dir="rtl" tabindex="-1" {@attach arrive}>
+          {ui.appName} <span class="rest">{ui.appRest}</span>
+        </h1>
+        {#if ui.appGloss}<span class="gloss" dir="ltr">{ui.appGloss}</span>{/if}
+      </div>
       {#if !helpLocale()}<p class="tagline"><Mixed text={ui.appLine} /></p>{/if}
     </div>
     {#snippet trailing()}
@@ -149,9 +154,29 @@
 </main>
 
 <style>
+  .brand {
+    min-width: 0;
+    padding-inline-end: 0.5rem;
+  }
+  .heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.5rem;
+    row-gap: 0.125rem;
+    margin-bottom: 0.375rem;
+  }
   h1 {
     font: 700 var(--naskh-sentence)/1.5 var(--naskh);
-    margin-bottom: 0.375rem;
+  }
+  .rest {
+    font-size: var(--naskh-item);
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .gloss {
+    font: 400 0.75rem/1.35 var(--sans);
+    color: var(--muted);
   }
   :global(header.none button) {
     margin-inline-start: auto;
@@ -164,6 +189,7 @@
   }
   .settings {
     display: grid;
+    flex: none;
     place-items: center;
     width: 2.75rem;
     height: 2.75rem;

@@ -1,6 +1,8 @@
 /** Interface text. For another language, add a file like `id.ts` with the same keys. */
 export const ar = {
   appName: 'اُنْحُ',
+  appRest: 'هَذَا النَّحْوَ',
+  appGloss: '',
   appLine: 'من الجملة البسيطة إلى أبواب الآجرومية',
   settings: 'الإعدادات',
   start: 'ابدأ الدرس',
