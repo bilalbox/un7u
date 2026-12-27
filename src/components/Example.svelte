@@ -1,8 +1,9 @@
 <script lang="ts">
   import { untrack } from 'svelte';
-  import type { Example, Lesson, Locale } from '../content/types';
+  import type { DrillWord, Example, Lesson, Locale, Word } from '../content/types';
   import { analyze } from '../lib/irab';
-  import { term } from '../lib/display.svelte';
+  import { shownLocale, term } from '../lib/display.svelte';
+  import { wordBreakdown } from '../lib/glossary';
   import { ui } from '../ui';
   import Signed from './Signed.svelte';
   import Caveat from './Caveat.svelte';
@@ -11,7 +12,7 @@
 
   /** Mounted fresh for every example. */
   let { example, glosses, translation, glossary, known, glossLang, closed = false, explain = false, missing }: {
-    example: Pick<Example, 'words' | 'source'> & Partial<Pick<Example, 'tree'>>;
+    example: Pick<Example, 'source'> & { words: readonly (Word | DrillWord)[] } & Partial<Pick<Example, 'tree'>>;
     /** The meaning of each word, shown below it. */
     glosses?: string[];
     translation?: string;
@@ -31,7 +32,8 @@
   const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
   const caseState = $derived(word ? analyze(word).state : null);
-  const guide = $derived(glossary && word?.guide);
+  const activeLang = $derived(glossLang ?? shownLocale());
+  const breakdown = $derived(word ? wordBreakdown(word, activeLang, glossary) : null);
 
   function pick(i: number) {
     selected = i;
@@ -55,15 +57,31 @@
 <div class={['irab', caseState]} lang="ar" dir="rtl" aria-live="polite">
   {#if word}
     <p class="word"><Signed {word} /></p>
-    {#if guide && glossary}
-      <dl lang={glossLang} dir="ltr">
-        <dt>{ui.wordRole}</dt>
-        <dd><bdi lang="ar" dir="rtl">{term(guide[0])}</bdi> — <Mixed text={glossary[guide[0]]!} /></dd>
-        {#if guide.length === 4}
+    {#if breakdown}
+      <dl lang={activeLang} dir="ltr">
+        {#if breakdown.role}
+          <dt>{ui.wordRole}</dt>
+          <dd>
+            <bdi lang="ar" dir="rtl">{term(breakdown.role.term)}</bdi>{#if breakdown.role.gloss} — <Mixed text={breakdown.role.gloss} />{/if}
+          </dd>
+        {/if}
+        {#if breakdown.status}
           <dt>{ui.wordCase}</dt>
-          <dd><bdi lang="ar" dir="rtl">{term(guide[1])}</bdi></dd>
+          <dd>
+            <bdi lang="ar" dir="rtl">{term(breakdown.status.term)}</bdi>{#if !word.guide && breakdown.status.gloss} — <Mixed text={breakdown.status.gloss} />{/if}
+          </dd>
+        {/if}
+        {#if breakdown.marker}
           <dt>{ui.wordMarker}</dt>
-          <dd><bdi lang="ar" dir="rtl">{guide[2]} · {guide[3]}</bdi></dd>
+          <dd>
+            <bdi lang="ar" dir="rtl">{term(breakdown.marker.term)}{breakdown.marker.detail ? ` · ${breakdown.marker.detail}` : ''}</bdi>{#if !word.guide && breakdown.marker.gloss} — <Mixed text={breakdown.marker.gloss} />{/if}
+          </dd>
+        {/if}
+        {#if breakdown.builtOn}
+          <dt>{ui.wordBuiltOn}</dt>
+          <dd>
+            <bdi lang="ar" dir="rtl">{term(breakdown.builtOn.term)}</bdi>{#if breakdown.builtOn.gloss} — <Mixed text={breakdown.builtOn.gloss} />{/if}
+          </dd>
         {/if}
       </dl>
     {/if}

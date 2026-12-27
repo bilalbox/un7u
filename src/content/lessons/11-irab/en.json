@@ -172,31 +172,5 @@
     "e4": "This is **my book**.",
     "e5": "I greeted **these people**.",
     "e6": "The child **forgets** the lesson."
-  },
-  "glossary": {
-    "إعراب": "a word’s ending changes with its job",
-    "بناء": "a word’s ending never changes",
-    "عامل": "the word that causes an ending",
-    "مقدر": "implied: understood, not heard",
-    "تعذر": "the ا cannot carry a vowel",
-    "ثقل": "the vowel would be hard to say",
-    "مناسبة": "the ي of “my” needs a كسرة before it",
-    "في محل": "in the place of رفع, نصب, خفض or جزم",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة مقدرة": "an implied u vowel, not heard",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم إشارة": "pointing word: “this”, “these”",
-    "فعل مضارع": "verb for the present or future",
-    "ضمة": "u vowel (ـُ)"
   }
 }

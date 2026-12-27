@@ -210,30 +210,5 @@
     "e4": "Aku memberi salam kepada para guru **dan para siswa**.",
     "e5": "Bukan Khalid yang datang, **melainkan saudaranya**.",
     "e6": "Dia tidak makan **dan tidak minum**."
-  },
-  "glossary": {
-    "معطوف": "kata setelah “dan, atau, kemudian …”",
-    "معطوف عليه": "kata sebelum “dan, atau, kemudian …”",
-    "حرف عطف": "kata sambung, seperti “dan”",
-    "تابع": "kata yang mengikuti status i‘rab kata sebelumnya",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "فعل أمر": "kata perintah, seperti “tulislah!”",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "ياء": "huruf ي sebagai tanda",
-    "كسرة": "harakat i (ـِ)",
-    "حرف نفي": "partikel ingkar: “tidak”",
-    "واو": "huruf و sebagai tanda",
-    "حرف نفي وجزم": "“tidak” (untuk lampau), dan menyebabkan جزم",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "مجزوم": "berstatus جزم",
-    "سكون": "tanpa harakat (ـْ)"
   }
 }

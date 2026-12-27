@@ -170,27 +170,5 @@
     "e5": "I prayed **in many mosques**.",
     "e6": "I prayed **in the mosques**.",
     "e7": "The manager greeted **the female students**."
-  },
-  "glossary": {
-    "خفض": "the state after a preposition or in “X of Y”; basic sign ـِ",
-    "نيابة": "standing in for the basic sign",
-    "لا ينصرف": "takes no تنوين and uses ـَ for خفض",
-    "الأسماء الخمسة": "five nouns, such as أَب and أَخ, that take letters as signs",
-    "مثنى": "dual: exactly two",
-    "جمع مذكر سالم": "regular masculine plural: ـُونَ",
-    "جمع مؤنث سالم": "regular feminine plural: ـَات",
-    "فعل ماضٍ": "past-tense verb",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "فتحة": "a vowel (ـَ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "ياء": "the letter ي as a sign",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "نعت": "adjective describing a noun",
-    "كسرة": "i vowel (ـِ)"
   }
 }

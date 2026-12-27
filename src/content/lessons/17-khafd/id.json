@@ -170,27 +170,5 @@
     "e5": "Aku salat **di banyak masjid**.",
     "e6": "Aku salat **di masjid-masjid itu**.",
     "e7": "Direktur itu memberi salam **kepada para siswi**."
-  },
-  "glossary": {
-    "خفض": "status setelah kata depan atau kata kedua dalam “X Y”; tanda asalnya ـِ",
-    "نيابة": "menggantikan tanda asal",
-    "لا ينصرف": "tidak memiliki تنوين dan memakai ـَ untuk خفض",
-    "الأسماء الخمسة": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf",
-    "مثنى": "bentuk untuk dua",
-    "جمع مذكر سالم": "jamak maskulin beraturan: ـُونَ",
-    "جمع مؤنث سالم": "jamak feminin beraturan: ـَات",
-    "فعل ماضٍ": "kata kerja lampau",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "فتحة": "harakat a (ـَ)",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "ياء": "huruf ي sebagai tanda",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "نعت": "kata sifat yang menerangkan kata benda",
-    "كسرة": "harakat i (ـِ)"
   }
 }

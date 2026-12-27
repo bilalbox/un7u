@@ -1,10 +1,12 @@
 <script lang="ts">
   import { untrack } from 'svelte';
+  import { resolveGlossary } from '../content';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { helpLocale, pageLocales, shownLocale, term } from '../lib/display.svelte';
   import { loadIndex, passageIndex, searchExamples } from '../lib/examples';
+  import { searchGlossary } from '../lib/glossary';
   import { progress } from '../lib/progress.svelte';
   import { examplesPath, go, practicePath, replaceHash, tryFoundPath } from '../lib/router.svelte';
   import { isKnown } from '../lib/words';
@@ -29,6 +31,7 @@
   /** Results that are open; the rest draw nothing. */
   let open = $state<Record<string, boolean>>({});
   const asked = $derived(query.trim());
+  const matchedTerms = $derived(asked ? searchGlossary(asked, shownLocale()) : []);
 
   const passages = $derived(asked ? searchExamples(passageIndex, asked) : []);
 
@@ -71,6 +74,18 @@
     </div>
   </search>
 
+  {#if matchedTerms.length}
+    <section class="glossary-hits" lang={shownLocale()} dir="ltr" aria-label={ui.lessonTerms}>
+      <h2>{ui.lessonTerms}</h2>
+      <dl>
+        {#each matchedTerms as hit (hit.term)}
+          <dt lang="ar" dir="rtl">{term(hit.term)}</dt>
+          <dd><Mixed text={hit.definition} /></dd>
+        {/each}
+      </dl>
+    </section>
+  {/if}
+
   {#await index then all}
     {const found = $derived(asked ? searchExamples(all, asked) : [])}
     {const pool = $derived((asked ? found : all).filter((e) => progress.canPractise(e.lesson, e.example.id)))}
@@ -84,6 +99,7 @@
     <ul>
       {#each found.slice(0, limit) as { key, lesson, example, texts } (key)}
         {const { content, locale } = $derived(texts[shownLocale()]!)}
+        {const lessonGlossary = $derived(resolveGlossary(lesson, locale, content.glossary))}
         {const closed = $derived(progress.closedBy(key))}
         <li>
           <details bind:open={() => open[key] ?? false, (v) => (open[key] = v)}>
@@ -102,7 +118,7 @@
                     {example}
                     glosses={content.glosses?.[example.id]}
                     translation={content.translations?.[example.id]}
-                    glossary={content.glossary}
+                    glossary={lessonGlossary}
                     known={example.words.map((w) => isKnown(lesson, w.text, snap.words))}
                     glossLang={locale}
                     closed
@@ -186,6 +202,32 @@
     background: var(--ink);
     color: var(--on-ink);
     box-shadow: none;
+  }
+  .glossary-hits {
+    margin-top: 1.25rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--raised);
+  }
+  .glossary-hits h2 {
+    margin: 0 0 0.5rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .glossary-hits dl {
+    display: grid;
+    grid-template-columns: fit-content(38%) 1fr;
+    gap: 0.5rem 1rem;
+    margin: 0;
+    font: 400 1rem/1.55 var(--sans);
+  }
+  .glossary-hits dt {
+    font: 700 1.2rem/1.5 var(--naskh);
+  }
+  .glossary-hits dd {
+    margin: 0;
   }
   .count {
     margin: 1.25rem 0 0.75rem;

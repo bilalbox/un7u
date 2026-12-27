@@ -10,6 +10,9 @@ import type { State } from '../lib/irab';
 
 export type Locale = 'ar' | 'en' | 'id';
 
+/** Canonical non-Arabic glossary keyed by Arabic grammar term (Kufan `خفض` keys). */
+export type Glossary = Readonly<Record<string, Readonly<Record<Exclude<Locale, 'ar'>, string>>>>;
+
 export interface Word {
   text: string;
   /** Full i'rab of the word as it is taught. */
@@ -161,6 +164,8 @@ export interface Lesson {
   early?: boolean;
   /** Shows the examples before the rule, each with a question to think about. */
   examplesFirst?: boolean;
+  /** Ordered Arabic grammar terms from `glossary.json` taught in this lesson. */
+  terms?: string[];
   examples: Example[];
   questions: Question[];
 }
@@ -208,7 +213,10 @@ export interface Explanation {
   glosses?: Record<string, string[]>;
   /** Natural sentence translations by example id, distinct from word glosses. */
   translations?: Record<string, string>;
-  /** Arabic terms and their short explanations in the lesson language. */
+  /**
+   * Optional per-lesson overrides for `early: true` Unit 1 lessons where beginner
+   * wording differs from `glossary.json`.
+   */
   glossary?: Record<string, string>;
   /** What to look for in an example, by example id; for `examplesFirst`. */
   notice?: Record<string, string>;

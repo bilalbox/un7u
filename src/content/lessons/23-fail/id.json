@@ -161,26 +161,5 @@
     "e4": "**Kami berjalan** ke sungai.",
     "e5": "Suami itu **membuat** makanan.",
     "e6": "Tamu **ini** masuk."
-  },
-  "glossary": {
-    "فاعل": "pelaku",
-    "ظاهر": "kata benda biasa, bukan kata ganti",
-    "مضمر": "kata ganti",
-    "متصل": "tersambung dengan kata kerja",
-    "ضمير مستتر": "kata ganti yang tersirat, tidak diucapkan",
-    "مرفوع": "berstatus رفع",
-    "فعل ماضٍ": "kata kerja lampau",
-    "ضمة": "harakat u (ـُ)",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "واو": "huruf و sebagai tanda",
-    "ألف": "huruf ا sebagai tanda",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "مبتدأ": "pokok pembicaraan",
-    "بدل": "kata yang menggantikan, merinci, atau menyebut bagian dari kata sebelumnya"
   }
 }

@@ -157,23 +157,5 @@
     "e4": "The student **(she) memorised** the Qur’an.",
     "e5": "A liar **sometimes tells the truth**.",
     "e6": "**Did** your brother come back?"
-  },
-  "glossary": {
-    "فعل": "verb",
-    "حرف": "particle, such as “in” or “not”",
-    "فعل ماضٍ": "past-tense verb",
-    "فعل مضارع": "verb for the present or future",
-    "مضارع": "the form for the present or future",
-    "حرف تحقيق": "particle that confirms: “indeed”",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "حرف استقبال": "future particle: “will”",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف تقليل": "particle for “sometimes”",
-    "حرف استفهام": "question particle",
-    "واو": "the letter و as a sign"
   }
 }

@@ -178,30 +178,5 @@
     "e4": "The weather **became cold**.",
     "e5": "**Be truthful**, all of you.",
     "e6": "The rain **is still falling**."
-  },
-  "glossary": {
-    "ناسخ": "changes the case of a مبتدأ and خبر",
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
-    "مرفوع": "in the state of رفع",
-    "منصوب": "in the state of نصب",
-    "فعل ماضٍ": "past-tense verb",
-    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it",
-    "ضمة": "u vowel (ـُ)",
-    "خبر «كان»": "what is said about it, after كَانَ or a word like it",
-    "فتحة": "a vowel (ـَ)",
-    "اسم «أصبح»": "who or what the sentence is about, after كَانَ or a word like it",
-    "ألف": "the letter ا as a sign",
-    "خبر «أصبح»": "what is said about it, after كَانَ or a word like it",
-    "ياء": "the letter ي as a sign",
-    "اسم «ليس»": "who or what the sentence is about, after كَانَ or a word like it",
-    "خبر «ليس»": "what is said about it, after كَانَ or a word like it",
-    "اسم «صار»": "who or what the sentence is about, after كَانَ or a word like it",
-    "خبر «صار»": "what is said about it, after كَانَ or a word like it",
-    "فعل أمر": "command, such as “write!”",
-    "خبر «كونوا»": "what is said about it, after كَانَ or a word like it",
-    "حرف نفي": "negative particle: “not”",
-    "اسم «ما زال»": "who or what the sentence is about, after كَانَ or a word like it",
-    "فعل مضارع": "verb for the present or future"
   }
 }

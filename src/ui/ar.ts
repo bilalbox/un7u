@@ -25,6 +25,7 @@ export const ar = {
   wordRole: 'الموقع',
   wordCase: 'الحالة',
   wordMarker: 'العلامة',
+  wordBuiltOn: 'البناء',
   tapSentence: 'المس كلمة لترى إعرابها ومعنى الجملة.',
   tapWord: 'المس كلمة لترى إعرابها',
   tapGloss: 'المس كلمة لترى إعرابها ومعناها',

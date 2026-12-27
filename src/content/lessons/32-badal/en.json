@@ -193,26 +193,5 @@
     "e4": "I bought a book, **I mean a pen**.",
     "e5": "I greeted your brother **Muhammad**.",
     "e6": "I read this **book**."
-  },
-  "glossary": {
-    "بدل": "a noun that replaces, specifies, or names part of the word before",
-    "مبدل منه": "the word that the بدل replaces",
-    "بدل كل من كل": "the same person or thing, named again",
-    "بدل بعض من كل": "a part of what was just named",
-    "بدل اشتمال": "something that belongs to it, but is not a part of it",
-    "بدل غلط": "corrects a slip of the tongue",
-    "تابع": "a word that takes the case of the word before it",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "ياء": "the letter ي as a sign",
-    "كسرة": "i vowel (ـِ)"
   }
 }

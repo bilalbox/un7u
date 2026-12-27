@@ -172,29 +172,5 @@
     "e4": "**Guru itu menjelaskan** pelajaran.",
     "e5": "**Kota itu jalan-jalannya indah.**",
     "e6": "Di kamar itu **ada tamu**."
-  },
-  "glossary": {
-    "مبتدأ": "pokok pembicaraan",
-    "خبر": "keterangan tentang pokok pembicaraan",
-    "شبه جملة": "frasa tempat atau waktu, seperti “di rumah”",
-    "جملة فعلية": "kalimat yang diawali kata kerja",
-    "جملة اسمية": "kalimat yang diawali kata benda",
-    "خبر مقدم": "خبر yang didahulukan",
-    "مبتدأ مؤخر": "مبتدأ yang diakhirkan",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "خبر المبتدأ": "keterangan tentang مبتدأ",
-    "واو": "huruf و sebagai tanda",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "مبتدأ أول": "مبتدأ pertama: yang dibicarakan seluruh kalimat",
-    "مبتدأ ثان": "مبتدأ kedua di dalam خبر",
-    "خبر المبتدأ الثاني": "keterangan tentang مبتدأ kedua"
   }
 }

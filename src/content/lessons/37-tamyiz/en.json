@@ -156,27 +156,5 @@
     "e3": "I drank a litre **of milk**.",
     "e4": "Zayd has better **manners** than you.",
     "e5": "The man planted the land **with trees**."
-  },
-  "glossary": {
-    "تمييز": "says what or in what respect: “twenty **books**”",
-    "تمييز الذات": "makes a word clear: twenty what?",
-    "تمييز النسبة": "makes a sentence clear: in what respect?",
-    "حال": "how someone was at the time of the action",
-    "نكرة": "indefinite, like “a boy”",
-    "منصوب": "in the state of نصب",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
-    "مرفوع": "in the state of رفع",
-    "واو": "the letter و as a sign",
-    "فتحة": "a vowel (ـَ)",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ"
   }
 }

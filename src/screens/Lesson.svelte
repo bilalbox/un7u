@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte';
-  import { loadExplanations } from '../content';
+  import { loadExplanations, resolveGlossary } from '../content';
   import type { Lesson } from '../content/types';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
@@ -80,6 +80,7 @@
 {:else}
 {#await explanation then texts}
   {const { content, locale } = $derived(texts[shownLocale()]!)}
+  {const lessonGlossary = $derived(resolveGlossary(lesson, locale, content.glossary))}
   {const cards = $derived(content.cards.length)}
   {const examples = $derived(lesson.examples.length)}
   <!-- One idea per step: opening, cards and examples in either order, the matn, then the summary. -->
@@ -116,7 +117,7 @@
             {example}
             glosses={content.glosses?.[example.id]}
             translation={content.translations?.[example.id]}
-            glossary={content.glossary}
+            glossary={lessonGlossary}
             known={example.words.map((w) => isKnown(lesson, w.text, snap.words))}
             glossLang={locale}
             closed={!!notice}
@@ -138,11 +139,11 @@
             <p class="test-out"><Mixed text={ui.matnTerm} raw /></p>
           {/if}
         {/if}
-        {#if at > 0 && content.glossary}
+        {#if at > 0 && lessonGlossary}
           <details lang={locale} dir="ltr">
             <summary>{ui.lessonTerms}</summary>
             <dl>
-              {#each Object.entries(content.glossary) as [name, meaning] (name)}
+              {#each Object.entries(lessonGlossary) as [name, meaning] (name)}
                 <dt lang="ar" dir="rtl">{term(name)}</dt>
                 <dd><Mixed text={meaning} /></dd>
               {/each}

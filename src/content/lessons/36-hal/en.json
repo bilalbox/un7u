@@ -208,28 +208,5 @@
     "e4": "The teachers entered **in a hurry**.",
     "e5": "The students came back **laughing**.",
     "e6": "I saw the boy **laughing**."
-  },
-  "glossary": {
-    "حال": "state at the time of an action",
-    "صاحب الحال": "whose state is described",
-    "نعت": "adjective describing a noun",
-    "نكرة": "indefinite, like “a boy”",
-    "معرفة": "definite, like “the boy”",
-    "فاعل": "doer",
-    "مفعول به": "direct object",
-    "منصوب": "in the accusative case",
-    "مرفوع": "in the nominative or indicative form",
-    "فتحة": "short a (بَ)",
-    "ضمة": "short u (بُ)",
-    "كسرة": "short i (بِ)",
-    "مثنى": "dual: exactly two",
-    "جمع مذكر سالم": "regular masculine plural",
-    "جمع مؤنث سالم": "regular feminine plural",
-    "في محل نصب حال": "a clause in the accusative position of a حال",
-    "فعل ماضٍ": "past-tense verb",
-    "فعل مضارع": "verb for the present or future",
-    "ألف": "alif in the dual ending ـَانِ",
-    "واو": "wāw in the plural ending ـُونَ",
-    "ياء": "yāʾ in the dual ـَيْنِ or plural ـِينَ"
   }
 }

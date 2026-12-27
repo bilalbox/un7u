@@ -174,30 +174,5 @@
     "e4": "**Don’t walk** to the market.",
     "e5": "**Don’t be afraid**, all of you.",
     "e6": "You (a woman) **did not lie**."
-  },
-  "glossary": {
-    "جزم": "a state of the فعل مضارع; basic sign ـْ",
-    "جازم": "a word that puts the verb in جزم, such as لَمْ",
-    "صحيح الآخر": "does not end in a weak letter",
-    "معتل الآخر": "ends in a weak letter: ا و ي",
-    "حرف علة": "one of the weak letters ا و ي",
-    "الأفعال الخمسة": "five verb forms that end in ن, such as يَكْتُبُونَ",
-    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
-    "فعل مضارع": "verb for the present or future",
-    "مجزوم": "in the state of جزم",
-    "سكون": "no vowel (ـْ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "حذف حرف العلة": "the final weak letter is dropped",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف نهي": "“do not …!”",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "حذف النون": "the final ن is dropped"
   }
 }

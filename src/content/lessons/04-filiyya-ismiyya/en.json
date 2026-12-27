@@ -163,25 +163,15 @@
   ],
   "glossary": {
     "اسم": "noun or adjective here",
-    "فعل": "verb",
     "فاعل": "doer of the action",
     "مفعول به": "who or what the action affects",
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
     "مرفوع": "case marked here by ـُ or ـٌ",
     "منصوب": "case marked here by ـَ or ـً",
-    "ضمة": "u vowel (ـُ)",
-    "فتحة": "a vowel (ـَ)",
-    "مذكر": "masculine",
-    "مؤنث": "feminine",
     "جملة": "sentence",
     "جملة فعلية": "verbal sentence: verb first",
     "جملة اسمية": "nominal sentence: topic first here",
-    "فعل ماضٍ": "past-tense verb",
     "فعل مضارع": "verb for present or future",
-    "مضارع": "present or future verb form",
-    "خبر ثانٍ": "another predicate for the same topic",
-    "وَ": "and"
+    "مضارع": "present or future verb form"
   },
   "translations": {
     "e1": "The student **succeeded**.",

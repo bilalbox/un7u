@@ -149,31 +149,5 @@
     "e4": "The people went **to the mosque**.",
     "e5": "**The teacher’s** book is useful.",
     "e6": "**The teacher is explaining the lesson** to the students."
-  },
-  "glossary": {
-    "رفع": "the state of doers and topics; basic sign ـُ",
-    "نصب": "the state of objects; basic sign ـَ",
-    "خفض": "the state after a preposition or in “X of Y”; basic sign ـِ",
-    "جزم": "a state of the فعل مضارع; basic sign ـْ",
-    "فعل مضارع": "verb for the present or future",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "فاعل": "doer",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف نفي": "negative particle: “not”",
-    "ضمة مقدرة": "an implied u vowel, not heard",
-    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
-    "مجزوم": "in the state of جزم",
-    "سكون": "no vowel (ـْ)",
-    "فعل ماضٍ": "past-tense verb",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "مبتدأ": "what we’re talking about",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "خبر المبتدأ": "what we say about the مبتدأ"
   }
 }

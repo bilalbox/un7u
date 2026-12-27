@@ -172,31 +172,5 @@
     "e4": "Ini **bukuku**.",
     "e5": "Aku memberi salam **kepada mereka ini**.",
     "e6": "Anak kecil itu **lupa** pelajarannya."
-  },
-  "glossary": {
-    "إعراب": "akhir kata berubah sesuai fungsinya",
-    "بناء": "akhir kata tidak pernah berubah",
-    "عامل": "kata yang menyebabkan perubahan akhir kata",
-    "مقدر": "diperkirakan, tidak terdengar",
-    "تعذر": "huruf ا tidak bisa berharakat",
-    "ثقل": "harakatnya berat diucapkan",
-    "مناسبة": "huruf ي (“-ku”) menuntut كسرة sebelumnya",
-    "في محل": "menempati posisi رفع, نصب, خفض, atau جزم",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة مقدرة": "harakat u yang diperkirakan, tidak terdengar",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "مبتدأ": "pokok pembicaraan",
-    "خبر المبتدأ": "keterangan tentang مبتدأ",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم إشارة": "kata tunjuk: “ini”, “itu”",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "ضمة": "harakat u (ـُ)"
   }
 }

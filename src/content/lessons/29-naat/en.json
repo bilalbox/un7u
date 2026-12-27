@@ -182,30 +182,5 @@
     "e4": "The two **new** teachers arrived.",
     "e5": "The mother thanked the **hardworking** female teachers.",
     "e6": "A man **whose father is rich** visited us."
-  },
-  "glossary": {
-    "نعت": "adjective describing a noun",
-    "منعوت": "the noun being described",
-    "تابع": "a word that takes the case of the word before it",
-    "نعت حقيقي": "describes the noun before it",
-    "نعت سببي": "describes something of the noun before it, such as his father",
-    "معرفة": "definite, like “the boy”",
-    "نكرة": "indefinite, like “a boy”",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "فعل مضارع": "verb for the present or future",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "فعل ماضٍ": "past-tense verb",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فاعل": "doer",
-    "ألف": "the letter ا as a sign",
-    "واو": "the letter و as a sign"
   }
 }

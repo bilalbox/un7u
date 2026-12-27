@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { lessons } from '../src/content';
 import { catalog } from '../src/lib/catalog';
 import { createIndexLoader } from '../src/lib/examples';
+import { searchGlossary, wordBreakdown } from '../src/lib/glossary';
 import { analyze, fadeWord, type Fade } from '../src/lib/irab';
 import { deviceLocale } from '../src/lib/display';
 import { createAttempt, type Item } from '../src/lib/question';
@@ -202,5 +203,48 @@ describe('examples index cache', () => {
     expect(third).toBe(second);
     await third;
     expect(loader).toHaveBeenCalledTimes(callsAfterSecond);
+  });
+});
+
+describe('glossary breakdown and lookup', () => {
+  it('returns null in Arabic-only mode', () => {
+    expect(
+      wordBreakdown({ text: 'الْوَلَدُ', irab: 'فاعل مرفوع، وعلامة رفعه الضمة الظاهرة', role: 'فاعل' }, 'ar'),
+    ).toBeNull();
+  });
+
+  it('resolves verb sentinel role to past vs imperative', () => {
+    const past = wordBreakdown({ text: 'قَالَ', irab: 'فعل ماضٍ مبني على الفتح', role: 'verb' }, 'en');
+    expect(past?.role).toEqual({ term: 'فعل ماضٍ', gloss: 'past-tense verb' });
+    expect(past?.builtOn).toEqual({ term: 'الفتح', gloss: 'fixed a ending (بناء on ـَ)' });
+
+    const imperative = wordBreakdown({ text: 'اكْتُبْ', irab: 'فعل أمر مبني على السكون', role: 'verb' }, 'id');
+    expect(imperative?.role).toEqual({ term: 'فعل أمر', gloss: 'kata perintah, seperti “tulislah!”' });
+    expect(imperative?.builtOn).toEqual({ term: 'السكون', gloss: 'tanpa harakat (ـْ)' });
+  });
+
+  it('resolves الكسر built-on and كسرة مقدرة sign cleanly', () => {
+    const kasr = wordBreakdown(
+      { text: 'هَذِهِ', irab: 'اسم إشارة مبني على الكسر في محل نصب مفعول به', role: 'مفعول به' },
+      'en',
+    );
+    expect(kasr?.status?.term).toBe('منصوب');
+    expect(kasr?.builtOn).toEqual({ term: 'الكسر', gloss: 'fixed i ending (بناء on ـِ)' });
+
+    const impliedKasra = wordBreakdown(
+      { text: 'الدَّاعِي', irab: 'اسم مخفوض بحرف الخفض، وعلامة خفضه الكسرة المقدرة', role: 'اسم مخفوض بحرف' },
+      'en',
+    );
+    expect(impliedKasra?.role).toEqual({ term: 'اسم مخفوض بحرف', gloss: 'noun in خفض after a preposition' });
+    expect(impliedKasra?.marker).toEqual({
+      term: 'الكسرة المقدرة',
+      gloss: 'implied i vowel (not pronounced)',
+    });
+  });
+
+  it('searches glossary across Arabic (including جر/خفض), Latin, and hides in Arabic mode', () => {
+    expect(searchGlossary('فاعل', 'ar')).toEqual([]);
+    expect(searchGlossary('مجرور', 'en')[0]?.term).toBe('مخفوض');
+    expect(searchGlossary('doer', 'en')[0]?.term).toBe('فاعل');
   });
 });

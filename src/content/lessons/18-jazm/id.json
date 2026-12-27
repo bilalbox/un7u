@@ -174,30 +174,5 @@
     "e4": "**Jangan berjalan** ke pasar.",
     "e5": "**Janganlah kalian takut**.",
     "e6": "Kamu (perempuan) **tidak berbohong**."
-  },
-  "glossary": {
-    "جزم": "status فعل مضارع; tanda asalnya ـْ",
-    "جازم": "kata yang membuat kata kerja berstatus جزم, seperti لَمْ",
-    "صحيح الآخر": "tidak berakhir dengan huruf lemah",
-    "معتل الآخر": "berakhir dengan huruf lemah: ا و ي",
-    "حرف علة": "salah satu huruf lemah ا و ي",
-    "الأفعال الخمسة": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ",
-    "حرف نفي وجزم": "“tidak” (untuk lampau), dan menyebabkan جزم",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "مجزوم": "berstatus جزم",
-    "سكون": "tanpa harakat (ـْ)",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "حذف حرف العلة": "huruf lemah di akhir dibuang",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "حرف نهي": "“jangan …!”",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "حذف النون": "huruf ن di akhir dibuang"
   }
 }

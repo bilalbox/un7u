@@ -169,21 +169,5 @@
     "e4": "The man **made the house into a school**.",
     "e5": "Salim **took your brother as a companion**.",
     "e6": "**I think the two students are ill.**"
-  },
-  "glossary": {
-    "مفعول به أول": "the first object: whom or what it is about",
-    "مفعول به ثان": "the second object: what is said about the first",
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
-    "منصوب": "in the state of نصب",
-    "ناسخ": "changes the case of a مبتدأ and خبر",
-    "فعل ماضٍ": "past-tense verb",
-    "فتحة": "a vowel (ـَ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "ألف": "the letter ا as a sign",
-    "فعل مضارع": "verb for the present or future",
-    "ياء": "the letter ي as a sign"
   }
 }

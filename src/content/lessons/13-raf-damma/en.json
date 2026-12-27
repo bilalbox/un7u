@@ -154,23 +154,5 @@
     "e4": "The manager **is opening** the door.",
     "e5": "**The judges** sat down.",
     "e6": "**People forget** the lesson."
-  },
-  "glossary": {
-    "رفع": "the state of doers and topics; basic sign ـُ",
-    "مفرد": "a single word, or singular",
-    "جمع تكسير": "plural that changes the word’s shape",
-    "جمع مؤنث سالم": "regular feminine plural: ـَات",
-    "مضارع": "the form for the present or future",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "فعل مضارع": "verb for the present or future",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "ضمة مقدرة": "an implied u vowel, not heard"
   }
 }

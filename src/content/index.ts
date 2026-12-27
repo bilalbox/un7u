@@ -1,7 +1,10 @@
 import hadith from './drills/hadith.json';
 import hikam from './drills/hikam.json';
+import rawGlossary from './glossary.json';
 import quran from './drills/quran.json';
-import type { Collection, Explanation, Lesson, Locale, Passage } from './types';
+import type { Collection, Explanation, Glossary, Lesson, Locale, Passage } from './types';
+
+export const glossary: Glossary = rawGlossary;
 
 export const UNITS: Record<number, string> = {
   1: 'الجملة البسيطة',
@@ -61,3 +64,22 @@ export type Explanations = Partial<Record<Locale, Explained>>;
 /** Explanations in several languages at once, so that a page can switch without loading. */
 export const loadExplanations = async (id: string, wanted: Locale[]): Promise<Explanations> =>
   Object.fromEntries(await Promise.all(wanted.map(async (l) => [l, await loadExplanation(id, l)] as const)));
+
+/**
+ * Resolves a lesson's ordered glossary entries for `locale`, merging optional
+ * per-lesson overrides on top of `glossary.json`. Returns `undefined` for `'ar'`
+ * or when `lesson.terms` is absent.
+ */
+export function resolveGlossary(
+  lesson: Lesson,
+  locale: Locale,
+  overrides?: Record<string, string>,
+): Record<string, string> | undefined {
+  if (locale === 'ar' || !lesson.terms) return undefined;
+  const resolved: Record<string, string> = {};
+  for (const term of lesson.terms) {
+    const def = overrides?.[term] ?? glossary[term]?.[locale];
+    if (def !== undefined) resolved[term] = def;
+  }
+  return resolved;
+}

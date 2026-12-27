@@ -151,17 +151,10 @@
   ],
   "glossary": {
     "اسم": "noun or adjective here",
-    "فعل": "verb",
     "فاعل": "doer of the action",
     "مفعول به": "who or what the action affects",
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
     "مرفوع": "case marked here by ـُ or ـٌ",
-    "منصوب": "case marked here by ـَ or ـً",
-    "ضمة": "u vowel (ـُ)",
-    "فتحة": "a vowel (ـَ)",
-    "مذكر": "masculine",
-    "مؤنث": "feminine"
+    "منصوب": "case marked here by ـَ or ـً"
   },
   "translations": {
     "e1": "**The house** is **big**.",

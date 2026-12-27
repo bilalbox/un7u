@@ -146,21 +146,5 @@
     "e4": "The lion slept **in front of** the river.",
     "e5": "Sit **here for an hour**.",
     "e6": "I will visit you **tomorrow**."
-  },
-  "glossary": {
-    "ظرف زمان": "word that says when",
-    "ظرف مكان": "word that says where",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "منصوب": "in the state of نصب",
-    "في محل": "in the place of رفع, نصب, خفض or جزم",
-    "فعل ماضٍ": "past-tense verb",
-    "فتحة": "a vowel (ـَ)",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "فعل مضارع": "verb for the present or future",
-    "فعل أمر": "command, such as “write!”"
   }
 }

@@ -158,22 +158,5 @@
     "e4": "The father thanked **his two sons**.",
     "e5": "The manager read **the letter**.",
     "e6": "The doctor helped **the young man**."
-  },
-  "glossary": {
-    "مفعول به": "direct object",
-    "فاعل": "doer",
-    "ظاهر": "an ordinary noun, not a pronoun",
-    "مضمر": "a pronoun",
-    "متصل": "attached to the verb",
-    "منصوب": "in the state of نصب",
-    "فعل ماضٍ": "past-tense verb",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "فتحة": "a vowel (ـَ)",
-    "مفعول به مقدم": "whom or what was acted on, put first",
-    "فعل مضارع": "verb for the present or future",
-    "ياء": "the letter ي as a sign",
-    "فاعل مؤخر": "who did the action, put later",
-    "فتحة مقدرة": "an implied a vowel, not heard"
   }
 }

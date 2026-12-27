@@ -170,26 +170,5 @@
     "e4": "Aku menyukai salat **malam**.",
     "e5": "Aku melewati rumah **saudaramu yang sakit**.",
     "e6": "Aku mencuci **kedua tanganku**."
-  },
-  "glossary": {
-    "مضاف": "kata pertama dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
-    "مضاف إليه": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)",
-    "مخفوض": "berstatus خفض",
-    "نعت": "kata sifat yang menerangkan kata benda",
-    "معطوف": "kata setelah “dan, atau, kemudian …”",
-    "مبتدأ": "pokok pembicaraan",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "كسرة": "harakat i (ـِ)",
-    "خبر المبتدأ": "keterangan tentang مبتدأ",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فاعل": "pelaku",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "واو": "huruf و sebagai tanda",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "ياء": "huruf ي sebagai tanda"
   }
 }

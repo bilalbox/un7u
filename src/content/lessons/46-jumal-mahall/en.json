@@ -176,32 +176,5 @@
     "e4": "I sat where **the old man sat**.",
     "e5": "Whoever is patient, **he is loved**.",
     "e6": "The student reads **and writes**."
-  },
-  "glossary": {
-    "محل": "a place that a single word could take",
-    "في محل": "in the place of رفع, نصب, خفض or جزم",
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
-    "حال": "how someone was at the time of the action",
-    "مفعول به": "direct object",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "نعت": "adjective describing a noun",
-    "جواب الشرط": "the “then” verb: the result",
-    "فعل ماضٍ": "past-tense verb",
-    "منصوب": "in the state of نصب",
-    "ألف": "the letter ا as a sign",
-    "ظرف زمان": "word that says when",
-    "فتحة": "a vowel (ـَ)",
-    "فعل مضارع": "verb for the present or future",
-    "مرفوع": "in the state of رفع",
-    "ثبوت النون": "the final ن stays",
-    "فاعل": "doer",
-    "ضمة": "u vowel (ـُ)",
-    "حرف توكيد": "particle that stresses the sentence",
-    "خبر «إنّ»": "what is said about it, after إِنَّ or a word like it",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "ظرف مكان": "word that says where",
-    "مجزوم": "in the state of جزم",
-    "سكون": "no vowel (ـْ)"
   }
 }

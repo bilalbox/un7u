@@ -155,24 +155,5 @@
     "e4": "My brother came back **from the mosque**.",
     "e5": "The boy wrote **with a pen**.",
     "e6": "The door **of the house** is open."
-  },
-  "glossary": {
-    "اسم": "noun, name, pronoun or adjective",
-    "خفض": "the state after a preposition or in “X of Y”; basic sign ـِ",
-    "تنوين": "a final “n” sound: ـٌ ـً ـٍ",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "حرف قسم": "swearing particle: “by …”",
-    "فعل ماضٍ": "past-tense verb",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "نعت": "adjective describing a noun",
-    "ضمة مقدرة": "an implied u vowel, not heard",
-    "مبتدأ": "what we’re talking about",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "خبر المبتدأ": "what we say about the مبتدأ"
   }
 }

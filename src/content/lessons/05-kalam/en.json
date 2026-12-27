@@ -162,24 +162,5 @@
     "e4": "The house **is new**.",
     "e5": "**Sit down!** (you)",
     "e6": "When the sun rises, **people go out**."
-  },
-  "glossary": {
-    "كلام": "in grammar: speech that is complete and makes sense",
-    "لفظ": "something spoken, made of letters’ sounds",
-    "مركب": "made of two words or more",
-    "مفرد": "a single word, or singular",
-    "مفيد": "gives a complete meaning",
-    "وضع": "words the Arabs gave a meaning to",
-    "مبتدأ": "what we’re talking about",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "فعل أمر": "command, such as “write!”",
-    "ظرف": "word for time or place, such as “when”"
   }
 }
