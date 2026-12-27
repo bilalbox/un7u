@@ -14,6 +14,8 @@ export type Route =
   | { readonly name: 'practice'; readonly query: string }
   | { readonly name: 'drill'; readonly collection: Collection }
   | { readonly name: 'lesson-drill'; readonly id: string }
+  | { readonly name: 'words' }
+  | { readonly name: 'words-review' }
   | { readonly name: 'options' };
 
 export type Path =
@@ -28,6 +30,8 @@ export type Path =
   | `try-${Collection | 'found'}`
   | `try-found?q=${string}`
   | 'review'
+  | 'words'
+  | 'words-review'
   | 'options'
   | `lesson-${string}`
   | `quiz-${string}`;
@@ -59,6 +63,8 @@ export function parseHash(raw: string): Route {
   if (lessonDrill) return { name: 'lesson-drill', id: lessonDrill[1]! };
   const free = /^try-(quran|hadith|hikam|found)$/.exec(path);
   if (free) return { name: 'try', from: free[1] as Collection | 'found', query: free[1] === 'found' ? query : '' };
+  if (path === 'words') return { name: 'words' };
+  if (path === 'words-review') return { name: 'words-review' };
   if (path === 'options') return { name: 'options' };
   return { name: 'home' };
 }

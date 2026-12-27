@@ -5,7 +5,7 @@ import { openLearnerProgress } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
 import { examplesPath, parseHash, practicePath, tryFoundPath } from '../src/lib/router.svelte';
 import { buildLessonDrill, createRetryQueue, createWarmUpSession, openLessonDrillCount, openPracticeSession } from '../src/lib/session';
-import { vocabulary } from '../src/lib/words';
+import { isKnown, vocabulary } from '../src/lib/words';
 import { wholePercent } from '../src/ui';
 
 describe('RetryQueue state machine', () => {
@@ -185,6 +185,25 @@ describe('WarmUpSession', () => {
     session = session.answer(true);
     expect(progress.snapshot().words.get(first.id)).toBe('missed');
   });
+
+  it('promotes missed words to known and demotes known words to missed on first try, updating isKnown', async () => {
+    const progress = await openLearnerProgress({ curriculum: appCurriculum });
+    const lesson = getLesson('fil-fail')!;
+    const word = vocabulary.find((w) => w.lesson === lesson.id)!;
+
+    progress.record({ type: 'word', wordId: word.id, correct: false });
+    expect(isKnown(lesson, word.text, progress.snapshot().words)).toBe(false);
+
+    let session = createWarmUpSession([word], { progress, onStep: vi.fn(), rng: () => 0.1 });
+    session = session.answer(true);
+    expect(progress.snapshot().words.get(word.id)).toBe('known');
+    expect(isKnown(lesson, word.text, progress.snapshot().words)).toBe(true);
+
+    session = createWarmUpSession([word], { progress, onStep: vi.fn(), rng: () => 0.1 });
+    session = session.answer(false);
+    expect(progress.snapshot().words.get(word.id)).toBe('missed');
+    expect(isKnown(lesson, word.text, progress.snapshot().words)).toBe(false);
+  });
 });
 
 describe('hash route parsing with query', () => {
@@ -203,5 +222,10 @@ describe('hash route parsing with query', () => {
     expect(parseHash('#drill-quran')).toEqual({ name: 'drill', collection: 'quran' });
     expect(parseHash('#drill-hadith')).toEqual({ name: 'drill', collection: 'hadith' });
     expect(parseHash('#drill-hikam')).toEqual({ name: 'drill', collection: 'hikam' });
+  });
+
+  it('round-trips #words and #words-review routes', () => {
+    expect(parseHash('#words')).toEqual({ name: 'words' });
+    expect(parseHash('#words-review')).toEqual({ name: 'words-review' });
   });
 });
