@@ -35,16 +35,23 @@ self.addEventListener('message', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;
-  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  const scopePath = new URL(self.registration.scope).pathname;
+  const isAppEntry =
+    request.mode === 'navigate' &&
+    (url.pathname === scopePath ||
+      url.pathname === `${scopePath}index.html` ||
+      (scopePath.endsWith('/') && url.pathname === scopePath.slice(0, -1)));
 
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE);
-      const hit =
-        request.mode === 'navigate'
-          ? await cache.match('./')
-          : // Each file has one version, so a host's `Vary` header must not hide it.
-            await cache.match(request, { ignoreSearch: true, ignoreVary: true });
+      const hit = isAppEntry
+        ? await cache.match('./')
+        : // Each file has one version, so a host's `Vary` header must not hide it.
+          await cache.match(request, { ignoreSearch: true, ignoreVary: true });
       return hit ?? fetch(request);
     })(),
   );
