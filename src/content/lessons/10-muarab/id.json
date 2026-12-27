@@ -168,22 +168,5 @@
     "e4": "**Mereka ini** tiba.",
     "e5": "Aku melihat **mereka ini**.",
     "e6": "Aku pergi **kepada mereka ini**."
-  },
-  "glossary": {
-    "معرب": "kata yang akhirnya berubah",
-    "مبني": "kata yang akhirnya tetap",
-    "مضارع": "bentuk untuk masa kini atau masa depan",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "اسم إشارة": "kata tunjuk: “ini”, “itu”"
   }
 }

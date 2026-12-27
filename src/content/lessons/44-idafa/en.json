@@ -170,26 +170,5 @@
     "e4": "I love the **night** prayer.",
     "e5": "I passed by the house of **your sick brother**.",
     "e6": "I washed **my hands**."
-  },
-  "glossary": {
-    "مضاف": "the first noun in “X of Y”",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "مخفوض": "in the state of خفض",
-    "نعت": "adjective describing a noun",
-    "معطوف": "the word after “and, or, then …”",
-    "مبتدأ": "what we’re talking about",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "كسرة": "i vowel (ـِ)",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "واو": "the letter و as a sign",
-    "فعل مضارع": "verb for the present or future",
-    "اسم مخفوض": "noun after a preposition",
-    "ياء": "the letter ي as a sign"
   }
 }

@@ -159,26 +159,5 @@
     "e3": "My father came back **while the child was asleep**.",
     "e4": "I have a friend **who lives in the village**.",
     "e5": "I saw a generous man **helping the poor**."
-  },
-  "glossary": {
-    "نعت": "adjective describing a noun",
-    "حال": "how someone was at the time of the action",
-    "نكرة": "indefinite, like “a boy”",
-    "معرفة": "definite, like “the boy”",
-    "واو الحال": "the وَ that means “while”",
-    "خبر": "what we say about it",
-    "فعل ماضٍ": "past-tense verb",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "فعل مضارع": "verb for the present or future",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "فاعل": "doer",
-    "ضمة مقدرة": "an implied u vowel, not heard",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "خبر مقدم": "a خبر placed before its مبتدأ",
-    "مبتدأ مؤخر": "a مبتدأ placed after its خبر"
   }
 }

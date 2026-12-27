@@ -160,27 +160,5 @@
     "e3": "**Did** the boy succeed?",
     "e4": "**Write** the lesson!",
     "e5": "Zayd **did not** go out."
-  },
-  "glossary": {
-    "اسم": "noun, name, pronoun or adjective",
-    "فعل": "verb",
-    "حرف": "particle, such as “in” or “not”",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فعل مضارع": "verb for the present or future",
-    "حرف استفهام": "question particle",
-    "فعل أمر": "command, such as “write!”",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
-    "مجزوم": "in the state of جزم",
-    "سكون": "no vowel (ـْ)"
   }
 }

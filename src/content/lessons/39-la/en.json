@@ -151,28 +151,5 @@
     "e3": "**No two men** are here.",
     "e4": "In the house there is **neither bread nor milk**.",
     "e5": "**No believers** are losers."
-  },
-  "glossary": {
-    "حرف نفي للجنس": "“there is not a single …”",
-    "اسم «لا»": "what there is none of",
-    "خبر «لا»": "what is said about it",
-    "مبني": "a word whose ending stays fixed",
-    "نكرة": "indefinite, like “a boy”",
-    "مضاف": "the first noun in “X of Y”",
-    "منصوب": "in the state of نصب",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فتحة": "a vowel (ـَ)",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "ألف": "the letter ا as a sign",
-    "حرف نفي": "negative particle: “not”",
-    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
-    "حرف عطف": "joining word, such as “and”",
-    "معطوف": "the word after “and, or, then …”",
-    "واو": "the letter و as a sign"
   }
 }

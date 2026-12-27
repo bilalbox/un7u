@@ -210,30 +210,5 @@
     "e4": "I greeted the teachers **and the students**.",
     "e5": "It was not Khalid who came **but his brother**.",
     "e6": "He did not eat **or drink**."
-  },
-  "glossary": {
-    "معطوف": "the word after “and, or, then …”",
-    "معطوف عليه": "the word before “and, or, then …”",
-    "حرف عطف": "joining word, such as “and”",
-    "تابع": "a word that takes the case of the word before it",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "فعل أمر": "command, such as “write!”",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "ياء": "the letter ي as a sign",
-    "كسرة": "i vowel (ـِ)",
-    "حرف نفي": "negative particle: “not”",
-    "واو": "the letter و as a sign",
-    "حرف نفي وجزم": "“did not” (past negation), and it gives جزم",
-    "فعل مضارع": "verb for the present or future",
-    "مجزوم": "in the state of جزم",
-    "سكون": "no vowel (ـْ)"
   }
 }

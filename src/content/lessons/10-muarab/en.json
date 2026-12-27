@@ -168,22 +168,5 @@
     "e4": "**These people** arrived.",
     "e5": "I saw **these people**.",
     "e6": "I went **to these people**."
-  },
-  "glossary": {
-    "معرب": "a word whose ending changes",
-    "مبني": "a word whose ending stays fixed",
-    "مضارع": "the form for the present or future",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "اسم إشارة": "pointing word: “this”, “these”"
   }
 }

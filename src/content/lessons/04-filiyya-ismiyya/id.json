@@ -163,25 +163,14 @@
   ],
   "glossary": {
     "اسم": "kata benda atau kata sifat di sini",
-    "فعل": "kata kerja",
     "فاعل": "pelaku tindakan",
     "مفعول به": "orang atau benda yang dikenai tindakan",
-    "مبتدأ": "pokok pembicaraan",
-    "خبر": "keterangan tentang pokok pembicaraan",
     "مرفوع": "status yang di sini ditandai dengan ـُ atau ـٌ",
     "منصوب": "status yang di sini ditandai dengan ـَ atau ـً",
-    "ضمة": "harakat u (ـُ)",
-    "فتحة": "harakat a (ـَ)",
-    "مذكر": "maskulin",
-    "مؤنث": "feminin",
     "جملة": "kalimat",
     "جملة فعلية": "kalimat verbal: diawali kata kerja",
     "جملة اسمية": "kalimat nominal: di sini diawali pokok pembicaraan",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "مضارع": "bentuk kata kerja masa kini atau masa depan",
-    "خبر ثانٍ": "keterangan kedua tentang pokok yang sama",
-    "وَ": "dan"
+    "مضارع": "bentuk kata kerja masa kini atau masa depan"
   },
   "translations": {
     "e1": "Siswa itu **telah berhasil**.",

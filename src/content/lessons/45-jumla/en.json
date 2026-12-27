@@ -155,28 +155,5 @@
     "e3": "Has the traveller **arrived**?",
     "e4": "It was **the truth that I said**.",
     "e5": "The man used to **help people**."
-  },
-  "glossary": {
-    "جملة": "a verb with its doer, or a مبتدأ with its خبر",
-    "كلام": "in grammar: speech that is complete and makes sense",
-    "جملة اسمية": "sentence that begins with a noun",
-    "جملة فعلية": "sentence that begins with a verb",
-    "جملة كبرى": "a big sentence: its خبر is itself a sentence",
-    "جملة صغرى": "a small sentence that is the خبر of another",
-    "مبتدأ": "what we’re talking about",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مبتدأ ثان": "a second مبتدأ inside the خبر",
-    "خبر المبتدأ الثاني": "what is said about the second مبتدأ",
-    "فعل مضارع": "verb for the present or future",
-    "ضمة مقدرة": "an implied u vowel, not heard",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف استفهام": "question particle",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مفعول به مقدم": "whom or what was acted on, put first",
-    "اسم «كان»": "who or what the sentence is about, after كَانَ or a word like it"
   }
 }

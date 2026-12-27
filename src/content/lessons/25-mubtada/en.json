@@ -172,29 +172,5 @@
     "e4": "**The teacher explains** the lesson.",
     "e5": "**The city: its streets are beautiful.**",
     "e6": "In the room **there are guests**."
-  },
-  "glossary": {
-    "مبتدأ": "what we’re talking about",
-    "خبر": "what we say about it",
-    "شبه جملة": "a phrase of place or time, such as “in the house”",
-    "جملة فعلية": "sentence that begins with a verb",
-    "جملة اسمية": "sentence that begins with a noun",
-    "خبر مقدم": "a خبر placed before its مبتدأ",
-    "مبتدأ مؤخر": "a مبتدأ placed after its خبر",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "واو": "the letter و as a sign",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فعل مضارع": "verb for the present or future",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "مبتدأ أول": "the first مبتدأ: what the whole sentence is about",
-    "مبتدأ ثان": "a second مبتدأ inside the خبر",
-    "خبر المبتدأ الثاني": "what is said about the second مبتدأ"
   }
 }

@@ -1,0 +1,882 @@
+{
+  "جملة مفيدة": {
+    "en": "a sentence that expresses a complete thought",
+    "id": "kalimat yang menyampaikan gagasan utuh"
+  },
+  "فعل": {
+    "en": "verb",
+    "id": "kata kerja"
+  },
+  "فعل ماضٍ": {
+    "en": "past-tense verb",
+    "id": "kata kerja lampau"
+  },
+  "فعل مضارع": {
+    "en": "verb for the present or future",
+    "id": "kata kerja untuk masa kini atau masa depan"
+  },
+  "فعل أمر": {
+    "en": "command, such as “write!”",
+    "id": "kata perintah, seperti “tulislah!”"
+  },
+  "اسم": {
+    "en": "noun, name, pronoun or adjective",
+    "id": "kata benda, nama, kata ganti, atau kata sifat"
+  },
+  "فاعل": {
+    "en": "doer",
+    "id": "pelaku"
+  },
+  "مرفوع": {
+    "en": "in the state of رفع",
+    "id": "berstatus رفع"
+  },
+  "ضمة": {
+    "en": "u vowel (ـُ)",
+    "id": "harakat u (ـُ)"
+  },
+  "فتحة": {
+    "en": "a vowel (ـَ)",
+    "id": "harakat a (ـَ)"
+  },
+  "كسرة": {
+    "en": "i vowel (ـِ)",
+    "id": "harakat i (ـِ)"
+  },
+  "سكون": {
+    "en": "no vowel (ـْ)",
+    "id": "tanpa harakat (ـْ)"
+  },
+  "حرف خفض": {
+    "en": "preposition, such as “to” or “in”",
+    "id": "kata depan, seperti “ke” atau “di”"
+  },
+  "مخفوض": {
+    "en": "in the state of خفض",
+    "id": "berstatus خفض"
+  },
+  "مفعول به": {
+    "en": "direct object",
+    "id": "objek langsung"
+  },
+  "منصوب": {
+    "en": "in the state of نصب",
+    "id": "berstatus نصب"
+  },
+  "حرف عطف": {
+    "en": "joining word, such as “and”",
+    "id": "kata sambung, seperti “dan”"
+  },
+  "مبتدأ": {
+    "en": "what we’re talking about",
+    "id": "pokok pembicaraan"
+  },
+  "خبر": {
+    "en": "what we say about it",
+    "id": "keterangan tentang pokok pembicaraan"
+  },
+  "مذكر": {
+    "en": "masculine",
+    "id": "maskulin"
+  },
+  "مؤنث": {
+    "en": "feminine",
+    "id": "feminin"
+  },
+  "جملة": {
+    "en": "a verb with its doer, or a مبتدأ with its خبر",
+    "id": "kata kerja dengan pelakunya, atau مبتدأ dengan خبر"
+  },
+  "جملة فعلية": {
+    "en": "sentence that begins with a verb",
+    "id": "kalimat yang diawali kata kerja"
+  },
+  "جملة اسمية": {
+    "en": "sentence that begins with a noun",
+    "id": "kalimat yang diawali kata benda"
+  },
+  "مضارع": {
+    "en": "the form for the present or future",
+    "id": "bentuk untuk masa kini atau masa depan"
+  },
+  "خبر ثانٍ": {
+    "en": "another predicate for the same topic",
+    "id": "keterangan kedua tentang pokok yang sama"
+  },
+  "وَ": {
+    "en": "and",
+    "id": "dan"
+  },
+  "كلام": {
+    "en": "in grammar: speech that is complete and makes sense",
+    "id": "dalam nahwu: ucapan yang lengkap dan bermakna"
+  },
+  "لفظ": {
+    "en": "something spoken, made of letters’ sounds",
+    "id": "sesuatu yang diucapkan, terdiri atas bunyi huruf"
+  },
+  "مركب": {
+    "en": "made of two words or more",
+    "id": "terdiri atas dua kata atau lebih"
+  },
+  "مفرد": {
+    "en": "a single word, or singular",
+    "id": "satu kata, atau bentuk tunggal"
+  },
+  "مفيد": {
+    "en": "gives a complete meaning",
+    "id": "memberi makna yang lengkap"
+  },
+  "وضع": {
+    "en": "words the Arabs gave a meaning to",
+    "id": "kata yang diberi makna oleh orang Arab"
+  },
+  "خبر المبتدأ": {
+    "en": "what we say about the مبتدأ",
+    "id": "keterangan tentang مبتدأ"
+  },
+  "ظرف": {
+    "en": "word for time or place, such as “when”",
+    "id": "kata waktu atau tempat, seperti “ketika”"
+  },
+  "حرف": {
+    "en": "particle, such as “in” or “not”",
+    "id": "partikel, seperti “di” atau “tidak”"
+  },
+  "اسم مخفوض": {
+    "en": "noun after a preposition",
+    "id": "kata benda setelah kata depan"
+  },
+  "حرف استفهام": {
+    "en": "question particle",
+    "id": "partikel tanya"
+  },
+  "حرف نفي وجزم": {
+    "en": "particle of negation that gives جزم (such as لَمْ, لَمَّا)",
+    "id": "partikel penyangkalan yang menyebabkan جزم (seperti لَمْ, لَمَّا)"
+  },
+  "مجزوم": {
+    "en": "in the state of جزم",
+    "id": "berstatus جزم"
+  },
+  "خفض": {
+    "en": "the state after a preposition or in “X of Y”; basic sign ـِ",
+    "id": "status setelah kata depan atau kata kedua dalam “X Y”; tanda asalnya ـِ"
+  },
+  "تنوين": {
+    "en": "a final “n” sound: ـٌ ـً ـٍ",
+    "id": "bunyi “n” di akhir: ـٌ ـً ـٍ"
+  },
+  "حرف قسم": {
+    "en": "swearing particle: “by …”",
+    "id": "partikel sumpah: “demi …”"
+  },
+  "نعت": {
+    "en": "adjective describing a noun",
+    "id": "kata sifat yang menerangkan kata benda"
+  },
+  "ضمة مقدرة": {
+    "en": "an implied u vowel, not heard",
+    "id": "harakat u yang diperkirakan, tidak terdengar"
+  },
+  "مضاف إليه": {
+    "en": "the second noun in “X of Y”",
+    "id": "kata kedua dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)"
+  },
+  "حرف تحقيق": {
+    "en": "particle that confirms: “indeed”",
+    "id": "partikel penegas: “sungguh”"
+  },
+  "حرف استقبال": {
+    "en": "future particle: “will”",
+    "id": "partikel masa depan: “akan”"
+  },
+  "حرف تقليل": {
+    "en": "particle for “sometimes”",
+    "id": "partikel untuk “kadang-kadang”"
+  },
+  "واو": {
+    "en": "the letter و as a sign",
+    "id": "huruf و sebagai tanda"
+  },
+  "معرفة": {
+    "en": "definite, like “the boy”",
+    "id": "tentu, seperti “anak itu”"
+  },
+  "نكرة": {
+    "en": "indefinite, like “a boy”",
+    "id": "tak tentu, seperti “seorang anak”"
+  },
+  "ضمير": {
+    "en": "pronoun: “he”, “you”, “me”",
+    "id": "kata ganti: “dia”, “kamu”, “aku”"
+  },
+  "علم": {
+    "en": "a name, such as “Zayd”",
+    "id": "nama, seperti “Zaid”"
+  },
+  "مبهم": {
+    "en": "needs what follows to be clear: “this”, “who”",
+    "id": "perlu penjelas: “ini”, “yang”"
+  },
+  "اسم إشارة": {
+    "en": "pointing word: “this”, “these”",
+    "id": "kata tunjuk: “ini”, “itu”"
+  },
+  "اسم موصول": {
+    "en": "“the one who, what”",
+    "id": "“orang yang, apa yang”"
+  },
+  "مضاف": {
+    "en": "the first noun in “X of Y”",
+    "id": "kata pertama dalam gabungan kata benda “X Y” (seperti “pintu rumah” atau “cincin perak”)"
+  },
+  "معرب": {
+    "en": "a word whose ending changes",
+    "id": "kata yang akhirnya berubah"
+  },
+  "مبني": {
+    "en": "a word whose ending stays fixed",
+    "id": "kata yang akhirnya tetap"
+  },
+  "إعراب": {
+    "en": "a word’s ending changes with its job",
+    "id": "akhir kata berubah sesuai fungsinya"
+  },
+  "بناء": {
+    "en": "a word’s ending never changes",
+    "id": "akhir kata tidak pernah berubah"
+  },
+  "عامل": {
+    "en": "the word that causes an ending",
+    "id": "kata yang menyebabkan perubahan akhir kata"
+  },
+  "مقدر": {
+    "en": "implied: understood, not heard",
+    "id": "diperkirakan, tidak terdengar"
+  },
+  "تعذر": {
+    "en": "the ا cannot carry a vowel",
+    "id": "huruf ا tidak bisa berharakat"
+  },
+  "ثقل": {
+    "en": "the vowel would be hard to say",
+    "id": "harakatnya berat diucapkan"
+  },
+  "مناسبة": {
+    "en": "the ي of “my” needs a كسرة before it",
+    "id": "huruf ي (“-ku”) menuntut كسرة sebelumnya"
+  },
+  "في محل": {
+    "en": "in the place of رفع, نصب, خفض or جزم",
+    "id": "menempati posisi رفع, نصب, خفض, atau جزم"
+  },
+  "رفع": {
+    "en": "the state of doers and topics; basic sign ـُ",
+    "id": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ"
+  },
+  "نصب": {
+    "en": "the state of objects; basic sign ـَ",
+    "id": "status objek; tanda asalnya ـَ"
+  },
+  "جزم": {
+    "en": "a state of the فعل مضارع; basic sign ـْ",
+    "id": "status فعل مضارع; tanda asalnya ـْ"
+  },
+  "حرف نفي": {
+    "en": "negative particle: “not”",
+    "id": "partikel ingkar: “tidak”"
+  },
+  "جمع تكسير": {
+    "en": "plural that changes the word’s shape",
+    "id": "jamak yang mengubah bentuk katanya"
+  },
+  "جمع مؤنث سالم": {
+    "en": "regular feminine plural: ـَات",
+    "id": "jamak feminin beraturan: ـَات"
+  },
+  "نيابة": {
+    "en": "standing in for the basic sign",
+    "id": "menggantikan tanda asal"
+  },
+  "جمع مذكر سالم": {
+    "en": "regular masculine plural: ـُونَ",
+    "id": "jamak maskulin beraturan: ـُونَ"
+  },
+  "الأسماء الخمسة": {
+    "en": "five nouns, such as أَب and أَخ, that take letters as signs",
+    "id": "lima kata benda, seperti أَب dan أَخ, yang bertanda huruf"
+  },
+  "مثنى": {
+    "en": "dual: exactly two",
+    "id": "bentuk untuk dua"
+  },
+  "الأفعال الخمسة": {
+    "en": "five verb forms that end in ن, such as يَكْتُبُونَ",
+    "id": "lima bentuk kata kerja yang berakhiran ن, seperti يَكْتُبُونَ"
+  },
+  "ألف": {
+    "en": "the letter ا as a sign",
+    "id": "huruf ا sebagai tanda"
+  },
+  "ثبوت النون": {
+    "en": "the final ن stays",
+    "id": "huruf ن di akhir tetap ada"
+  },
+  "ناصب": {
+    "en": "a word that puts the verb in نصب, such as لَنْ",
+    "id": "kata yang membuat kata kerja berstatus نصب, seperti لَنْ"
+  },
+  "فتحة مقدرة": {
+    "en": "an implied a vowel, not heard",
+    "id": "harakat a yang diperkirakan, tidak terdengar"
+  },
+  "حرف مصدري": {
+    "en": "makes the verb after it act as a noun",
+    "id": "membuat kata kerja setelahnya berfungsi sebagai kata benda"
+  },
+  "ياء": {
+    "en": "the letter ي as a sign",
+    "id": "huruf ي sebagai tanda"
+  },
+  "حذف النون": {
+    "en": "the final ن is dropped",
+    "id": "huruf ن di akhir dibuang"
+  },
+  "لا ينصرف": {
+    "en": "takes no تنوين and uses ـَ for خفض",
+    "id": "tidak memiliki تنوين dan memakai ـَ untuk خفض"
+  },
+  "جازم": {
+    "en": "a word that puts the verb in جزم, such as لَمْ",
+    "id": "kata yang membuat kata kerja berstatus جزم, seperti لَمْ"
+  },
+  "صحيح الآخر": {
+    "en": "does not end in a weak letter",
+    "id": "tidak berakhir dengan huruf lemah"
+  },
+  "معتل الآخر": {
+    "en": "ends in a weak letter: ا و ي",
+    "id": "berakhir dengan huruf lemah: ا و ي"
+  },
+  "حرف علة": {
+    "en": "one of the weak letters ا و ي",
+    "id": "salah satu huruf lemah ا و ي"
+  },
+  "حذف حرف العلة": {
+    "en": "the final weak letter is dropped",
+    "id": "huruf lemah di akhir dibuang"
+  },
+  "حرف نهي": {
+    "en": "“do not …!”",
+    "id": "“jangan …!”"
+  },
+  "ظرف مكان": {
+    "en": "word that says where",
+    "id": "keterangan tempat: di mana"
+  },
+  "واو الجماعة": {
+    "en": "the و that means “they” or “you all”",
+    "id": "huruf و yang berarti “mereka” atau “kalian”"
+  },
+  "نون النسوة": {
+    "en": "the ن that means “they” or “you” for women",
+    "id": "huruf ن yang berarti “mereka” atau “kalian” untuk perempuan"
+  },
+  "أنيت": {
+    "en": "the letters أ ن ي ت that begin a مضارع",
+    "id": "huruf أ ن ي ت di awal مضارع"
+  },
+  "ظرف زمان": {
+    "en": "word that says when",
+    "id": "keterangan waktu: kapan"
+  },
+  "لام كي": {
+    "en": "the لِـ that gives a purpose: “in order to”",
+    "id": "huruf لِـ yang menyatakan tujuan: “untuk, agar”"
+  },
+  "لام الجحود": {
+    "en": "the لِـ after “was not”, for strong denial",
+    "id": "huruf لِـ setelah “tidaklah”, untuk penyangkalan kuat"
+  },
+  "اسم «كان»": {
+    "en": "who or what the sentence is about, after كَانَ or a word like it",
+    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  },
+  "حرف غاية": {
+    "en": "says “until”",
+    "id": "menunjukkan “sampai”"
+  },
+  "فعل الشرط": {
+    "en": "the “if” verb: the condition",
+    "id": "kata kerja syarat: bagian “jika”"
+  },
+  "جواب الشرط": {
+    "en": "the “then” verb: the result",
+    "id": "kata kerja jawaban: bagian “maka”"
+  },
+  "اسم شرط": {
+    "en": "“whoever, wherever, when”: a noun that opens a condition",
+    "id": "“siapa pun, di mana pun, kapan pun”: pembuka syarat"
+  },
+  "لام الأمر": {
+    "en": "the لِـ that means “let …!”",
+    "id": "huruf لِـ yang berarti “hendaklah”"
+  },
+  "حرف شرط": {
+    "en": "conditional particle: “if”",
+    "id": "partikel syarat: “jika”"
+  },
+  "ظاهر": {
+    "en": "an ordinary noun, not a pronoun",
+    "id": "kata benda biasa, bukan kata ganti"
+  },
+  "مضمر": {
+    "en": "a pronoun",
+    "id": "kata ganti"
+  },
+  "متصل": {
+    "en": "attached to the verb",
+    "id": "tersambung dengan kata kerja"
+  },
+  "ضمير مستتر": {
+    "en": "a pronoun understood, not said",
+    "id": "kata ganti yang tersirat, tidak diucapkan"
+  },
+  "بدل": {
+    "en": "a noun that replaces, specifies, or names part of the word before",
+    "id": "kata yang menggantikan, merinci, atau menyebut bagian dari kata sebelumnya"
+  },
+  "نائب فاعل": {
+    "en": "what the action was done to, when the doer is not named",
+    "id": "yang dikenai tindakan, ketika pelakunya tidak disebut"
+  },
+  "مبني للمجهول": {
+    "en": "passive: the doer is not mentioned",
+    "id": "pasif: pelaku tidak disebutkan"
+  },
+  "شبه جملة": {
+    "en": "a phrase of place or time, such as “in the house”",
+    "id": "frasa tempat atau waktu, seperti “di rumah”"
+  },
+  "خبر مقدم": {
+    "en": "a خبر placed before its مبتدأ",
+    "id": "خبر yang didahulukan"
+  },
+  "مبتدأ مؤخر": {
+    "en": "a مبتدأ placed after its خبر",
+    "id": "مبتدأ yang diakhirkan"
+  },
+  "مبتدأ أول": {
+    "en": "the first مبتدأ: what the whole sentence is about",
+    "id": "مبتدأ pertama: yang dibicarakan seluruh kalimat"
+  },
+  "مبتدأ ثان": {
+    "en": "a second مبتدأ inside the خبر",
+    "id": "مبتدأ kedua di dalam خبر"
+  },
+  "خبر المبتدأ الثاني": {
+    "en": "what is said about the second مبتدأ",
+    "id": "keterangan tentang مبتدأ kedua"
+  },
+  "ناسخ": {
+    "en": "changes the case of a مبتدأ and خبر",
+    "id": "mengubah status i‘rab مبتدأ dan خبر"
+  },
+  "خبر «كان»": {
+    "en": "what is said about it, after كَانَ or a word like it",
+    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+  },
+  "اسم «أصبح»": {
+    "en": "who or what the sentence is about, after كَانَ or a word like it",
+    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  },
+  "خبر «أصبح»": {
+    "en": "what is said about it, after كَانَ or a word like it",
+    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+  },
+  "اسم «ليس»": {
+    "en": "who or what the sentence is about, after كَانَ or a word like it",
+    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  },
+  "خبر «ليس»": {
+    "en": "what is said about it, after كَانَ or a word like it",
+    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+  },
+  "اسم «صار»": {
+    "en": "who or what the sentence is about, after كَانَ or a word like it",
+    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  },
+  "خبر «صار»": {
+    "en": "what is said about it, after كَانَ or a word like it",
+    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+  },
+  "خبر «كونوا»": {
+    "en": "what is said about it, after كَانَ or a word like it",
+    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+  },
+  "اسم «ما زال»": {
+    "en": "who or what the sentence is about, after كَانَ or a word like it",
+    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+  },
+  "حرف توكيد": {
+    "en": "particle that stresses the sentence",
+    "id": "partikel yang menegaskan kalimat"
+  },
+  "اسم «إنّ»": {
+    "en": "who or what the sentence is about, after إِنَّ or a word like it",
+    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+  },
+  "خبر «إنّ»": {
+    "en": "what is said about it, after إِنَّ or a word like it",
+    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+  },
+  "حرف تشبيه": {
+    "en": "“as if”: compares two things",
+    "id": "“seakan-akan”: membandingkan dua hal"
+  },
+  "اسم «كأنّ»": {
+    "en": "who or what the sentence is about, after إِنَّ or a word like it",
+    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+  },
+  "خبر «كأنّ»": {
+    "en": "what is said about it, after إِنَّ or a word like it",
+    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+  },
+  "حرف ترج": {
+    "en": "“perhaps”: hopes for something possible",
+    "id": "“semoga, mungkin”: mengharapkan hal yang mungkin"
+  },
+  "اسم «لعلّ»": {
+    "en": "who or what the sentence is about, after إِنَّ or a word like it",
+    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+  },
+  "خبر «لعلّ»": {
+    "en": "what is said about it, after إِنَّ or a word like it",
+    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+  },
+  "حرف استدراك": {
+    "en": "“but”: corrects what was said before",
+    "id": "“tetapi”: mengoreksi ucapan sebelumnya"
+  },
+  "اسم «لكنّ»": {
+    "en": "who or what the sentence is about, after إِنَّ or a word like it",
+    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+  },
+  "خبر «لكنّ»": {
+    "en": "what is said about it, after إِنَّ or a word like it",
+    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+  },
+  "حرف تمن": {
+    "en": "“if only”: wishes for something far off",
+    "id": "“andai saja”: menginginkan hal yang jauh"
+  },
+  "اسم «ليت»": {
+    "en": "who or what the sentence is about, after إِنَّ or a word like it",
+    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+  },
+  "خبر «ليت»": {
+    "en": "what is said about it, after إِنَّ or a word like it",
+    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+  },
+  "مفعول به أول": {
+    "en": "the first object: whom or what it is about",
+    "id": "objek pertama: siapa atau apa yang dibicarakan"
+  },
+  "مفعول به ثان": {
+    "en": "the second object of a verb that takes two",
+    "id": "objek kedua pada kata kerja yang membutuhkan dua objek"
+  },
+  "منعوت": {
+    "en": "the noun being described",
+    "id": "kata benda yang diterangkan"
+  },
+  "تابع": {
+    "en": "a word that takes the case of the word before it",
+    "id": "kata yang mengikuti status i‘rab kata sebelumnya"
+  },
+  "نعت حقيقي": {
+    "en": "describes the noun before it",
+    "id": "menerangkan kata benda sebelumnya"
+  },
+  "نعت سببي": {
+    "en": "describes something of the noun before it, such as his father",
+    "id": "menerangkan sesuatu yang terkait dengan kata sebelumnya, seperti ayahnya"
+  },
+  "معطوف": {
+    "en": "the word after “and, or, then …”",
+    "id": "kata setelah “dan, atau, kemudian …”"
+  },
+  "معطوف عليه": {
+    "en": "the word before “and, or, then …”",
+    "id": "kata sebelum “dan, atau, kemudian …”"
+  },
+  "توكيد": {
+    "en": "makes the word before it firm: “himself”, “all of it”",
+    "id": "menegaskan kata sebelumnya: “sendiri”, “seluruhnya”"
+  },
+  "توكيد لفظي": {
+    "en": "the same word said again",
+    "id": "kata yang sama diulang"
+  },
+  "توكيد معنوي": {
+    "en": "“himself” or “all of them”, to rule out a mistake",
+    "id": "“sendiri” atau “semuanya”, untuk mencegah salah paham"
+  },
+  "حرف جواب": {
+    "en": "answers a question: “yes”",
+    "id": "menjawab pertanyaan: “ya”"
+  },
+  "مبدل منه": {
+    "en": "the word that the بدل replaces",
+    "id": "kata yang digantikan بدل"
+  },
+  "بدل كل من كل": {
+    "en": "the same person or thing, named again",
+    "id": "orang atau hal yang sama, disebut lagi"
+  },
+  "بدل بعض من كل": {
+    "en": "a part of what was just named",
+    "id": "sebagian dari yang baru disebut"
+  },
+  "بدل اشتمال": {
+    "en": "something that belongs to it, but is not a part of it",
+    "id": "sesuatu yang terkait dengannya, tetapi bukan bagiannya"
+  },
+  "بدل غلط": {
+    "en": "corrects a slip of the tongue",
+    "id": "meralat salah ucap"
+  },
+  "مفعول به مقدم": {
+    "en": "whom or what was acted on, put first",
+    "id": "objek yang didahulukan"
+  },
+  "فاعل مؤخر": {
+    "en": "who did the action, put later",
+    "id": "pelaku yang disebut kemudian"
+  },
+  "مصدر": {
+    "en": "a noun that names an action: “patience”, “writing”",
+    "id": "kata benda yang menamai perbuatan: “kesabaran”, “penulisan”"
+  },
+  "مفعول مطلق": {
+    "en": "the verb’s own action, named as a noun: “with real joy”",
+    "id": "nama perbuatan kata kerjanya sendiri: “dengan sungguh gembira”"
+  },
+  "حال": {
+    "en": "how someone was at the time of the action",
+    "id": "keadaan seseorang saat perbuatan terjadi"
+  },
+  "صاحب الحال": {
+    "en": "whose state is described",
+    "id": "orang atau benda yang dijelaskan keadaannya"
+  },
+  "في محل نصب حال": {
+    "en": "a clause in the accusative position of a حال",
+    "id": "klausa yang menempati posisi nasab sebagai حال"
+  },
+  "تمييز": {
+    "en": "says what or in what respect: “twenty **books**”",
+    "id": "menjelaskan apa atau dalam hal apa: “dua puluh **buku**”"
+  },
+  "تمييز الذات": {
+    "en": "makes a word clear: twenty what?",
+    "id": "memperjelas satu kata: dua puluh apa?"
+  },
+  "تمييز النسبة": {
+    "en": "makes a sentence clear: in what respect?",
+    "id": "memperjelas kalimat: dalam hal apa?"
+  },
+  "مستثنى": {
+    "en": "the one left out: “except **Zayd**”",
+    "id": "yang dikecualikan: “kecuali **Zaid**”"
+  },
+  "مستثنى منه": {
+    "en": "the group from which one is left out",
+    "id": "kelompok asal yang dikecualikan"
+  },
+  "تام": {
+    "en": "the group is mentioned",
+    "id": "kelompoknya disebutkan"
+  },
+  "موجب": {
+    "en": "there is no “not”",
+    "id": "tanpa kata “tidak”"
+  },
+  "منفي": {
+    "en": "there is a “not”",
+    "id": "dengan kata “tidak”"
+  },
+  "حرف استثناء": {
+    "en": "“except”",
+    "id": "“kecuali”"
+  },
+  "أداة حصر": {
+    "en": "“only”: with a “not” before it",
+    "id": "“hanya”: setelah kata “tidak”"
+  },
+  "فعل ماضٍ جامد": {
+    "en": "a past verb with only one form",
+    "id": "kata kerja lampau yang hanya punya satu bentuk"
+  },
+  "حرف نفي للجنس": {
+    "en": "“there is not a single …”",
+    "id": "“tidak ada satu pun …”"
+  },
+  "اسم «لا»": {
+    "en": "what there is none of",
+    "id": "hal yang dinyatakan tidak ada"
+  },
+  "خبر «لا»": {
+    "en": "what is said about it",
+    "id": "keterangan tentangnya"
+  },
+  "منادى": {
+    "en": "the person called: “O **Zayd**!”",
+    "id": "orang yang dipanggil: “Wahai **Zaid**!”"
+  },
+  "حرف نداء": {
+    "en": "calling particle: “O …”",
+    "id": "partikel panggilan: “wahai …”"
+  },
+  "نكرة مقصودة": {
+    "en": "a common noun for someone you have in mind",
+    "id": "kata benda umum untuk orang tertentu yang dimaksud"
+  },
+  "شبيه بالمضاف": {
+    "en": "a word completed by what follows, without إضافة",
+    "id": "kata yang maknanya dilengkapi kata setelahnya, tanpa إضافة"
+  },
+  "مفعول لأجله": {
+    "en": "the reason: “out of fear”",
+    "id": "alasan: “karena takut”"
+  },
+  "مفعول معه": {
+    "en": "what someone goes along with: “along the river”",
+    "id": "sesuatu yang menyertai: “menyusuri sungai”"
+  },
+  "واو المعية": {
+    "en": "the وَ that means “with, along”",
+    "id": "huruf وَ yang berarti “bersama, menyusuri”"
+  },
+  "للابتداء": {
+    "en": "where it starts: “from”",
+    "id": "tempat mulai: “dari”"
+  },
+  "للانتهاء": {
+    "en": "where it ends: “to”",
+    "id": "tempat berakhir: “ke, sampai”"
+  },
+  "الملك": {
+    "en": "who owns it: “belongs to”",
+    "id": "pemiliknya: “milik”"
+  },
+  "التشبيه": {
+    "en": "what it is like: “like”",
+    "id": "kemiripan: “seperti”"
+  },
+  "الاستعانة": {
+    "en": "what helps you do it: “with” a pen",
+    "id": "alat yang membantu: “dengan” pena"
+  },
+  "القسم": {
+    "en": "swearing: “by …”",
+    "id": "sumpah: “demi …”"
+  },
+  "جملة كبرى": {
+    "en": "a big sentence: its خبر is itself a sentence",
+    "id": "kalimat besar: خبر di dalamnya juga berupa kalimat"
+  },
+  "جملة صغرى": {
+    "en": "a small sentence that is the خبر of another",
+    "id": "kalimat kecil yang menjadi خبر dalam kalimat lain"
+  },
+  "محل": {
+    "en": "a place that a single word could take",
+    "id": "tempat yang bisa diisi satu kata"
+  },
+  "لا محل لها": {
+    "en": "no single word could stand in its place",
+    "id": "tidak ada satu kata yang bisa menggantikannya"
+  },
+  "ابتدائية": {
+    "en": "begins the talk",
+    "id": "mengawali pembicaraan"
+  },
+  "صلة الموصول": {
+    "en": "the clause that completes “the one who …”",
+    "id": "klausa pelengkap “orang yang …”"
+  },
+  "معترضة": {
+    "en": "a remark put in the middle",
+    "id": "sisipan di tengah kalimat"
+  },
+  "مفسرة": {
+    "en": "says what the word before it meant",
+    "id": "menjelaskan maksud kata sebelumnya"
+  },
+  "جواب القسم": {
+    "en": "what is sworn: “by Allah, **I will …**”",
+    "id": "isi sumpah: “demi Allah, **aku akan …**”"
+  },
+  "واو الحال": {
+    "en": "the وَ that means “while”",
+    "id": "huruf وَ yang berarti “sedangkan, ketika”"
+  },
+  "متعلق": {
+    "en": "the word that a phrase belongs to",
+    "id": "kata tempat frasa bergantung"
+  },
+  "موصولة": {
+    "en": "“what, the thing that”",
+    "id": "“apa yang”"
+  },
+  "شرطية": {
+    "en": "“if, whatever”",
+    "id": "“jika, apa pun yang”"
+  },
+  "استفهامية": {
+    "en": "“what?”",
+    "id": "“apa?”"
+  },
+  "تعجبية": {
+    "en": "“how …!”",
+    "id": "“alangkah …!”"
+  },
+  "نافية": {
+    "en": "“not”",
+    "id": "“tidak”"
+  },
+  "مصدرية": {
+    "en": "makes the verb after it act as a noun",
+    "id": "membuat kata kerja setelahnya berfungsi sebagai kata benda"
+  },
+  "كافة": {
+    "en": "stops إِنَّ from working: “only”",
+    "id": "menghentikan pengaruh إِنَّ: “hanyalah”"
+  },
+  "زائدة": {
+    "en": "only makes the meaning stronger",
+    "id": "hanya menguatkan makna"
+  },
+  "مخففة": {
+    "en": "a lighter form of a word with شدّة",
+    "id": "bentuk ringan dari kata yang bertasydid"
+  },
+  "فجائية": {
+    "en": "“and suddenly there was …”",
+    "id": "“tiba-tiba ada …”"
+  },
+  "حينية": {
+    "en": "“when …”",
+    "id": "“ketika …”"
+  },
+  "حرف امتناع لوجود": {
+    "en": "“if it were not for …”",
+    "id": "“seandainya bukan karena …”"
+  },
+  "حرف امتناع لامتناع": {
+    "en": "“if … had …” (but it did not)",
+    "id": "“seandainya …” (padahal tidak)"
+  }
+}

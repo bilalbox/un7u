@@ -167,28 +167,5 @@
     "e3": "**This** is **the manager’s car**.",
     "e4": "**The one who** succeeded came.",
     "e5": "I saw **a man**, and **the man** recognised me."
-  },
-  "glossary": {
-    "معرفة": "definite, like “the boy”",
-    "نكرة": "indefinite, like “a boy”",
-    "ضمير": "pronoun: “he”, “you”, “me”",
-    "علم": "a name, such as “Zayd”",
-    "مبهم": "needs what follows to be clear: “this”, “who”",
-    "اسم إشارة": "pointing word: “this”, “these”",
-    "اسم موصول": "“the one who, what”",
-    "مضاف": "the first noun in “X of Y”",
-    "مبتدأ": "what we’re talking about",
-    "خبر المبتدأ": "what we say about the مبتدأ",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "نعت": "adjective describing a noun",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)"
   }
 }

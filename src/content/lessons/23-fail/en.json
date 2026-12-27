@@ -161,26 +161,5 @@
     "e4": "**We walked** to the river.",
     "e5": "The husband **made** the food.",
     "e6": "**This** guest came in."
-  },
-  "glossary": {
-    "فاعل": "doer",
-    "ظاهر": "an ordinary noun, not a pronoun",
-    "مضمر": "a pronoun",
-    "متصل": "attached to the verb",
-    "ضمير مستتر": "a pronoun understood, not said",
-    "مرفوع": "in the state of رفع",
-    "فعل ماضٍ": "past-tense verb",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "واو": "the letter و as a sign",
-    "ألف": "the letter ا as a sign",
-    "حرف خفض": "preposition, such as “to” or “in”",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "مبتدأ": "what we’re talking about",
-    "بدل": "a noun that replaces, specifies, or names part of the word before"
   }
 }

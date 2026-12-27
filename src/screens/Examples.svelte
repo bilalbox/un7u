@@ -1,5 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte';
+  import { resolveGlossary } from '../content';
   import Example from '../components/Example.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
@@ -84,6 +85,7 @@
     <ul>
       {#each found.slice(0, limit) as { key, lesson, example, texts } (key)}
         {const { content, locale } = $derived(texts[shownLocale()]!)}
+        {const lessonGlossary = $derived(resolveGlossary(lesson, locale, content.glossary))}
         {const closed = $derived(progress.closedBy(key))}
         <li>
           <details bind:open={() => open[key] ?? false, (v) => (open[key] = v)}>
@@ -102,7 +104,7 @@
                     {example}
                     glosses={content.glosses?.[example.id]}
                     translation={content.translations?.[example.id]}
-                    glossary={content.glossary}
+                    glossary={lessonGlossary}
                     known={example.words.map((w) => isKnown(lesson, w.text, snap.words))}
                     glossLang={locale}
                     closed

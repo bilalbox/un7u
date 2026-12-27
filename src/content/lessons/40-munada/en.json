@@ -173,22 +173,5 @@
     "e4": "**O anyone who is lazy**, be careful!",
     "e5": "**O you who are reading** a book, come here!",
     "e6": "**O Muslims**, be patient!"
-  },
-  "glossary": {
-    "منادى": "the person called: “O **Zayd**!”",
-    "حرف نداء": "calling particle: “O …”",
-    "علم": "a name, such as “Zayd”",
-    "نكرة مقصودة": "a common noun for someone you have in mind",
-    "شبيه بالمضاف": "a word completed by what follows, without إضافة",
-    "مضاف": "the first noun in “X of Y”",
-    "مبني": "a word whose ending stays fixed",
-    "في محل": "in the place of رفع, نصب, خفض or جزم",
-    "منصوب": "in the state of نصب",
-    "فعل أمر": "command, such as “write!”",
-    "فتحة": "a vowel (ـَ)",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "مفعول به": "direct object"
   }
 }

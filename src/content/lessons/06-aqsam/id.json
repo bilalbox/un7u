@@ -160,27 +160,5 @@
     "e3": "**Apakah** anak laki-laki itu berhasil?",
     "e4": "**Tulislah** pelajaran itu!",
     "e5": "Zaid **tidak** keluar."
-  },
-  "glossary": {
-    "اسم": "kata benda, nama, kata ganti, atau kata sifat",
-    "فعل": "kata kerja",
-    "حرف": "partikel, seperti “di” atau “tidak”",
-    "فعل ماضٍ": "kata kerja lampau",
-    "فاعل": "pelaku",
-    "مرفوع": "berstatus رفع",
-    "ضمة": "harakat u (ـُ)",
-    "حرف خفض": "kata depan, seperti “ke” atau “di”",
-    "اسم مخفوض": "kata benda setelah kata depan",
-    "مخفوض": "berstatus خفض",
-    "كسرة": "harakat i (ـِ)",
-    "فعل مضارع": "kata kerja untuk masa kini atau masa depan",
-    "حرف استفهام": "partikel tanya",
-    "فعل أمر": "kata perintah, seperti “tulislah!”",
-    "مفعول به": "objek langsung",
-    "منصوب": "berstatus نصب",
-    "فتحة": "harakat a (ـَ)",
-    "حرف نفي وجزم": "“tidak” (untuk lampau), dan menyebabkan جزم",
-    "مجزوم": "berstatus جزم",
-    "سكون": "tanpa harakat (ـْ)"
   }
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { drills, getLesson, lessons, loadExplanation, locales } from '../src/content';
+import { drills, getLesson, glossary, lessons, loadExplanation, locales, resolveGlossary } from '../src/content';
 import type { Word, Branch, SummaryBlock } from '../src/content/types';
 import { catalog } from '../src/lib/catalog';
 import type { Fade } from '../src/lib/irab';
@@ -166,18 +166,35 @@ describe.each(lessons.map((l) => [l.id, l] as const))('%s', (_id, lesson) => {
 describe.each(['en', 'id'] as const)('explanations in %s', (locale) => {
   it.each(lessons)('$id explains each example and question', async (lesson) => {
     const { content } = await loadExplanation(lesson.id, locale);
+    const resolved = resolveGlossary(lesson, locale, content.glossary);
+    expect(lesson.terms?.length).toBeGreaterThan(0);
+    for (const t of lesson.terms!) {
+      expect(glossary[t]?.en).toBeTruthy();
+      expect(glossary[t]?.id).toBeTruthy();
+    }
+    if (lesson.unit > 1 || !lesson.early) {
+      expect(content.glossary).toBeUndefined();
+    } else if (content.glossary) {
+      for (const [k, v] of Object.entries(content.glossary)) {
+        expect(lesson.terms).toContain(k);
+        expect(v).not.toBe(glossary[k]?.[locale]);
+      }
+    }
     for (const { id } of lesson.questions) expect(content.questions?.[id], id).toBeDefined();
     for (const { id, words } of lesson.examples) {
       expect(content.translations?.[id], id).toMatch(/\*\*.+\*\*/);
       for (const word of words) {
         const guide = word.guide!;
-        expect(content.glossary?.[guide[0]], word.text).toBeTruthy();
+        expect(lesson.terms, word.text).toContain(guide[0]);
+        expect(resolved?.[guide[0]], word.text).toBeTruthy();
         expect(word.irab).toContain(guide[0]);
         if (guide.length === 4) {
           const [, status, marker, suffix] = guide;
           expect(word.irab).toContain(status);
-          expect(content.glossary?.[status]).toBeTruthy();
-          expect(content.glossary?.[marker]).toBeTruthy();
+          expect(lesson.terms).toContain(status);
+          expect(resolved?.[status]).toBeTruthy();
+          expect(lesson.terms).toContain(marker);
+          expect(resolved?.[marker]).toBeTruthy();
           expect(word.text.endsWith(suffix), word.text).toBe(true);
         }
       }
@@ -256,7 +273,7 @@ describe('matn', () => {
 
 it('can say جر for every خفض', async () => {
   const explained = await Promise.all(lessons.map((l) => loadExplanation(l.id, 'ar')));
-  const text = JSON.stringify([lessons.map(({ matn, ...rest }) => rest), explained, drills]);
+  const text = JSON.stringify([lessons.map(({ matn, ...rest }) => rest), explained, drills, glossary]);
   expect(text).toContain('خفض');
   expect(bare(toJarr(text))).not.toMatch(/خفض|خفوض|خافض/);
   // The two terms are never set against each other, which would read as "جر is جر".

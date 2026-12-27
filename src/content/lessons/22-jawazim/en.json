@@ -193,30 +193,5 @@
     "e4": "**If you are patient, you will succeed.**",
     "e5": "**Whoever seeks** knowledge **will find it**.",
     "e6": "**Wherever you all go, you will find** good."
-  },
-  "glossary": {
-    "جازم": "a word that puts the verb in جزم, such as لَمْ",
-    "مجزوم": "in the state of جزم",
-    "فعل الشرط": "the “if” verb: the condition",
-    "جواب الشرط": "the “then” verb: the result",
-    "اسم شرط": "“whoever, wherever, when”: a noun that opens a condition",
-    "لام الأمر": "the لِـ that means “let …!”",
-    "حرف نفي وجزم": "“not (yet)”, and it gives جزم",
-    "فعل مضارع": "verb for the present or future",
-    "سكون": "no vowel (ـْ)",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "مفعول به": "direct object",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "اسم مخفوض": "noun after a preposition",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "حرف نهي": "“do not …!”",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "حرف شرط": "conditional particle: “if”",
-    "مبتدأ": "what we’re talking about",
-    "حذف النون": "the final ن is dropped"
   }
 }

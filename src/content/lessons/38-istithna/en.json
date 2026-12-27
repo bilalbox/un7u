@@ -173,28 +173,5 @@
     "e3": "**Only the hardworking one** succeeded.",
     "e4": "I ate the food **except the bread**.",
     "e5": "I visited the schools **except one**."
-  },
-  "glossary": {
-    "مستثنى": "the one left out: “except **Zayd**”",
-    "مستثنى منه": "the group from which one is left out",
-    "تام": "the group is mentioned",
-    "موجب": "there is no “not”",
-    "منفي": "there is a “not”",
-    "حرف استثناء": "“except”",
-    "أداة حصر": "“only”: with a “not” before it",
-    "فعل ماضٍ": "past-tense verb",
-    "فاعل": "doer",
-    "مرفوع": "in the state of رفع",
-    "ضمة": "u vowel (ـُ)",
-    "منصوب": "in the state of نصب",
-    "فتحة": "a vowel (ـَ)",
-    "حرف نفي": "negative particle: “not”",
-    "بدل": "a noun that replaces, specifies, or names part of the word before",
-    "مفعول به": "direct object",
-    "مضاف إليه": "the second noun in “X of Y”",
-    "مخفوض": "in the state of خفض",
-    "كسرة": "i vowel (ـِ)",
-    "حرف مصدري": "makes the verb after it act as a noun",
-    "فعل ماضٍ جامد": "a past verb with only one form"
   }
 }
