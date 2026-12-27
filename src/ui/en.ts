@@ -54,8 +54,11 @@ export const en: Strings = {
   unlock: (n) => `To open the other words (${n}), complete:`,
   listComma: ', ',
   drillsLocked: 'No words are open yet',
+  lessonDrillLocked: 'No passage words for this lesson are open yet. Complete the other lessons they need first.',
   drillDone: 'The words you have practised will come back in review with fewer vowel marks.',
   drillAgain: 'Practise again',
+  practiseLesson: 'Practise in passages',
+  backToLesson: 'Back to the lesson',
   readParsing: 'See the إعراب of the passages',
   prompts: {
     irab: 'What is the إعراب of the marked word?',

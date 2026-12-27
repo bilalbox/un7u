@@ -51,8 +51,11 @@ export const ar = {
   unlock: (n: string) => `لتفتح كلمات أخرى (${n})، أتمّ:`,
   listComma: '، ',
   drillsLocked: 'لم تُفتح كلمات بعد',
+  lessonDrillLocked: 'لم تُفتح كلمات هذا الدرس في النصوص بعد. أتمّ الدروس الأخرى التي تحتاج إليها أولًا.',
   drillDone: 'ستعود إليك الكلمات التي أعربتها في المراجعة بتشكيل أقل.',
   drillAgain: 'تدريب آخر',
+  practiseLesson: 'تدرّب في النصوص',
+  backToLesson: 'إلى الدرس',
   readParsing: 'راجع إعراب النصوص',
   /** Questions made from the examples and drill passages. */
   prompts: {

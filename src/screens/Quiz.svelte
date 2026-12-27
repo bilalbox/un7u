@@ -11,7 +11,7 @@
   import TopBar from '../components/TopBar.svelte';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
-  import { openPracticeSession, type PracticeSession, type SessionMode } from '../lib/session';
+  import { openLessonDrillCount, openPracticeSession, type PracticeSession, type SessionMode } from '../lib/session';
   import { backToArabic, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { dirOf } from '../lib/text';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
@@ -51,6 +51,8 @@
     switch (mode.kind) {
       case 'lesson':
         return term(mode.lesson.title);
+      case 'lesson-drill':
+        return term(mode.lesson.title);
       case 'drill':
         return ui.collections[mode.collection];
       case 'free':
@@ -62,14 +64,24 @@
     }
   });
 
-  const emptyNote = $derived(
-    mode.kind === 'drill' ? ui.drillsLocked : mode.kind === 'practice' ? ui.practiseNone : ui.reviewEmpty,
-  );
+  const emptyNote = $derived.by(() => {
+    switch (mode.kind) {
+      case 'drill':
+        return ui.drillsLocked;
+      case 'lesson-drill':
+        return ui.lessonDrillLocked;
+      case 'practice':
+        return ui.practiseNone;
+      default:
+        return ui.reviewEmpty;
+    }
+  });
 
   const doneNote = $derived.by(() => {
     if (!session) return '';
     switch (mode.kind) {
       case 'drill':
+      case 'lesson-drill':
         return ui.drillDone;
       case 'free':
         return ui.tryDone;
@@ -86,6 +98,7 @@
   const item = $derived(queue?.current);
   const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
   const following = $derived(mode.kind === 'lesson' ? nextLesson(mode.lesson.id) : undefined);
+  const openDrillCount = $derived(mode.kind === 'lesson' ? openLessonDrillCount(mode.lesson, progress) : 0);
 
   async function onanswer(attempt: QuestionAttempt) {
     if (!session || !attempt.result) return;
@@ -134,7 +147,7 @@
       <h1>{title}</h1>
       <p class="note">{emptyNote}</p>
       <a class="button" href={session.backPath ? `#${session.backPath}` : '#home'}>
-        {session.backPath.startsWith('examples') ? ui.backToExamples : ui.home}
+        {session.backPath.startsWith('examples') ? ui.backToExamples : session.backPath.startsWith('lesson-') ? ui.backToLesson : ui.home}
       </a>
     {:else if item}
       <TopBar label={title} done={queue.solved} total={queue.total} back={session.backPath} />
@@ -191,6 +204,9 @@
           {#if session.passed && following}
             <a class="button" href="#lesson-{following.id}"><span><Mixed text={ui.nextLesson(following.title)} /></span></a>
           {/if}
+          {#if session.passed && openDrillCount > 0}
+            <a class="button quiet" href="#drill-lesson-{mode.lesson.id}">{ui.practiseLesson}</a>
+          {/if}
           <button class={['button', session.passed && following && 'quiet']} onclick={restart}>{ui.again}</button>
           {#if !session.passed}<a class="button quiet" href="#lesson-{mode.lesson.id}">{ui.lessonAgain}</a>{/if}
         {:else if mode.kind === 'practice' || mode.kind === 'free'}
@@ -198,6 +214,9 @@
           {#if session.backPath.startsWith('examples')}<a class="button quiet" href="#{session.backPath}">{ui.backToExamples}</a>{/if}
         {:else if mode.kind === 'drill'}
           <button class="button" onclick={restart}>{ui.drillAgain}</button>
+        {:else if mode.kind === 'lesson-drill'}
+          <button class="button" onclick={restart}>{ui.drillAgain}</button>
+          <a class="button quiet" href="#lesson-{mode.lesson.id}">{ui.backToLesson}</a>
         {/if}
         <a class={['button', mode.kind !== 'review' && 'quiet']} href="#home">{ui.home}</a>
         {#if session.passages.length}

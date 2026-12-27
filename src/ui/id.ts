@@ -54,8 +54,11 @@ export const id: Strings = {
   unlock: (n) => `Untuk membuka kata lainnya (${n}), selesaikan:`,
   listComma: ', ',
   drillsLocked: 'Belum ada kata yang terbuka',
+  lessonDrillLocked: 'Belum ada kata teks yang terbuka untuk pelajaran ini. Selesaikan dulu pelajaran lain yang dibutuhkannya.',
   drillDone: 'Kata-kata yang sudah Anda إعراب akan muncul lagi dalam ulangan dengan harakat yang lebih sedikit.',
   drillAgain: 'Latihan lagi',
+  practiseLesson: 'Latih dalam teks',
+  backToLesson: 'Kembali ke pelajaran',
   readParsing: 'Lihat إعراب teks-teksnya',
   prompts: {
     irab: 'Apa إعراب kata yang ditandai?',

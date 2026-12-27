@@ -9,6 +9,7 @@
   import TopBar from '../components/TopBar.svelte';
   import { progress } from '../lib/progress.svelte';
   import { go } from '../lib/router.svelte';
+  import { openLessonDrillCount } from '../lib/session';
   import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { bare } from '../lib/text';
   import { isKnown, wordsToAsk } from '../lib/words';
@@ -22,6 +23,10 @@
     return loadExplanations(lesson.id, pageLocales());
   });
   const snap = $derived(progress.snapshot());
+  const lessonProgress = $derived(snap.lessons.get(lesson.id));
+  const canDrillLesson = $derived(
+    Boolean(lessonProgress?.done && lessonProgress.mastery < 1 && openLessonDrillCount(lesson, progress) > 0),
+  );
 
   let step = $state(untrack(() => progress.snapshot().lessons.get(lesson.id)?.step ?? 0));
   let area = $state<HTMLElement>();
@@ -154,6 +159,9 @@
         <button class="button" onclick={() => (at === 0 ? start() : move(at + 1))}>{at === 0 ? ui.start : ui.next}</button>
       {/if}
       {#if at === 0}
+        {#if canDrillLesson}
+          <a class="button quiet" href="#drill-lesson-{lesson.id}">{ui.practiseLesson}</a>
+        {/if}
         <button class="button quiet" onclick={() => go(`quiz-${lesson.id}`)}>{ui.testOut}</button>
         <p class="test-out">{ui.testOutNote}</p>
       {:else}

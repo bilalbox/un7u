@@ -75,6 +75,8 @@
     </main>
   {:else if at.name === 'lesson'}
     <Lesson {lesson} />
+  {:else if at.name === 'lesson-drill'}
+    <Quiz mode={{ kind: 'lesson-drill', lesson }} />
   {:else}
     <Quiz mode={{ kind: 'lesson', lesson }} />
   {/if}

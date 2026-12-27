@@ -1,9 +1,10 @@
 import { describe, expect, it, vi } from 'vitest';
 import { getLesson } from '../src/content';
+import { catalog } from '../src/lib/catalog';
 import { openLearnerProgress } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
 import { examplesPath, parseHash, practicePath, tryFoundPath } from '../src/lib/router.svelte';
-import { createRetryQueue, createWarmUpSession, openPracticeSession } from '../src/lib/session';
+import { buildLessonDrill, createRetryQueue, createWarmUpSession, openLessonDrillCount, openPracticeSession } from '../src/lib/session';
 import { vocabulary } from '../src/lib/words';
 import { wholePercent } from '../src/ui';
 
@@ -86,6 +87,82 @@ describe('PracticeSession lifecycle', () => {
   });
 });
 
+describe('lesson-targeted i\'rab drill', () => {
+  it('enforces the strict prerequisite gate and caps at 4 words per passage and 10 items total', async () => {
+    const progress = await openLearnerProgress({ curriculum: appCurriculum });
+    const hal = getLesson('hal')!;
+
+    expect(openLessonDrillCount(hal, progress)).toBe(0);
+    expect(buildLessonDrill(hal, { progress, harakat: 'fade' })).toEqual([]);
+
+    progress.record({ type: 'quiz', lessonId: 'nasb-fatha', share: 1 });
+    progress.record({ type: 'quiz', lessonId: 'hal', share: 1 });
+
+    expect(openLessonDrillCount(hal, progress)).toBeGreaterThanOrEqual(10);
+    const session = await openPracticeSession(
+      { kind: 'lesson-drill', lesson: hal },
+      { progress, harakat: 'fade', locales: ['ar'], rng: () => 0.3 },
+    );
+
+    expect(session.queue.total).toBe(10);
+    expect(session.backPath).toBe('lesson-hal');
+    const perPassage = new Map<string, number>();
+    for (const item of session.queue.queue) {
+      expect(item.key.startsWith('drill/')).toBe(true);
+      expect(item.early).toBeUndefined();
+      const wordIndex = Number(item.key.split('/')[2]);
+      expect(item.passage?.words[wordIndex]?.needs).toContain('hal');
+      const pid = item.passage!.id;
+      perPassage.set(pid, (perPassage.get(pid) ?? 0) + 1);
+    }
+    for (const count of perPassage.values()) {
+      expect(count).toBeLessThanOrEqual(4);
+    }
+  });
+
+  it('caps small-pool lessons naturally without padding', async () => {
+    const progress = await openLearnerProgress({ curriculum: appCurriculum });
+    const tamyiz = getLesson('tamyiz')!;
+    progress.record({ type: 'quiz', lessonId: 'nasb-fatha', share: 1 });
+    progress.record({ type: 'quiz', lessonId: 'tamyiz', share: 1 });
+
+    expect(openLessonDrillCount(tamyiz, progress)).toBe(6);
+    const items = buildLessonDrill(tamyiz, { progress, harakat: 'fade', rng: () => 0.2 });
+    expect(items).toHaveLength(6);
+    expect(items.every((item) => item.key.startsWith('drill/'))).toBe(true);
+  });
+
+  it('keeps Unit 2-3 lessons locked until their syntactic-role lessons are passed', async () => {
+    const progress = await openLearnerProgress({ curriculum: appCurriculum });
+    const jazm = getLesson('jazm')!;
+    progress.record({ type: 'quiz', lessonId: 'jazm', share: 1 });
+
+    expect(openLessonDrillCount(jazm, progress)).toBe(0);
+    expect(buildLessonDrill(jazm, { progress, harakat: 'fade' })).toEqual([]);
+
+    progress.record({ type: 'quiz', lessonId: 'jawazim', share: 1 });
+    expect(openLessonDrillCount(jazm, progress)).toBeGreaterThan(10);
+    expect(buildLessonDrill(jazm, { progress, harakat: 'fade', rng: () => 0.4 })).toHaveLength(10);
+  });
+
+  it('places passages with due (missed) words ahead of unseen words', async () => {
+    const progress = await openLearnerProgress({ curriculum: appCurriculum });
+    const hal = getLesson('hal')!;
+    progress.record({ type: 'quiz', lessonId: 'nasb-fatha', share: 1 });
+    progress.record({ type: 'quiz', lessonId: 'hal', share: 1 });
+
+    const baseline = buildLessonDrill(hal, { progress, harakat: 'fade', rng: () => 0.5 });
+    const target = baseline.at(-1)!;
+    expect(target.passage!.id).not.toBe(baseline[0]!.passage!.id);
+
+    // Mark that word missed (due <= now, rank = 0) and rebuild with the same RNG
+    progress.record({ type: 'answer', key: target.key, correct: false });
+    const prioritized = buildLessonDrill(hal, { progress, harakat: 'fade', rng: () => 0.5 });
+    expect(prioritized[0]!.passage!.id).toBe(target.passage!.id);
+    expect(catalog.drillKeysForLesson('hal')).toContain(target.key);
+  });
+});
+
 describe('WarmUpSession', () => {
   it('records first-try word results only and invokes onStep on advance', async () => {
     const progress = await openLearnerProgress({ curriculum: appCurriculum });
@@ -117,5 +194,14 @@ describe('hash route parsing with query', () => {
     expect(parseHash(`#${tryFoundPath('الله')}`)).toEqual({ name: 'try', from: 'found', query: 'الله' });
     expect(parseHash('#practice')).toEqual({ name: 'practice', query: '' });
     expect(parseHash('#try-quran')).toEqual({ name: 'try', from: 'quran', query: '' });
+  });
+
+  it('parses #drill-lesson-<id> without colliding with lesson, quiz, or collection drills', () => {
+    expect(parseHash('#drill-lesson-hal')).toEqual({ name: 'lesson-drill', id: 'hal' });
+    expect(parseHash('#lesson-hal')).toEqual({ name: 'lesson', id: 'hal' });
+    expect(parseHash('#quiz-hal')).toEqual({ name: 'quiz', id: 'hal' });
+    expect(parseHash('#drill-quran')).toEqual({ name: 'drill', collection: 'quran' });
+    expect(parseHash('#drill-hadith')).toEqual({ name: 'drill', collection: 'hadith' });
+    expect(parseHash('#drill-hikam')).toEqual({ name: 'drill', collection: 'hikam' });
   });
 });

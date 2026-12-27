@@ -3,6 +3,7 @@ import { getLesson, lessons } from '../src/content';
 import { catalog } from '../src/lib/catalog';
 import { createClock, openLearnerProgress, PASS, type LearnerProgress, type ProgressCurriculum } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
+import { openPracticeSession } from '../src/lib/session';
 import { wholePercent } from '../src/ui';
 
 const first = getLesson('fil-fail')!;
@@ -83,6 +84,41 @@ describe('mastery of a lesson', () => {
     expect(before.lessons.get('fil-fail')!.mastery).toBe(0);
     expect(progress.snapshot().lessons.get('fil-fail')!.mastery).toBe(1);
     expect(progress.snapshot().overallMastery).toBeCloseTo(1 / lessons.length);
+  });
+  it('reaches full mastery through lesson-drill sessions across Leitner days', async () => {
+    const { clock, progress, know, masteryOf } = await fresh();
+    const halIndex = lessons.findIndex((l) => l.id === 'hal');
+    for (const lesson of lessons.slice(0, halIndex + 1)) {
+      progress.record({ type: 'quiz', lessonId: lesson.id, share: 1 });
+    }
+    know(written(hal));
+    expect(masteryOf(progress, hal.id)).toBe(0.5);
+    expect(progress.snapshot().lessons.get(hal.id)!.status).toBe('done');
+
+    const runDrill = async () => {
+      let session = await openPracticeSession(
+        { kind: 'lesson-drill', lesson: hal },
+        { progress, harakat: 'fade', locales: ['ar'], rng: () => 0.3 },
+      );
+      while (!session.queue.done) {
+        session = session.answer(true).advance();
+      }
+      return session;
+    };
+
+    const firstRun = await runDrill();
+    expect(firstRun.queue.total).toBe(10);
+    expect(masteryOf(progress, hal.id)).toBeGreaterThan(0.5);
+    await runDrill();
+
+    for (const wait of [1, 3]) {
+      clock.advanceDays(wait);
+      await runDrill();
+      await runDrill();
+    }
+
+    expect(masteryOf(progress, hal.id)).toBe(1);
+    expect(progress.snapshot().lessons.get(hal.id)!.status).toBe('mastered');
   });
 });
 

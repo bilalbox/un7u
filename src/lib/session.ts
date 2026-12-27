@@ -6,7 +6,7 @@
  * - Mastery growth computation, passages-met collection, and centralized step hooks
  */
 import { drills, lessons } from '../content';
-import type { Collection, Lesson, Locale, Passage, VocabWord } from '../content/types';
+import type { Collection, DrillWord, Lesson, Locale, Passage, VocabWord } from '../content/types';
 import { catalog } from './catalog';
 import { loadIndex, passageIndex, searchExamples } from './examples';
 import type { Fade } from './irab';
@@ -136,7 +136,16 @@ export function buildPracticeQuiz(keys: readonly string[] | null, deps: SessionB
   return cat.spread(cat.shuffle(picked, deps.rng).sort((a, b) => rank(a) - rank(b)).slice(0, PRACTICE_SIZE), deps.rng);
 }
 
-export function buildDrillQuiz(collection: Collection, deps: SessionBuildDeps): Item[] {
+const isOpenDrillWord = (word: DrillWord, progress: LearnerProgress, lessonId?: string): boolean =>
+  Boolean(word.role) &&
+  (!lessonId || (word.needs?.includes(lessonId) ?? false)) &&
+  progress.missingFor(word).length === 0;
+
+function packOpenDrillPassages(
+  pool: readonly { collection: Collection; passage: Passage }[],
+  deps: SessionBuildDeps,
+  lessonId?: string,
+): Item[] {
   const cat = deps.catalog ?? catalog;
   const snap = deps.progress.snapshot();
   const levelOf = fadeOf(deps);
@@ -144,21 +153,24 @@ export function buildDrillQuiz(collection: Collection, deps: SessionBuildDeps): 
     deps.progress.question(cat.keyOf({ kind: 'drill', passageId: p.id, wordIndex: n })).rank;
 
   const candidates = cat
-    .shuffle(drills[collection], deps.rng)
-    .map((passage) => {
-      const open = passage.words.flatMap((w, n) =>
-        w.role && deps.progress.missingFor(w).length === 0 ? [n] : [],
-      );
-      if (!open.length) return { passage, best: 99, words: [] as number[] };
+    .shuffle(pool, deps.rng)
+    .map(({ collection, passage }) => {
+      const open = passage.words.flatMap((w, n) => (isOpenDrillWord(w, deps.progress, lessonId) ? [n] : []));
+      if (!open.length) return { collection, passage, best: 99, words: [] as number[] };
       const best = Math.min(...open.map((n) => rank(passage, n)));
       const words = open.filter((n) => rank(passage, n) === best);
-      return { passage, best, words: cat.shuffle(words, deps.rng).slice(0, PER_PASSAGE).sort((a, b) => a - b) };
+      return {
+        collection,
+        passage,
+        best,
+        words: cat.shuffle(words, deps.rng).slice(0, PER_PASSAGE).sort((a, b) => a - b),
+      };
     })
     .filter((c) => c.words.length > 0)
     .sort((a, b) => a.best - b.best || b.words.length - a.words.length);
 
   const items: Item[] = [];
-  for (const { passage, words } of candidates) {
+  for (const { collection, passage, words } of candidates) {
     if (items.length && items.length + words.length > DRILL_SIZE) continue;
     for (const n of words) {
       const key = cat.keyOf({ kind: 'drill', passageId: passage.id, wordIndex: n });
@@ -174,6 +186,32 @@ export function buildDrillQuiz(collection: Collection, deps: SessionBuildDeps): 
     if (items.length >= DRILL_SIZE) break;
   }
   return items;
+}
+
+/** Counts how many Drill Passage words needing `lesson` currently have all prerequisites done. */
+export function openLessonDrillCount(lesson: Lesson, progress: LearnerProgress): number {
+  let count = 0;
+  for (const list of Object.values(drills)) {
+    for (const passage of list) {
+      for (const w of passage.words) {
+        if (isOpenDrillWord(w, progress, lesson.id)) count++;
+      }
+    }
+  }
+  return count;
+}
+
+export function buildDrillQuiz(collection: Collection, deps: SessionBuildDeps): Item[] {
+  const pool = drills[collection].map((passage) => ({ collection, passage }));
+  return packOpenDrillPassages(pool, deps);
+}
+
+/** Builds up to DRILL_SIZE (10) i'rab items from unlocked Drill Passage words needing `lesson`. */
+export function buildLessonDrill(lesson: Lesson, deps: SessionBuildDeps): Item[] {
+  const pool = (Object.entries(drills) as [Collection, Passage[]][]).flatMap(([collection, list]) =>
+    list.map((passage) => ({ collection, passage })),
+  );
+  return packOpenDrillPassages(pool, deps, lesson.id);
 }
 
 export function buildFreeDrill(
@@ -221,6 +259,7 @@ export function buildFreeDrill(
 
 export type SessionMode =
   | { readonly kind: 'lesson'; readonly lesson: Lesson }
+  | { readonly kind: 'lesson-drill'; readonly lesson: Lesson }
   | { readonly kind: 'review' }
   | { readonly kind: 'drill'; readonly collection: Collection }
   | { readonly kind: 'free'; readonly from: Collection | 'found'; readonly query?: string }
@@ -239,13 +278,13 @@ export interface PracticeSessionDeps extends SessionBuildDeps {
   readonly onStep?: () => void;
 }
 
-export type BackPath = '' | 'drills' | 'examples' | `examples?q=${string}`;
+export type BackPath = '' | 'drills' | 'examples' | `examples?q=${string}` | `lesson-${string}`;
 
 export interface PracticeSession {
   readonly mode: SessionMode;
   readonly queue: RetryQueue<Item>;
   readonly before: ProgressSnapshot;
-  /** Back route path (`''` for home, `'drills'`, or `'examples'` / `'examples?q=...'`). */
+  /** Back route path (`''` for home, `'drills'`, `'lesson-<id>'`, or `'examples'` / `'examples?q=...'`). */
   readonly backPath: BackPath;
   /** Unique Drill Passages met during this session. */
   readonly passages: readonly Passage[];
@@ -266,6 +305,8 @@ async function buildItemsForMode(mode: SessionMode, deps: PracticeSessionDeps): 
   switch (mode.kind) {
     case 'lesson':
       return buildLessonQuiz(mode.lesson, deps);
+    case 'lesson-drill':
+      return buildLessonDrill(mode.lesson, deps);
     case 'review':
       return buildReviewQuiz(deps);
     case 'drill':
@@ -295,6 +336,7 @@ async function buildItemsForMode(mode: SessionMode, deps: PracticeSessionDeps): 
 }
 
 function backPathOf(mode: SessionMode): BackPath {
+  if (mode.kind === 'lesson-drill') return `lesson-${mode.lesson.id}`;
   if (mode.kind === 'practice') {
     const q = mode.query?.trim() ?? '';
     return q ? `examples?q=${encodeURIComponent(q)}` : 'examples';
