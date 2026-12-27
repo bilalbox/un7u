@@ -1,7 +1,7 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createClock, openLearnerProgress } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
-import { createMemoryStorage } from '../src/lib/storage';
+import { createBrowserStorage, createMemoryStorage, type StorageChange } from '../src/lib/storage';
 
 describe('Storage seam & Learner Progress durability', () => {
   it('hydrates and persists across sessions through the In-Memory Adapter', async () => {
@@ -88,5 +88,445 @@ describe('Storage seam & Learner Progress durability', () => {
     expect(progress.durable).toBe(false);
     expect(errors).toHaveLength(1);
     expect(progress.question('fil-fail/q3').box).toBe(1);
+  });
+});
+
+// ---------------------------------------------------------------- Fake Browser Substrates
+
+interface FakeLocalStorageOptions {
+  seed?: Record<string, string>;
+  throwOnGet?: Error | ((key: string) => Error | undefined);
+  throwOnSet?: Error | ((key: string, value: string) => Error | undefined);
+}
+
+function createFakeLocalStorage(options: FakeLocalStorageOptions = {}) {
+  const data = new Map<string, string>(Object.entries(options.seed ?? {}));
+
+  const api: globalThis.Storage & { dump: () => Record<string, string> } = {
+    get length() {
+      return data.size;
+    },
+    clear() {
+      data.clear();
+    },
+    key(index: number) {
+      return [...data.keys()][index] ?? null;
+    },
+    getItem(key: string) {
+      if (options.throwOnGet instanceof Error) throw options.throwOnGet;
+      const err = options.throwOnGet?.(key);
+      if (err) throw err;
+      return data.get(key) ?? null;
+    },
+    setItem(key: string, value: string) {
+      if (options.throwOnSet instanceof Error) throw options.throwOnSet;
+      const err = options.throwOnSet?.(key, value);
+      if (err) throw err;
+      data.set(key, value);
+    },
+    removeItem(key: string) {
+      data.delete(key);
+    },
+    dump() {
+      return Object.fromEntries(data);
+    },
+  };
+  return api;
+}
+
+interface FakeIndexedDBOptions {
+  openMode?: 'ok' | 'error' | 'blocked';
+  seed?: Record<string, readonly Record<string, unknown>[]>;
+}
+
+function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
+  const stores = new Map<string, Map<string, Record<string, unknown>>>();
+  for (const [storeName, records] of Object.entries(options.seed ?? {})) {
+    const map = new Map<string, Record<string, unknown>>();
+    for (const r of records) map.set(String(r.key), { ...r });
+    stores.set(storeName, map);
+  }
+
+  let upgraded = stores.size > 0;
+  let nextWriteError: Error | null = null;
+  let openedName: string | null = null;
+  let openedVersion: number | null = null;
+
+  const db = {
+    createObjectStore(name: string) {
+      if (!stores.has(name)) stores.set(name, new Map());
+      return {} as IDBObjectStore;
+    },
+    transaction(storeNames: string | string[], mode: IDBTransactionMode = 'readonly') {
+      const names = typeof storeNames === 'string' ? [storeNames] : storeNames;
+      const staged = new Map<string, Map<string, Record<string, unknown>>>();
+      for (const name of names) {
+        const live = stores.get(name) ?? new Map<string, Record<string, unknown>>();
+        staged.set(name, new Map([...live.entries()].map(([k, v]) => [k, { ...v }])));
+      }
+
+      const tx: {
+        error: Error | null;
+        oncomplete: (() => void) | null;
+        onerror: (() => void) | null;
+        onabort: (() => void) | null;
+        objectStore: (name: string) => {
+          getAll: () => unknown;
+          put: (value: Record<string, unknown>) => void;
+          clear: () => void;
+        };
+      } = {
+        error: null,
+        oncomplete: null,
+        onerror: null,
+        onabort: null,
+        objectStore(name: string) {
+          const target = staged.get(name) ?? new Map<string, Record<string, unknown>>();
+          return {
+            getAll() {
+              const req: {
+                result: unknown;
+                error: Error | null;
+                onsuccess: (() => void) | null;
+                onerror: (() => void) | null;
+              } = {
+                result: undefined,
+                error: null,
+                onsuccess: null,
+                onerror: null,
+              };
+              queueMicrotask(() => {
+                const live = stores.get(name);
+                req.result = live ? [...live.values()].map((v) => ({ ...v })) : [];
+                req.onsuccess?.();
+              });
+              return req;
+            },
+            put(value: Record<string, unknown>) {
+              target.set(String(value.key), { ...value });
+            },
+            clear() {
+              target.clear();
+            },
+          };
+        },
+      };
+
+      if (mode === 'readwrite') {
+        queueMicrotask(() => {
+          if (nextWriteError) {
+            const err = nextWriteError;
+            nextWriteError = null;
+            tx.error = err;
+            tx.onerror?.();
+            return;
+          }
+          for (const [name, map] of staged) stores.set(name, map);
+          tx.oncomplete?.();
+        });
+      }
+
+      return tx as unknown as IDBTransaction;
+    },
+  };
+
+  const factory = {
+    open(name: string, version = 1) {
+      openedName = name;
+      openedVersion = version;
+      const req: {
+        result: unknown;
+        error: Error | null;
+        onupgradeneeded: (() => void) | null;
+        onsuccess: (() => void) | null;
+        onerror: (() => void) | null;
+        onblocked: (() => void) | null;
+      } = {
+        result: db,
+        error: null,
+        onupgradeneeded: null,
+        onsuccess: null,
+        onerror: null,
+        onblocked: null,
+      };
+      queueMicrotask(() => {
+        if (options.openMode === 'blocked') {
+          req.onblocked?.();
+          return;
+        }
+        if (options.openMode === 'error') {
+          req.error = new Error('IndexedDB open failed');
+          req.onerror?.();
+          return;
+        }
+        if (!upgraded) {
+          upgraded = true;
+          req.onupgradeneeded?.();
+        }
+        req.onsuccess?.();
+      });
+      return req as unknown as IDBOpenDBRequest;
+    },
+  } as unknown as IDBFactory;
+
+  return {
+    factory,
+    failNextWrite(err: Error = new Error('QuotaExceededError')) {
+      nextWriteError = err;
+    },
+    dumpStore(name: string): Record<string, unknown>[] {
+      return [...(stores.get(name)?.values() ?? [])].map((v) => ({ ...v }));
+    },
+    get opened() {
+      return { name: openedName, version: openedVersion };
+    },
+  };
+}
+
+describe('Browser Adapter (createBrowserStorage)', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it('persists and reads back all 5 buckets across ADR-0001 substrates', async () => {
+    const ls = createFakeLocalStorage();
+    const idb = createFakeIndexedDB();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+
+    const s1 = createBrowserStorage();
+    const questions = [{ key: 'fil-fail/q1', box: 2, due: 1000, seen: 2, right: 2 }];
+    const lessons = [{ key: 'fil-fail', best: 0.9, step: 3, updated: 500 }];
+    const words = { talib: 'known' as const };
+    const hints = ['choice', 'help-exists'];
+    const settings = { version: 2, locale: 'ar', localeChosen: true };
+
+    await s1.write({ put: { questions, lessons } });
+    await s1.write({ replace: { words, hints, settings } });
+
+    expect(idb.opened).toEqual({ name: 'nahw', version: 1 });
+    expect(idb.dumpStore('questions')).toEqual(questions);
+    expect(idb.dumpStore('lessons')).toEqual(lessons);
+    expect(ls.dump()).toEqual({
+      'nahw-words': JSON.stringify(words),
+      'nahw-hints': JSON.stringify(hints),
+      'nahw-settings': JSON.stringify(settings),
+    });
+    expect(s1.durable).toBe(true);
+
+    const s2 = createBrowserStorage();
+    const readBack = await s2.read(['questions', 'lessons', 'words', 'hints', 'settings']);
+    expect(readBack).toEqual({ questions, lessons, words, hints, settings });
+    expect(s2.durable).toBe(true);
+  });
+
+  it('treats corrupt JSON in localStorage as empty without dropping durability', async () => {
+    const ls = createFakeLocalStorage({
+      seed: {
+        'nahw-words': '{bad',
+        'nahw-settings': '{bad',
+      },
+    });
+    const idb = createFakeIndexedDB();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+
+    const storage = createBrowserStorage();
+    const readBack = await storage.read(['words', 'hints', 'settings']);
+
+    expect(readBack).toEqual({ words: {}, hints: [], settings: undefined });
+    expect(storage.durable).toBe(true);
+  });
+
+  it('marks durable false and notifies listeners on localStorage SecurityError', async () => {
+    const blockedGet = createFakeLocalStorage({
+      throwOnGet: new DOMException('Blocked', 'SecurityError'),
+    });
+    vi.stubGlobal('localStorage', blockedGet);
+    vi.stubGlobal('indexedDB', createFakeIndexedDB().factory);
+
+    const s1 = createBrowserStorage();
+    const changes: boolean[] = [];
+    s1.onDurabilityChange((d) => changes.push(d));
+
+    const res = await s1.read(['words']);
+    expect(res.words).toEqual({});
+    expect(s1.durable).toBe(false);
+    expect(changes).toEqual([false]);
+
+    const blockedSet = createFakeLocalStorage({
+      throwOnSet: new DOMException('Blocked', 'SecurityError'),
+    });
+    vi.stubGlobal('localStorage', blockedSet);
+
+    const s2 = createBrowserStorage();
+    await expect(s2.write({ replace: { settings: { locale: 'en' } } })).resolves.toBeUndefined();
+    expect(s2.durable).toBe(false);
+  });
+
+  it('returns empty arrays and marks durable false when IndexedDB is blocked or missing', async () => {
+    vi.stubGlobal('localStorage', createFakeLocalStorage());
+    vi.stubGlobal('indexedDB', createFakeIndexedDB({ openMode: 'blocked' }).factory);
+
+    const blockedStorage = createBrowserStorage();
+    const blockedRead = await blockedStorage.read(['questions', 'lessons']);
+    expect(blockedRead).toEqual({ questions: [], lessons: [] });
+    expect(blockedStorage.durable).toBe(false);
+
+    vi.stubGlobal('indexedDB', undefined);
+
+    const missingStorage = createBrowserStorage();
+    const missingRead = await missingStorage.read(['questions', 'lessons']);
+    expect(missingRead).toEqual({ questions: [], lessons: [] });
+    expect(missingStorage.durable).toBe(false);
+  });
+
+  it('rolls back localStorage changes during cross-substrate replace when IndexedDB aborts', async () => {
+    const seedQuestions = [{ key: 'fil-fail/q1', box: 1, due: 100, seen: 1, right: 1 }];
+    const seedLessons = [{ key: 'fil-fail', best: 0.9, step: 0, updated: 42 }];
+    const seedWords = JSON.stringify({ talib: 'known' });
+    const seedHints = JSON.stringify(['choice']);
+
+    const ls = createFakeLocalStorage({
+      seed: {
+        'nahw-words': seedWords,
+        'nahw-hints': seedHints,
+      },
+    });
+    const idb = createFakeIndexedDB({
+      seed: {
+        questions: seedQuestions,
+        lessons: seedLessons,
+      },
+    });
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+
+    const storage = createBrowserStorage();
+    idb.failNextWrite(new Error('QuotaExceededError'));
+
+    await expect(
+      storage.write({ replace: { questions: [], lessons: [], words: {}, hints: [] } }),
+    ).rejects.toThrow('QuotaExceededError');
+
+    expect(ls.dump()).toEqual({
+      'nahw-words': seedWords,
+      'nahw-hints': seedHints,
+    });
+    expect(idb.dumpStore('questions')).toEqual(seedQuestions);
+    expect(idb.dumpStore('lessons')).toEqual(seedLessons);
+  });
+});
+
+describe('LearnerProgress backup validation & queue ordering', () => {
+  it('rejects malformed backups without altering existing state', async () => {
+    const storage = createMemoryStorage({
+      questions: [{ key: 'fil-fail/q3', box: 1, due: 100, seen: 1, right: 1 }],
+      lessons: [{ key: 'fil-fail', best: 0.9, step: 1, updated: 10 }],
+      words: { talib: 'known' },
+      hints: ['choice'],
+    });
+    const progress = await openLearnerProgress({ storage, curriculum: appCurriculum });
+
+    const invalidPayloads = [
+      '{broken',
+      JSON.stringify({ app: 'other', version: 1, questions: [], lessons: [] }),
+      JSON.stringify({ app: 'nahw', version: 2, questions: [], lessons: [] }),
+      JSON.stringify({ app: 'nahw', version: 1, questions: {}, lessons: [] }),
+      JSON.stringify({ app: 'nahw', version: 1, questions: [], lessons: {} }),
+    ];
+
+    for (const payload of invalidPayloads) {
+      await expect(progress.importBackup(payload)).resolves.toBe(false);
+    }
+
+    expect(progress.question('fil-fail/q3')).toMatchObject({ box: 1, seen: 1, right: 1 });
+    expect(progress.snapshot().lessons.get('fil-fail')?.best).toBe(0.9);
+    expect(progress.snapshot().words.get('talib')).toBe('known');
+    expect(progress.snapshot().hints.has('choice')).toBe(true);
+    expect(storage.peek().lessons).toEqual([{ key: 'fil-fail', best: 0.9, step: 1, updated: 10 }]);
+  });
+
+  it('filters out invalid question and lesson records while importing valid ones', async () => {
+    const storage = createMemoryStorage();
+    const progress = await openLearnerProgress({ storage, curriculum: appCurriculum });
+
+    const backup = JSON.stringify({
+      app: 'nahw',
+      version: 1,
+      questions: [
+        { key: 'fil-fail/q3', box: 2, due: 500, seen: 3, right: 2 },
+        { box: 1, due: 100, seen: 1, right: 1 }, // missing key
+        { key: 42, box: 1, due: 100, seen: 1, right: 1 }, // non-string key
+        { key: 'fil-fail/q4', box: null, due: 100, seen: 1, right: 1 }, // NaN/Infinity serialized as null
+        { key: 'fil-fail/q5', box: 1, due: '100', seen: 1, right: 1 }, // non-number field
+      ],
+      lessons: [
+        { key: 'fil-fail', best: 0.85, step: 2, updated: 123 },
+        { best: 1, step: 0, updated: 1 }, // missing key
+        { key: 'hal', best: null, step: 0, updated: 1 }, // non-finite number (null)
+        { key: 'fail', best: '0.9', step: 0, updated: 1 }, // non-number field
+      ],
+      words: { talib: 'known' },
+      hints: ['help-exists'],
+    });
+
+    await expect(progress.importBackup(backup)).resolves.toBe(true);
+
+    expect(progress.question('fil-fail/q3')).toMatchObject({ box: 2, seen: 3, right: 2 });
+    expect(progress.question('fil-fail/q4').seen).toBe(0);
+    expect(progress.question('fil-fail/q5').seen).toBe(0);
+    expect(progress.snapshot().lessons.get('fil-fail')?.best).toBe(0.85);
+    expect(progress.snapshot().lessons.get('hal')?.visited).toBe(false);
+    expect(progress.snapshot().lessons.get('fail')?.visited).toBe(false);
+    expect(storage.peek().questions).toEqual([{ key: 'fil-fail/q3', box: 2, due: 500, seen: 3, right: 2 }]);
+    expect(storage.peek().lessons).toEqual([{ key: 'fil-fail', best: 0.85, step: 2, updated: 123 }]);
+  });
+
+  it('serializes record() and reset() in strict FIFO queue order', async () => {
+    const inner = createMemoryStorage();
+    let releaseFirstPut!: () => void;
+    const firstPutGate = new Promise<void>((resolve) => {
+      releaseFirstPut = resolve;
+    });
+    let putCount = 0;
+    let replaceCalled = false;
+
+    const storage: typeof inner = {
+      get durable() {
+        return inner.durable;
+      },
+      onDurabilityChange: (listener) => inner.onDurabilityChange(listener),
+      read: (buckets) => inner.read(buckets),
+      requestPersistence: () => inner.requestPersistence(),
+      peek: () => inner.peek(),
+      failNext: (op, err) => inner.failNext(op, err),
+      setDurable: (d) => inner.setDurable(d),
+      async write(change: StorageChange): Promise<void> {
+        if ('put' in change && putCount === 0) {
+          putCount++;
+          await firstPutGate;
+        }
+        if ('replace' in change) replaceCalled = true;
+        return inner.write(change);
+      },
+    };
+
+    const progress = await openLearnerProgress({ storage, curriculum: appCurriculum });
+
+    progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+    const resetDone = progress.reset();
+
+    await Promise.resolve();
+    await Promise.resolve();
+    expect(replaceCalled).toBe(false);
+
+    releaseFirstPut();
+    await resetDone;
+
+    expect(replaceCalled).toBe(true);
+    expect(storage.peek().questions).toEqual([]);
+    expect(progress.question('fil-fail/q3')).toMatchObject({ box: 0, seen: 0, right: 0 });
+    expect(progress.snapshot().dueKeys).toEqual([]);
   });
 });

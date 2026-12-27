@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getLesson, lessons } from '../src/content';
 import { catalog } from '../src/lib/catalog';
-import { createClock, openLearnerProgress, type LearnerProgress } from '../src/lib/progress';
+import { createClock, openLearnerProgress, PASS, type LearnerProgress, type ProgressCurriculum } from '../src/lib/progress';
 import { appCurriculum } from '../src/lib/progress.svelte';
 import { wholePercent } from '../src/ui';
 
@@ -88,4 +88,100 @@ describe('mastery of a lesson', () => {
 
 it('shows any start as at least 1%, and 100% only when full', () => {
   expect([0, 0.0003, 0.29, 0.999, 1].map(wholePercent)).toEqual([0, 1, 29, 99, 100]);
+});
+
+describe('progression helpers', () => {
+  it('preserves highest best score and done status across lower quiz retries', async () => {
+    const { progress } = await fresh();
+
+    progress.record({ type: 'quiz', lessonId: 'fil-fail', share: 0.9 });
+    expect(progress.snapshot().lessons.get('fil-fail')).toMatchObject({ best: 0.9, done: true });
+
+    progress.record({ type: 'quiz', lessonId: 'fil-fail', share: 0.5 });
+    expect(progress.snapshot().lessons.get('fil-fail')).toMatchObject({ best: 0.9, done: true });
+  });
+
+  it('tracks currentLesson resume, wrap-around, and completion fallback', async () => {
+    const { clock, progress } = await fresh();
+    const firstLesson = lessons[0]!;
+    const thirdLesson = lessons[2]!;
+    const lastLesson = lessons.at(-1)!;
+
+    expect(progress.snapshot().currentLesson.id).toBe(firstLesson.id);
+
+    clock.advanceMs(1000);
+    progress.record({ type: 'step', lessonId: thirdLesson.id, step: 1 });
+    expect(progress.snapshot().currentLesson.id).toBe(thirdLesson.id);
+
+    clock.advanceMs(1000);
+    progress.record({ type: 'quiz', lessonId: lastLesson.id, share: PASS });
+    expect(progress.snapshot().currentLesson.id).toBe(firstLesson.id);
+
+    for (const lesson of lessons) {
+      clock.advanceMs(1000);
+      progress.record({ type: 'quiz', lessonId: lesson.id, share: 1 });
+    }
+    expect(progress.snapshot().currentLesson.id).toBe(firstLesson.id);
+  });
+
+  it('ranks nextUnlock by smallest missing-lesson set and earliest max lesson index', async () => {
+    const { progress } = await fresh();
+
+    const initialUnlock = progress.snapshot().nextUnlock;
+    expect(initialUnlock).not.toBeNull();
+    expect(initialUnlock!.lessons).toHaveLength(1);
+    expect(initialUnlock!.words).toBeGreaterThan(0);
+
+    for (const lesson of initialUnlock!.lessons) {
+      progress.record({ type: 'quiz', lessonId: lesson.id, share: 1 });
+    }
+
+    const next = progress.snapshot().nextUnlock;
+    expect(next).not.toBeNull();
+    expect(next!.lessons.map((l) => l.id)).not.toEqual(initialUnlock!.lessons.map((l) => l.id));
+
+    for (const lesson of lessons) {
+      progress.record({ type: 'quiz', lessonId: lesson.id, share: 1 });
+    }
+    expect(progress.snapshot().nextUnlock).toBeNull();
+
+    // Verify smallest-set and earliest-max-index tie-breaking directly.
+    const l0 = lessons[0]!;
+    const l1 = lessons[1]!;
+    const l2 = lessons[2]!;
+    const customCurriculum: ProgressCurriculum = {
+      lessons: [l0, l1, l2],
+      drills: {
+        quran: [
+          {
+            id: 'p1',
+            source: 's1',
+            words: [
+              { text: 'w0', irab: 'i0', role: 'فاعل', needs: [l0.id, l1.id] },
+              { text: 'w1', irab: 'i1', role: 'فاعل', needs: [l2.id] },
+              { text: 'w2', irab: 'i2', role: 'فاعل', needs: [l1.id] },
+            ],
+          },
+        ],
+        hadith: [],
+        hikam: [],
+      },
+      askedIn: new Map(),
+      authoredKeys: () => [],
+      drillKeysForLesson: () => [],
+      drillKey: (passageId, wordIndex) => `${passageId}/${wordIndex}`,
+      isActiveKey: () => true,
+    };
+    const custom = await openLearnerProgress({ curriculum: customCurriculum });
+    expect(custom.snapshot().nextUnlock?.lessons.map((l) => l.id)).toEqual([l1.id]);
+
+    custom.record({ type: 'quiz', lessonId: l1.id, share: 1 });
+    expect(custom.snapshot().nextUnlock?.lessons.map((l) => l.id)).toEqual([l0.id]);
+
+    custom.record({ type: 'quiz', lessonId: l0.id, share: 1 });
+    expect(custom.snapshot().nextUnlock?.lessons.map((l) => l.id)).toEqual([l2.id]);
+
+    custom.record({ type: 'quiz', lessonId: l2.id, share: 1 });
+    expect(custom.snapshot().nextUnlock).toBeNull();
+  });
 });
