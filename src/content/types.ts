@@ -14,7 +14,10 @@ export interface Word {
   text: string;
   /** Full i'rab of the word as it is taught. */
   irab: string;
-  /** Optional teaching breakdown. The ending is the exact suffix to highlight. */
+  /**
+   * Teaching breakdown, required on every lesson `Example` word (`tests/content.test.ts`)
+   * and omitted on `DrillWord`. The ending is the exact suffix to highlight.
+   */
   guide?: [role: string, status: string, marker: string, ending: string] | [role: string];
   /** The word is the point of the example (a word the lesson is about). */
   focus?: boolean;
@@ -210,8 +213,9 @@ export interface Explanation {
   /** What to look for in an example, by example id; for `examplesFirst`. */
   notice?: Record<string, string>;
   /**
-   * Questions reworded for this language, by question id. Only what differs from
-   * `core.json` is given: terms, examples and i'rab stay in Arabic.
+   * Questions localized for this language, by question id. Non-Arabic locale files
+   * include an entry for every question id (`tests/content.test.ts`); terms, examples,
+   * and i'rab stay in Arabic.
    */
   questions?: Record<string, QuestionWording>;
   /** Why the answer is right, by question id. */

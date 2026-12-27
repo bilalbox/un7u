@@ -10,7 +10,7 @@ import type { Plugin } from 'vite';
  * i'rab. No browser colours one vowel mark in the same way as another does, so
  * the words are shaped here, when the app is built, with every mark apart.
  *
- * `import shapes from 'virtual:shapes'` gives a `Shapes` (see `src/lib/shapes.svelte.ts`).
+ * `import shapes from 'virtual:shapes'` gives a `Shapes` (see `src/lib/signed.ts`).
  */
 
 const FONT = '@fontsource/scheherazade-new/files/scheherazade-new-arabic-400-normal.woff';
