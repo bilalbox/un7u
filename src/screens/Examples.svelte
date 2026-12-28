@@ -1,6 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte';
   import Example from '../components/Example.svelte';
+  import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { helpLocale, pageLocales, shownLocale, term } from '../lib/display.svelte';
@@ -85,7 +86,9 @@
     </section>
   {/if}
 
-  {#await data then [all, allPassages]}
+  {#await data}
+    {#if asked}<Loading />{/if}
+  {:then [all, allPassages]}
     {const result = $derived(searchCorpus(query, { examples: all, passages: allPassages, locale: shownLocale(), progress }))}
     {const found = $derived(result.examples)}
     {const passages = $derived(result.passages)}
@@ -107,12 +110,12 @@
             <!-- Nothing here says why a sentence was found: that would answer a question about it. -->
             <summary>
               <span class="sentence" lang="ar" dir="rtl">{example.words.map((w) => w.text).join(' ')}</span>
-              <span class="from">{ui.inLesson} <bdi lang="ar" dir="rtl">{term(lesson.title)}</bdi></span>
+              <span class="from">{ui.inLesson} <Mixed text={lesson.title} /></span>
             </summary>
             {#if open[key]}
               <div class="inside">
                 {#if closed}
-                  <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href={href({ name: 'lesson', id: closed.id })}>{term(closed.title)}</a></p>
+                  <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Mixed text={closed.title} /></a></p>
                 {:else}
                   <p class="try">{ui.tryFirst}</p>
                   <Example
@@ -149,7 +152,7 @@
               {#if open[key]}
                 <div class="inside">
                   {#if closed}
-                    <p class="note">{ui.askedInQuiz} <a lang="ar" dir="rtl" href={href({ name: 'lesson', id: closed.id })}>{term(closed.title)}</a></p>
+                    <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Mixed text={closed.title} /></a></p>
                   {:else}
                     <p class="try">{ui.tryFirst}</p>
                     <Example

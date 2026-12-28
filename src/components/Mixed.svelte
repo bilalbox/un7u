@@ -5,6 +5,7 @@
    */
   import { term } from '../lib/display.svelte';
   import { dirOf, mixed } from '../lib/text';
+  import Studied from './Studied.svelte';
   let { text, dir = dirOf(text), raw = false }: {
     text: string;
     dir?: 'rtl' | 'ltr';
@@ -17,5 +18,9 @@
   {#each list as run}{#if run.bold}<b>{run.text}</b>{:else}{run.text}{/if}{/each}
 {/snippet}
 
-{#each mixed(raw ? text : term(text), dir) as part}{#if part.arabic}<bdi lang="ar" dir="rtl">{@render runs(part.runs)}</bdi
+{#snippet arabic(list: { text: string; bold: boolean }[])}
+  {#each list as run}{#if run.bold}<b><Studied text={run.text} around={dir} /></b>{:else}<Studied text={run.text} around={dir} />{/if}{/each}
+{/snippet}
+
+{#each mixed(raw ? text : term(text), dir) as part}{#if part.arabic}<bdi lang="ar" dir="rtl">{@render arabic(part.runs)}</bdi
     >{:else}{@render runs(part.runs)}{/if}{/each}

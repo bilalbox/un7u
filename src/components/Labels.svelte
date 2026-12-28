@@ -5,12 +5,14 @@
    * `src/lib/question/attempt.ts`.
    */
   import type { LabelAttempt, QuestionAttempt } from '../lib/question';
-  import { term } from '../lib/display.svelte';
+  import { shownLocale, term } from '../lib/display.svelte';
   import { ui } from '../ui';
 
   let { attempt, oncommit }: { attempt: LabelAttempt; oncommit: (next: QuestionAttempt) => void } = $props();
-  const name = (option: string | null | undefined): string => (option ? term(option) : ui.emptyBlank);
 </script>
+
+<!-- For screen readers only, in the language of the interface even inside Arabic. -->
+{#snippet said(text: string)}<span class="visually-hidden" lang={shownLocale()}>{text}</span>{/snippet}
 
 <div class={['sentence', attempt.labelKind]} lang="ar" dir="rtl">
   {#each attempt.words as w}
@@ -21,15 +23,15 @@
         class={[w.state !== 'pending' ? w.state : w.active && 'at']}
         disabled={attempt.answered}
         aria-pressed={w.active}
-        aria-label="{w.shownText}{w.role ? ` (${term(w.role)})` : ''}: {name(w.given)}{w.state === 'wrong' ? `. ${ui.answerIs} ${name(w.answer)}` : ''}"
         onclick={() => oncommit(attempt.selectWord(w.index))}
       >
         <span class="word">{w.shownText}</span>
         {#if w.role}<span class="role">{term(w.role)}</span>{/if}
         {#if attempt.labelKind === 'roles' || w.state === 'wrong'}
-          <span class={['given', w.state === 'wrong' && 'missed']}>{w.given ? term(w.given) : '\u00a0'}</span>
-        {/if}
-        {#if w.state === 'wrong'}<span class="answer">{name(w.answer)}</span>{/if}
+          <span class={['given', w.state === 'wrong' && 'missed']}>{#if w.given}{term(w.given)}{:else}&nbsp;{@render said(ui.emptyBlank)}{/if}</span>
+        {:else if w.given}<span class="visually-hidden">{term(w.given)}</span>
+        {:else}{@render said(ui.emptyBlank)}{/if}
+        {#if w.state === 'right'}{@render said(ui.right)}{:else if w.state === 'wrong'}{@render said(ui.answerIs)}<span class="answer">{term(w.answer!)}</span>{/if}
       </button>
     {/if}
   {/each}

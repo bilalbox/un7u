@@ -2,7 +2,6 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import type { Collection } from '../content/types';
-  import { term } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
   import { href } from '../lib/route';
   import { dirOf } from '../lib/text';
@@ -25,13 +24,13 @@
     <p class="note"><Mixed text={ui.tryNote} /></p>
     <p class="unlock">
       {ui.unlock(digits(unlock.words))}
-      {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a lang="ar" dir="rtl" href={href({ name: 'lesson', id: lesson.id })}>{term(lesson.title)}</a>{/each}
+      {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a href={href({ name: 'lesson', id: lesson.id })}><Mixed text={lesson.title} /></a>{/each}
     </p>
   {/if}
 
   {#each rows as row}
     <section>
-      <h2>{ui.collections[row.id]}</h2>
+      <h2 lang="ar" dir="rtl">{ui.collections[row.id]}</h2>
       {#if row.open}
         <p>{ui.wordsOpen(digits(row.open), digits(row.total))}</p>
         <p>{ui.wordsKnown(digits(row.known))}</p>

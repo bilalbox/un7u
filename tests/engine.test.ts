@@ -6,7 +6,7 @@ import { analyze, fadeWord, type Fade } from '../src/lib/irab';
 import { deviceLocale } from '../src/lib/display';
 import { createAttempt, type Item } from '../src/lib/question';
 import { grade } from '../src/lib/progress';
-import { mixed, toJarr } from '../src/lib/text';
+import { langOf, mixed, studied, toJarr } from '../src/lib/text';
 
 const { catalog, lessons } = appCurriculum;
 
@@ -127,6 +127,38 @@ describe('fading vowel marks', () => {
   it('keeps built words and passive verbs readable', () => {
     expect(fadeWord(word('قُلْتُ', 'فعل ماضٍ مبني على السكون، والتاء: ضمير في محل رفع فاعل'), 1)).toBe('قُلْتُ');
     expect(fadeWord(word('قُرِئَ', 'فعل ماضٍ مبني للمجهول، مبني على الفتح'), 2)).toBe('قُرِئَ');
+  });
+});
+
+describe('Arabic to study inside a line of text', () => {
+  const found = (s: string, around?: 'rtl' | 'ltr') => studied(s, around).filter((r) => r.studied).map((r) => r.text);
+  it('is what is written with its vowels', () => {
+    expect(found('مثل: كَتَبَ الطَّالِبُ، والفاعل هنا الطَّالِبُ.')).toEqual(['كَتَبَ الطَّالِبُ', 'الطَّالِبُ']);
+    expect(found('جَاءَ فِي البَيْتِ')).toEqual(['جَاءَ فِي البَيْتِ']);
+  });
+  it('is not prose with a mark that tells two words apart', () => {
+    expect(found('يُطلب فعلٌ معيّن، وتُلوَّن الحركة، تعذّر تحميلها أيضًا')).toEqual([]);
+  });
+  it('is any word with a vowel in another language, but not a bare term', () => {
+    expect(found('ماضٍ', 'ltr')).toEqual(['ماضٍ']);
+    expect(found('فعل مضارع', 'ltr')).toEqual([]);
+  });
+  it('tells a vowel mark shown by itself', () => {
+    expect(studied('ـَ')).toEqual([{ text: 'ـَ', studied: 'mark' }]);
+    expect(studied('ـُونَ')).toEqual([{ text: 'ـُونَ', studied: 'word' }]);
+  });
+  it('loses no text', () => {
+    for (const s of ['', 'abc', ' كَتَبَ ', 'أ ـُ ـِ ب', 'قال: «كَتَبَ» ثم ـْ.']) {
+      for (const around of ['rtl', 'ltr'] as const) expect(studied(s, around).map((r) => r.text).join('')).toBe(s);
+    }
+  });
+});
+
+describe('language of a text', () => {
+  it('is Arabic only when all of it is', () => {
+    expect(langOf('مرفوع', 'en')).toBe('ar');
+    expect(langOf('إعراب practice', 'en')).toBe('en');
+    expect(langOf('12')).toBeUndefined();
   });
 });
 

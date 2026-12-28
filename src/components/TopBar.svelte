@@ -4,7 +4,7 @@
   import { digits, ui } from '../ui';
   import Icon from './Icon.svelte';
   import ScreenHeader from './ScreenHeader.svelte';
-  let { label, done, total, back = HOME_ROUTE }: { label: string; done: number; total: number; back?: Route } = $props();
+  let { done, total, back = HOME_ROUTE }: { done: number; total: number; back?: Route } = $props();
 </script>
 
 <ScreenHeader gap="wide">
@@ -12,7 +12,7 @@
   <div
     class="track"
     role="progressbar"
-    aria-label={label}
+    aria-label={ui.progress}
     aria-valuemin="0"
     aria-valuemax={total}
     aria-valuenow={done}

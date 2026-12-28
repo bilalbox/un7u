@@ -3,15 +3,16 @@
   import type { Explanation } from '../content/types';
   import { progress } from '../lib/progress.svelte';
   import { createAttempt, type ClozeGroup, type Item, type QuestionAttempt } from '../lib/question';
-  import { term } from '../lib/display.svelte';
+  import { shownLocale, term } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
-  import { dirOf } from '../lib/text';
+  import { dirOf, langOf } from '../lib/text';
   import { resolvePrompt, ui } from '../ui';
   import HowTo from './HowTo.svelte';
   import Icon from './Icon.svelte';
   import Labels from './Labels.svelte';
   import Marked from './Marked.svelte';
   import Mixed from './Mixed.svelte';
+  import Studied from './Studied.svelte';
 
   /**
    * Mounted fresh for every question (keyed by the parent). Switching Help Language
@@ -50,10 +51,15 @@
   {#if attempt.source}<p class="source" lang="ar" dir="rtl">{attempt.source}</p>{/if}
 {/snippet}
 
+{#snippet words(text: string, arabic: boolean, around: 'rtl' | 'ltr')}{#if arabic}<Studied text={term(text)} {around} />{:else}{term(text)}{/if}{/snippet}
+
+<!-- For screen readers only, in the language of the interface even inside Arabic. -->
+{#snippet said(text: string)}<span class="visually-hidden" lang={shownLocale()}>{text}</span>{/snippet}
+
 {#snippet blanksIn(text: string, groups: readonly ClozeGroup[], slot: Snippet<[number]>)}
   <p class="blanks" dir={dirOf(text)}>
-    {#each groups as g}<bdi dir={g.arabic ? 'rtl' : 'ltr'}
-        >{#each g.parts as part}{#if 'text' in part}{#if part.bold}<b>{term(part.text)}</b>{:else}{term(part.text)}{/if}{:else}{@render slot(part.blank)}{/if}{/each}</bdi
+    {#each groups as g}<bdi lang={g.arabic ? 'ar' : shownLocale()} dir={g.arabic ? 'rtl' : 'ltr'}
+        >{#each g.parts as part}{#if 'text' in part}{#if part.bold}<b>{@render words(part.text, g.arabic, dirOf(text))}</b>{:else}{@render words(part.text, g.arabic, dirOf(text))}{/if}{:else}{@render slot(part.blank)}{/if}{/each}</bdi
       >{/each}
   </p>
 {/snippet}
@@ -101,7 +107,7 @@
         <button
           class={[w.state !== 'idle' && w.state]}
           disabled={attempt.answered}
-          onclick={() => commit(attempt.pick(w.index))}>{w.text}{#if w.state !== 'idle'}{@render badge(w.state)}<span class="visually-hidden">{w.state === 'right' ? ui.right : ui.wrong}</span>{/if}</button
+          onclick={() => commit(attempt.pick(w.index))}>{w.text}{#if w.state !== 'idle'}{@render badge(w.state)}{@render said(w.state === 'right' ? ui.right : ui.wrong)}{/if}</button
         >
       {/if}
     {/each}
@@ -117,8 +123,8 @@
       class={['blank', b.text !== null && 'full', b.active && 'next', attempt.answered && (b.state === 'right' ? 'right' : 'wrong')]}
       dir="auto"
       disabled={attempt.answered || b.text === null}
-      aria-label="{b.text === null ? ui.emptyBlank : term(b.text)}{attempt.answered ? `. ${b.state === 'right' ? ui.right : ui.wrong}` : ''}"
-      onclick={() => commit(attempt.clearBlank(n))}>{b.text === null ? '' : term(b.text)}{#if attempt.answered}{@render badge(b.state === 'right' ? 'right' : 'wrong')}{/if}</button
+      lang={b.text === null ? undefined : langOf(b.text, shownLocale())}
+      onclick={() => commit(attempt.clearBlank(n))}>{#if b.text === null}{@render said(ui.emptyBlank)}{:else}{term(b.text)}{/if}{#if attempt.answered}{@render badge(b.state === 'right' ? 'right' : 'wrong')}{@render said(b.state === 'right' ? ui.right : ui.wrong)}{/if}</button
     >{/snippet}
   {@render blanksIn(attempt.text, attempt.groups, bankBlank)}
   <div class="bank" dir={dirOf(attempt.text)}>
@@ -128,6 +134,7 @@
         disabled={attempt.answered}
         aria-pressed={chip.used}
         dir="auto"
+        lang={langOf(chip.text)}
         onclick={() => commit(attempt.toggleBank(chip.index))}>{term(chip.text)}</button
       >
     {/each}
@@ -144,6 +151,7 @@
     >{/snippet}
   <form onsubmit={(e) => { e.preventDefault(); commit(attempt.submit()); }}>
     {@render blanksIn(attempt.text, attempt.groups, typedBlank)}
+    <span id="{inputId}-name" hidden>{ui.typeHere}</span>
     <input
       id={inputId}
       value={attempt.typed}
@@ -156,7 +164,7 @@
       spellcheck="false"
       enterkeyhint="done"
       placeholder={ui.typeHere}
-      aria-label={ui.typeHere}
+      aria-labelledby="{inputId}-name"
     />
     {#if !attempt.answered}
       <button class="button" type="submit" disabled={!attempt.canSubmit}>{ui.check}</button>

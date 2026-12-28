@@ -52,7 +52,7 @@
 
 <main class="page">
   {#if current}
-    <TopBar label={title} done={queue.solved} total={queue.total} {back} />
+    <TopBar done={queue.solved} total={queue.total} {back} />
     <div class="step">
       <h1 class="visually-hidden">{title}</h1>
       <p class="note">{queue.isRetry ? ui.wordRetry : title}</p>
@@ -69,7 +69,7 @@
       <button class="skip" onclick={ondone}>{skipLabel}</button>
     </nav>
   {:else}
-    <TopBar label={title} done={0} total={1} {back} />
+    <TopBar done={0} total={1} {back} />
     <div class="step"></div>
     <nav class="sticky-nav" bind:this={navEl}>
       <button class="button" onclick={ondone}>{skipLabel}</button>

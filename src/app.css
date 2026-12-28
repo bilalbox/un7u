@@ -50,7 +50,7 @@
   src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-700-normal.woff2') format('woff2');
 }
 
-  /* Metric-matched fallbacks so text stays in place while the web fonts load. */
+/* Metric-matched fallbacks so text stays in place while the web fonts load. */
 @font-face {
   font-family: 'Plex Fallback';
   font-weight: 400;

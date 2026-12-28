@@ -30,6 +30,69 @@ export function marked(s: string): { text: string; mark: boolean }[] {
 /** Reading direction: any Latin letter means the sentence itself is not Arabic. */
 export const dirOf = (s: string): 'rtl' | 'ltr' => (/[a-z]/i.test(s) ? 'ltr' : 'rtl');
 
+/** Language to mark a text with: Arabic when it is all Arabic, otherwise what it stands in. */
+export const langOf = <L extends string>(s: string, around?: L): L | 'ar' | undefined =>
+  /[\u0621-\u064a]/.test(s) && dirOf(s) === 'rtl' ? 'ar' : around;
+
+const ARABIC_WORD = /[\u0621-\u063a\u0640-\u0652\u0670\u0671]+/g;
+const HARAKA = /[\u064b-\u0650\u0652]/g;
+
+export interface StudiedRun {
+  readonly text: string;
+  /** `word`: written with its vowels, as an example is. `mark`: a vowel mark shown by itself. */
+  readonly studied: 'word' | 'mark' | null;
+}
+
+/**
+ * Finds the Arabic that is there to be studied, by its vowel marks. In Arabic prose one
+ * or two marks only tell words apart (`يُطلب`, `تُلوَّن`), so there a word needs most of them,
+ * or a neighbour that has them (`خَرَجَ مِن`); in another language any vowel will do.
+ */
+export function studied(s: string, around: 'rtl' | 'ltr' = 'rtl'): StudiedRun[] {
+  const words = [...s.matchAll(ARABIC_WORD)].map(({ index: from, 0: text }) => {
+    const vowels = text.match(HARAKA)?.length ?? 0;
+    const letters = text.replace(/[\u064b-\u0652\u0670]/g, '');
+    const kind: StudiedRun['studied'] =
+      vowels === 0
+        ? null
+        : letters === '' || letters === 'ـ'
+          ? 'mark'
+          : around === 'ltr' ||
+              vowels > 2 ||
+              letters.length === 1 ||
+              letters.startsWith('ـ') ||
+              (vowels === 2 && (letters.length < 4 || /[\u064b-\u0650\u0652]$/.test(text)))
+            ? 'word'
+            : null;
+    return { from, to: from + text.length, vowels, kind };
+  });
+  const beside = (a: number, b: number): boolean => {
+    const [x, y] = [words[a], words[b]];
+    return Boolean(x && y && s.slice(x.to, y.from) === ' ');
+  };
+  // A word with a single vowel goes with the example it stands in.
+  words.forEach((w, i) => {
+    if (w.kind || !w.vowels) return;
+    if (beside(i - 1, i) && words[i - 1]!.kind === 'word') w.kind = 'word';
+    else if (beside(i, i + 1) && words[i + 1]!.kind === 'word') w.kind = 'word';
+  });
+  const out: { text: string; studied: StudiedRun['studied'] }[] = [];
+  let at = 0;
+  words.forEach((w, i) => {
+    if (!w.kind) return;
+    const last = out.at(-1);
+    if (last && last.studied === w.kind && beside(i - 1, i) && words[i - 1]!.kind === w.kind) {
+      last.text += s.slice(at, w.to);
+    } else {
+      if (w.from > at) out.push({ text: s.slice(at, w.from), studied: null });
+      out.push({ text: s.slice(w.from, w.to), studied: w.kind });
+    }
+    at = w.to;
+  });
+  if (at < s.length) out.push({ text: s.slice(at), studied: null });
+  return out;
+}
+
 /**
  * Arabic inside a sentence of another language: `«…»` as a whole, or words joined
  * by nothing but a space or an Arabic comma. Blanks (`\ue000` and up, see

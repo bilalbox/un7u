@@ -4,6 +4,7 @@
   import Caveat from '../components/Caveat.svelte';
   import Example from '../components/Example.svelte';
   import Icon from '../components/Icon.svelte';
+  import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
@@ -20,7 +21,7 @@
     type SessionMode,
     type SessionTitle,
   } from '../lib/session';
-  import { dirOf } from '../lib/text';
+  import { dirOf, langOf } from '../lib/text';
   import { digits, gain, percent, ui, wholePercent } from '../ui';
 
   let { mode }: { mode: SessionMode } = $props();
@@ -70,6 +71,7 @@
   }
 
   const title = $derived(renderTitle(session ? session.presentation.title : sessionTitleOf(mode)));
+  const titleLang = $derived(langOf(title));
   const queue = $derived(session?.queue);
   const item = $derived(queue?.current);
   const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
@@ -113,8 +115,8 @@
 
 {#if loadError}
   <main class="page">
-    <TopBar label={title} done={0} total={1} />
-    <h1 tabindex="-1" {@attach arrive}>{title}</h1>
+    <TopBar done={0} total={1} />
+    <h1 lang={titleLang} dir={dirOf(title)} tabindex="-1" {@attach arrive}>{title}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={open}>{ui.tryAgain}</button>
     <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
@@ -123,16 +125,18 @@
   {const uiMeta = $derived(session.presentation)}
   <main class={['page', answered && 'answered']} style:--panel="{panelHeight}px">
     {#if queue.total === 0}
-      <TopBar label={title} done={0} total={1} back={uiMeta.backRoute} />
-      <h1 tabindex="-1" {@attach arrive}>{title}</h1>
+      <TopBar done={0} total={1} back={uiMeta.backRoute} />
+      <h1 lang={titleLang} dir={dirOf(title)} tabindex="-1" {@attach arrive}>{title}</h1>
       <p class="note">{ui[uiMeta.emptyKey]}</p>
       <a class="button" href={href(uiMeta.backRoute)}>{ui[uiMeta.backLabelKey]}</a>
     {:else if item && stepContent}
-      <TopBar label={title} done={queue.solved} total={queue.total} back={uiMeta.backRoute} />
-      <h1 class="visually-hidden">{title}</h1>
+      <TopBar done={queue.solved} total={queue.total} back={uiMeta.backRoute} />
+      <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
       {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
       {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
-      {#await stepContent then step}
+      {#await stepContent}
+        <Loading />
+      {:then step}
         {const active = $derived(step.explanations[shownLocale()])}
         {#key queue.at}
           <!-- A switch of language changes the question in place: what was picked or typed stays. -->
@@ -179,7 +183,7 @@
       {/await}
     {:else}
       <div class="end" tabindex="-1" {@attach arrive}>
-        <h1 class="visually-hidden">{title}</h1>
+        <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
         <p class="score">{ui.score(digits(queue.firstTry), digits(queue.total))}</p>
         <p>{ui.scoreLabel}</p>
         <p class="note"><Mixed text={ui[uiMeta.doneKey]} /></p>
@@ -231,6 +235,12 @@
         {/if}
       </div>
     {/if}
+  </main>
+{:else}
+  <main class="page">
+    <TopBar done={0} total={1} />
+    <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
+    <Loading />
   </main>
 {/if}
 

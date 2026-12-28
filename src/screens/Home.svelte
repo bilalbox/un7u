@@ -74,7 +74,7 @@
       {#each example.words as w}<Signed word={w} />{' '}{/each}
     </p>
     <p class="count">{ui.lessonOf(digits(appCurriculum.lessonNumber(current.id)), digits(lessons.length))}</p>
-    <h2 id="now-title" lang="ar" dir="rtl">{term(current.title)}</h2>
+    <h2 id="now-title" lang="ar" dir="rtl"><Mixed text={current.title} /></h2>
     <a class="button" href={href({ name: 'lesson', id: current.id })}>{snap.lessons.get(current.id)?.step ? ui.resume : ui.start}</a>
     {#if due > 0}
       <a class="button quiet" href={href({ name: 'review' })}>{ui.reviewDue(digits(due))}</a>
@@ -84,7 +84,7 @@
   <a class="drills" href={href({ name: 'drills' })}>
     <span>
       <b><Mixed text={ui.drills} /></b>
-      <Mixed text={ui.drillsLine} />
+      <span class="drills-line"><Mixed text={ui.drillsLine} /></span>
     </span>
     <span class="sample-small" aria-hidden="true">أَعْرِبْ</span>
   </a>
@@ -92,7 +92,7 @@
   <a class="drills" href={href({ name: 'examples', query: '' })}>
     <span>
       <b>{ui.examples}</b>
-      <Mixed text={ui.examplesLine} />
+      <span class="drills-line"><Mixed text={ui.examplesLine} /></span>
     </span>
     <Icon name="search" />
   </a>
@@ -101,7 +101,7 @@
     <a class="drills" href={href({ name: 'words' })}>
       <span>
         <b>{ui.vocab}</b>
-        <Mixed text={vocab.counts.missed > 0 ? ui.vocabMissedNote(digits(vocab.counts.missed)) : ui.vocabLine} />
+        <span class="drills-line"><Mixed text={vocab.counts.missed > 0 ? ui.vocabMissedNote(digits(vocab.counts.missed)) : ui.vocabLine} /></span>
       </span>
       <span class="sample-small" aria-hidden="true">كَلِمَات</span>
     </a>
@@ -173,7 +173,7 @@
     color: var(--muted);
   }
   .gloss {
-    font: 400 0.75rem/1.35 var(--sans);
+    font: 400 var(--text-micro)/1.35 var(--sans);
     color: var(--muted);
   }
   :global(header.none button) {
@@ -184,6 +184,15 @@
   .line-below {
     color: var(--muted);
     font-size: var(--text-small);
+  }
+  /*
+   * On a phone these lines are about as wide as the screen, and which of them wrap can
+   * change when the web fonts arrive. With room kept for two lines nothing below moves.
+   */
+  @media (max-width: 27rem) {
+    :global(:root[dir='ltr']) :is(.tagline, .line-below, .drills-line) {
+      min-height: 2lh;
+    }
   }
   .settings {
     display: grid;
@@ -230,6 +239,9 @@
   .drills b {
     display: block;
     font-size: var(--text-lead);
+  }
+  .drills-line {
+    display: block;
   }
   .sample-small {
     font: 700 var(--naskh-verse)/1.5 var(--naskh);

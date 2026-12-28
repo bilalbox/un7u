@@ -27,13 +27,13 @@
       <div class="scroll" tabindex="0" role="region" aria-label={ui.summary}>
         <table>
           <thead>
-            <tr>{#each block.table.head as cell}<th scope="col" class={stateOf(cell)}><Mixed text={cell} /></th>{/each}</tr>
+            <tr>{#each block.table.head as cell}{#if cell}<th scope="col" class={stateOf(cell)}><Mixed text={cell} /></th>{:else}<td></td>{/if}{/each}</tr>
           </thead>
           <tbody>
             {#each block.table.rows as row}
               <tr>
                 {#each row as cell, i}
-                  {#if i === 0}<th scope="row" class={stateOf(cell)}><Mixed text={cell} /></th>
+                  {#if i === 0 && cell}<th scope="row" class={stateOf(cell)}><Mixed text={cell} /></th>
                   {:else}<td class={stateOf(cell)}><Mixed text={cell} /></td>{/if}
                 {/each}
               </tr>
@@ -79,7 +79,7 @@
     vertical-align: top;
     font-weight: 400;
   }
-  thead th {
+  thead :is(th, td) {
     border-bottom: 2px solid var(--control);
     font-size: var(--text-small);
     color: var(--c, var(--muted));

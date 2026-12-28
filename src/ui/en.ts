@@ -198,6 +198,7 @@ export const en: Strings = {
   update: 'A new version of the app has been downloaded.',
   updateNow: 'Update now',
   notFound: 'There is no lesson at this address.',
+  loading: 'Loading…',
   loadFailed: 'Could not load this page. Check your connection and try again.',
   tryAgain: 'Try again',
 };

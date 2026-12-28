@@ -5,10 +5,11 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
-  import { chooseHelp, chooseLocale, settings, term, updateSettings, type Help } from '../lib/display.svelte';
+  import { chooseHelp, chooseLocale, settings, updateSettings, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
   import { progress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
+  import { langOf } from '../lib/text';
   import { LANGUAGE_NAMES, ui } from '../ui';
 
   const states: State[] = ['raf', 'nasb', 'khafd', 'jazm'];
@@ -81,7 +82,7 @@
     <legend><Mixed text={legend} /></legend>
     <div class="row">
       {#each options as [key, label]}
-        <button aria-pressed={key === value} onclick={() => set(key)}>{label}</button>
+        <button lang={key in LANGUAGE_NAMES ? key : langOf(label)} aria-pressed={key === value} onclick={() => set(key)}>{label}</button>
       {/each}
     </div>
   </fieldset>
@@ -112,7 +113,7 @@
       {#each samples.cases as word, i}
         <div>
           <dt><Signed {word} /></dt>
-          <dd>{term(ui.states[states[i]!])}</dd>
+          <dd><Mixed text={ui.states[states[i]!]} /></dd>
         </div>
       {/each}
     </dl>

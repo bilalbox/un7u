@@ -1,9 +1,10 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
   import Icon from '../components/Icon.svelte';
+  import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import { appCurriculum } from '../lib/curriculum';
-  import { meaningLocale, term } from '../lib/display.svelte';
+  import { meaningLocale } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
   import { HOME_ROUTE, href } from '../lib/route';
   import { go } from '../lib/router.svelte';
@@ -78,7 +79,7 @@
             <div class="info">
               <span class="word" id="word-{w.id}" lang="ar" dir="rtl">{w.text}</span>
               <span class="meaning" lang={overview.locale} dir="ltr">{w.meaning[overview.locale]}</span>
-              <span class="from"><bdi lang="ar" dir="rtl">{term(appCurriculum.getLesson(w.lesson)?.title ?? '')}</bdi></span>
+              <span class="from"><Mixed text={appCurriculum.getLesson(w.lesson)?.title ?? ''} /></span>
             </div>
             <button
               class="toggle"

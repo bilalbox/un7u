@@ -3,6 +3,7 @@
   import { loadExplanations } from '../content';
   import type { Lesson } from '../content/types';
   import Example from '../components/Example.svelte';
+  import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
@@ -70,12 +71,20 @@
 {#if study.phase === 'warmup' && study.warmUpLocale}
   <WarmUp words={study.warmUpWords} locale={study.warmUpLocale} ondone={finishWarmUp} />
 {:else}
-{#await explanation then texts}
+{#await explanation}
+  <main class="page">
+    <TopBar done={0} total={1} />
+    <div class="step">
+      <h1 class={[study.step > 0 && 'visually-hidden']} lang="ar" dir="rtl">{term(lesson.title)}</h1>
+      <Loading />
+    </div>
+  </main>
+{:then texts}
   {const stepView = $derived(study.view(texts[shownLocale()]!, settings.terms))}
   {const current = $derived(stepView.current)}
 
   <main class="page">
-    <TopBar label={term(lesson.title)} done={stepView.at + 1} total={stepView.total} />
+    <TopBar done={stepView.at + 1} total={stepView.total} />
 
     {#if study.showHelpHint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
 
@@ -158,7 +167,7 @@
   </main>
 {:catch}
   <main class="page">
-    <TopBar label={term(lesson.title)} done={0} total={1} />
+    <TopBar done={0} total={1} />
     <h1 class="visually-hidden" tabindex="-1" {@attach arrive}>{term(lesson.title)}</h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
