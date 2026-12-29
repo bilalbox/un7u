@@ -17,6 +17,8 @@ npm run build         # production Workers asset build -> .cloudflare/output/
 npm run build:single  # self-contained single HTML build -> dist-single/
 ```
 
+The same four run in CI (`.github/workflows/ci.yml`) on every push to `master` and every pull request. Install packages with pnpm (`pnpm install`).
+
 ## Architecture & module seams
 
 - **Plain-TypeScript domain cores** in `src/lib/` MUST contain zero Svelte runes (`$state`, `$derived`, `$effect`) and no unnecessary DOM/browser coupling:

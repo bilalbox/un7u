@@ -13,10 +13,10 @@ Built with Svelte 5, TypeScript 7.1 and Vite 8. It has no runtime dependencies a
 
 ## Run it
 
-Needs Node 22.19 or later.
+Needs Node 22.19 or later and [pnpm](https://pnpm.io).
 
 ```sh
-npm install
+pnpm install
 npm run dev           # development server
 npm test              # content and engine tests
 npm run check         # type check
@@ -32,7 +32,7 @@ production branch. Deploys are run by hand with the [`cf` CLI](https://developer
 
 ```sh
 npx cf auth login     # once
-npm run deploy        # build and deploy
+npm run deploy        # check, test, build and deploy
 ```
 
 `cloudflare.config.ts` sets the Worker's name and domain; `public/_headers` sets its caching and
@@ -98,7 +98,7 @@ and that each word's final vowel agrees with its written i'rab. It also checks t
 
 ## Words before the lesson
 
-The examples and questions of all lessons are built from one list of 263 words, about two
+The examples and questions of all lessons are built from one list of 269 words, about two
 thirds of them among the 5,000 most frequent in the Arabic list of
 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (film subtitles), so that a learner meets new grammar
 in words already known. A lesson asks for the meaning
