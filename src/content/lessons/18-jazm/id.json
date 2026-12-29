@@ -2,15 +2,15 @@
   "goal": "Ketahui kapan kata kerja menunjukkan جزم dengan سكون dan kapan dengan huruf yang dibuang.",
   "cards": [
     {
-      "title": "Tanpa harakat di akhir • السكون",
+      "title": "Tanpa harakat di akhir",
       "body": "يَكْتُب**ُ** — dia menulis\n**لَمْ** يَكْتُب**ْ** — dia **tidak** menulis (lampau)\n**لَا** تَكْذِب**ْ** — **jangan** berbohong!\nلَمْ (tidak, lampau) dan لَا (jangan!) membuat kata kerja berstatus **جزم**. Jika huruf terakhirnya huruf biasa, harakatnya hilang: ـْ."
     },
     {
-      "title": "Huruf lemah dibuang • حذف حرف العلة",
+      "title": "Huruf lemah dibuang",
       "body": "Kata kerja yang berakhir dengan ا, و, atau ي kehilangan huruf itu. Harakat pendek sebelumnya tetap ada dan menunjukkan huruf yang hilang:\nيَنْسَى — dia lupa → لَمْ يَنْس**َ** — dia tidak lupa\nيَدْعُو — dia mengundang → لَمْ يَدْع**ُ** — dia tidak mengundang\nيَمْشِي — dia berjalan → لَمْ يَمْش**ِ** — dia tidak berjalan"
     },
     {
-      "title": "Huruf ن dibuang • حذف النون",
+      "title": "Huruf ن dibuang",
       "body": "يَكْتُبَا**نِ** — mereka berdua menulis\nلَمْ يَكْتُبَا — mereka berdua tidak menulis\nLima bentuk kata kerja berlaku sama seperti dalam نصب: huruf ن dibuang."
     },
     {

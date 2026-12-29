@@ -2,7 +2,7 @@
   "goal": "Know how a past verb, a present/future verb and a command end.",
   "cards": [
     {
-      "title": "The past: it has happened • الماضي",
+      "title": "The past: it has happened",
       "body": "كَتَب**َ** — he wrote. The basic ending is ـَ.\nكَتَب**ُ**وا — they wrote. Before the و that means “they”: ـُ.\nكَتَب**ْ**تُ، كَتَب**ْ**نَا — I wrote, we wrote. Before “I”, “we” and “you”: ـْ.\nNo word such as لَمْ or لَنْ changes these endings. The past verb is **مبني**."
     },
     {
@@ -10,11 +10,11 @@
       "body": "The matn says the past verb always ends in ـَ. In كَتَبُوا (they wrote) and كَتَبْتُ (I wrote) the author treats the فتحة as implied.\nThis app uses the more common wording: **مبني على الضم** and **مبني على السكون**, fixed with ـُ and fixed with ـْ. Both describe the same verb."
     },
     {
-      "title": "The command: do it! • الأمر",
+      "title": "The command: do it!",
       "body": "Take away the start of the مضارع and use the ending it has after لَمْ:\nلَمْ يَكْتُبْ → اُكْتُب**ْ** — Write!\nلَمْ يَدْعُ → اُدْع**ُ** — Call!\nلَمْ يَكْتُبُوا → اُكْتُبُ**وا** — Write, all of you!\nIt looks like جزم, so the matn says “always مجزوم”. But nothing in front causes it: a command is **مبني**."
     },
     {
-      "title": "The present and future • المضارع",
+      "title": "The present and future",
       "body": "Its first letter is one of four, remembered with the word **أَنَيْتُ**:\n**أَ**كْتُبُ — I write\n**نَ**كْتُبُ — we write\n**يَ**كْتُبُ — he writes\n**تَ**كْتُبُ — you write, or she writes\nWith no word like لَنْ or لَمْ before it, it is **مرفوع**."
     },
     {
@@ -87,7 +87,7 @@
       "prompt": "Which verb is about now or later (مضارع)?"
     },
     "q3": {
-      "prompt": "يَكْتُبُ — he writes. With no word like لَنْ or لَمْ before it, what is the status of a مضارع?"
+      "prompt": "يَكْتُبُ — he writes. With no word like لَنْ or لَمْ before it, what is the case of a مضارع?"
     },
     "q14": {
       "prompt": "What is this command fixed with?",

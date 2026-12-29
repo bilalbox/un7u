@@ -5,8 +5,9 @@
    */
   import { shownLocale } from '../lib/display.svelte';
   import type { DrillStyle } from '../lib/route';
-  import { ui } from '../ui';
+  import { ui, uiTitle } from '../ui';
   import Mixed from './Mixed.svelte';
+  import Title from './Title.svelte';
 
   let {
     value,
@@ -25,7 +26,7 @@
 <div class={['style-bar', !showNote && 'compact']} role="radiogroup" aria-label={ui.drills}>
   {#each STYLES as id (id)}
     <button type="button" role="radio" aria-checked={value === id} onclick={() => onselect(id)}>
-      <bdi {dir}><Mixed text={ui.drillStyles[id]} {dir} /></bdi>
+      <Title title={uiTitle((s) => s.drillStyles[id])} />
     </button>
   {/each}
 </div>
@@ -48,6 +49,7 @@
     margin-bottom: 0.75rem;
   }
   .style-bar button {
+    --gloss-size: var(--text-micro);
     min-block-size: 2.75rem;
     padding-inline: 0.35rem;
     border-radius: 0.65rem;

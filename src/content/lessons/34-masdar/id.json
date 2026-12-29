@@ -2,7 +2,7 @@
   "goal": "Katakan “dia bergembira **dengan sungguh gembira**”: ulangi perbuatan sebagai kata benda, dengan salah satu dari tiga tujuan.",
   "cards": [
     {
-      "title": "Kata benda yang menamai perbuatan • المصدر",
+      "title": "Kata benda yang menamai perbuatan",
       "body": "صَبَرَ — dia bersabar. صَبْر — **kesabaran**.\nكَتَبَ — dia menulis. كِتَابَة — **penulisan**.\nKata benda seperti ini menamai perbuatannya sendiri, tanpa menyebut siapa atau kapan. Kata ini seakar dengan kata kerjanya. Jika mengikuti kata kerjanya sendiri dan berstatus منصوب, namanya **المفعول المطلق**:\nفَرِحَ **فَرَحًا** — Dia bergembira **dengan sungguh gembira**."
     },
     {
@@ -109,7 +109,7 @@
       "prompt": "Ketuk kata benda yang mengulang kata kerjanya sendiri"
     },
     "q15": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q16": {
       "text": "فَرِحَ فَرَحَ الأَطْفَالِ — Dia bergembira seperti anak-anak. Kata kedua, فَرَحَ, adalah مفعول {مطلق} dan {منصوب}. Kata ini menunjukkan caranya: بيان {النوع}."

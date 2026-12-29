@@ -2,11 +2,11 @@
   "goal": "Temukan apa yang dibicarakan (المبتدأ) dan keterangannya (الخبر), apa pun bentuknya.",
   "cards": [
     {
-      "title": "Apa yang dibicarakan? • المبتدأ",
+      "title": "Apa yang dibicarakan?",
       "body": "**الشَّارِعُ** بَعِيدٌ — **Jalan itu** jauh.\nKalimat dibuka dengan kata benda, dan sisanya berbicara tentangnya. Tidak ada kata kerja atau kata seperti فِي di depannya yang mengubah akhirannya, jadi statusnya مرفوع. Inilah **مبتدأ**."
     },
     {
-      "title": "Bagaimana dengannya? • الخبر",
+      "title": "Bagaimana dengannya?",
       "body": "الطَّالِبُ **نَاجِحٌ** — Siswa itu **berhasil**.\n**خبر** melengkapi maknanya. خبر juga berstatus مرفوع dan sesuai dengan مبتدأ:\nالطَّالِبَانِ نَاجِحَانِ — Kedua siswa itu berhasil.\nالطُّلَّابُ نَاجِحُونَ — Para siswa berhasil."
     },
     {

@@ -2,20 +2,20 @@
   "goal": "Gunakan kata sifat (نعت) dan sesuaikan dengan kata bendanya.",
   "cards": [
     {
-      "title": "Kata yang mengikuti kata sebelumnya • التوابع",
+      "title": "Kata yang mengikuti kata sebelumnya",
       "body": "Ada kata yang tidak punya akhiran sendiri. Kata ini meniru kata benda sebelumnya: jika ـُ, ia juga ـُ. Ada empat jenis, satu untuk setiap pelajaran di unit ini:\n**نعت** — menerangkan: rumah **baru**\n**عطف** — menyambung: ayah **dan anak**\n**توكيد** — menegaskan: raja itu **sendiri**\n**بدل** — menyebut ulang: saudaramu, **Zaid**"
     },
     {
-      "title": "Yang mana? Yang seperti apa? • النعت",
+      "title": "Yang mana? Yang seperti apa?",
       "body": "هَذَا كِتَابٌ **مُفِيدٌ** — Ini buku yang **bermanfaat**.\nBuku yang seperti apa? Yang bermanfaat. Kata sifat berada **setelah** kata bendanya, seperti dalam bahasa Indonesia. مُفِيدٌ adalah **نعت**, dan kata yang diterangkan, كِتَابٌ, adalah **منعوت**."
     },
     {
       "title": "Apa yang harus sesuai?",
-      "body": "**Status i‘rab**: فِي بَيْت**ٍ** جَدِيد**ٍ** — di rumah baru\n**Tentu atau tak tentu** (mis. dengan atau tanpa ال): **ال**بَيْتُ **ال**جَدِيدُ — rumah baru itu\n**Maskulin atau feminin, satu, dua, atau banyak**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — dua siswi yang rajin"
+      "body": "**Status إعراب**: فِي بَيْت**ٍ** جَدِيد**ٍ** — di rumah baru\n**Tentu atau tak tentu** (mis. dengan atau tanpa ال): **ال**بَيْتُ **ال**جَدِيدُ — rumah baru itu\n**Maskulin atau feminin, satu, dua, atau banyak**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — dua siswi yang rajin"
     },
     {
       "title": "Lelaki **yang ibunya** dermawan",
-      "body": "جَاءَ رَجُلٌ **كَرِيمَةٌ أُمُّهُ** — Datang seorang lelaki **yang ibunya dermawan**.\nكَرِيمَةٌ berada setelah lelaki itu, tetapi menerangkan ibunya. Jadi, status i‘rab mengikuti رَجُلٌ (ـٌ), dan bentuknya feminin karena أُمُّهُ (ibunya). Kata ini selalu tunggal. Jenis ini disebut **نعت سببي**; jenis biasa disebut **نعت حقيقي**."
+      "body": "جَاءَ رَجُلٌ **كَرِيمَةٌ أُمُّهُ** — Datang seorang lelaki **yang ibunya dermawan**.\nكَرِيمَةٌ berada setelah lelaki itu, tetapi menerangkan ibunya. Jadi, status إعراب mengikuti رَجُلٌ (ـٌ), dan bentuknya feminin karena أُمُّهُ (ibunya). Kata ini selalu tunggal. Jenis ini disebut **نعت سببي**; jenis biasa disebut **نعت حقيقي**."
     },
     {
       "title": "“Siswa yang rajin” atau “siswa itu rajin”?",
@@ -94,10 +94,10 @@
       "prompt": "Apa yang diterangkan? Ketuk منعوت"
     },
     "q13": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q14": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q15": {
       "prompt": "Apa yang baru?",
@@ -124,7 +124,7 @@
       "prompt": "Mana yang berarti “rumah **yang kamar-kamarnya** luas” (نعت سببي)?"
     },
     "q7": {
-      "text": "نعت mengikuti kata bendanya dalam status i‘rab ({الإعراب}), dan dalam tentu atau tak tentu ({التعريف} والتنكير). Jenis biasa juga mengikuti jenis kelamin (النوع) dan jumlah ({العدد})."
+      "text": "نعت mengikuti kata bendanya dalam status ({الإعراب}), dan dalam tentu atau tak tentu ({التعريف} والتنكير). Jenis biasa juga mengikuti jenis kelamin (النوع) dan jumlah ({العدد})."
     },
     "q8": {
       "text": "أَكْرَمْتُ رَجُلًا كَرِيمًا — Aku memuliakan seorang lelaki dermawan. رَجُلًا adalah yang kumuliakan: {مفعول به}. كَرِيمًا menerangkan lelaki yang seperti apa: {نعت}. Kata ini meniru رَجُلًا, jadi berstatus {منصوب}."
@@ -154,7 +154,7 @@
             "kata setelahnya"
           ],
           [
-            "Status i‘rab",
+            "Status إعراب",
             "ikut kata sebelumnya",
             "ikut kata sebelumnya"
           ],
@@ -183,7 +183,7 @@
     },
     {
       "points": [
-        "Empat jenis kata mengikuti status i‘rab kata sebelumnya: نعت, عطف, توكيد, بدل.",
+        "Empat jenis kata mengikuti status إعراب kata sebelumnya: نعت, عطف, توكيد, بدل.",
         "الطَّالِبُ **المُجْتَهِدُ** — siswa yang rajin itu (نعت). الطَّالِبُ **مُجْتَهِدٌ** — siswa itu rajin (خبر)."
       ]
     }

@@ -1,56 +1,59 @@
-import type { Lesson } from '../content/types';
+import type { Lesson, Locale } from '../content/types';
 import type { Route } from '../lib/route';
-import type { Strings } from '.';
+import { lessonTitle, titleIn, uiTitle, type Strings, type TitlePair } from '.';
 
 export interface TitleContext {
-  readonly ui: Strings;
+  readonly locale: Locale;
   readonly term: (s: string) => string;
 }
 
-/** What the browser tab and screen readers call the screen; every screen has its own. */
-export function screenTitle(at: Route, lesson: Lesson | undefined, ctx: TitleContext): string {
-  const name = screenName(at, lesson, ctx);
-  return name ? `${name} | ${ctx.ui.appName}` : ctx.ui.appName;
+/**
+ * What the browser tab and screen readers call the screen; every screen has its own. In Arabic,
+ * then in the language of the page, as the titles on the screen are.
+ */
+export function screenTitle(at: Route, lesson: Lesson | undefined, { locale, term }: TitleContext): string {
+  const app = uiTitle((s) => s.appName, 'ar').ar;
+  if (at.name === 'home') return app;
+  const { ar, gloss } = screenName(at, lesson, locale);
+  return `${term(gloss ? `${ar} · ${gloss}` : ar)} | ${app}`;
 }
 
-function screenName(at: Route, lesson: Lesson | undefined, { ui, term }: TitleContext): string {
+function screenName(at: Route, lesson: Lesson | undefined, locale: Locale): TitlePair {
+  return uiTitle((s, l) => nameIn(s, at, lesson && titleIn(lessonTitle(lesson, l), l)), locale);
+}
+
+function nameIn(s: Strings, at: Route, lesson: string | undefined): string {
+  const style = 'style' in at && at.style && at.style !== 'mixed' ? ` — ${s.drillStyles[at.style]}` : '';
   switch (at.name) {
     case 'home':
       return '';
     case 'options':
-      return ui.settings;
+      return s.settings;
     case 'drills':
-      return ui.drills;
-    case 'drill': {
-      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
-      return `${ui.drills}: ${ui.collections[at.collection]}${styleSuffix}`;
-    }
+      return s.drills;
+    case 'drill':
+      return `${s.drills}: ${s.collections[at.collection]}${style}`;
     case 'drill-numbers':
-      return `${ui.drills}: ${ui.numbers.title}`;
+      return `${s.drills}: ${s.numbers.title}`;
     case 'try-numbers':
-      return ui.numbers.tryButton;
-    case 'try': {
-      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
-      return `${ui.tryAny}: ${at.from === 'found' ? ui.examples : ui.collections[at.from]}${styleSuffix}`;
-    }
+      return s.numbers.tryButton;
+    case 'try':
+      return `${s.tryAny}: ${at.from === 'found' ? s.examples : s.collections[at.from]}${style}`;
     case 'examples':
-      return ui.examples;
+      return s.examples;
     case 'practice':
-      return `${ui.practise}: ${ui.examples}`;
+      return `${s.practise}: ${s.examples}`;
     case 'review':
-      return ui.reviewTitle;
+      return s.reviewTitle;
     case 'words':
-      return ui.vocab;
+      return s.vocab;
     case 'words-review':
-      return ui.vocabReviewTitle;
+      return s.vocabReviewTitle;
     case 'lesson':
-      return lesson ? term(lesson.title) : ui.notFound;
+      return lesson ?? s.notFound;
     case 'quiz':
-      return lesson ? `${ui.quiz}: ${term(lesson.title)}` : ui.notFound;
-    case 'lesson-drill': {
-      if (!lesson) return ui.notFound;
-      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
-      return `${ui.practiseLesson}: ${term(lesson.title)}${styleSuffix}`;
-    }
+      return lesson ? `${s.quiz}: ${lesson}` : s.notFound;
+    case 'lesson-drill':
+      return lesson ? `${s.practiseLesson}: ${lesson}${style}` : s.notFound;
   }
 }

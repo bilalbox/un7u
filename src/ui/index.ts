@@ -1,4 +1,5 @@
-import type { Locale } from '../content/types';
+import { UNITS, titleGlosses } from '../content';
+import type { Lesson, Locale } from '../content/types';
 import type { NumberSpec } from '../lib/numbers';
 import type { QuestionPrompt } from '../lib/question';
 import { shownLocale } from '../lib/display.svelte';
@@ -21,6 +22,39 @@ export const stringsFor = (locale: Locale): Strings => dictionaries[locale] ?? a
 /** Interface text in the language shown now; Arabic where there is no dictionary. */
 export const ui = new Proxy({} as Strings, {
   get: (_, key) => stringsFor(shownLocale())[key as keyof Strings],
+});
+
+/** A title in Arabic and, in another language, what it means. `Title.svelte` shows it. */
+export interface TitlePair {
+  readonly ar: string;
+  readonly gloss?: string;
+}
+
+const pair = (arabic: string, gloss: string | undefined, locale: Locale): TitlePair =>
+  locale === 'ar' || !gloss ? { ar: arabic } : { ar: arabic, gloss };
+
+/** A title the interface names: `uiTitle((s) => s.drills)`. `pick` is also told the language, for a name within it. */
+export const uiTitle = (pick: (s: Strings, locale: Locale) => string, locale: Locale = shownLocale()): TitlePair =>
+  pair(pick(ar, 'ar'), pick(stringsFor(locale), locale), locale);
+
+export const lessonTitle = (lesson: Pick<Lesson, 'id' | 'title'>, locale: Locale = shownLocale()): TitlePair =>
+  pair(lesson.title, locale === 'ar' ? undefined : titleGlosses.lessons[lesson.id]?.[locale], locale);
+
+export const unitTitle = (unit: number, locale: Locale = shownLocale()): TitlePair =>
+  pair(UNITS[unit] ?? '', locale === 'ar' ? undefined : titleGlosses.units[unit]?.[locale], locale);
+
+/** The title of an explanation card, whose Arabic is in `ar.json`. */
+export const cardTitle = (arabic: string, translated: string, locale: Locale = shownLocale()): TitlePair =>
+  pair(arabic, translated, locale);
+
+/** One language of a title, for a sentence in that language. */
+export const titleIn = ({ ar: arabic, gloss }: TitlePair, locale: Locale): string =>
+  locale === 'ar' ? arabic : (gloss ?? arabic);
+
+/** Two titles as one, such as a lesson and the mode it is practised in. */
+export const joinTitles = (a: TitlePair, b: TitlePair): TitlePair => ({
+  ar: `${a.ar} — ${b.ar}`,
+  ...(a.gloss && b.gloss && { gloss: `${a.gloss} — ${b.gloss}` }),
 });
 
 /** Resolves a typed QuestionPrompt against the active Display Context language. */

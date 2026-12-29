@@ -2,11 +2,11 @@
   "goal": "Look at how an Arabic sentence starts. Does it name an action first, or introduce a topic?",
   "cards": [
     {
-      "title": "Verb first · الجملة الفعلية",
+      "title": "Verb first",
       "body": "«**نَجَحَ** الطَّالِبُ» — The student **succeeded**.\nWhat happened? نَجَحَ is a past-tense verb (فعل ماضٍ). Who succeeded? The student is the doer (فاعل). Starting with a verb makes this a **verbal sentence (جملة فعلية)**."
     },
     {
-      "title": "Topic first · الجملة الاسمية",
+      "title": "Topic first",
       "body": "«**الطَّالِبُ** نَاجِحٌ» — **The student** is successful.\nThis time the Arabic starts with a noun (اسم). The student is the topic (مبتدأ), and “successful” is the predicate (خبر). This is a **nominal sentence (جملة اسمية)**. The ideas are related, but “succeeded” reports a past event. “Is successful” describes the student now."
     },
     {

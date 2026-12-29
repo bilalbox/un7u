@@ -2,11 +2,11 @@
   "goal": "Bedakan “yang sudah kita ketahui” (معرفة) dari “yang mana saja” (نكرة).",
   "cards": [
     {
-      "title": "Lelaki yang mana? • نكرة dan معرفة",
+      "title": "Lelaki yang mana?",
       "body": "رَأَيْتُ **رَجُلًا** — Aku melihat **seorang lelaki**. Lelaki yang mana? Belum diketahui. Kata ini **نكرة** (tak tentu).\nفَعَرَفَنِي **الرَّجُلُ** — lalu **lelaki itu** mengenaliku. Sekarang jelas: lelaki yang baru disebut. Kata ini **معرفة** (tentu)."
     },
     {
-      "title": "Lima jenis kata yang tentu • المعارف",
+      "title": "Lima jenis kata yang tentu",
       "body": "**ضمير** — kata ganti: أَنَا (aku), هُوَ (dia)\n**علم** — nama: زَيْد (Zaid), مَكَّة (Makkah)\n**مبهم** — kata tunjuk dan penghubung: هَذَا (ini), الَّذِي (orang yang)\n**ال** — الرَّجُلُ (lelaki itu)\n**مضاف** — kata benda yang disandarkan pada salah satunya: كِتَابُ زَيْدٍ (buku Zaid). Kita tahu buku siapa."
     },
     {
@@ -14,7 +14,7 @@
       "body": "Coba tambahkan **ال**:\nكِتَابٌ (sebuah buku) → **الـ**كِتَابُ (buku itu). Bisa, jadi كِتَابٌ adalah نكرة.\nKita tidak bisa menambahkan ال pada هُوَ (dia) atau هَذَا (ini), karena keduanya sudah معرفة."
     },
     {
-      "title": "Buku siapa? • مضاف",
+      "title": "Buku siapa?",
       "body": "كِتَابُ **طَالِبٍ** — buku **seorang siswa**. Siswa yang mana? Belum diketahui, jadi buku itu tetap نكرة.\nكِتَابُ **الطَّالِبِ** — buku **siswa itu**. Siswanya diketahui, jadi bukunya juga: معرفة.\nKata kedua menentukan keduanya."
     }
   ],

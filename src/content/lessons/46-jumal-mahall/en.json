@@ -15,7 +15,7 @@
     },
     {
       "title": "Two that follow",
-      "body": "**It follows a word**: هَذَا رَجُلٌ **يُحِبُّ الخَيْرَ** — This is a man **who loves good**. It describes رَجُلٌ, so it takes the same state: رفع.\n**It follows another sentence**: زَيْدٌ يَقْرَأُ **وَيَكْتُبُ** — Zayd reads **and writes**. The first is in the place of رفع, so the second is too."
+      "body": "**It follows a word**: هَذَا رَجُلٌ **يُحِبُّ الخَيْرَ** — This is a man **who loves good**. It describes رَجُلٌ, so it takes the same case: رفع.\n**It follows another sentence**: زَيْدٌ يَقْرَأُ **وَيَكْتُبُ** — Zayd reads **and writes**. The first is in the place of رفع, so the second is too."
     }
   ],
   "matn": "On the kinds of جملة that have a محل in إعراب. They are seven.",
@@ -78,14 +78,14 @@
     "q5": "The teacher said, “Knowledge is light.” What did he say? The whole sentence is the object of “said”.",
     "q6": "A man who sells honey visited us. “Who sells honey” describes رَجُلٌ, an indefinite noun. زَارَنَا (visited us) is the main verb.",
     "q14": "A verb such as يَنْجَحْ would show the سكون itself. A sentence can’t show it, so we say “in the place of جزم”.",
-    "q8": "Nothing new to learn here: these are the states those words always have.",
+    "q8": "Nothing new to learn here: these are the cases those words always have.",
     "q9": "Ibn Hisham counts seven: خبر, حال, مفعول به, مضاف إليه, جواب الشرط, and two that follow.",
     "q15": "ضَاحِكًا could stand in its place, and that word is a حال.",
     "q11": "Zayd: **his father is generous**. It is the خبر, like كَرِيمٌ alone. The others are: a plain opening sentence (Zayd came), the clause that completes “the one who” (honoured you), and what is sworn (by Allah, I will surely be truthful). No single word can replace those."
   },
   "questions": {
     "q12": {
-      "prompt": "Which word could replace the marked sentence, and in what state?",
+      "prompt": "Which word could replace the marked sentence, and in what case?",
       "correct": "a حال: نصب",
       "wrong": [
         "a نعت: نصب",
@@ -112,7 +112,7 @@
       "text": "مَنْ يَجْتَهِدْ فَهُوَ نَاجِحٌ — Whoever works hard, he is successful. The “then” sentence is في محل {جزم}. That is because the word “whoever” is {جازم}, and the answer begins with {الفاء}."
     },
     "q8": {
-      "text": "A sentence takes the state of the word it replaces. As a خبر: {رفع}, or نصب after كَانَ. As a حال: {نصب}. As a مضاف إليه: {خفض}."
+      "text": "A sentence takes the case of the word it replaces. As a خبر: {رفع}, or نصب after كَانَ. As a حال: {نصب}. As a مضاف إليه: {خفض}."
     },
     "q9": {
       "text": "How many kinds of sentence have a place (محل)? Type the number: {سبع/سبعة/7/٧}"

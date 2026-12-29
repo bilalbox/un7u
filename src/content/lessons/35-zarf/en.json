@@ -2,11 +2,11 @@
   "goal": "Say when and where something happened.",
   "cards": [
     {
-      "title": "When? • ظرف الزمان",
+      "title": "When?",
       "body": "سَافَرْتُ **لَيْلًا** — I travelled **at night**.\nEnglish needs “at”, “in” or “on”: **at** night, **in** the evening, **on** Friday. Arabic just puts the time word in نصب. The meaning of فِي (in, at, on) is there without being said."
     },
     {
-      "title": "Where? • ظرف المكان",
+      "title": "Where?",
       "body": "جَلَسْتُ **أَمَامَ** البَابِ — I sat **in front of** the door.\nأَمَامَ (in front), خَلْفَ (behind), فَوْقَ (above), تَحْتَ (under), عِنْدَ (at, with) all end in ـَ.\nIn front of **what**? The noun that completes it, البَابِ, is its مضاف إليه, so it takes ـِ. Not every time or place word has such a noun: in سَافَرْتُ لَيْلًا nothing follows."
     },
     {

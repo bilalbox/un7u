@@ -13,8 +13,9 @@
     type NumberMode,
     type ReadingOrder,
   } from '../lib/numbers';
-  import { digits, ui } from '../ui';
+  import { digits, ui, uiTitle } from '../ui';
   import Mixed from './Mixed.svelte';
+  import Title from './Title.svelte';
 
   let value = $state(1417);
   let nounId = $state('cat');
@@ -51,7 +52,7 @@
 </script>
 
 <div class="composer">
-  <h2 {dir}><Mixed text={ui.numbers.composerTitle} {dir} /></h2>
+  <h2><Title title={uiTitle((s) => s.numbers.composerTitle)} /></h2>
   <p class="rule-tag" {dir}><Mixed text={ui.numbers.rules[composed.ruleKey]} {dir} /></p>
 
   <div class="phrase" lang="ar" dir="rtl" role="group" aria-label={composed.fullText}>
@@ -71,7 +72,7 @@
       >
         <span class="word">{tok.text}</span>
         <span class="tag">
-          {tok.built ? term(ui.numbers.polarities.built) : term(ui.numbers.polarities[tok.polarity])}{tok.governsNoun ? ' ←' : ''}
+          <bdi {dir}>{term(ui.numbers.polarities[tok.built ? 'built' : tok.polarity])}</bdi>{tok.governsNoun ? ' ←' : ''}
         </span>
       </button>
     {/each}

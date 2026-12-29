@@ -28,7 +28,7 @@
     "id": "pelaku"
   },
   "مرفوع": {
-    "en": "in the state of رفع",
+    "en": "in the رفع case",
     "id": "berstatus رفع"
   },
   "ضمة": {
@@ -52,7 +52,7 @@
     "id": "kata depan, seperti “ke” atau “di”"
   },
   "مخفوض": {
-    "en": "in the state of خفض",
+    "en": "in the خفض case",
     "id": "berstatus خفض"
   },
   "مفعول به": {
@@ -60,7 +60,7 @@
     "id": "objek langsung"
   },
   "منصوب": {
-    "en": "in the state of نصب",
+    "en": "in the نصب case",
     "id": "berstatus نصب"
   },
   "حرف عطف": {
@@ -156,11 +156,11 @@
     "id": "partikel penyangkalan yang menyebabkan جزم (seperti لَمْ, لَمَّا)"
   },
   "مجزوم": {
-    "en": "in the state of جزم",
+    "en": "in the جزم case",
     "id": "berstatus جزم"
   },
   "خفض": {
-    "en": "the state after a preposition or in “X of Y”; basic sign ـِ",
+    "en": "the case after a preposition or in “X of Y”; basic sign ـِ",
     "id": "status setelah kata depan atau kata kedua dalam “X Y”; tanda asalnya ـِ"
   },
   "تنوين": {
@@ -272,15 +272,15 @@
     "id": "menempati posisi رفع, نصب, خفض, atau جزم"
   },
   "رفع": {
-    "en": "the state of doers and topics; basic sign ـُ",
+    "en": "the case of doers and topics; basic sign ـُ",
     "id": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ"
   },
   "نصب": {
-    "en": "the state of objects; basic sign ـَ",
+    "en": "the case of objects; basic sign ـَ",
     "id": "status objek; tanda asalnya ـَ"
   },
   "جزم": {
-    "en": "a state of the فعل مضارع; basic sign ـْ",
+    "en": "a case that only the فعل مضارع takes; basic sign ـْ",
     "id": "status فعل مضارع; tanda asalnya ـْ"
   },
   "حرف نفي": {
@@ -481,7 +481,7 @@
   },
   "ناسخ": {
     "en": "changes the case of a مبتدأ and خبر",
-    "id": "mengubah status i‘rab مبتدأ dan خبر"
+    "id": "mengubah status إعراب مبتدأ dan خبر"
   },
   "خبر «كان»": {
     "en": "what is said about it, after كَانَ or a word like it",
@@ -593,7 +593,7 @@
   },
   "تابع": {
     "en": "a word that takes the case of the word before it",
-    "id": "kata yang mengikuti status i‘rab kata sebelumnya"
+    "id": "kata yang mengikuti status إعراب kata sebelumnya"
   },
   "نعت حقيقي": {
     "en": "describes the noun before it",
@@ -672,8 +672,8 @@
     "id": "orang atau benda yang dijelaskan keadaannya"
   },
   "في محل نصب حال": {
-    "en": "a clause in the accusative position of a حال",
-    "id": "klausa yang menempati posisi nasab sebagai حال"
+    "en": "a clause in the place of نصب, as a حال",
+    "id": "klausa yang menempati posisi نصب sebagai حال"
   },
   "تمييز": {
     "en": "says what or in what respect: “twenty **books**”",
@@ -861,7 +861,7 @@
   },
   "مخففة": {
     "en": "a lighter form of a word with شدّة",
-    "id": "bentuk ringan dari kata yang bertasydid"
+    "id": "bentuk ringan dari kata yang memakai شدّة"
   },
   "فجائية": {
     "en": "“and suddenly there was …”",
@@ -884,15 +884,15 @@
     "id": "kata benda yang مخفوض setelah حرف خفض"
   },
   "فعل مضارع مرفوع": {
-    "en": "present/future verb in the state of رفع",
+    "en": "present/future verb in the رفع case",
     "id": "فعل مضارع yang berstatus رفع"
   },
   "فعل مضارع منصوب": {
-    "en": "present/future verb in the state of نصب",
+    "en": "present/future verb in the نصب case",
     "id": "فعل مضارع yang berstatus نصب"
   },
   "فعل مضارع مجزوم": {
-    "en": "present/future verb in the state of جزم",
+    "en": "present/future verb in the جزم case",
     "id": "فعل مضارع yang berstatus جزم"
   },
   "اسم «كان» أو إحدى أخواتها": {

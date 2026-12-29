@@ -2,11 +2,11 @@
   "goal": "Katakan kapan dan di mana sesuatu terjadi.",
   "cards": [
     {
-      "title": "Kapan? • ظرف الزمان",
+      "title": "Kapan?",
       "body": "سَافَرْتُ **لَيْلًا** — Aku bepergian **pada malam hari**.\nBahasa Indonesia memakai “pada” atau “di”: **pada** malam hari, **pada** hari Jumat. Bahasa Arab cukup memberi نصب pada kata waktunya. Makna فِي (di, pada) ada tanpa diucapkan."
     },
     {
-      "title": "Di mana? • ظرف المكان",
+      "title": "Di mana?",
       "body": "جَلَسْتُ **أَمَامَ** البَابِ — Aku duduk **di depan** pintu.\nأَمَامَ (di depan), خَلْفَ (di belakang), فَوْقَ (di atas), تَحْتَ (di bawah), عِنْدَ (di sisi, pada) semuanya berakhiran ـَ.\nDi depan **apa**? Kata benda yang melengkapinya, البَابِ, menjadi مضاف إليه, jadi berharakat ـِ. Tidak semua kata waktu atau tempat diikuti kata seperti ini: dalam سَافَرْتُ لَيْلًا tidak ada kata setelahnya."
     },
     {
@@ -88,7 +88,7 @@
       "prompt": "Pada kalimat mana يوم menunjukkan **kapan** sesuatu terjadi (“pada hari Kamis”)?"
     },
     "q4": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q5": {
       "prompt": "Kata waktu atau tempat mana yang akhirannya tetap (مبني)?"

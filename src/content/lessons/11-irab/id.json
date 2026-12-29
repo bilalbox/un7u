@@ -2,11 +2,11 @@
   "goal": "Temukan apa yang mengubah akhir kata, dan ketahui kapan perubahan itu tidak terdengar.",
   "cards": [
     {
-      "title": "Akhir kata mengikuti fungsinya • الإعراب",
+      "title": "Akhir kata mengikuti fungsinya",
       "body": "وَصَلَ **زَيْدٌ** — **Zaid** tiba.\nرَأَيْتُ **زَيْدًا** — Aku melihat **Zaid**.\nذَهَبْتُ إِلَى **زَيْدٍ** — Aku pergi kepada **Zaid**.\nSatu orang, tiga akhiran. Perubahan di akhir kata ini disebut **إعراب**."
     },
     {
-      "title": "Apa penyebabnya? • العامل",
+      "title": "Apa penyebabnya?",
       "body": "Ada sesuatu dalam kalimat yang menuntut setiap akhiran. Penyebab ini disebut **عامل**.\n**وَصَلَ** زَيْدٌ — “tiba” memerlukan orang yang tiba, jadi kata kerja ini memberi زَيْدٌ akhiran ـٌ.\nذَهَبْتُ **إِلَى** زَيْدٍ — إِلَى memberi kata setelahnya akhiran ـٍ.\nUntuk setiap kata, tanyakan: apa yang memengaruhinya?"
     },
     {
@@ -14,7 +14,7 @@
       "body": "Kadang sebuah kata punya إعراب, tetapi harakatnya hanya diperkirakan (**مقدر**):\nجَاءَ **الفَتَى** — **Pemuda itu** datang. Bunyi ا di akhir tidak bisa berharakat: **تعذر** (mustahil).\nجَاءَ **القَاضِي** — **Hakim itu** datang. “al-qāḍiyu” bisa diucapkan, tetapi berat: **ثقل** (berat).\nهَذَا **كِتَابِي** — Ini **bukuku**. Huruf ي (“-ku”) menuntut كسرة sebelumnya, sehingga ضمة tidak mendapat tempat: **مناسبة** (kesesuaian)."
     },
     {
-      "title": "Kata yang tetap pun punya fungsi • البناء",
+      "title": "Kata yang tetap pun punya fungsi",
       "body": "ذَهَبْتُ إِلَى **هَؤُلَاءِ** — Aku pergi kepada **mereka ini**.\nهَؤُلَاءِ selalu berakhiran ـِ, apa pun yang memengaruhinya. Inilah **بناء**, lawan dari إعراب.\nNamun, posisinya adalah posisi kata berstatus خفض. Karena itu kita mengatakan **في محل** خفض: “menempati posisi” خفض."
     }
   ],

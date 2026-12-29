@@ -2,9 +2,11 @@ import hadith from './drills/hadith.json';
 import hikam from './drills/hikam.json';
 import rawGlossary from './glossary.json';
 import quran from './drills/quran.json';
-import type { Collection, DrillTranslations, Explanation, Glossary, Lesson, Locale, Passage } from './types';
+import rawTitles from './titles.json';
+import type { Collection, DrillTranslations, Explanation, Glossary, Lesson, Locale, Passage, TitleGlosses } from './types';
 
 export const glossary: Glossary = rawGlossary;
+export const titleGlosses: TitleGlosses = rawTitles;
 
 export const UNITS: Record<number, string> = {
   1: 'الجملة البسيطة',

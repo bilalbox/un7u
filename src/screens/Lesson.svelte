@@ -8,6 +8,7 @@
   import NumberComposer from '../components/NumberComposer.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
+  import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic, helpLocale, meaningLocale, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
@@ -15,14 +16,15 @@
   import { progress } from '../lib/progress.svelte';
   import { HOME_ROUTE, href } from '../lib/route';
   import { go } from '../lib/router.svelte';
-  import { digits, ui } from '../ui';
+  import { cardTitle, digits, lessonTitle, ui, uiTitle } from '../ui';
   import WarmUp from './WarmUp.svelte';
 
   let { lesson }: { lesson: Lesson } = $props();
   let attempt = $state(0);
   const explanation = $derived.by(() => {
     void attempt;
-    return loadExplanations(lesson.id, pageLocales());
+    // Arabic too, for the titles of its cards.
+    return loadExplanations(lesson.id, ['ar', ...pageLocales()]);
   });
 
   let study = $state.raw<LessonStudy>(
@@ -76,7 +78,7 @@
   <main class="page">
     <TopBar done={0} total={1} />
     <div class="step">
-      <h1 class={[study.step > 0 && 'visually-hidden']} lang="ar" dir="rtl">{term(lesson.title)}</h1>
+      <h1 class={[study.step > 0 && 'visually-hidden']}><Title title={lessonTitle(lesson)} /></h1>
       <Loading />
     </div>
   </main>
@@ -90,15 +92,15 @@
     {#if study.showHelpHint}<p class="tip">{ui.helpHint(helpLocale()?.toUpperCase() ?? '')}</p>{/if}
 
     <div class="step" bind:this={area} tabindex="-1" {@attach arrive}>
-      {#if !stepView.isFirst}<h1 class="visually-hidden" lang="ar" dir="rtl">{term(lesson.title)}</h1>{/if}
+      {#if !stepView.isFirst}<h1 class="visually-hidden"><Title title={lessonTitle(lesson)} /></h1>{/if}
       {#key stepView.at}
         {#if current.kind === 'intro'}
-          <h1 lang="ar" dir="rtl">{term(lesson.title)}</h1>
+          <h1><Title title={lessonTitle(lesson)} /></h1>
           <div class="goal" lang={stepView.locale}><Rich text={current.goal} /></div>
           {#if current.warmUpWordCount > 0}<p class="words">{ui.wordsFirst(digits(current.warmUpWordCount))}</p>{/if}
         {:else if current.kind === 'card'}
+          <h2><Title title={cardTitle(texts.ar!.content.cards[current.index - 1]!.title, current.title)} /></h2>
           <div lang={stepView.locale}>
-            <h2><Mixed text={current.title} /></h2>
             <Rich text={current.body} />
           </div>
         {:else if current.kind === 'example'}
@@ -117,10 +119,10 @@
         {:else if current.kind === 'composer'}
           <NumberComposer />
         {:else if current.kind === 'summary'}
-          <h2>{ui.summary}</h2>
+          <h2><Title title={uiTitle((s) => s.summary)} /></h2>
           <Summary blocks={current.blocks} dir={current.dir} />
         {:else}
-          <h2><Mixed text={current.source ? ui.matnOf(current.source) : ui.matn} /></h2>
+          <h2><Title title={uiTitle((s) => (current.source ? s.matnOf(current.source) : s.matn))} /></h2>
           <blockquote lang="ar" dir="rtl">{current.text}</blockquote>
           {#if current.translation}
             <div class="matn-meaning" lang={stepView.locale}>
@@ -134,7 +136,7 @@
         {/if}
         {#if stepView.showGlossary && stepView.glossary}
           <details lang={stepView.locale} dir="ltr">
-            <summary>{ui.lessonTerms}</summary>
+            <summary><Title title={uiTitle((s) => s.lessonTerms)} /></summary>
             <dl>
               {#each Object.entries(stepView.glossary) as [name, meaning] (name)}
                 <dt lang="ar" dir="rtl">{term(name)}</dt>
@@ -171,7 +173,7 @@
 {:catch}
   <main class="page">
     <TopBar done={0} total={1} />
-    <h1 class="visually-hidden" tabindex="-1" {@attach arrive}>{term(lesson.title)}</h1>
+    <h1 class="visually-hidden" tabindex="-1" {@attach arrive}><Title title={lessonTitle(lesson)} /></h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={() => attempt++}>{ui.tryAgain}</button>
     <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
@@ -193,6 +195,8 @@
     outline: none;
   }
   h1:not(.visually-hidden) {
+    --gloss-size: var(--text-title);
+    --studied-size: 1em;
     margin-top: 12vh;
     font: 700 var(--naskh-display)/1.7 var(--naskh);
   }
@@ -206,6 +210,7 @@
     font-size: var(--text-body);
   }
   h2 {
+    --gloss-size: var(--text-lead);
     font-size: var(--text-title);
     font-weight: 600;
     margin-bottom: 0.75rem;

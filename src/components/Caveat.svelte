@@ -2,15 +2,16 @@
   /** Says that a word needs lessons the learner has not completed, and links to them. */
   import type { Lesson } from '../content/types';
   import { href } from '../lib/route';
-  import { ui } from '../ui';
+  import { lessonTitle, ui } from '../ui';
   import Mixed from './Mixed.svelte';
+  import Title from './Title.svelte';
 
   let { lessons }: { lessons: readonly Lesson[] } = $props();
 </script>
 
 <p>
   <Mixed text={ui.notCovered(lessons.length)} />
-  {#each lessons as lesson, i}<a href={href({ name: 'lesson', id: lesson.id })}><Mixed text={lesson.title} /></a>{i < lessons.length - 1 ? ui.listComma : ''}{/each}
+  {#each lessons as lesson, i}<a href={href({ name: 'lesson', id: lesson.id })}><Title title={lessonTitle(lesson)} inline /></a>{i < lessons.length - 1 ? ui.listComma : ''}{/each}
 </p>
 
 <style>

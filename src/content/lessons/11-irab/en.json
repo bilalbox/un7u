@@ -2,11 +2,11 @@
   "goal": "Find what changes a word’s ending, and know when that ending can’t be heard.",
   "cards": [
     {
-      "title": "The ending answers to its job • الإعراب",
+      "title": "The ending answers to its job",
       "body": "وَصَلَ **زَيْدٌ** — **Zayd** arrived.\nرَأَيْتُ **زَيْدًا** — I saw **Zayd**.\nذَهَبْتُ إِلَى **زَيْدٍ** — I went to **Zayd**.\nOne person, three endings. This change at the end of a word is called **إعراب**."
     },
     {
-      "title": "What caused it? • العامل",
+      "title": "What caused it?",
       "body": "Something in the sentence asks for each ending. We call it the **عامل**.\n**وَصَلَ** زَيْدٌ — “arrived” needs someone who arrived, so the verb gives زَيْدٌ its ـٌ.\nذَهَبْتُ **إِلَى** زَيْدٍ — إِلَى gives the next noun ـٍ.\nFor every word, ask: what acts on it?"
     },
     {
@@ -14,7 +14,7 @@
       "body": "Sometimes the word has إعراب but its vowel is only implied (**مقدر**):\nجَاءَ **الفَتَى** — **The young man** came. The final ا sound can’t carry a vowel: **تعذر** (impossible).\nجَاءَ **القَاضِي** — **The judge** came. “al-qāḍiyu” is possible but heavy: **ثقل** (heaviness).\nهَذَا **كِتَابِي** — This is **my book**. The ي of “my” needs a كسرة before it, leaving no room for the ضمة: **مناسبة** (matching)."
     },
     {
-      "title": "Fixed words still have a job • البناء",
+      "title": "Fixed words still have a job",
       "body": "ذَهَبْتُ إِلَى **هَؤُلَاءِ** — I went to **these people**.\nهَؤُلَاءِ always ends in ـِ, whatever acts on it. That is **بناء**, the opposite of إعراب.\nIt still stands where a خفض word would stand. So we say it is **في محل** خفض: “in the place of” خفض."
     }
   ],

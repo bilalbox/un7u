@@ -2,11 +2,11 @@
   "goal": "Find out which word a phrase such as “in the house” belongs to.",
   "cards": [
     {
-      "title": "Almost a sentence • شبه الجملة",
+      "title": "Almost a sentence",
       "body": "زَيْدٌ **فِي البَيْتِ** — Zayd is **in the house**.\n**شبه الجملة** means “something like a sentence”. There are two kinds: a small word with its noun (**فِي البَيْتِ**, in the house), and a **ظرف** (**أَمَامَ** البَابِ, in front of the door).\nThe phrase says as much as a verb would: “Zayd **is staying** in the house”."
     },
     {
-      "title": "Which word does it belong to? • التعلّق",
+      "title": "Which word does it belong to?",
       "body": "“With the pen” means nothing alone. **What** was done with the pen?\nكَتَبْتُ **بِالقَلَمِ** — I **wrote** with the pen. It belongs to the verb كَتَبَ.\nأَنَا صَابِرٌ **عَلَى الظُّلْمِ** — I am **patient** under injustice. It belongs to صَابِرٌ, a word with the meaning of a verb in it.\nWe say the phrase is **متعلق** to that word: tied to it."
     },
     {

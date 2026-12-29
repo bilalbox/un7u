@@ -4,6 +4,7 @@
   import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
+  import Title from '../components/Title.svelte';
   import { helpLocale, pageLocales, shownLocale, term } from '../lib/display.svelte';
   import { loadIndex, loadPassageIndex, searchCorpus } from '../lib/examples';
   import { resolveGlossary, searchGlossary } from '../lib/glossary';
@@ -11,7 +12,7 @@
   import { href } from '../lib/route';
   import { go, replaceHash } from '../lib/router.svelte';
   import { isKnown } from '../lib/words';
-  import { digits, ui } from '../ui';
+  import { digits, lessonTitle, ui, uiTitle } from '../ui';
 
   let { initialQuery = '' }: { initialQuery?: string } = $props();
 
@@ -52,7 +53,7 @@
 
 <main class="page">
   <ScreenHeader>
-    {#snippet title()}<bdi>{ui.examples}</bdi>{/snippet}
+    {#snippet title()}<Title title={uiTitle((s) => s.examples)} />{/snippet}
   </ScreenHeader>
 
   <search>
@@ -76,7 +77,7 @@
 
   {#if matchedTerms.length}
     <section class="glossary-hits" lang={shownLocale()} dir="ltr" aria-label={ui.lessonTerms}>
-      <h2>{ui.lessonTerms}</h2>
+      <h2><Title title={uiTitle((s) => s.lessonTerms)} /></h2>
       <dl>
         {#each matchedTerms as hit (hit.term)}
           <dt lang="ar" dir="rtl">{term(hit.term)}</dt>
@@ -110,12 +111,12 @@
             <!-- Nothing here says why a sentence was found: that would answer a question about it. -->
             <summary>
               <span class="sentence" lang="ar" dir="rtl">{example.words.map((w) => w.text).join(' ')}</span>
-              <span class="from">{ui.inLesson} <Mixed text={lesson.title} /></span>
+              <span class="from">{ui.inLesson} <Title title={lessonTitle(lesson)} inline /></span>
             </summary>
             {#if open[key]}
               <div class="inside">
                 {#if closed}
-                  <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Mixed text={closed.title} /></a></p>
+                  <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Title title={lessonTitle(closed)} inline /></a></p>
                 {:else}
                   <p class="try">{ui.tryFirst}</p>
                   <Example
@@ -152,7 +153,7 @@
               {#if open[key]}
                 <div class="inside">
                   {#if closed}
-                    <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Mixed text={closed.title} /></a></p>
+                    <p class="note">{ui.askedInQuiz} <a href={href({ name: 'lesson', id: closed.id })}><Title title={lessonTitle(closed)} inline /></a></p>
                   {:else}
                     <p class="try">{ui.tryFirst}</p>
                     <Example

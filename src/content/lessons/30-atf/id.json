@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "Kata yang disambung berakhiran sama",
-      "body": "أَكَلْتُ خُبْز**ًا** وَتَمْر**ًا** — Aku makan roti **dan** kurma.\nApa yang kumakan? Roti, dan juga kurma. Keduanya objek, jadi keduanya memakai ـً.\nKata setelah وَ adalah **معطوف**. Kata sebelumnya adalah **معطوف عليه**. Status i‘rab keduanya selalu sama."
+      "body": "أَكَلْتُ خُبْز**ًا** وَتَمْر**ًا** — Aku makan roti **dan** kurma.\nApa yang kumakan? Roti, dan juga kurma. Keduanya objek, jadi keduanya memakai ـً.\nKata setelah وَ adalah **معطوف**. Kata sebelumnya adalah **معطوف عليه**. Status إعراب keduanya selalu sama."
     },
     {
       "title": "Dan, lalu, kemudian, bahkan",
@@ -19,7 +19,7 @@
     },
     {
       "title": "Jenis tanpa kata sambung",
-      "body": "أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ** — Abu Hafs, yaitu **Umar**, bersumpah demi Allah.\nIni **عطف البيان**: nama kedua yang memperjelas siapa yang dimaksud. Tidak ada وَ, tetapi status i‘rab tetap mengikuti. Jenis ini sangat mirip dengan بدل, dua pelajaran lagi."
+      "body": "أَقْسَمَ بِاللهِ أَبُو حَفْصٍ **عُمَرُ** — Abu Hafs, yaitu **Umar**, bersumpah demi Allah.\nIni **عطف البيان**: nama kedua yang memperjelas siapa yang dimaksud. Tidak ada وَ, tetapi status إعراب tetap mengikuti. Jenis ini sangat mirip dengan بدل, dua pelajaran lagi."
     }
   ],
   "matn": "حروف العطف ada sepuluh: الواو, الفاء, «ثُمَّ، أَوْ، أَمْ، إِمَّا، بَلْ، لَا، لَكِنْ», dan «حَتَّى» di sebagian tempat. Jika dengannya kamu menggabungkan sebuah kata kepada yang مرفوع, kamu memberinya رفع; kepada yang منصوب, kamu memberinya نصب; kepada yang مخفوض, kamu memberinya خفض; dan kepada yang مجزوم, kamu memberinya جزم.",
@@ -213,7 +213,7 @@
     },
     {
       "points": [
-        "Kata yang disambungkan mengikuti status i‘rab kata sebelumnya, baik kata benda maupun kata kerja."
+        "Kata yang disambungkan mengikuti status إعراب kata sebelumnya, baik kata benda maupun kata kerja."
       ]
     }
   ],

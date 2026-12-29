@@ -3,8 +3,8 @@
   import type { SyntaxTree } from '../content/types';
   import { settings, term } from '../lib/display.svelte';
   import { layoutTree, type TreeLayout } from '../lib/tree';
-  import { ui } from '../ui';
-  import Mixed from './Mixed.svelte';
+  import { uiTitle } from '../ui';
+  import Title from './Title.svelte';
 
   let { tree }: { tree: SyntaxTree } = $props();
   const headingId = $props.id();
@@ -51,7 +51,7 @@
   });
 </script>
 
-<h3 id={headingId}><Mixed text={ui.tree} /></h3>
+<h3 id={headingId}><Title title={uiTitle((s) => s.tree)} /></h3>
 {#if drawn}
   {const { rem, layout } = $derived(drawn)}
   {const pad = $derived(0.25 * rem)}
@@ -97,6 +97,7 @@
 
 <style>
   h3 {
+    --gloss-size: var(--text-micro);
     margin-top: 1.25rem;
     font-size: var(--text-small);
     font-weight: 400;

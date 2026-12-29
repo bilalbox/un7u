@@ -2,11 +2,11 @@
   "goal": "Perhatikan awal kalimat bahasa Arab. Apakah kalimat itu menyebut tindakan atau pokok pembicaraan terlebih dahulu?",
   "cards": [
     {
-      "title": "Kata kerja di awal · الجملة الفعلية",
+      "title": "Kata kerja di awal",
       "body": "«**نَجَحَ** الطَّالِبُ» — Siswa itu **telah berhasil**.\nApa yang terjadi? نَجَحَ adalah kata kerja lampau (فعل ماضٍ). Siapa yang berhasil? Siswa itu pelakunya (فاعل). Kalimat yang diawali kata kerja disebut **kalimat verbal (جملة فعلية)**."
     },
     {
-      "title": "Pokok pembicaraan di awal · الجملة الاسمية",
+      "title": "Pokok pembicaraan di awal",
       "body": "«**الطَّالِبُ** نَاجِحٌ» — **Siswa itu** sukses.\nKali ini kalimat Arab diawali kata benda (اسم). Siswa itu menjadi pokok pembicaraan (مبتدأ) dan “sukses” menjadi keterangannya (خبر). Ini **kalimat nominal (جملة اسمية)**. Maknanya berkaitan, tetapi “telah berhasil” menceritakan peristiwa lampau. “Sukses” menggambarkan keadaan siswa itu sekarang."
     },
     {

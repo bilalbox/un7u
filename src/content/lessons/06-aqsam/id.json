@@ -2,15 +2,15 @@
   "goal": "Kelompokkan setiap kata Arab ke dalam tiga jenis: اسم, فعل, atau حرف.",
   "cards": [
     {
-      "title": "Nama orang, tempat, benda, atau gagasan • الاسم",
+      "title": "Nama orang, tempat, benda, atau gagasan",
       "body": "**طَالِب** (siswa), **مَدِينَة** (kota), **عِلْم** (ilmu).\nSetiap kata bermakna sendiri dan tidak menunjukkan **waktu**. Inilah **اسم**. Kelompok ini lebih luas daripada kata benda: kata sifat seperti جَدِيد (baru) dan kata ganti seperti هُوَ (dia) juga termasuk."
     },
     {
-      "title": "Tindakan beserta waktunya • الفعل",
+      "title": "Tindakan beserta waktunya",
       "body": "Tindakan yang sama pada tiga waktu:\n**كَتَبَ** — dia telah menulis. Sudah selesai: **فعل ماضٍ**.\n**يَكْتُبُ** — dia sedang atau akan menulis: **فعل مضارع**.\n**اُكْتُبْ** — tulislah! Perintah: **فعل أمر**.\nKata yang bermakna sendiri **dan** menunjukkan waktu disebut **فعل**."
     },
     {
-      "title": "Memerlukan kata lain • الحرف",
+      "title": "Memerlukan kata lain",
       "body": "**مِنْ** (dari) … dari mana? مِنَ البَيْتِ — dari rumah itu. Sekarang maknanya jelas.\n**هَلْ** (apakah) membuat pertanyaan dan **لَمْ** berarti “tidak” untuk masa lampau. Kata seperti ini disebut **حرف**: maknanya baru tampak bersama kata lain.\nحرف juga bisa berarti huruf alfabet, tetapi bukan itu yang dimaksud di sini."
     }
   ],

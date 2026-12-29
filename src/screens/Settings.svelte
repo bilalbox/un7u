@@ -5,12 +5,13 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
+  import Title from '../components/Title.svelte';
   import { chooseHelp, chooseLocale, settings, updateSettings, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
   import { progress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
   import { langOf } from '../lib/text';
-  import { LANGUAGE_NAMES, ui } from '../ui';
+  import { LANGUAGE_NAMES, ui, uiTitle } from '../ui';
 
   const states: State[] = ['raf', 'nasb', 'khafd', 'jazm'];
   /** What a colour is on when the word has no sign to colour. */
@@ -90,7 +91,7 @@
 
 <main class="page">
   <ScreenHeader>
-    {#snippet title()}<bdi>{ui.settings}</bdi>{/snippet}
+    {#snippet title()}<Title title={uiTitle((s) => s.settings)} />{/snippet}
   </ScreenHeader>
 
   {#if locales.length > 1}

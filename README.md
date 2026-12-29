@@ -188,7 +188,39 @@ in the settings.
 
 The app opens in the device's first language if it is translated into it, and otherwise in Arabic
 (`normalizeSettings` / `deviceLocale` in `src/lib/display.ts`). A language chosen in the settings is kept from then on. In every language the terms, examples,
-matn and i'rab stay in Arabic, and so do lesson and unit titles.
+matn and i'rab stay in Arabic.
+
+### Titles
+
+Every title is in Arabic first. In a translated interface (or with the help language on) what it means stands below it,
+smaller and muted; in Arabic it stands alone. This holds for all of them alike: screens, units, lessons, explanation
+cards, the parts of a lesson (matn, summary, syntax tree, terms), drill collections and modes, quizzes, reviews and results.
+
+- Show a title with `src/components/Title.svelte`, never as a bare string. Inside a sentence or a list of links use
+  `inline`, which puts the translation in brackets after the Arabic.
+- Get it from `uiTitle`, `lessonTitle`, `unitTitle` or `cardTitle` (`src/ui/index.ts`). The Arabic is always from
+  `src/ui/ar.ts`, `core.json`, `UNITS` or `ar.json`; the translation from the other dictionaries, `src/content/titles.json`
+  (lessons and units) or the card in `<locale>.json`.
+- The translation says what the title means in plain words, as `glossary.json` does. It does not repeat the Arabic above it,
+  though a grammar term may stay in Arabic within it (`The signs of إعراب`).
+- The browser tab has both in one line (`screenTitle` in `src/ui/title.ts`).
+
+What is not a title stays in the language of the interface alone: buttons, field labels and the headings inside the settings,
+messages, questions, and counts such as "Example 1 of 7". There the Qur'an, hadith and proverbs are named in that language too.
+
+### Wording
+
+One thing has one name, the same in the interface, the lessons and `glossary.json`:
+
+| Arabic | English | Indonesian |
+| --- | --- | --- |
+| الموقع (فاعل، خبر…) | role | fungsi |
+| الحالة (رفع، نصب…) | case | status |
+| العلامة | marker, sign | tanda |
+| المراجعة | review | pengulangan |
+
+"State" and "keadaan" are left for what a حال describes. Grammar terms are written in Arabic script (`إعراب`, `فتحة`), not
+in Latin letters, and an Indonesian suffix is not joined to one (`إعراب kata itu`, not `إعرابnya`).
 
 ### Arabic with a help language
 
@@ -210,7 +242,7 @@ Questions built by the app use serializable `QuestionPrompt` unions (`src/lib/qu
 
 To add another language, such as French (`fr`):
 
-1. Copy `en.json` to `<locale>.json` (e.g. `fr.json`) in each lesson folder and translate the values, keeping the keys, the number of cards, one gloss for each example word, and the shape of `summary`. Every non-Arabic lesson file must include `goal`, `cards`, `summary`, `glosses`, `translations` (with `**…**` focus markup), `glossary` (for every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question id. Add the `meaning` of each word in `src/content/words.json`, and add `src/content/drills/<locale>.json` with translations for every drill passage id.
+1. Copy `en.json` to `<locale>.json` (e.g. `fr.json`) in each lesson folder and translate the values, keeping the keys, the number of cards, one gloss for each example word, and the shape of `summary`. Every non-Arabic lesson file must include `goal`, `cards`, `summary`, `glosses`, `translations` (with `**…**` focus markup), `glossary` (for every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question id. Add the `meaning` of each word in `src/content/words.json` and of each lesson and unit title in `src/content/titles.json`, and add `src/content/drills/<locale>.json` with translations for every drill passage id.
 2. Update `src/content/index.ts`: add the new code to the `import.meta.glob('./lessons/*/{ar,en,id}.json', ...)` and `import.meta.glob('./drills/{en,id}.json', ...)` patterns and to the `locales` array.
 3. Copy `src/ui/en.ts` to the new locale file under `src/ui/` (e.g. `src/ui/<locale>.ts`), register it in `src/ui/index.ts` with the language's name, and add its `helpShow` entry to every file in `src/ui/`.
 4. Add the code to `Locale` in `src/content/types.ts` and to the expected locale lists in `tests/content.test.ts`, `tests/words.test.ts`, and `tests/help.test.ts`.

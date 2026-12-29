@@ -2,7 +2,7 @@
   "goal": "Recognise a فعل by its signs, and a حرف by having none.",
   "cards": [
     {
-      "title": "“Has” or “sometimes” • قَدْ",
+      "title": "“Has” or “sometimes”",
       "body": "قَدْ **نَجَحَ** الوَلَدُ — The boy **has** succeeded. Before a فعل ماضٍ, قَدْ confirms it (تحقيق): it really happened.\nقَدْ **يَصْدُقُ** الكَذُوبُ — A liar **sometimes** tells the truth. Before a فعل مضارع, it usually means “sometimes, rarely” (تقليل).\nEither way, a word after قَدْ is a **فعل**."
     },
     {
@@ -14,7 +14,7 @@
       "body": "كَتَبَ — **he** wrote\nكَتَبَ**تْ** — **she** wrote\nThis تْ has no vowel of its own. It comes only at the end of a **فعل ماضٍ** and shows that the doer is feminine.\nCompare كَتَبْتُ (**I** wrote), where ت has a vowel and is the doer itself, and طَالِبَةٌ, where ة belongs to a noun."
     },
     {
-      "title": "No sign is also a sign • الحرف",
+      "title": "No sign is also a sign",
       "body": "Try فِي (in). You cannot say “the in”, give it تنوين, or put قَدْ before it. No sign of an اسم or a فعل fits, so it is a **حرف**."
     }
   ],

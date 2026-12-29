@@ -13,6 +13,11 @@ export type Locale = 'ar' | 'en' | 'id';
 /** Canonical non-Arabic glossary keyed by Arabic grammar term (Kufan `خفض` keys). */
 export type Glossary = Readonly<Record<string, Readonly<Record<Exclude<Locale, 'ar'>, string>>>>;
 
+/** What lesson and unit titles mean, shown below the Arabic; by lesson id and unit number. */
+export type TitleGlosses = Readonly<
+  Record<'units' | 'lessons', Readonly<Record<string, Readonly<Record<Exclude<Locale, 'ar'>, string>>>>>
+>;
+
 /** Full-verse, full-hadith, or full-saying translations keyed by `Passage.id`. */
 export type DrillTranslations = Readonly<Record<string, string>>;
 

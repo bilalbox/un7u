@@ -1,8 +1,8 @@
 {
-  "goal": "Know the four states of إعراب, and which belong to nouns, to verbs, or to both.",
+  "goal": "Know the four cases of إعراب, and which belong to nouns, to verbs, or to both.",
   "cards": [
     {
-      "title": "Four states, four basic signs",
+      "title": "Four cases, four basic signs",
       "body": "**رفع** — ضمة: وَصَلَ الطَّبِيبُ — **The doctor** arrived.\n**نصب** — فتحة: رَأَيْتُ الطَّبِيبَ — I saw **the doctor**.\n**خفض** — كسرة: ذَهَبْتُ إِلَى الطَّبِيبِ — I went **to the doctor**.\n**جزم** — سكون: لَمْ يَكْذِبْ — He **did not lie**."
     },
     {
@@ -10,8 +10,8 @@
       "body": "**رفع** and **نصب** are shared: a noun or a فعل مضارع can have them.\n**خفض** is only for nouns: إِلَى البَيْتِ — to the house.\n**جزم** is only for the فعل مضارع: لَمْ يَفْهَمْ — he did not understand.\nIf a word is مخفوض, it is an اسم. If it is مجزوم, it is a فعل."
     },
     {
-      "title": "A dot for each state",
-      "body": "From here on, a coloured dot at the end of a word shows its state:\n**رفع** — in front of the last letter\n**نصب** — above it\n**خفض** — below it\n**جزم** — a small circle above it\nLong ago, Abū al-Aswad al-Duʾalī marked word endings in the Qur’an with dots in much the same way."
+      "title": "A dot for each case",
+      "body": "From here on, a coloured dot at the end of a word shows its case:\n**رفع** — in front of the last letter\n**نصب** — above it\n**خفض** — below it\n**جزم** — a small circle above it\nLong ago, Abū al-Aswad al-Duʾalī marked word endings in the Qur’an with dots in much the same way."
     }
   ],
   "matn": "Its kinds are four: رفع, نصب, خفض, and جزم. Of these, the اسم has رفع, نصب, and خفض, and never جزم. The فعل has رفع, نصب, and جزم, and never خفض.",
@@ -73,21 +73,21 @@
     "q7": "These are the basic signs. In the next unit you will meet others that stand in for them.",
     "q8": "As the matn says. For verbs it is the other way round: they have جزم and never خفض.",
     "q16": "The new ending ـَ is a فتحة, the sign of نصب. لَنْ always does this to a فعل مضارع.",
-    "q17": "فِي (in) is a حرف خفض. مجرور is another name for the same state.",
+    "q17": "فِي (in) is a حرف خفض. مجرور is another name for the same case.",
     "q18": "يَفْهَمُ (he understands) is a فعل مضارع: لَمْ يَفْهَمْ. فَهِمَ (he understood) is past and مبني, and a book and food are nouns."
   },
   "questions": {
     "q1": {
-      "prompt": "Which state belongs only to nouns?"
+      "prompt": "Which case belongs only to nouns?"
     },
     "q2": {
-      "prompt": "Which state belongs only to verbs?"
+      "prompt": "Which case belongs only to verbs?"
     },
     "q12": {
-      "prompt": "What state is the marked word in?"
+      "prompt": "What case is the marked word in?"
     },
     "q13": {
-      "prompt": "What state is the marked word in?"
+      "prompt": "What case is the marked word in?"
     },
     "q14": {
       "prompt": "Tap the noun that is مخفوض"
@@ -115,7 +115,7 @@
     {
       "table": {
         "head": [
-          "State",
+          "Case",
           "Basic sign",
           "Nouns",
           "Verbs"

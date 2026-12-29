@@ -34,10 +34,12 @@
   const breakdown = $derived(
     attempt.inspectWord ? wordBreakdown(attempt.inspectWord.raw, shownLocale()) : null,
   );
-  const slotMarkLabel = $derived(
-    attempt.formula.status === 'mabni' ? ui.passageDrill.builtOn : ui.passageDrill.mark,
-  );
+  const slotMarkLabel = $derived(attempt.formula.status === 'mabni' ? ui.wordBuiltOn : ui.wordMarker);
+  const dir = $derived<'rtl' | 'ltr'>(shownLocale() === 'ar' ? 'rtl' : 'ltr');
 </script>
+
+<!-- What is to be filled in, named as in the breakdown that follows. -->
+{#snippet label(text: string)}<bdi lang={shownLocale()}>{text}</bdi>{/snippet}
 
 <div class="flow" lang="ar" dir="rtl">
   <section class="stage">
@@ -69,7 +71,7 @@
     {#if !attempt.finished && attempt.activeWord}
       <div class="formula" aria-live="polite">
         <span class={['token', attempt.formula.role ? 'set' : attempt.slot === 'role' && 'cursor']}>
-          {attempt.formula.role ? term(attempt.formula.role) : term(ui.passageDrill.role)}
+          {#if attempt.formula.role}{term(attempt.formula.role)}{:else}{@render label(ui.wordRole)}{/if}
         </span>
         <span
           class={[
@@ -82,26 +84,26 @@
               ? ui.passageDrill.built
               : term(ui.passageDrill.statusLabels[attempt.formula.status])}
           {:else}
-            {term(ui.passageDrill.status)}
+            {@render label(ui.wordCase)}
           {/if}
         </span>
         <span class={['token', attempt.slot === 'mark' && 'cursor']}>
-          {term(slotMarkLabel)}
+          {@render label(slotMarkLabel)}
         </span>
       </div>
     {:else if attempt.finished}
       <div class="done-bar" aria-live="polite">
-        <p class="done-line">
+        <p class="done-line" lang={shownLocale()} {dir}>
           {#if attempt.cleanCount === attempt.totalCount}
             <span class="ok">{ui.passageDrill.clean}</span>
           {:else}
-            <span><bdi dir="ltr">{digits(attempt.cleanCount)} / {digits(attempt.totalCount)}</bdi></span>
+            <span>{ui.score(digits(attempt.cleanCount), digits(attempt.totalCount))}</span>
           {/if}
-          <span class="muted"> · <Mixed text={ui.passageDrill.tapToInspect} /></span>
+          <span class="muted"> · <Mixed text={ui.tapWord} /></span>
         </p>
         {#if attempt.inspectWord}
           {#if breakdown}
-            <dl class="breakdown" lang={shownLocale()} dir={shownLocale() === 'ar' ? 'rtl' : 'ltr'}>
+            <dl class="breakdown" lang={shownLocale()} {dir}>
               {#if breakdown.role}
                 <dt>{ui.wordRole}</dt>
                 <dd><bdi lang="ar" dir="rtl">{term(breakdown.role.term)}</bdi>{#if breakdown.role.gloss}{' — '}<Mixed text={breakdown.role.gloss} />{/if}</dd>

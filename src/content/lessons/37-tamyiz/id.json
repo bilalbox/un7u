@@ -6,11 +6,11 @@
       "body": "اِشْتَرَيْتُ عِشْرِينَ — Aku membeli dua puluh … **Dua puluh apa?**\nاِشْتَرَيْتُ عِشْرِينَ **كِتَابًا** — Aku membeli dua puluh **buku**.\nكِتَابًا memperjelas hal yang belum jelas. Kata benda ini disebut **تمييز**. Statusnya منصوب dan tanpa ال."
     },
     {
-      "title": "Setelah bilangan atau ukuran • تمييز الذات",
+      "title": "Setelah bilangan atau ukuran",
       "body": "**Bilangan 11 sampai 99**: ثَلَاثُونَ **يَوْمًا** — tiga puluh **hari**. Bentuknya tunggal, seperti dalam bahasa Indonesia.\n**Berat, isi, luas**: لِتْرٌ **لَبَنًا** — satu liter **susu**. Satu liter apa?\nKata ini memperjelas satu kata, yaitu benda (ذات)."
     },
     {
-      "title": "Dalam hal apa? • تمييز النسبة",
+      "title": "Dalam hal apa?",
       "body": "أَنَا أَكْثَرُ مِنْكَ — Aku lebih banyak daripadamu … **Dalam hal apa?**\nأَنَا أَكْثَرُ مِنْكَ **مَالًا** — **Hartaku** lebih banyak daripada hartamu.\nطَابَ مُحَمَّدٌ **نَفْسًا** — Muhammad tenang **hatinya**. Asalnya “hati Muhammad tenang”.\nDi sini yang diperjelas adalah seluruh kalimat."
     },
     {
@@ -85,7 +85,7 @@
       "prompt": "Bertambah dalam hal apa? Ketuk kata yang menjawabnya"
     },
     "q14": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q15": {
       "prompt": "Apa yang dijelaskan kata yang ditandai?",

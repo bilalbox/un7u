@@ -2,11 +2,11 @@
   "goal": "Tell “the one we both know” (معرفة) from “any one of them” (نكرة).",
   "cards": [
     {
-      "title": "Which man? • نكرة and معرفة",
+      "title": "Which man?",
       "body": "رَأَيْتُ **رَجُلًا** — I saw **a man**. Which man? You can’t tell. The word is **نكرة** (indefinite).\nفَعَرَفَنِي **الرَّجُلُ** — and **the man** recognised me. Now you know which one: the man I just mentioned. The word is **معرفة** (definite)."
     },
     {
-      "title": "Five ways to be definite • المعارف",
+      "title": "Five ways to be definite",
       "body": "**ضمير** — pronouns: أَنَا (I), هُوَ (he)\n**علم** — names: زَيْد (Zayd), مَكَّة (Makkah)\n**مبهم** — words that point or connect: هَذَا (this), الَّذِي (the one who)\n**ال** — الرَّجُلُ (the man)\n**مضاف** — a noun joined to one of these: كِتَابُ زَيْدٍ (Zayd’s book). We know whose book it is."
     },
     {
@@ -14,7 +14,7 @@
       "body": "Try adding **ال** (the):\nكِتَابٌ (a book) → **الـ**كِتَابُ (the book). It works, so كِتَابٌ is نكرة.\nYou can’t say “the he” or “the this”: هُوَ and هَذَا are already معرفة."
     },
     {
-      "title": "Whose book? • مضاف",
+      "title": "Whose book?",
       "body": "كِتَابُ **طَالِبٍ** — **a student’s** book. Which student? Unknown, so the book is still نكرة.\nكِتَابُ **الطَّالِبِ** — **the student’s** book. We know the student, so we know the book: معرفة.\nThe second noun decides for both."
     }
   ],

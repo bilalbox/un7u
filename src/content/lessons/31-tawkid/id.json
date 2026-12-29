@@ -3,14 +3,14 @@
   "cards": [
     {
       "title": "Dua cara menegaskan kata • التوكيد",
-      "body": "**Ulangi**: جَاءَ **جَاءَ** زَيْدٌ — Zaid datang, **datang**! Ini **توكيد لفظي**.\n**Tambahkan kata seperti “sendiri” atau “semua”**: جَاءَ المَلِكُ **نَفْسُهُ** — Raja itu **sendiri** datang. Ini **توكيد معنوي**.\nDalam keduanya, kata tambahan mengikuti status i‘rab kata yang ditegaskan."
+      "body": "**Ulangi**: جَاءَ **جَاءَ** زَيْدٌ — Zaid datang, **datang**! Ini **توكيد لفظي**.\n**Tambahkan kata seperti “sendiri” atau “semua”**: جَاءَ المَلِكُ **نَفْسُهُ** — Raja itu **sendiri** datang. Ini **توكيد معنوي**.\nDalam keduanya, kata tambahan mengikuti status إعراب kata yang ditegaskan."
     },
     {
-      "title": "Raja itu sendiri, bukan utusannya • النفس، العين",
+      "title": "Raja itu sendiri, bukan utusannya",
       "body": "جَاءَ المَلِكُ — Raja itu datang. Mungkin hanya utusannya?\nجَاءَ المَلِكُ **نَفْسُهُ** — Raja itu **sendiri** datang. Tidak ada keraguan lagi. عَيْنُهُ bermakna sama.\nUntuk dua orang atau lebih, pakai bentuk jamak: جَاءَ الطُّلَّابُ **أَنْفُسُهُمْ** — Para siswa **sendiri** datang."
     },
     {
-      "title": "Semuanya, bukan sebagian • كل، أجمع",
+      "title": "Semuanya, bukan sebagian",
       "body": "وَصَلَ الطُّلَّابُ — Para siswa tiba. Mungkin hanya sebagian besar?\nوَصَلَ الطُّلَّابُ **كُلُّهُمْ** — Para siswa tiba **semuanya**.\nوَصَلَ القَوْمُ **أَجْمَعُونَ** — Kaum itu tiba **seluruhnya**. Kata ini memakai ـُونَ dan ـِينَ seperti jamak maskulin."
     },
     {
@@ -174,7 +174,7 @@
     {
       "points": [
         "نَفْس, عَيْن, dan كُلّ memerlukan kata ganti yang merujuk ke belakang. أَجْمَع tidak.",
-        "Kata tambahan mengikuti status i‘rab kata yang ditegaskan.",
+        "Kata tambahan mengikuti status إعراب kata yang ditegaskan.",
         "Pada **كُلُّ** الطُّلَّابِ نَاجِحُونَ (semua siswa berhasil), كُلُّ adalah مبتدأ, bukan توكيد."
       ]
     }

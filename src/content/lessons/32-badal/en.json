@@ -2,23 +2,23 @@
   "goal": "Recognise a noun that takes the place of the one before it: “your brother, **Zayd**”.",
   "cards": [
     {
-      "title": "The one we really mean • البدل",
+      "title": "The one we really mean",
       "body": "جَاءَ الخَلِيفَةُ **عُمَرُ** — The caliph **Umar** came.\nTwo nouns, one person. الخَلِيفَةُ (the caliph) prepares us; عُمَرُ is the one we really mean. Leave out “the caliph” and the sentence still works. عُمَرُ is the **بدل**, a “replacement”. It copies the case, with no “and” between."
     },
     {
-      "title": "The same person or thing • كل من كل",
+      "title": "The same person or thing",
       "body": "وَصَلَ أَخُوكَ **زَيْدٌ** — Your brother **Zayd** arrived.\nYour brother **is** Zayd. The two words name the same person."
     },
     {
-      "title": "A part of it • بعض من كل",
+      "title": "A part of it",
       "body": "أَكَلْتُ الخُبْزَ **نِصْفَهُ** — I ate the bread, **half of it**.\nHalf the bread is a real piece of the bread."
     },
     {
-      "title": "Something about it • اشتمال",
+      "title": "Something about it",
       "body": "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ** — Zayd impressed me: **his knowledge**.\nHis knowledge is not Zayd, and it is not a piece of him like a hand. But it belongs to him."
     },
     {
-      "title": "Oops, I mean … • الغلط",
+      "title": "Oops, I mean …",
       "body": "اِشْتَرَيْتُ كِتَابًا **قَلَمًا** — I bought a book, **I mean a pen**.\nThe tongue slipped, and the second word puts it right."
     },
     {

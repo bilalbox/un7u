@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { locales } from '../src/content';
 import { appCurriculum } from '../src/lib/curriculum';
 import { formatTerm } from '../src/lib/display';
 import { formatHash, parseHash, routeToSessionMode, type Route } from '../src/lib/route';
-import { stringsFor } from '../src/ui';
+import { UNITS, loadExplanation, locales, titleGlosses } from '../src/content';
+import { lessonTitle, stringsFor, uiTitle, unitTitle, type Strings } from '../src/ui';
 import { screenTitle } from '../src/ui/title';
 
 const ROUTES: readonly Route[] = [
@@ -75,12 +75,92 @@ describe('Route codec', () => {
 
 describe.each(locales)('screen titles in %s', (locale) => {
   it('gives every screen its own title, with the app name in it', () => {
-    const ctx = { ui: stringsFor(locale), term: (s: string) => formatTerm(s, 'jarr') };
+    const ctx = { locale, term: (s: string) => formatTerm(s, 'jarr') };
     const titles = HASHES.map((hash) => {
       const at = parseHash(hash);
       return screenTitle(at, 'id' in at ? appCurriculum.getLesson(at.id) : undefined, ctx);
     });
     expect(new Set(titles).size).toBe(HASHES.length);
     for (const title of titles) expect(title).toContain('اُنْحُ');
+  });
+});
+
+/** Every title the interface names; each is shown in Arabic with its translation below. */
+const UI_TITLES: Record<string, (s: Strings) => string> = {
+  settings: (s) => s.settings,
+  drills: (s) => s.drills,
+  examples: (s) => s.examples,
+  vocab: (s) => s.vocab,
+  vocabReviewTitle: (s) => s.vocabReviewTitle,
+  reviewTitle: (s) => s.reviewTitle,
+  mastery: (s) => s.mastery,
+  masteryGrew: (s) => s.masteryGrew,
+  readParsing: (s) => s.readParsing,
+  wordsTitle: (s) => s.wordsTitle,
+  lessonTerms: (s) => s.lessonTerms,
+  summary: (s) => s.summary,
+  tree: (s) => s.tree,
+  matn: (s) => s.matn,
+  matnOf: (s) => s.matnOf('قواعد الإعراب'),
+  quran: (s) => s.collections.quran,
+  hadith: (s) => s.collections.hadith,
+  hikam: (s) => s.collections.hikam,
+  mixed: (s) => s.drillStyles.mixed,
+  tape: (s) => s.drillStyles.tape,
+  audit: (s) => s.drillStyles.audit,
+  numbers: (s) => s.numbers.title,
+  composer: (s) => s.numbers.composerTitle,
+};
+
+describe('titles', () => {
+  const arabicOnly = (s: string) => /[\u0621-\u064a]/.test(s) && !/[a-z]/i.test(s);
+
+  it('are in Arabic alone in Arabic', () => {
+    for (const pick of Object.values(UI_TITLES)) expect(uiTitle(pick, 'ar')).toEqual({ ar: pick(stringsFor('ar')) });
+    for (const l of appCurriculum.lessons) expect(lessonTitle(l, 'ar')).toEqual({ ar: l.title });
+    for (const n of Object.keys(UNITS)) expect(unitTitle(Number(n), 'ar')).toEqual({ ar: UNITS[Number(n)] });
+  });
+
+  it.each(['en', 'id'] as const)('are in Arabic with a translation in %s', async (locale) => {
+    const pairs = [
+      ...Object.entries(UI_TITLES).map(([name, pick]) => [name, uiTitle(pick, locale)] as const),
+      ...appCurriculum.lessons.map((l) => [l.id, lessonTitle(l, locale)] as const),
+      ...Object.keys(UNITS).map((n) => [`unit ${n}`, unitTitle(Number(n), locale)] as const),
+    ];
+    for (const { id } of appCurriculum.lessons) {
+      const [arabic, own] = await Promise.all([loadExplanation(id, 'ar'), loadExplanation(id, locale)]);
+      arabic.content.cards.forEach((c, i) =>
+        pairs.push([`${id} card ${i + 1}`, { ar: c.title, gloss: own.content.cards[i]!.title }]),
+      );
+    }
+    for (const [name, { ar, gloss }] of pairs) {
+      expect(arabicOnly(ar), `${name}: ${ar}`).toBe(true);
+      // A translation left in Arabic would say the title twice.
+      expect(gloss && !arabicOnly(gloss), `${name}: ${gloss}`).toBe(true);
+    }
+  });
+
+  it('name only lessons and units that exist, and the numbers drill as its lesson', () => {
+    expect(Object.keys(titleGlosses.lessons)).toEqual(appCurriculum.lessons.map((l) => l.id));
+    expect(Object.keys(titleGlosses.units)).toEqual(Object.keys(UNITS));
+    for (const locale of ['en', 'id'] as const)
+      expect(stringsFor(locale).numbers.title).toBe(titleGlosses.lessons['adad']![locale]);
+  });
+});
+
+describe('grammar terms', () => {
+  // Quoted sources and names (‘Abdullah) are left alone: only the terms themselves are looked for, and not in ids.
+  const latin = /\bi[‘’ʿ'`]r[aā]b|fat[ḥh]+a[ht]?\b|\bkasrah?\b|\b[dḍ]amm?ah?\b|\bnas[ḥh]?ab\b|\baccusative\b|[\u0621-\u0652]nya\b/i;
+  const files = import.meta.glob<string>(
+    ['../src/content/lessons/*/{en,id}.json', '../src/content/{glossary,titles}.json', '../src/ui/{en,id}.ts'],
+    { query: '?raw', import: 'default', eager: true },
+  );
+
+  it('are in Arabic script in every language', () => {
+    expect(Object.keys(files).length).toBeGreaterThan(100);
+    const found = Object.entries(files).flatMap(([path, text]) =>
+      text.split('\n').filter((line) => latin.test(line.replace(/"[^"]*":/g, ''))).map((line) => `${path}: ${line.trim().slice(0, 160)}`),
+    );
+    expect(found).toEqual([]);
   });
 });

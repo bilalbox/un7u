@@ -2,11 +2,11 @@
   "goal": "Bedakan kata yang akhirnya berubah (معرب) dari kata yang akhirnya selalu tetap (مبني).",
   "cards": [
     {
-      "title": "Akhirnya berubah • المعرب",
+      "title": "Akhirnya berubah",
       "body": "وَصَلَ **الضَّيْفُ** — **Tamu itu** tiba.\nرَأَيْتُ **الضَّيْفَ** — Aku melihat **tamu itu**.\nذَهَبْتُ إِلَى **الضَّيْفِ** — Aku pergi kepada **tamu itu**.\nTamu itu tiba, dilihat, lalu didatangi: fungsinya berbeda, akhirannya pun berbeda ـُ ـَ ـِ. Kata seperti ini disebut **معرب**."
     },
     {
-      "title": "Akhirnya tetap • المبني",
+      "title": "Akhirnya tetap",
       "body": "وَصَلَ **هَؤُلَاءِ** — **Mereka ini** tiba.\nرَأَيْتُ **هَؤُلَاءِ** — Aku melihat **mereka ini**.\nذَهَبْتُ إِلَى **هَؤُلَاءِ** — Aku pergi kepada **mereka ini**.\nFungsinya sama-sama berbeda, tetapi akhirannya selalu ـِ. Kata seperti ini disebut **مبني**: “dibangun”, tetap seperti tembok."
     },
     {

@@ -2,15 +2,15 @@
   "goal": "Find the action and the person or thing doing it in a short Arabic sentence.",
   "cards": [
     {
-      "title": "A complete sentence (جملة مفيدة)",
+      "title": "A complete sentence",
       "body": "كَتَبَ **الطَّالِبُ** — **The student** wrote.\nWhat happened? Someone wrote. Who wrote? The student. Together the words express a complete thought.\nكَتَبَ can also mean “He wrote.” If we know who “he” is, Arabic can leave his name out."
     },
     {
-      "title": "The verb (فعل)",
+      "title": "The verb",
       "body": "**كَتَبَ** — He **wrote**. The action is past.\n**يَكْتُبُ** — He **is writing** or **will write**. The action is happening now or will happen later.\n**اكْتُبْ** — **Write!** This is a command.\nEach form is a verb: it tells us about an action and when it happens."
     },
     {
-      "title": "The doer (فاعل)",
+      "title": "The doer",
       "body": "خَرَجَ **المُعَلِّمُ** — **The teacher** went out.\nWho went out? The teacher. The noun (اسم) that tells us who did it is the doer (فاعل).\nIts grammatical case is مرفوع. Here the sign is a ضمة, the small mark above the last letter: **مُ** (mu)."
     },
     {

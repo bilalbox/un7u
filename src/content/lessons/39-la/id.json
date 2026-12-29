@@ -82,10 +82,10 @@
   },
   "questions": {
     "q12": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q13": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q14": {
       "prompt": "Mengapa لَا tidak bekerja di sini?",

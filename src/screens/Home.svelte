@@ -6,13 +6,14 @@
   import Icon from '../components/Icon.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
+  import Title from '../components/Title.svelte';
   import { appCurriculum } from '../lib/curriculum';
-  import { helpLocale, meaningLocale, settings, term } from '../lib/display.svelte';
+  import { helpLocale, meaningLocale, settings } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import { href } from '../lib/route';
   import { vocabularyOverview } from '../lib/words';
-  import { digits, percent, ui } from '../ui';
+  import { digits, lessonTitle, percent, ui, uiTitle, unitTitle } from '../ui';
 
   const snap = $derived(progress.snapshot());
   const { lessons } = appCurriculum;
@@ -35,9 +36,8 @@
   const example = $derived(current.examples[0]!);
   const due = $derived(snap.dueKeys.length);
   const vocab = $derived(vocabularyOverview(meaningLocale(), snap.lessons, snap.words));
-  const units = Object.entries(UNITS).map(([n, name]) => ({
+  const units = Object.keys(UNITS).map((n) => ({
     n: Number(n),
-    name,
     lessons: lessons.filter((l) => l.unit === Number(n)),
   }));
   const doneIn = (list: typeof lessons) => list.filter((l) => snap.lessons.get(l.id)!.done).length;
@@ -74,7 +74,7 @@
       {#each example.words as w}<Signed word={w} />{' '}{/each}
     </p>
     <p class="count">{ui.lessonOf(digits(appCurriculum.lessonNumber(current.id)), digits(lessons.length))}</p>
-    <h2 id="now-title" lang="ar" dir="rtl"><Mixed text={current.title} /></h2>
+    <h2 id="now-title"><Title title={lessonTitle(current)} /></h2>
     <a class="button" href={href({ name: 'lesson', id: current.id })}>{snap.lessons.get(current.id)?.step ? ui.resume : ui.start}</a>
     {#if due > 0}
       <a class="button quiet" href={href({ name: 'review' })}>{ui.reviewDue(digits(due))}</a>
@@ -83,7 +83,7 @@
 
   <a class="drills" href={href({ name: 'drills' })}>
     <span>
-      <b><Mixed text={ui.drills} /></b>
+      <b><Title title={uiTitle((s) => s.drills)} /></b>
       <span class="drills-line"><Mixed text={ui.drillsLine} /></span>
     </span>
     <span class="sample-small" aria-hidden="true">أَعْرِبْ</span>
@@ -91,7 +91,7 @@
 
   <a class="drills" href={href({ name: 'examples', query: '' })}>
     <span>
-      <b>{ui.examples}</b>
+      <b><Title title={uiTitle((s) => s.examples)} /></b>
       <span class="drills-line"><Mixed text={ui.examplesLine} /></span>
     </span>
     <Icon name="search" />
@@ -100,7 +100,7 @@
   {#if vocab.available}
     <a class="drills" href={href({ name: 'words' })}>
       <span>
-        <b>{ui.vocab}</b>
+        <b><Title title={uiTitle((s) => s.vocab)} /></b>
         <span class="drills-line"><Mixed text={vocab.counts.missed > 0 ? ui.vocabMissedNote(digits(vocab.counts.missed)) : ui.vocabLine} /></span>
       </span>
       <span class="sample-small" aria-hidden="true">كَلِمَات</span>
@@ -110,7 +110,7 @@
   {const overall = $derived(snap.overallMastery)}
   <section class="mastery" aria-labelledby="mastery-title">
     <div class="line">
-      <h2 id="mastery-title">{ui.mastery}</h2>
+      <h2 id="mastery-title"><Title title={uiTitle((s) => s.mastery)} /></h2>
       <span>{percent(overall)}</span>
     </div>
     <Bar value={overall} />
@@ -122,7 +122,7 @@
     <details open={unit.n === current.unit}>
       <summary>
         <div class="line">
-          <h2 lang="ar" dir="rtl">{term(unit.name)}</h2>
+          <h2><Title title={unitTitle(unit.n)} /></h2>
           <span>{ui.score(digits(doneIn(unit.lessons)), digits(unit.lessons.length))}</span>
         </div>
         <div class="meter"><Bar value={share} /><span class="percent">{percent(share)}</span></div>
@@ -136,7 +136,7 @@
             <a href={href({ name: 'lesson', id: lesson.id })}>
               <span class="n">{digits(appCurriculum.lessonNumber(lesson.id))}</span>
               <span class="about">
-                <span class="title" lang="ar" dir="rtl">{term(lesson.title)}</span>
+                <span class="title"><Title title={lessonTitle(lesson)} /></span>
                 {#if mastery > 0}<span class="meter"><Bar value={mastery} /><span class="percent">{percent(mastery)}</span></span>{/if}
               </span>
               <span class={['status', status]}>
@@ -259,6 +259,9 @@
     font-weight: 600;
     font-variant-numeric: tabular-nums;
   }
+  .mastery .line {
+    margin-bottom: 0.375rem;
+  }
   .mastery p {
     margin-top: 0.625rem;
     color: var(--muted);
@@ -270,6 +273,9 @@
     align-items: baseline;
     justify-content: space-between;
     gap: 1rem;
+  }
+  .line > span {
+    flex: none;
   }
   .meter {
     display: grid;
@@ -329,6 +335,7 @@
     padding-block: 0.25rem;
   }
   .title {
+    --studied-size: 1em;
     display: block;
     font: 400 var(--naskh-item)/1.7 var(--naskh);
   }

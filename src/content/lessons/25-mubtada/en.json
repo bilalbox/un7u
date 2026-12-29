@@ -2,11 +2,11 @@
   "goal": "Find what a sentence is about (المبتدأ) and what it says (الخبر), whatever form that takes.",
   "cards": [
     {
-      "title": "What are we talking about? • المبتدأ",
+      "title": "What are we talking about?",
       "body": "**الشَّارِعُ** بَعِيدٌ — **The street** is far away.\nThe sentence starts with a noun, and everything else is about it. No verb and no word like فِي comes before it to change its ending, so it is مرفوع. This is the **مبتدأ**."
     },
     {
-      "title": "What about it? • الخبر",
+      "title": "What about it?",
       "body": "الطَّالِبُ **نَاجِحٌ** — The student **is successful**.\nThe **خبر** completes the thought. Arabic needs no word for “is”. The خبر is also مرفوع, and it matches the مبتدأ:\nالطَّالِبَانِ نَاجِحَانِ — The two students are successful.\nالطُّلَّابُ نَاجِحُونَ — The students are successful."
     },
     {

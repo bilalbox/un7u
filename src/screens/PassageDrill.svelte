@@ -8,9 +8,10 @@
   import FormulaTape from '../components/FormulaTape.svelte';
   import Mixed from '../components/Mixed.svelte';
   import SpotError from '../components/SpotError.svelte';
+  import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import type { Collection, Lesson } from '../content/types';
-  import { backToArabic, settings, term } from '../lib/display.svelte';
+  import { backToArabic, settings } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
   import type { Fade } from '../lib/irab';
   import {
@@ -25,8 +26,7 @@
   import { progress } from '../lib/progress.svelte';
   import { HOME_ROUTE, href, type DrillStyle, type Route } from '../lib/route';
   import { go } from '../lib/router.svelte';
-  import { dirOf } from '../lib/text';
-  import { digits, ui } from '../ui';
+  import { digits, joinTitles, lessonTitle, ui, uiTitle } from '../ui';
 
   let {
     style,
@@ -61,9 +61,10 @@
   const backRoute = $derived<Route>(lesson ? { name: 'lesson', id: lesson.id } : { name: 'drills' });
   const backLabel = $derived(lesson ? ui.backToLesson : ui.passageDrill.backToDrills);
   const title = $derived(
-    lesson
-      ? `${term(lesson.title)} — ${ui.drillStyles[style]}`
-      : `${ui.collections[collection!]} — ${ui.drillStyles[style]}`,
+    joinTitles(
+      lesson ? lessonTitle(lesson) : uiTitle((s) => s.collections[collection!]),
+      uiTitle((s) => s.drillStyles[style]),
+    ),
   );
 
   function switchLessonStyle(next: DrillStyle) {
@@ -109,7 +110,7 @@
 <main class="page drill-page">
   {#if session.queue.total === 0}
     <TopBar done={0} total={1} back={backRoute} />
-    <h1 dir={dirOf(title)} tabindex="-1" {@attach arrive}><Mixed text={title} /></h1>
+    <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
     <p class="note">{lesson ? ui.lessonDrillLocked : ui.drillsLocked}</p>
     <a class="button" href={href(backRoute)}>{backLabel}</a>
   {:else if !session.queue.done && shownAttempt}
@@ -134,7 +135,7 @@
         </div>
       {/snippet}
     </TopBar>
-    <h1 class="visually-hidden">{title}</h1>
+    <h1 class="visually-hidden"><Title {title} /></h1>
     {#if lesson}
       <DrillStyleBar value={style} onselect={switchLessonStyle} />
     {/if}
@@ -157,7 +158,7 @@
     {/key}
   {:else}
     <div class="end" tabindex="-1" {@attach arrive}>
-      <h1 class="visually-hidden">{title}</h1>
+      <h1 class="visually-hidden"><Title {title} /></h1>
     {#if lesson}
       <DrillStyleBar value={style} onselect={switchLessonStyle} />
     {/if}

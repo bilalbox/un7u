@@ -2,7 +2,7 @@
   "goal": "Ketahui akhiran kata kerja lampau, kata kerja kini/nanti, dan kata perintah.",
   "cards": [
     {
-      "title": "Lampau: sudah terjadi • الماضي",
+      "title": "Lampau: sudah terjadi",
       "body": "كَتَب**َ** — dia menulis. Akhiran asalnya ـَ.\nكَتَب**ُ**وا — mereka menulis. Sebelum و yang berarti “mereka”: ـُ.\nكَتَب**ْ**تُ، كَتَب**ْ**نَا — aku menulis, kami menulis. Sebelum “aku”, “kami”, dan “kamu”: ـْ.\nKata seperti لَمْ atau لَنْ tidak mengubah akhiran ini. Kata kerja lampau berstatus **مبني**."
     },
     {
@@ -10,11 +10,11 @@
       "body": "Matn mengatakan bahwa kata kerja lampau selalu berakhiran ـَ. Pada كَتَبُوا (mereka menulis) dan كَتَبْتُ (aku menulis), penulis matn menganggap فتحة itu diperkirakan.\nAplikasi ini memakai istilah yang lebih umum: **مبني على الضم** dan **مبني على السكون**, tetap dengan ـُ dan tetap dengan ـْ. Keduanya menjelaskan kata kerja yang sama."
     },
     {
-      "title": "Perintah: lakukan! • الأمر",
+      "title": "Perintah: lakukan!",
       "body": "Buang awal مضارع dan pakai akhirannya seperti setelah لَمْ:\nلَمْ يَكْتُبْ → اُكْتُب**ْ** — Tulislah!\nلَمْ يَدْعُ → اُدْع**ُ** — Panggillah!\nلَمْ يَكْتُبُوا → اُكْتُبُ**وا** — Tulislah, kalian semua!\nKarena mirip جزم, matn mengatakan “selalu مجزوم”. Namun tidak ada kata di depan yang menyebabkannya: kata perintah berstatus **مبني**."
     },
     {
-      "title": "Kini dan nanti • المضارع",
+      "title": "Kini dan nanti",
       "body": "Huruf pertamanya adalah satu dari empat huruf yang dirangkum dalam kata **أَنَيْتُ**:\n**أَ**كْتُبُ — aku menulis\n**نَ**كْتُبُ — kami menulis\n**يَ**كْتُبُ — dia menulis\n**تَ**كْتُبُ — kamu menulis, atau dia (perempuan) menulis\nJika tidak didahului kata seperti لَنْ atau لَمْ, statusnya **مرفوع**."
     },
     {

@@ -2,20 +2,21 @@
   import { tick, untrack } from 'svelte';
   import type { VocabWord } from '../content/types';
   import Question from '../components/Question.svelte';
+  import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic, type HelpLocale } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
   import { HOME_ROUTE, type Route } from '../lib/route';
   import { createWarmUpSession } from '../lib/session';
-  import { ui } from '../ui';
+  import { ui, uiTitle, type TitlePair } from '../ui';
 
   /** Asks the words of a lesson before it, in any language but Arabic, or in the help language. It can be skipped, and gives no score. */
   let {
     words,
     locale,
     ondone,
-    title = ui.wordsTitle,
+    title,
     doneLabel = ui.toLesson,
     skipLabel = ui.skipWords,
     back = HOME_ROUTE,
@@ -23,7 +24,7 @@
     words: readonly VocabWord[];
     locale: HelpLocale;
     ondone: () => void;
-    title?: string;
+    title?: TitlePair;
     doneLabel?: string;
     skipLabel?: string;
     back?: Route;
@@ -33,6 +34,7 @@
   let nextButton = $state<HTMLButtonElement>();
   let navEl = $state<HTMLElement>();
 
+  const heading = $derived(title ?? uiTitle((s) => s.wordsTitle));
   const queue = $derived(session.queue);
   const current = $derived(queue.current);
 
@@ -54,8 +56,8 @@
   {#if current}
     <TopBar done={queue.solved} total={queue.total} {back} />
     <div class="step">
-      <h1 class="visually-hidden">{title}</h1>
-      <p class="note">{queue.isRetry ? ui.wordRetry : title}</p>
+      <h1 class="visually-hidden"><Title title={heading} /></h1>
+      <p class="note">{#if queue.isRetry}{ui.wordRetry}{:else}<Title title={heading} />{/if}</p>
       {#key queue.at}<Question item={current.item} {onanswer} unsure />{/key}
     </div>
 

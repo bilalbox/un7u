@@ -7,6 +7,7 @@
   import Mixed from '../components/Mixed.svelte';
   import NumberAudit from '../components/NumberAudit.svelte';
   import NumberBuild from '../components/NumberBuild.svelte';
+  import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
@@ -14,7 +15,7 @@
   import type { NumberAttempt, NumberAuditAttempt, NumberBuildAttempt } from '../lib/number-attempt';
   import { progress } from '../lib/progress.svelte';
   import { HOME_ROUTE, href } from '../lib/route';
-  import { digits, ui } from '../ui';
+  import { digits, ui, uiTitle } from '../ui';
 
   let { mode }: { mode: NumberSessionMode } = $props();
 
@@ -58,7 +59,7 @@
 <main class="page num-page">
   {#if !session.queue.done && attempt}
     <TopBar done={session.queue.solved} total={session.queue.total} back={{ name: 'drills' }} />
-    <h1 class="visually-hidden">{ui.numbers.title}</h1>
+    <h1 class="visually-hidden"><Title title={uiTitle((s) => s.numbers.title)} /></h1>
     {#if session.queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
 
     {#key session.queue.at}
@@ -79,7 +80,7 @@
     {/key}
   {:else}
     <div class="end" tabindex="-1" {@attach arrive}>
-      <h1 class="visually-hidden">{ui.numbers.title}</h1>
+      <h1 class="visually-hidden"><Title title={uiTitle((s) => s.numbers.title)} /></h1>
       <p class="score">{ui.score(digits(session.queue.firstTry), digits(session.queue.total))}</p>
       <p>{ui.scoreLabel}</p>
       <p class="note">

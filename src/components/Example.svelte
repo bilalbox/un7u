@@ -29,7 +29,6 @@
   // Start on the word the lesson is about, or on none if the learner is to look first.
   let selected = $state(untrack(() => (closed ? -1 : Math.max(0, example.words.findIndex((w) => w.focus)))));
   let tapped = $state<number[]>([]);
-  const hides = $derived(Boolean(glosses && known?.some(Boolean)));
   const word = $derived(example.words[selected]);
   const caseState = $derived(word ? analyze(word).state : null);
   const activeLang = $derived(glossLang ?? shownLocale());
@@ -89,7 +88,7 @@
   {/if}
 </div>
 {#if word && missing?.[selected]?.length}<div class="caveat"><Caveat lessons={missing[selected]!} /></div>{/if}
-{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={translation ? ui.tapSentence : hides ? ui.tapGloss : ui.tapWord} /></p>{/if}
+{#if explain || !example.tree || selected < 0}<p class="hint"><Mixed text={translation ? ui.tapSentence : ui.tapWord} /></p>{/if}
 <!-- The tree gives the answer away, so it waits until the learner has tried a word. -->
 {#if example.tree && selected >= 0}
   <Tree tree={example.tree} />

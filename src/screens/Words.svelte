@@ -1,15 +1,15 @@
 <script lang="ts">
   import { tick, untrack } from 'svelte';
   import Icon from '../components/Icon.svelte';
-  import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
+  import Title from '../components/Title.svelte';
   import { appCurriculum } from '../lib/curriculum';
   import { meaningLocale } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
   import { HOME_ROUTE, href } from '../lib/route';
   import { go } from '../lib/router.svelte';
   import { vocabularyOverview, type WordFilter } from '../lib/words';
-  import { digits, ui } from '../ui';
+  import { digits, lessonTitle, ui, uiTitle } from '../ui';
   import WarmUp from './WarmUp.svelte';
 
   let { review = false }: { review?: boolean } = $props();
@@ -39,7 +39,7 @@
     words={initialOverview.reviewBatch}
     locale={initialOverview.locale}
     ondone={() => go({ name: 'words' })}
-    title={ui.vocabReviewTitle}
+    title={uiTitle((s) => s.vocabReviewTitle)}
     doneLabel={ui.vocabBack}
     skipLabel={ui.vocabBack}
     back={{ name: 'words' }}
@@ -47,7 +47,7 @@
 {:else}
   <main class="page">
     <ScreenHeader>
-      {#snippet title()}<bdi>{ui.vocab}</bdi>{/snippet}
+      {#snippet title()}<Title title={uiTitle((s) => s.vocab)} />{/snippet}
     </ScreenHeader>
 
     {#if !overview.locale}
@@ -79,7 +79,7 @@
             <div class="info">
               <span class="word" id="word-{w.id}" lang="ar" dir="rtl">{w.text}</span>
               <span class="meaning" lang={overview.locale} dir="ltr">{w.meaning[overview.locale]}</span>
-              <span class="from"><Mixed text={appCurriculum.getLesson(w.lesson)?.title ?? ''} /></span>
+              <span class="from"><Title title={lessonTitle(appCurriculum.getLesson(w.lesson)!)} inline /></span>
             </div>
             <button
               class="toggle"

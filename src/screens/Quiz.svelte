@@ -9,8 +9,10 @@
   import Mixed from '../components/Mixed.svelte';
   import Question from '../components/Question.svelte';
   import Rich from '../components/Rich.svelte';
+  import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
-  import { backToArabic, pageLocales, settings, shownLocale, term } from '../lib/display.svelte';
+  import type { Lesson } from '../content/types';
+  import { backToArabic, pageLocales, settings, shownLocale } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
@@ -23,8 +25,8 @@
     type SessionMode,
     type SessionTitle,
   } from '../lib/session';
-  import { dirOf, langOf } from '../lib/text';
-  import { digits, gain, percent, ui, wholePercent } from '../ui';
+  import { dirOf } from '../lib/text';
+  import { digits, gain, lessonTitle, percent, titleIn, ui, uiTitle, wholePercent, type TitlePair } from '../ui';
 
   let { mode }: { mode: SessionMode } = $props();
 
@@ -59,21 +61,24 @@
   }
   untrack(open);
 
-  function renderTitle(t: SessionTitle): string {
+  function renderTitle(t: SessionTitle): TitlePair {
     switch (t.kind) {
       case 'lesson':
-        return term(t.lesson.title);
+        return lessonTitle(t.lesson);
       case 'collection':
-        return ui.collections[t.collection];
+        return uiTitle((s) => s.collections[t.collection]);
       case 'examples':
-        return ui.examples;
+        return uiTitle((s) => s.examples);
       case 'review':
-        return ui.reviewTitle;
+        return uiTitle((s) => s.reviewTitle);
     }
   }
 
+  function nextLessonTitle(lesson: Lesson): TitlePair {
+    return uiTitle((s, locale) => s.nextLesson(titleIn(lessonTitle(lesson), locale)));
+  }
+
   const title = $derived(renderTitle(session ? session.presentation.title : sessionTitleOf(mode)));
-  const titleLang = $derived(langOf(title));
   const queue = $derived(session?.queue);
   const item = $derived(queue?.current);
   const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
@@ -118,7 +123,7 @@
 {#if loadError}
   <main class="page">
     <TopBar done={0} total={1} />
-    <h1 lang={titleLang} dir={dirOf(title)} tabindex="-1" {@attach arrive}>{title}</h1>
+    <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
     <p class="note">{ui.loadFailed}</p>
     <button class="button" onclick={open}>{ui.tryAgain}</button>
     <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
@@ -128,12 +133,12 @@
   <main class={['page', answered && 'answered']} style:--panel="{panelHeight}px">
     {#if queue.total === 0}
       <TopBar done={0} total={1} back={uiMeta.backRoute} />
-      <h1 lang={titleLang} dir={dirOf(title)} tabindex="-1" {@attach arrive}>{title}</h1>
+      <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
       <p class="note">{ui[uiMeta.emptyKey]}</p>
       <a class="button" href={href(uiMeta.backRoute)}>{ui[uiMeta.backLabelKey]}</a>
     {:else if item && stepContent}
       <TopBar done={queue.solved} total={queue.total} back={uiMeta.backRoute} />
-      <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
+      <h1 class="visually-hidden"><Title {title} /></h1>
       {#if mode.kind === 'lesson-drill' && !answered}
         <DrillStyleBar
           value="mixed"
@@ -193,17 +198,17 @@
       {/await}
     {:else}
       <div class="end" tabindex="-1" {@attach arrive}>
-        <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
+        <h1 class="visually-hidden"><Title {title} /></h1>
         <p class="score">{ui.score(digits(queue.firstTry), digits(queue.total))}</p>
         <p>{ui.scoreLabel}</p>
         <p class="note"><Mixed text={ui[uiMeta.doneKey]} /></p>
         {#if grown.length}
           <section class="grown" aria-labelledby="grown-title">
-            <h2 id="grown-title">{ui.masteryGrew}</h2>
+            <h2 id="grown-title"><Title title={uiTitle((s) => s.masteryGrew)} /></h2>
             <ul>
               {#each grown as { lesson: l, from, to } (l.id)}
                 <li>
-                  <span class="line"><span class="title" lang="ar" dir="rtl">{term(l.title)}</span> <span><b>{gain(from, to)}</b> {percent(to)}</span></span>
+                  <span class="line"><span class="title"><Title title={lessonTitle(l)} /></span> <span><b>{gain(from, to)}</b> {percent(to)}</span></span>
                   <Bar value={to} {from} />
                 </li>
               {/each}
@@ -214,7 +219,7 @@
           {#if action.kind === 'restart'}
             <button class={['button', !action.primary && 'quiet']} onclick={restart}>{ui[action.labelKey]}</button>
           {:else if action.kind === 'next-lesson'}
-            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}><span><Mixed text={ui.nextLesson(action.lesson.title)} /></span></a>
+            <a class={['button', !action.primary && 'quiet']} href={href(action.route)}><Title title={nextLessonTitle(action.lesson)} /></a>
           {:else if action.kind === 'practise-lesson'}
             <a class={['button', !action.primary && 'quiet']} href={href(action.route)}>{ui.practiseLesson}</a>
           {:else if action.kind === 'lesson-again'}
@@ -228,7 +233,7 @@
           {/if}
         {/each}
         {#if session.passages.length && passageTranslations}
-          <h2><Mixed text={ui.readParsing} /></h2>
+          <h2><Title title={uiTitle((s) => s.readParsing)} /></h2>
           {#await passageTranslations then drillAll}
             {#each session.passages as passage}
               <details>
@@ -249,7 +254,7 @@
 {:else}
   <main class="page">
     <TopBar done={0} total={1} />
-    <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
+    <h1 class="visually-hidden"><Title {title} /></h1>
     <Loading />
   </main>
 {/if}
@@ -263,6 +268,8 @@
     padding-bottom: calc(var(--panel) + 1.5rem);
   }
   h1:not(.visually-hidden) {
+    --gloss-size: var(--text-lead);
+    --studied-size: 1em;
     font: 700 var(--naskh-sentence)/1.7 var(--naskh);
   }
   .note {
@@ -382,6 +389,7 @@
     color: var(--right);
   }
   .title {
+    --studied-size: 1em;
     padding-bottom: 0.25rem;
     font: 400 var(--naskh-item)/1.7 var(--naskh);
   }

@@ -45,12 +45,14 @@ Follow `GLOSSARY.md` for naming in code, docs, and comments:
 
 ## Content & localization invariants
 
-All of the following are enforced by `npm test` (`tests/content.test.ts`, `tests/words.test.ts`, `tests/help.test.ts`):
+All of the following are enforced by `npm test` (`tests/content.test.ts`, `tests/words.test.ts`, `tests/help.test.ts`, `tests/title.test.ts`):
 
 - **Genitive term**: Always author genitive as `خفض` (never `جر`) in content and explanations; runtime `term()` in `src/lib/display.svelte.ts` / `toJarr()` in `src/lib/text.ts` converts it when the learner selects `الجر`.
 - **Stable IDs**: Never renumber or rename `question.id`, `passage.id`, or `word.id` — persisted progress records reference them.
 - **Help Language alignment**: Keep choice counts/positions, cloze/type blanks, and word bank order identical across `core.json`, `ar.json`, `en.json`, and `id.json` so mid-question Help Language toggles preserve learner selections via `QuestionAttempt.localize()`.
 - **Non-Arabic lesson completeness**: Every non-Arabic lesson file (`en.json`, `id.json`) must provide `goal`, `cards`, `summary` (matching structure across locales), `glosses`, `translations` (with `**…**` focus markup), `glossary` (covering every `word.guide` role, status, and marker), `why`, and a `questions` entry for every question ID.
 - **Bidirectional text**: Render mixed Arabic/LTR strings through `src/components/Mixed.svelte` or `src/components/Rich.svelte`, never bare text interpolation.
+- **Titles**: Every title (screen, unit, lesson, explanation card, lesson part, drill collection or mode, quiz, review, results) shows its Arabic first and, when the shown language is not Arabic, a smaller muted translation below it. Render titles only through `src/components/Title.svelte` (`inline` within a sentence), with a `TitlePair` from `uiTitle`, `lessonTitle`, `unitTitle`, or `cardTitle` in `src/ui/index.ts`. Lesson and unit translations live in `src/content/titles.json`. Buttons, field labels, headings inside Settings, messages, question prompts, and counts are not titles and stay in the shown language. See "Titles" in `README.md`.
+- **Wording**: In learner-facing English and Indonesian, call الموقع "role"/"fungsi", الحالة "case"/"status", and المراجعة "review"/"pengulangan"; write grammar terms in Arabic script, never transliterated (`إعراب`, not "i‘rab"). See "Wording" in `README.md`. Enforced in part by `tests/title.test.ts`.
 - **UI dictionaries**: Every key added to `src/ui/ar.ts` must also be added to `src/ui/en.ts` and `src/ui/id.ts` (and registered in `src/ui/index.ts`).
 - **Warm-Up vocabulary**: Lesson examples (excluding quoted sources) and questions may only use words defined in `src/content/words.json` (at most 12 new words per lesson, never used before their teaching lesson) or listed in `tests/not-asked.json`.

@@ -2,15 +2,15 @@
   "goal": "Temukan tindakan dan pelakunya dalam kalimat pendek bahasa Arab.",
   "cards": [
     {
-      "title": "Kalimat lengkap (جملة مفيدة)",
+      "title": "Kalimat lengkap",
       "body": "كَتَبَ **الطَّالِبُ** — **Siswa itu** menulis.\nApa yang terjadi? Ada yang menulis. Siapa yang menulis? Siswa itu. Kedua kata ini menyampaikan gagasan yang utuh.\nكَتَبَ juga bisa berarti “Ia menulis.” Jika kita tahu siapa yang dimaksud, namanya tidak perlu disebut."
     },
     {
-      "title": "Kata kerja (فعل)",
+      "title": "Kata kerja",
       "body": "**كَتَبَ** — Ia **sudah menulis**. Tindakannya sudah terjadi.\n**يَكْتُبُ** — Ia **sedang menulis** atau **akan menulis**. Tindakannya berlangsung sekarang atau nanti.\n**اكْتُبْ** — **Tulislah!** Ini perintah.\nKetiganya adalah kata kerja yang menunjukkan tindakan dan waktunya."
     },
     {
-      "title": "Pelaku (فاعل)",
+      "title": "Pelaku",
       "body": "خَرَجَ **المُعَلِّمُ** — **Guru itu** keluar.\nSiapa yang keluar? Guru itu. Kata benda (اسم) yang menunjukkan siapa yang melakukan tindakan disebut pelaku (فاعل).\nKata ini berstatus مرفوع. Di sini tandanya adalah ضمة, harakat di atas huruf terakhir: **مُ** (mu)."
     },
     {

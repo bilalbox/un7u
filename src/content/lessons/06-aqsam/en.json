@@ -2,15 +2,15 @@
   "goal": "Sort any Arabic word into one of three kinds: اسم, فعل or حرف.",
   "cards": [
     {
-      "title": "Names a person, place, thing or idea • الاسم",
+      "title": "Names a person, place, thing or idea",
       "body": "**طَالِب** (student), **مَدِينَة** (city), **عِلْم** (knowledge).\nEach word means something by itself, and none of them tells you **when**. That is an **اسم**. The group is wider than English nouns: adjectives such as جَدِيد (new) and words such as هُوَ (he) also belong to it."
     },
     {
-      "title": "An action with a time • الفعل",
+      "title": "An action with a time",
       "body": "The same action at three times:\n**كَتَبَ** — he wrote. It is over: **فعل ماضٍ**.\n**يَكْتُبُ** — he writes, is writing, or will write: **فعل مضارع**.\n**اُكْتُبْ** — write! A command: **فعل أمر**.\nA word that means something by itself **and** carries a time is a **فعل**."
     },
     {
-      "title": "Needs another word • الحرف",
+      "title": "Needs another word",
       "body": "**مِنْ** (from) … from where? مِنَ البَيْتِ — from the house. Now it makes sense.\n**هَلْ** turns a sentence into a question, and **لَمْ** means “did not”. Words like these are **حرف**: their meaning only shows next to another word.\nحرف can also mean a letter of the alphabet, but not here."
     }
   ],

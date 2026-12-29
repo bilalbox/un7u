@@ -6,15 +6,15 @@
       "body": "وَصَلَ **القَوْمُ** **إِلَّا** **زَيْدًا** — Kaum itu tiba **kecuali** Zaid.\nالقَوْمُ — kelompoknya: **المستثنى منه**\nإِلَّا — “kecuali”: **أداة الاستثناء**\nزَيْدًا — yang dikecualikan: **المستثنى**\nUntuk menentukan akhirannya, ajukan dua pertanyaan: **Apakah kelompoknya disebutkan? Apakah ada kata “tidak”?**"
     },
     {
-      "title": "Kelompok disebutkan, tanpa “tidak” • تام موجب",
+      "title": "Kelompok disebutkan, tanpa “tidak”",
       "body": "وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** — Para siswa tiba kecuali Khalid.\nPara siswa disebutkan, dan kalimatnya tidak negatif. Yang dikecualikan **wajib** منصوب."
     },
     {
-      "title": "Kelompok disebutkan, dengan “tidak” • تام منفي",
+      "title": "Kelompok disebutkan, dengan “tidak”",
       "body": "مَا وَصَلَ الطُّلَّابُ إِلَّا خَالِد**ًا** / خَالِد**ٌ** — Para siswa tidak tiba, kecuali Khalid.\nAda dua akhiran yang benar: نصب, atau sama dengan status kelompoknya. Para siswa berstatus مرفوع, jadi خَالِدٌ mengikutinya sebagai بدل."
     },
     {
-      "title": "Kelompok tidak disebutkan, dengan “tidak” • ناقص منفي",
+      "title": "Kelompok tidak disebutkan, dengan “tidak”",
       "body": "مَا وَصَلَ إِلَّا خَالِد**ٌ** — **Hanya** Khalid yang tiba.\nمَا رَأَيْتُ إِلَّا خَالِد**ًا** — Aku **hanya** melihat Khalid.\n“Tidak … kecuali” berarti “hanya”. Tutup مَا dan إِلَّا, lalu baca sisanya: وَصَلَ خَالِدٌ, “Khalid tiba”: dia pelaku. رَأَيْتُ خَالِدًا, “aku melihat Khalid”: dia objek."
     },
     {
@@ -23,7 +23,7 @@
     }
   ],
   "matn": "حروف untuk استثناء ada delapan: «إِلَّا، غَيْرُ، سِوَى، سُوَى، سَوَاءٌ، خَلَا، عَدَا، حَاشَا». مستثنى setelah «إِلَّا» menjadi منصوب jika kalimatnya تام dan موجب, seperti «قَامَ القَوْمُ إِلَّا زَيْدًا» (orang-orang berdiri, kecuali Zaid) …",
-  "matnNote": "Penulis menyebut kedelapannya حروف secara umum, padahal «غير» dan «سوى» adalah اسم. Karena itu «غير» memiliki i‘rab dalam pelajaran ini.",
+  "matnNote": "Penulis menyebut kedelapannya حروف secara umum, padahal «غير» dan «سوى» adalah اسم. Karena itu «غير» memiliki إعراب dalam pelajaran ini.",
   "glosses": {
     "e1": [
       "berhasil",
@@ -95,7 +95,7 @@
       ]
     },
     "q14": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q15": {
       "prompt": "Siapa yang membantu?",

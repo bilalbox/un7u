@@ -2,11 +2,11 @@
   "goal": "Tentukan keadaan siapa yang dijelaskan oleh حال dan tunjukkan akhir kata yang menjadi petunjuknya.",
   "cards": [
     {
-      "title": "Bagaimana keadaannya? • الحال",
+      "title": "Bagaimana keadaannya?",
       "body": "جَاءَ الوَلَدُ **ضَاحِكًا** — Anak laki-laki itu datang **sambil tertawa**.\nBagaimana keadaan anak itu saat datang? **ضَاحِكًا** menjelaskan keadaannya saat itu. Keterangan seperti ini disebut **حال** dan menjawab pertanyaan **كَيْفَ؟** (Bagaimana?)."
     },
     {
-      "title": "Keadaan siapa? • صاحب الحال",
+      "title": "Keadaan siapa?",
       "body": "Orang atau benda yang keadaannya dijelaskan disebut **صاحب الحال**. Perhatikan kesesuaian jenis dan jumlah.\nرَأَى الوَلَدُ الأُمَّ **جَالِسًا** — Anak laki-laki itu sedang **duduk** ketika melihat ibunya. Bentuk maskulin menunjuk pada anak itu, yaitu فاعل.\nرَأَى الوَلَدُ الأُمَّ **جَالِسَةً** — Anak laki-laki itu melihat ibunya sedang **duduk**. Akhiran feminin **ـَةً** menunjuk pada ibunya, yaitu مفعول به.\nخَرَجَ الطَّالِبَانِ **مَسْرُورَيْنِ** — Kedua siswa itu keluar **dengan gembira**. Akhiran **ـَيْنِ** menunjukkan bahwa keduanya gembira."
     },
     {
@@ -15,7 +15,7 @@
     },
     {
       "title": "Bagaimana keadaannya atau yang mana?",
-      "body": "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — Aku melihat anak laki-laki itu **sedang tertawa**. Bagaimana keadaannya saat itu? Kata ضَاحِكًا menjadi حال.\nرَأَيْتُ وَلَدًا **ضَاحِكًا** — Aku melihat seorang anak laki-laki **yang tertawa**. Anak yang mana? Kata sifat (نعت) mengikuti status i‘rab dan bentuk tentu atau tak tentu dari kata yang diterangkan. Di sini keduanya نكرة dan berstatus منصوب.\nرَأَيْتُ الوَلَدَ **الضَّاحِكَ** — Aku melihat anak laki-laki **yang tertawa** itu. Sekarang keduanya memakai ال."
+      "body": "رَأَيْتُ الوَلَدَ **ضَاحِكًا** — Aku melihat anak laki-laki itu **sedang tertawa**. Bagaimana keadaannya saat itu? Kata ضَاحِكًا menjadi حال.\nرَأَيْتُ وَلَدًا **ضَاحِكًا** — Aku melihat seorang anak laki-laki **yang tertawa**. Anak yang mana? Kata sifat (نعت) mengikuti status إعراب dan bentuk tentu atau tak tentu dari kata yang diterangkan. Di sini keduanya نكرة dan berstatus منصوب.\nرَأَيْتُ الوَلَدَ **الضَّاحِكَ** — Aku melihat anak laki-laki **yang tertawa** itu. Sekarang keduanya memakai ال."
     },
     {
       "title": "Satu klausa sebagai حال",
@@ -106,10 +106,10 @@
       "prompt": "Ketuk kata yang menjadi حال. Kata mana yang menjelaskan keadaan siswa itu saat keluar dari rumah?"
     },
     "q13": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q14": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q15": {
       "prompt": "Siapa yang duduk (صاحب الحال)?",
@@ -190,7 +190,7 @@
             "Yang mana?"
           ],
           [
-            "Status i‘rab",
+            "Status إعراب",
             "Jika berupa satu kata, berstatus منصوب.",
             "Mengikuti status kata yang diterangkan."
           ],

@@ -2,16 +2,16 @@
   "goal": "Jelaskan sifat sesuatu tanpa kata kerja (فعل). Temukan pokok pembicaraan (مبتدأ) dan keterangan tentangnya (خبر).",
   "cards": [
     {
-      "title": "Apa pokok pembicaraannya? · المبتدأ",
+      "title": "Apa pokok pembicaraannya?",
       "body": "«**البَيْتُ** كَبِيرٌ» — **Rumah itu** besar.\nApa yang besar? Rumah itu. Kata benda (اسم) di awal kalimat yang kita bicarakan disebut **pokok pembicaraan (مبتدأ)**."
     },
     {
-      "title": "Apa yang kita katakan tentangnya? · الخبر",
+      "title": "Apa yang kita katakan tentangnya?",
       "body": "«البَيْتُ **كَبِيرٌ**» — Rumah itu **besar**.\nKata “besar” menjelaskan sifat rumah itu. Keterangan tentang pokok pembicaraan ini disebut **خبر**. Seperti bahasa Indonesia, bahasa Arab di sini tidak memerlukan kata penghubung seperti “is” dalam bahasa Inggris."
     },
     {
       "title": "Peran berbeda, status sama",
-      "body": "«الدَّرْسُ سَهْلٌ» — Pelajaran itu mudah.\nالدَّرْسُ menjadi pokok pembicaraan (مبتدأ). سَهْلٌ menjadi keterangannya (خبر). Keduanya berstatus **مرفوع**. Perhatikan damah (ضمة) pada **سُ** dan damah rangkap pada **لٌ** (un). Harakat akhir saja tidak cukup untuk membedakan kedua peran itu."
+      "body": "«الدَّرْسُ سَهْلٌ» — Pelajaran itu mudah.\nالدَّرْسُ menjadi pokok pembicaraan (مبتدأ). سَهْلٌ menjadi keterangannya (خبر). Keduanya berstatus **مرفوع**. Perhatikan ضمة pada **سُ** dan ضمة rangkap pada **لٌ** (un). Harakat akhir saja tidak cukup untuk membedakan kedua peran itu."
     },
     {
       "title": "Mengapa bentuk kata sifat berubah?",

@@ -66,6 +66,10 @@ _Avoid_: Score, completion percentage
 The learner's active presentation state: chosen locale, optional temporary **Help Language**, genitive terminology (`الجر` vs `الخفض`), harakat fading mode, theme, and text size.
 _Avoid_: UI config, locale store
 
+**Title**:
+The name of a screen, unit, **Lesson**, explanation card, lesson part, drill collection, or drill mode: Arabic first in every language, with a smaller muted translation (its gloss) below it when the shown language is not Arabic.
+_Avoid_: Heading (a question prompt is a heading, but not a title), label
+
 **Help Language**:
 A secondary non-Arabic language available to an Arabic-locale learner for one-tap page translation that resets automatically to Arabic on the next step, question, or screen.
 _Avoid_: Fallback locale, secondary UI

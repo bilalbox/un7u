@@ -52,7 +52,7 @@
   const sessionMode = $derived(routeToSessionMode(at, appCurriculum.getLesson));
 
   $effect(() => {
-    document.title = screenTitle(at, lesson, { ui, term });
+    document.title = screenTitle(at, lesson, { locale: shownLocale(), term });
   });
 </script>
 

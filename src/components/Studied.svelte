@@ -14,7 +14,8 @@
   /* No line height of their own, so that they never push lines apart. */
   span {
     font-family: var(--naskh);
-    font-size: 1.2em;
+    /* 1em where the text around it is set in the same face already. */
+    font-size: var(--studied-size, 1.2em);
     line-height: 0;
   }
   .mark {

@@ -6,7 +6,7 @@
       "body": "Di Unit 1 kamu mengenal kata benda pertama yang berakhiran ـَ: objek (**مفعول به**), seperti dalam “siswa itu membaca **buku**”. Setelah itu kamu mengenal yang lain: kata setelah كَانَ (dahulu), setelah إِنَّ (sesungguhnya), dan setelah ظَنَّ (mengira).\nUnit ini membahas semuanya. Masing-masing menjawab pertanyaan sendiri: siapa atau apa? bagaimana? kapan? mengapa?"
     },
     {
-      "title": "Siapa atau apa? • المفعول به",
+      "title": "Siapa atau apa?",
       "body": "شَرِبَ المَرِيضُ **الدَّوَاءَ** — Orang sakit itu meminum **obat**.\nApa yang diminumnya? Obat. Obat dikenai perbuatan pelaku, jadi inilah **مفعول به**, berstatus منصوب."
     },
     {
@@ -106,7 +106,7 @@
       ]
     },
     "q15": {
-      "prompt": "Apa fungsi dan status i‘rab kata yang ditandai?"
+      "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q6": {
       "text": "زَرَعْتُ شَجَرَةً — Aku menanam sebatang pohon. ـتُ adalah “aku”, yang menanam: في محل رفع {فاعل}. شَجَرَةً, sebatang pohon, adalah yang ditanam: {مفعول به}, منصوب. Tandanya {الفتحة}."

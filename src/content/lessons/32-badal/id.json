@@ -2,23 +2,23 @@
   "goal": "Kenali kata benda yang menggantikan kata sebelumnya: “saudaramu, **Zaid**”.",
   "cards": [
     {
-      "title": "Yang sebenarnya dimaksud • البدل",
-      "body": "جَاءَ الخَلِيفَةُ **عُمَرُ** — Khalifah **Umar** datang.\nDua kata benda, satu orang. الخَلِيفَةُ (khalifah) hanya pengantar; yang dimaksud adalah عُمَرُ. Tanpa “khalifah”, kalimatnya tetap jalan. عُمَرُ adalah **بدل**, “pengganti”. Kata ini mengikuti status i‘rab tanpa kata “dan”."
+      "title": "Yang sebenarnya dimaksud",
+      "body": "جَاءَ الخَلِيفَةُ **عُمَرُ** — Khalifah **Umar** datang.\nDua kata benda, satu orang. الخَلِيفَةُ (khalifah) hanya pengantar; yang dimaksud adalah عُمَرُ. Tanpa “khalifah”, kalimatnya tetap jalan. عُمَرُ adalah **بدل**, “pengganti”. Kata ini mengikuti status إعراب tanpa kata “dan”."
     },
     {
-      "title": "Orang atau hal yang sama • كل من كل",
+      "title": "Orang atau hal yang sama",
       "body": "وَصَلَ أَخُوكَ **زَيْدٌ** — Saudaramu, **Zaid**, tiba.\nSaudaramu **adalah** Zaid. Kedua kata menyebut orang yang sama."
     },
     {
-      "title": "Sebagian darinya • بعض من كل",
+      "title": "Sebagian darinya",
       "body": "أَكَلْتُ الخُبْزَ **نِصْفَهُ** — Aku makan roti itu, **setengahnya**.\nSetengah roti adalah bagian nyata dari roti itu."
     },
     {
-      "title": "Sesuatu tentangnya • اشتمال",
+      "title": "Sesuatu tentangnya",
       "body": "أَعْجَبَنِي زَيْدٌ **عِلْمُهُ** — Zaid membuatku kagum, yaitu **ilmunya**.\nIlmunya bukan Zaid itu sendiri, dan bukan bagian tubuhnya seperti tangan. Namun ilmu itu miliknya."
     },
     {
-      "title": "Eh, maksudku … • الغلط",
+      "title": "Eh, maksudku …",
       "body": "اِشْتَرَيْتُ كِتَابًا **قَلَمًا** — Aku membeli buku, **maksudku pena**.\nLidah terpeleset, lalu kata kedua meralatnya."
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "points": [
-        "بدل adalah yang sebenarnya dimaksud. Kata ini mengikuti status i‘rab kata sebelumnya tanpa kata sambung.",
+        "بدل adalah yang sebenarnya dimaksud. Kata ini mengikuti status إعراب kata sebelumnya tanpa kata sambung.",
         "Bagian atau sesuatu yang terkait memerlukan kata ganti yang merujuk ke belakang."
       ]
     }
