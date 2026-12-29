@@ -1,11 +1,15 @@
 <script lang="ts">
+  import DrillStyleBar from '../components/DrillStyleBar.svelte';
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import type { Collection } from '../content/types';
   import { progress } from '../lib/progress.svelte';
-  import { href } from '../lib/route';
+  import { href, type DrillStyle } from '../lib/route';
   import { dirOf } from '../lib/text';
   import { digits, ui } from '../ui';
+
+  let style = $state<DrillStyle>('mixed');
+  const withStyle = () => (style === 'mixed' ? undefined : style);
 
   const snap = $derived(progress.snapshot());
   const rows = $derived(
@@ -19,6 +23,8 @@
     {#snippet title()}<bdi dir={dirOf(ui.drills)}><Mixed text={ui.drills} /></bdi>{/snippet}
   </ScreenHeader>
   <p class="note"><Mixed text={ui.drillsNote} /></p>
+
+  <DrillStyleBar value={style} showNote onselect={(next) => (style = next)} />
 
   {#if unlock}
     <p class="note"><Mixed text={ui.tryNote} /></p>
@@ -34,11 +40,11 @@
       {#if row.open}
         <p>{ui.wordsOpen(digits(row.open), digits(row.total))}</p>
         <p>{ui.wordsKnown(digits(row.known))}</p>
-        <a class="button" href={href({ name: 'drill', collection: row.id })}>{ui.practise}</a>
+        <a class="button" href={href({ name: 'drill', collection: row.id, style: withStyle() })}>{ui.practise}</a>
       {:else}
         <p>{ui.drillsLocked}</p>
       {/if}
-      {#if row.open < row.total}<a class="button quiet" href={href({ name: 'try', from: row.id, query: '' })}>{ui.tryAny}</a>{/if}
+      {#if row.open < row.total}<a class="button quiet" href={href({ name: 'try', from: row.id, query: '', style: withStyle() })}>{ui.tryAny}</a>{/if}
     </section>
   {/each}
 </main>
@@ -47,14 +53,11 @@
   .note {
     color: var(--muted);
   }
-  .note + .note {
-    margin-top: 0.5rem;
-  }
   .button + .button {
     margin-top: 0.625rem;
   }
   .unlock {
-    margin-top: 1rem;
+    margin-top: 0.75rem;
   }
   .unlock a {
     display: inline-block;

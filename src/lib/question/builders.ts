@@ -261,7 +261,7 @@ export function lessonQuizFor(
 
 // ---------------------------------------------------------------- drills
 
-const GROUPS = [
+export const ROLE_GROUPS: readonly (readonly string[])[] = [
   ['نعت', 'توكيد', 'بدل', 'معطوف'],
   ['مفعول مطلق', 'مفعول لأجله', 'حال', 'تمييز', 'ظرف'],
   ['مبتدأ', 'خبر المبتدأ'],
@@ -304,7 +304,7 @@ function drillParseQuestion(word: DrillWord, level: Fade, rng: Rng): ClozeQuesti
   if (role && !verb && text.includes(role)) {
     text = text.replace(role, `{${role}}`);
     const near = role === 'اسم' ? ['خبر'] : role === 'خبر' ? ['اسم'] : ['فاعل', 'مبتدأ', 'مفعول به', 'نعت', 'مضاف إليه'];
-    const group = GROUPS.find((g) => g.includes(word.role!)) ?? [];
+    const group = ROLE_GROUPS.find((g) => g.includes(word.role!)) ?? [];
     extra.push(...pickOther(near, [role, ...group], 1, rng));
   }
   return { id: 'parse', type: 'cloze', text: `«${fadeWord(word, level)}»: ${text}`, extra };
@@ -331,7 +331,7 @@ function drillRoleQuestion(word: DrillWord, known: ReadonlySet<string>, rng: Rng
       wrong: VERB_ROLES.filter((r) => r !== role),
     };
   }
-  const avoid = [role, ...(GROUPS.find((g) => g.includes(role)) ?? [])];
+  const avoid = [role, ...(ROLE_GROUPS.find((g) => g.includes(role)) ?? [])];
   const candidates = NOUN_ROLES.filter((r) => !avoid.includes(r));
   const met = shuffle(candidates.filter((r) => known.has(r)), rng);
   const wrong = [...met, ...candidates.filter((r) => !known.has(r))].slice(0, 3);

@@ -2,6 +2,7 @@
   import { tick, untrack } from 'svelte';
   import Bar from '../components/Bar.svelte';
   import Caveat from '../components/Caveat.svelte';
+  import DrillStyleBar from '../components/DrillStyleBar.svelte';
   import Example from '../components/Example.svelte';
   import Icon from '../components/Icon.svelte';
   import Loading from '../components/Loading.svelte';
@@ -14,6 +15,7 @@
   import { progress } from '../lib/progress.svelte';
   import type { QuestionAttempt } from '../lib/question';
   import { HOME_ROUTE, href } from '../lib/route';
+  import { go } from '../lib/router.svelte';
   import {
     openPracticeSession,
     sessionTitleOf,
@@ -132,6 +134,14 @@
     {:else if item && stepContent}
       <TopBar done={queue.solved} total={queue.total} back={uiMeta.backRoute} />
       <h1 class="visually-hidden" lang={titleLang}>{title}</h1>
+      {#if mode.kind === 'lesson-drill' && !answered}
+        <DrillStyleBar
+          value="mixed"
+          onselect={(next) => {
+            if (next !== 'mixed') go({ name: 'lesson-drill', id: mode.lesson.id, style: next });
+          }}
+        />
+      {/if}
       {#if queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
       {#if item.early?.length && !answered}<p class="early">{ui.notCoveredTag}</p>{/if}
       {#await stepContent}

@@ -9,6 +9,7 @@
   import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
   import Lesson from './screens/Lesson.svelte';
+  import PassageDrill from './screens/PassageDrill.svelte';
   import Quiz from './screens/Quiz.svelte';
   import Settings from './screens/Settings.svelte';
   import Words from './screens/Words.svelte';
@@ -81,6 +82,12 @@
     <Words review />
   {:else if at.name === 'lesson' && lesson}
     <Lesson {lesson} />
+  {:else if at.name === 'drill' && (at.style === 'tape' || at.style === 'audit')}
+    <PassageDrill style={at.style} collection={at.collection} />
+  {:else if at.name === 'try' && at.from !== 'found' && (at.style === 'tape' || at.style === 'audit')}
+    <PassageDrill style={at.style} collection={at.from} free />
+  {:else if at.name === 'lesson-drill' && lesson && (at.style === 'tape' || at.style === 'audit')}
+    <PassageDrill style={at.style} {lesson} />
   {:else if sessionMode}
     <Quiz mode={sessionMode} />
   {:else}

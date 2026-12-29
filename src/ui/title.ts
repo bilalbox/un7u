@@ -21,10 +21,14 @@ function screenName(at: Route, lesson: Lesson | undefined, { ui, term }: TitleCo
       return ui.settings;
     case 'drills':
       return ui.drills;
-    case 'drill':
-      return `${ui.drills}: ${ui.collections[at.collection]}`;
-    case 'try':
-      return `${ui.tryAny}: ${at.from === 'found' ? ui.examples : ui.collections[at.from]}`;
+    case 'drill': {
+      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
+      return `${ui.drills}: ${ui.collections[at.collection]}${styleSuffix}`;
+    }
+    case 'try': {
+      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
+      return `${ui.tryAny}: ${at.from === 'found' ? ui.examples : ui.collections[at.from]}${styleSuffix}`;
+    }
     case 'examples':
       return ui.examples;
     case 'practice':
@@ -39,7 +43,10 @@ function screenName(at: Route, lesson: Lesson | undefined, { ui, term }: TitleCo
       return lesson ? term(lesson.title) : ui.notFound;
     case 'quiz':
       return lesson ? `${ui.quiz}: ${term(lesson.title)}` : ui.notFound;
-    case 'lesson-drill':
-      return lesson ? `${ui.practiseLesson}: ${term(lesson.title)}` : ui.notFound;
+    case 'lesson-drill': {
+      if (!lesson) return ui.notFound;
+      const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
+      return `${ui.practiseLesson}: ${term(lesson.title)}${styleSuffix}`;
+    }
   }
 }

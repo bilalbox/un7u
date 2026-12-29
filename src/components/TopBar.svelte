@@ -1,13 +1,14 @@
 <script lang="ts">
+  import type { Snippet } from 'svelte';
   import { HOME_ROUTE, type Route } from '../lib/route';
   import { go } from '../lib/router.svelte';
   import { digits, ui } from '../ui';
   import Icon from './Icon.svelte';
   import ScreenHeader from './ScreenHeader.svelte';
-  let { done, total, back = HOME_ROUTE }: { done: number; total: number; back?: Route } = $props();
+  let { done, total, back = HOME_ROUTE, trailing }: { done: number; total: number; back?: Route; trailing?: Snippet } = $props();
 </script>
 
-<ScreenHeader gap="wide">
+<ScreenHeader gap="wide" {trailing}>
   <button class="close" onclick={() => go(back)} aria-label={ui.close}><Icon name="close" /></button>
   <div
     class="track"

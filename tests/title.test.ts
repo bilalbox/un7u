@@ -11,7 +11,10 @@ const ROUTES: readonly Route[] = [
   { name: 'options' },
   { name: 'drills' },
   { name: 'drill', collection: 'quran' },
+  { name: 'drill', collection: 'quran', style: 'tape' },
+  { name: 'drill', collection: 'hadith', style: 'audit' },
   { name: 'try', from: 'quran', query: '' },
+  { name: 'try', from: 'hikam', query: '', style: 'tape' },
   { name: 'try', from: 'found', query: 'الله' },
   { name: 'examples', query: '' },
   { name: 'examples', query: 'حال' },
@@ -23,11 +26,16 @@ const ROUTES: readonly Route[] = [
   { name: 'lesson', id: 'fil-fail' },
   { name: 'quiz', id: 'fil-fail' },
   { name: 'lesson-drill', id: 'fil-fail' },
+  { name: 'lesson-drill', id: 'fil-fail', style: 'tape' },
+  { name: 'lesson-drill', id: 'fil-fail', style: 'audit' },
 ];
 
 const HASHES = [
-  '', 'options', 'drills', 'drill-quran', 'try-quran', 'try-found?q=x', 'examples', 'practice',
-  'review', 'words', 'words-review', 'lesson-fil-fail', 'quiz-fil-fail', 'drill-lesson-fil-fail', 'lesson-none',
+  '', 'options', 'drills', 'drill-quran', 'drill-quran?style=tape', 'drill-quran?style=audit',
+  'try-quran', 'try-quran?style=tape', 'try-quran?style=audit', 'try-found?q=x',
+  'examples', 'practice', 'review', 'words', 'words-review', 'lesson-fil-fail',
+  'quiz-fil-fail', 'drill-lesson-fil-fail', 'drill-lesson-fil-fail?style=tape',
+  'drill-lesson-fil-fail?style=audit', 'lesson-none',
 ];
 
 describe('Route codec', () => {
@@ -50,7 +58,11 @@ describe('Route codec', () => {
     const hal = appCurriculum.getLesson('hal')!;
     expect(routeToSessionMode({ name: 'quiz', id: 'hal' }, appCurriculum.getLesson)).toEqual({ kind: 'lesson', lesson: hal });
     expect(routeToSessionMode({ name: 'lesson-drill', id: 'hal' }, appCurriculum.getLesson)).toEqual({ kind: 'lesson-drill', lesson: hal });
+    expect(routeToSessionMode({ name: 'lesson-drill', id: 'hal', style: 'tape' }, appCurriculum.getLesson)).toBeNull();
+    expect(routeToSessionMode({ name: 'lesson-drill', id: 'hal', style: 'audit' }, appCurriculum.getLesson)).toBeNull();
     expect(routeToSessionMode({ name: 'drill', collection: 'quran' }, appCurriculum.getLesson)).toEqual({ kind: 'drill', collection: 'quran' });
+    expect(routeToSessionMode({ name: 'drill', collection: 'quran', style: 'tape' }, appCurriculum.getLesson)).toBeNull();
+    expect(routeToSessionMode({ name: 'try', from: 'hikam', query: '', style: 'audit' }, appCurriculum.getLesson)).toBeNull();
     expect(routeToSessionMode({ name: 'try', from: 'found', query: 'حال' }, appCurriculum.getLesson)).toEqual({ kind: 'free', from: 'found', query: 'حال' });
     expect(routeToSessionMode({ name: 'practice', query: 'فاعل' }, appCurriculum.getLesson)).toEqual({ kind: 'practice', query: 'فاعل' });
     expect(routeToSessionMode({ name: 'review' }, appCurriculum.getLesson)).toEqual({ kind: 'review' });
