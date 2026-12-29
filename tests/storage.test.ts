@@ -151,13 +151,20 @@ function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
   let nextWriteError: Error | null = null;
   let openedName: string | null = null;
   let openedVersion: number | null = null;
+  let openMode = options.openMode;
+  let opens = 0;
+  const connections: { lost: boolean }[] = [];
 
-  const db = {
+  const connect = () => ({
+    lost: false,
+    onclose: null as (() => void) | null,
+    close() {},
     createObjectStore(name: string) {
       if (!stores.has(name)) stores.set(name, new Map());
       return {} as IDBObjectStore;
     },
     transaction(storeNames: string | string[], mode: IDBTransactionMode = 'readonly') {
+      if (this.lost) throw new DOMException('The database connection is closing', 'InvalidStateError');
       const names = typeof storeNames === 'string' ? [storeNames] : storeNames;
       const staged = new Map<string, Map<string, Record<string, unknown>>>();
       for (const name of names) {
@@ -228,12 +235,15 @@ function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
 
       return tx as unknown as IDBTransaction;
     },
-  };
+  });
 
   const factory = {
     open(name: string, version = 1) {
       openedName = name;
       openedVersion = version;
+      opens++;
+      const db = connect();
+      connections.push(db);
       const req: {
         result: unknown;
         error: Error | null;
@@ -250,11 +260,11 @@ function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
         onblocked: null,
       };
       queueMicrotask(() => {
-        if (options.openMode === 'blocked') {
+        if (openMode === 'blocked') {
           req.onblocked?.();
           return;
         }
-        if (options.openMode === 'error') {
+        if (openMode === 'error') {
           req.error = new Error('IndexedDB open failed');
           req.onerror?.();
           return;
@@ -271,6 +281,16 @@ function createFakeIndexedDB(options: FakeIndexedDBOptions = {}) {
 
   return {
     factory,
+    /** The connections already open stop working; later ones are sound. */
+    loseConnection() {
+      for (const db of connections) db.lost = true;
+    },
+    refuseOpens() {
+      openMode = 'error';
+    },
+    get opens() {
+      return opens;
+    },
     failNextWrite(err: Error = new Error('QuotaExceededError')) {
       nextWriteError = err;
     },
@@ -450,6 +470,196 @@ describe('Browser Adapter (createBrowserStorage)', () => {
 
     expect(ls.dump()['nahw-words']).toBe('{"talib":"known"}');
     expect(storage.durable).toBe(false);
+  });
+});
+
+describe('Browser Adapter after the connection is lost', () => {
+  const lesson = { key: 'fil-fail', best: 0.9, step: 0, updated: 1 };
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  async function open() {
+    const ls = createFakeLocalStorage();
+    const idb = createFakeIndexedDB();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+    const storage = createBrowserStorage();
+    const errors: unknown[] = [];
+    const progress = await openLearnerProgress({
+      storage,
+      curriculum: appCurriculum,
+      onWriteError: (e) => errors.push(e),
+    });
+    return { ls, idb, storage, progress, errors };
+  }
+
+  it('opens another and stores the answer', async () => {
+    const { idb, storage, progress, errors } = await open();
+
+    idb.loseConnection();
+    progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+    await progress.flush();
+
+    expect(idb.dumpStore('questions')).toMatchObject([{ key: 'fil-fail/q3', seen: 1 }]);
+    expect(storage.durable).toBe(true);
+    expect(errors).toEqual([]);
+  });
+
+  it('opens another and replaces progress in both places', async () => {
+    const { ls, idb, storage } = await open();
+
+    idb.loseConnection();
+    await storage.write({ replace: { lessons: [lesson], words: { talib: 'known' } } });
+
+    expect(idb.dumpStore('lessons')).toEqual([lesson]);
+    expect(ls.dump()['nahw-words']).toBe('{"talib":"known"}');
+    expect(storage.durable).toBe(true);
+  });
+
+  it('gives up and reports the error when reopening fails too', async () => {
+    const { idb, storage, progress, errors } = await open();
+
+    idb.loseConnection();
+    idb.refuseOpens();
+    progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+    await progress.flush();
+
+    expect(storage.durable).toBe(false);
+    expect(errors).toHaveLength(1);
+    expect(progress.question('fil-fail/q3').seen).toBe(1);
+  });
+
+  it('does not retry a write that a full disk refused', async () => {
+    const { idb, storage } = await open();
+    const opens = idb.opens;
+
+    idb.failNextWrite(new DOMException('Full', 'QuotaExceededError'));
+    await expect(storage.write({ put: { lessons: [lesson] } })).rejects.toThrow('Full');
+
+    expect(idb.dumpStore('lessons')).toEqual([]);
+    expect(idb.opens).toBe(opens);
+  });
+});
+
+describe('Two tabs on one device', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  async function openTwo() {
+    const ls = createFakeLocalStorage();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', createFakeIndexedDB().factory);
+    const openTab = () => openLearnerProgress({ storage: createBrowserStorage(), curriculum: appCurriculum });
+    return { ls, first: await openTab(), second: await openTab() };
+  }
+
+  it('keeps the words that each one learned', async () => {
+    const { ls, first, second } = await openTwo();
+
+    first.record({ type: 'word', wordId: 'talib', correct: true });
+    second.record({ type: 'word', wordId: 'bab', correct: false });
+    await Promise.all([first.flush(), second.flush()]);
+
+    expect(JSON.parse(ls.dump()['nahw-words']!)).toEqual({ talib: 'known', bab: 'missed' });
+  });
+
+  it('keeps the hints that each one showed, without repeats', async () => {
+    const { ls, first, second } = await openTwo();
+
+    first.record({ type: 'hint', hint: 'choice' });
+    second.record({ type: 'hint', hint: 'choice' });
+    second.record({ type: 'hint', hint: 'find' });
+    await Promise.all([first.flush(), second.flush()]);
+
+    expect(JSON.parse(ls.dump()['nahw-hints']!)).toEqual(['choice', 'find']);
+  });
+});
+
+describe('Deleting all progress from the browser', () => {
+  const prevLocalStorageDesc = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  const question = { key: 'fil-fail/q3', box: 1, due: 100, seen: 1, right: 1 };
+  const lesson = { key: 'fil-fail', best: 0.9, step: 0, updated: 42 };
+  const seedLs = { 'nahw-words': '{"talib":"known"}', 'nahw-hints': '["choice"]' };
+
+  afterEach(() => {
+    if (prevLocalStorageDesc) {
+      Object.defineProperty(globalThis, 'localStorage', prevLocalStorageDesc);
+    } else {
+      delete (globalThis as { localStorage?: unknown }).localStorage;
+    }
+    vi.unstubAllGlobals();
+  });
+
+  const seededIdb = () => createFakeIndexedDB({ seed: { questions: [question], lessons: [lesson] } });
+  const openProgress = () =>
+    openLearnerProgress({ storage: createBrowserStorage(), curriculum: appCurriculum, onWriteError: () => {} });
+
+  it('still empties the disk after an earlier save failed', async () => {
+    const ls = createFakeLocalStorage({ seed: seedLs });
+    const idb = seededIdb();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+    const progress = await openProgress();
+
+    idb.failNextWrite();
+    progress.record({ type: 'answer', key: 'fil-fail/q3', correct: true });
+    await progress.flush();
+    expect(progress.durable).toBe(false);
+    await progress.reset();
+
+    expect(idb.dumpStore('questions')).toEqual([]);
+    expect(idb.dumpStore('lessons')).toEqual([]);
+    expect(ls.dump()).toEqual({ 'nahw-words': '{}', 'nahw-hints': '[]' });
+  });
+
+  it('rejects and keeps everything when the delete itself fails', async () => {
+    const ls = createFakeLocalStorage({ seed: seedLs });
+    const idb = seededIdb();
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', idb.factory);
+    const progress = await openProgress();
+
+    idb.failNextWrite();
+    await expect(progress.reset()).rejects.toThrow('QuotaExceededError');
+
+    expect(idb.dumpStore('questions')).toEqual([question]);
+    expect(idb.dumpStore('lessons')).toEqual([lesson]);
+    expect(ls.dump()).toEqual(seedLs);
+    expect(progress.question('fil-fail/q3').seen).toBe(1);
+    expect(progress.snapshot().words.get('talib')).toBe('known');
+  });
+
+  it('clears the words when IndexedDB is missing', async () => {
+    const ls = createFakeLocalStorage({ seed: seedLs });
+    vi.stubGlobal('localStorage', ls);
+    vi.stubGlobal('indexedDB', undefined);
+    const progress = await openProgress();
+
+    await expect(progress.reset()).resolves.toBeUndefined();
+
+    expect(ls.dump()).toEqual({ 'nahw-words': '{}', 'nahw-hints': '[]' });
+    expect(progress.snapshot().words.size).toBe(0);
+  });
+
+  it('empties the IndexedDB stores when localStorage is blocked', async () => {
+    const idb = seededIdb();
+    vi.stubGlobal('indexedDB', idb.factory);
+    Object.defineProperty(globalThis, 'localStorage', {
+      configurable: true,
+      get() {
+        throw new DOMException('Blocked', 'SecurityError');
+      },
+    });
+    const progress = await openProgress();
+
+    await expect(progress.reset()).resolves.toBeUndefined();
+
+    expect(idb.dumpStore('questions')).toEqual([]);
+    expect(idb.dumpStore('lessons')).toEqual([]);
+    expect(progress.question('fil-fail/q3').seen).toBe(0);
   });
 });
 

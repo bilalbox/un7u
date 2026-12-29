@@ -253,6 +253,8 @@ export const id: Strings = {
   import: 'Pulihkan dari salinan',
   imported: 'Kemajuan berhasil dipulihkan.',
   importFailed: 'File ini bukan salinan kemajuan dari aplikasi ini. Pilih file yang Anda unduh dari sini.',
+  importSure: 'Salinan itu akan menggantikan kemajuan Anda saat ini di perangkat ini.',
+  importYes: 'Ganti',
   resetFailed: 'Gagal menghapus kemajuan Anda. Silakan coba lagi.',
   reset: 'Hapus semua kemajuan',
   resetSure: 'Semua kemajuan Anda akan dihapus dan hanya dapat dipulihkan dari salinan yang sudah Anda unduh.',

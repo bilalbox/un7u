@@ -245,6 +245,8 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
   } catch (err) {
     onWriteError(err);
   }
+  // Storage could be read, so there may be something on it.
+  const opened = storage.durable;
 
   const listeners = new Set<(bucket: ProgressBucket) => void>();
   let revision = 0;
@@ -395,17 +397,16 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
         return write;
       }
       case 'word': {
-        words.set(event.wordId, event.correct ? 'known' : 'missed');
-        const snapshotWords = Object.fromEntries(words);
+        const state: WordState = event.correct ? 'known' : 'missed';
+        words.set(event.wordId, state);
         notify('words');
-        return () => storage.write({ replace: { words: snapshotWords } });
+        return () => storage.write({ merge: { words: { [event.wordId]: state } } });
       }
       case 'hint': {
         if (hints.has(event.hint)) return null;
         hints.add(event.hint);
-        const snapshotHints = [...hints];
         notify('hints');
-        return () => storage.write({ replace: { hints: snapshotHints } });
+        return () => storage.write({ merge: { hints: [event.hint] } });
       }
     }
   }
@@ -516,8 +517,14 @@ export async function openLearnerProgress(options: ProgressOptions): Promise<Lea
       pendingReplace++;
       await enqueue(async () => {
         try {
-          if (storage.durable) {
+          try {
             await storage.write({ replace: { questions: [], lessons: [], words: {}, hints: [] } });
+          } catch (err) {
+            // Saved progress that could not be deleted would come back on the next visit.
+            if (opened) throw err;
+            // One of the two stores is blocked: clear the other, if it can be reached.
+            await storage.write({ replace: { questions: [], lessons: [] } });
+            await storage.write({ replace: { words: {}, hints: [] } });
           }
           questions.clear();
           lessons.clear();

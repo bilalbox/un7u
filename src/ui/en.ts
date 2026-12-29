@@ -256,6 +256,8 @@ export const en: Strings = {
   import: 'Restore from a copy',
   imported: 'Your progress has been restored.',
   importFailed: 'This file is not a copy of progress from this app. Choose a file that you downloaded here.',
+  importSure: 'The copy will replace your current progress on this device.',
+  importYes: 'Replace',
   resetFailed: 'Could not delete your progress. Please try again.',
   reset: 'Delete all progress',
   resetSure: 'All your progress will be deleted. It can only be restored from a copy you have already downloaded.',
