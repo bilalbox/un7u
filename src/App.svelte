@@ -113,15 +113,29 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 1rem;
-    padding: 0.5rem 1.25rem;
-    background: var(--ink);
-    color: var(--on-ink);
+    gap: 0.75rem;
+    padding: max(0.375rem, env(safe-area-inset-top)) var(--gutter) 0.375rem;
+    background: var(--tint);
+    font-size: var(--text-small);
+    line-height: 1.5;
+  }
+  /* The banner already keeps clear of the notch. */
+  .update + :global(.page) {
+    padding-top: 1rem;
   }
   .update button {
-    min-height: 2.75rem;
+    position: relative;
+    flex: none;
+    padding: 0.125rem 0.875rem;
+    border-radius: 1rem;
+    background: var(--ink);
+    color: var(--on-ink);
     font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 0.3em;
+  }
+  /* A small button that is still easy to tap. */
+  .update button::after {
+    content: '';
+    position: absolute;
+    inset: -0.6rem;
   }
 </style>
