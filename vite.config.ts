@@ -75,7 +75,7 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: { index: 'index.html', sw: 'src/sw.ts' },
         output: {
-          entryFileNames: (chunk) => (chunk.name === 'sw' ? 'sw.js' : 'assets/[name]-[hash].js'),
+          entryFileNames: (chunk) => (chunk.name === 'sw' ? 'sw.js' : 'assets/app-[hash].js'),
         },
       },
     },
