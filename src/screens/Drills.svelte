@@ -3,6 +3,7 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import type { Collection } from '../content/types';
+  import { numberDrillOverview } from '../lib/numbers';
   import { progress } from '../lib/progress.svelte';
   import { href, type DrillStyle } from '../lib/route';
   import { dirOf } from '../lib/text';
@@ -12,6 +13,7 @@
   const withStyle = () => (style === 'mixed' ? undefined : style);
 
   const snap = $derived(progress.snapshot());
+  const numOverview = $derived(numberDrillOverview(progress));
   const rows = $derived(
     (['quran', 'hadith', 'hikam'] satisfies Collection[]).map((id) => ({ id, ...snap.drills[id] })),
   );
@@ -47,6 +49,17 @@
       {#if row.open < row.total}<a class="button quiet" href={href({ name: 'try', from: row.id, query: '', style: withStyle() })}>{ui.tryAny}</a>{/if}
     </section>
   {/each}
+
+  <section>
+    <h2 dir={dirOf(ui.numbers.title)}><Mixed text={ui.numbers.title} /></h2>
+    {#if numOverview.unlocked}
+      <p>{ui.numbers.answered(digits(numOverview.answered), digits(numOverview.total))}</p>
+      <a class="button" href={href({ name: 'drill-numbers' })}>{ui.practise}</a>
+    {:else}
+      <p>{ui.numbers.locked}</p>
+      <a class="button quiet" href={href({ name: 'try-numbers' })}>{ui.numbers.tryButton}</a>
+    {/if}
+  </section>
 </main>
 
 <style>

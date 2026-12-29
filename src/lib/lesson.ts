@@ -47,6 +47,7 @@ export type LessonStep =
       readonly note?: string;
       readonly showKufanTermNote: boolean;
     }
+  | { readonly kind: 'composer' }
   | {
       readonly kind: 'summary';
       readonly blocks: readonly SummaryBlock[];
@@ -138,8 +139,9 @@ function makeLessonStudy(
       const { content, locale } = explained;
       const cards = content.cards.length;
       const examples = lesson.examples.length;
+      const hasComposer = Boolean(lesson.composer);
       const hasMatn = Boolean(lesson.matn);
-      const total = 1 + cards + examples + (hasMatn ? 1 : 0) + 1;
+      const total = 1 + cards + examples + (hasComposer ? 1 : 0) + (hasMatn ? 1 : 0) + 1;
       const at = Math.max(0, Math.min(Math.floor(step), total - 1));
       const isFirst = at === 0;
       const isLast = at === total - 1;
@@ -179,6 +181,8 @@ function makeLessonStudy(
           blocks: content.summary,
           dir: locale === 'ar' ? 'rtl' : 'ltr',
         };
+      } else if (hasComposer && at === 1 + cards + examples) {
+        current = { kind: 'composer' };
       } else {
         const matnText = lesson.matn ?? '';
         current = {

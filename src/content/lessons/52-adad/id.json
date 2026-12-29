@@ -1,0 +1,114 @@
+{
+  "goal": "Kuasai kaidah bilangan dan kata yang dihitung dari 1 sampai 999.999, termasuk tahun dan bilangan majemuk.",
+  "cards": [
+    {
+      "title": "Aturan kata yang dihitung",
+      "body": "Kata yang dihitung selalu mengikuti **bilangan terakhir** yang diucapkan:\n**3–10**: jamak مخفوض (مضاف إليه): ثَلَاثُ **قِطَطٍ**.\n**11–99**: tunggal منصوب (تمييز): سَبْعَةَ عَشَرَ **كِتَابًا**.\n**100 dan 1.000**: tunggal مخفوض (مضاف إليه): أَلْفُ **قِطَّةٍ**."
+    },
+    {
+      "title": "Kesesuaian gender",
+      "body": "Selalu lihat bentuk **tunggal**, bukan jamaknya!\n**1–2**: sama (قِطَّةٌ وَاحِدَةٌ).\n**3–9**: selalu berlawanan (ثَلَاثُ قِطَطٍ, ثَلَاثَةُ أَيَّامٍ).\n**10**: berlawanan saat sendiri (عَشْرُ قِطَطٍ), sama saat digabung (سَبْعَ عَشْرَةَ قِطَّةً)."
+    },
+    {
+      "title": "Bilangan majemuk",
+      "body": "**11 dan 13–19**: kedua bagiannya tetap berharakat fatḥah (مبني على فتح الجزأين).\n**12**: bagian pertama mengikuti tanda مثنى (اثْنَا/اثْنَيْ, اثْنَتَا/اثْنَتَيْ), bagian kedua tetap fatḥah."
+    },
+    {
+      "title": "Bilangan besar dan tahun",
+      "body": "Gabungkan bagian **1417** dengan وَ:\nMenurun: أَلْفٌ وَأَرْبَعُمِئَةٍ وَسَبْعَ عَشْرَةَ **قِطَّةً** (tunggal منصوب).\nMenaik: سَبْعَ عَشْرَةَ وَأَرْبَعُمِئَةٍ وَأَلْفُ **قِطَّةٍ** (tunggal مخفوض).\nUntuk tahun, سَنَة feminin dan عَام maskulin."
+    }
+  ],
+  "glosses": {
+    "e1": ["ada", "kucing", "satu"],
+    "e2": ["saya melihat", "tiga", "kucing"],
+    "e3": ["dalam", "tiga", "hari"],
+    "e4": ["saya membeli", "tujuh", "belas", "buku"],
+    "e5": ["ada", "seribu", "dan empat", "ratus", "dan tujuh", "belas", "kucing"],
+    "e6": ["sungguh aku", "aku melihat", "se-", "belas", "bintang"],
+    "e7": ["malam", "kemuliaan", "lebih baik", "dari", "seribu", "bulan"]
+  },
+  "translations": {
+    "e1": "Ada **satu** kucing.",
+    "e2": "Saya melihat **tiga kucing**.",
+    "e3": "Dalam **tiga hari**.",
+    "e4": "Saya membeli **tujuh belas buku**.",
+    "e5": "Ada **seribu empat ratus tujuh belas kucing**.",
+    "e6": "Sungguh, aku melihat sebelas bintang.",
+    "e7": "Malam Lailatul Qadar lebih baik daripada seribu bulan."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Manakah bentuk yang benar untuk 3 kucing?",
+      "correct": "ثَلَاثُ قِطَطٍ",
+      "wrong": ["ثَلَاثَةُ قِطَطٍ", "ثَلَاثُ قِطَّةً", "ثَلَاثَةُ قِطَّةٍ"]
+    },
+    "q2": {
+      "prompt": "Bagaimana bentuk kata yang dihitung setelah 11 sampai 99?",
+      "correct": "Tunggal منصوب (تمييز)",
+      "wrong": ["Jamak مخفوض (مضاف إليه)", "Tunggal مخفوض (مضاف إليه)", "Jamak منصوب"]
+    },
+    "q3": {
+      "prompt": "Manakah bentuk yang benar untuk 3 hari (tunggal: يَوْمٌ)?",
+      "correct": "ثَلَاثَةُ أَيَّامٍ",
+      "wrong": ["ثَلَاثُ أَيَّامٍ", "ثَلَاثَةُ يَوْمًا", "ثَلَاثُ يَوْمٍ"]
+    },
+    "q4": { "prompt": "Ketuk kata yang menjadi تمييز منصوب." },
+    "q5": { "prompt": "Ketuk bilangan yang berlawanan gender dengan bendanya." },
+    "q6": {
+      "text": "Lengkapi: هُنَاكَ {ثَلَاثُ} {قِطَطٍ}",
+      "extra": ["ثَلَاثَةُ", "قِطَّةً"]
+    },
+    "q7": {
+      "text": "Lengkapi: اشْتَرَيْتُ {سَبْعَةَ} {عَشَرَ} كِتَابًا",
+      "extra": ["سَبْعَ", "عَشْرَةَ"]
+    },
+    "q8": { "text": "Ketik benda setelah 1.000: هُنَاكَ أَلْفُ {قِطَّةٍ/قطة}." },
+    "q9": {
+      "prompt": "Dalam urutan menurun untuk 1.417 kucing, kata mana yang mengatur قِطَّةً?",
+      "correct": "Bilangan terakhir yang diucapkan (سَبْعَ عَشْرَةَ)",
+      "wrong": ["Bilangan pertama (أَلْفٌ)", "Bilangan tengah (أَرْبَعُمِئَةٍ)", "Selalu bilangan terbesar"]
+    },
+    "q10": {
+      "prompt": "Manakah bentuk yang benar untuk “pada tahun 1417”?",
+      "correct": "فِي سَنَةِ أَلْفٍ وَأَرْبَعِمِئَةٍ وَسَبْعَ عَشْرَةَ",
+      "wrong": [
+        "فِي سَنَةِ أَلْفٌ وَأَرْبَعُمِئَةٍ وَسَبْعَةَ عَشَرَ",
+        "فِي سَنَةِ أَلْفٍ وَأَرْبَعِمِئَةٍ وَسَبْعَةَ عَشَرَ",
+        "فِي سَنَةِ أَلْفٍ وَأَرْبَعُمِئَةٍ وَسَبْعَ عَشْرَةَ"
+      ]
+    }
+  },
+  "why": {
+    "q1": "قِطَّة feminin, jadi 3 berlawanan (ثَلَاثُ), dan bendanya jamak مخفوض (قِطَطٍ).",
+    "q2": "Setelah 11–99 kata yang dihitung adalah tunggal منصوب (تمييز).",
+    "q3": "Bentuk tunggal أَيَّام adalah يَوْم (maskulin), jadi 3 memakai bentuk feminin ثَلَاثَةُ.",
+    "q4": "كِتَابًا adalah تمييز tunggal منصوب setelah bilangan majemuk.",
+    "q5": "ثَلَاثَ maskulin karena قِطَّة feminin.",
+    "q6": "3 berlawanan dengan قِطَّة feminin dan diikuti jamak مخفوض.",
+    "q7": "كِتَاب maskulin: سَبْعَةَ berlawanan, عَشَرَ sama, dan keduanya tetap fatḥah.",
+    "q8": "Setelah 100 dan 1.000, kata yang dihitung tunggal مخفوض (مضاف إليه).",
+    "q9": "Kata yang dihitung selalu mengikuti bilangan terakhir yang diucapkan sebelumnya.",
+    "q10": "سَنَة feminin dan menjadikan bilangan مضاف إليه (مخفوض): أَلْفٍ dan أَرْبَعِمِئَةٍ berstatus خفض, sedangkan سَبْعَ berlawanan dan عَشْرَةَ sama."
+  },
+  "summary": [
+    {
+      "table": {
+        "head": ["Rentang", "Gender", "Kata yang dihitung"],
+        "rows": [
+          ["**1–2**", "Sama", "Di depan (نعت)"],
+          ["**3–10**", "Berlawanan", "Jamak مخفوض"],
+          ["**11–19**", "10 sama", "Tunggal منصوب"],
+          ["**20–99**", "Puluhan netral", "Tunggal منصوب"],
+          ["**100 / 1.000**", "Netral", "Tunggal مخفوض"]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Selalu cek gender dari bentuk **tunggal**, bukan jamaknya.",
+        "Pada bilangan bersambung, kata benda mengikuti **bilangan terakhir** yang diucapkan.",
+        "Setelah فِي سَنَةِ, bilangan berstatus **مخفوض** dan سَنَة feminin (عَام maskulin)."
+      ]
+    }
+  ]
+}

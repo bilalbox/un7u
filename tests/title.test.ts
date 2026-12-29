@@ -11,6 +11,8 @@ const ROUTES: readonly Route[] = [
   { name: 'options' },
   { name: 'drills' },
   { name: 'drill', collection: 'quran' },
+  { name: 'drill-numbers' },
+  { name: 'try-numbers' },
   { name: 'drill', collection: 'quran', style: 'tape' },
   { name: 'drill', collection: 'hadith', style: 'audit' },
   { name: 'try', from: 'quran', query: '' },
@@ -31,7 +33,7 @@ const ROUTES: readonly Route[] = [
 ];
 
 const HASHES = [
-  '', 'options', 'drills', 'drill-quran', 'drill-quran?style=tape', 'drill-quran?style=audit',
+  '', 'options', 'drills', 'drill-quran', 'drill-numbers', 'try-numbers', 'drill-quran?style=tape', 'drill-quran?style=audit',
   'try-quran', 'try-quran?style=tape', 'try-quran?style=audit', 'try-found?q=x',
   'examples', 'practice', 'review', 'words', 'words-review', 'lesson-fil-fail',
   'quiz-fil-fail', 'drill-lesson-fil-fail', 'drill-lesson-fil-fail?style=tape',

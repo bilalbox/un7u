@@ -169,6 +169,8 @@ export interface Lesson {
   early?: boolean;
   /** Shows the examples before the rule, each with a question to think about. */
   examplesFirst?: boolean;
+  /** Includes the interactive Number Composer step before the summary. */
+  composer?: boolean;
   /** Ordered Arabic grammar terms from `glossary.json` taught in this lesson. */
   terms?: string[];
   examples: Example[];

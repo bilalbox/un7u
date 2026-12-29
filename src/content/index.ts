@@ -16,6 +16,7 @@ export const UNITS: Record<number, string> = {
   7: 'المنصوبات',
   8: 'المخفوضات',
   9: 'الجمل وأشباه الجمل',
+  10: 'العدد والمعدود',
 };
 
 export const drills: Record<Collection, Passage[]> = { quran, hadith, hikam };

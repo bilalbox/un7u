@@ -1,0 +1,114 @@
+{
+  "goal": "Master Arabic numbers and counted nouns from 1 to 999,999, including dates and compound numbers.",
+  "cards": [
+    {
+      "title": "The counted-noun rule",
+      "body": "The counted noun always obeys the **last number** spoken:\n**3–10**: plural مخفوض (مضاف إليه): ثَلَاثُ **قِطَطٍ**.\n**11–99**: singular منصوب (تمييز): سَبْعَةَ عَشَرَ **كِتَابًا**.\n**100 and 1,000**: singular مخفوض (مضاف إليه): أَلْفُ **قِطَّةٍ**."
+    },
+    {
+      "title": "Gender polarity",
+      "body": "Always check the **singular** noun, never the plural!\n**1–2**: agree (قِطَّةٌ وَاحِدَةٌ).\n**3–9**: always oppose (ثَلَاثُ قِطَطٍ, ثَلَاثَةُ أَيَّامٍ).\n**10**: opposes alone (عَشْرُ قِطَطٍ), agrees when paired (سَبْعَ عَشْرَةَ قِطَّةً)."
+    },
+    {
+      "title": "Compound numbers",
+      "body": "**11 and 13–19**: both halves are frozen with fatḥa (مبني على فتح الجزأين).\n**12**: the first half inflects like a dual (اثْنَا/اثْنَيْ, اثْنَتَا/اثْنَتَيْ), and the second stays frozen with fatḥa."
+    },
+    {
+      "title": "Big numbers and years",
+      "body": "Join chunks of **1417** with وَ:\nDescending: أَلْفٌ وَأَرْبَعُمِئَةٍ وَسَبْعَ عَشْرَةَ **قِطَّةً** (singular منصوب).\nAscending: سَبْعَ عَشْرَةَ وَأَرْبَعُمِئَةٍ وَأَلْفُ **قِطَّةٍ** (singular مخفوض).\nIn dates, سَنَة is feminine and عَام is masculine."
+    }
+  ],
+  "glosses": {
+    "e1": ["there are", "a cat", "one"],
+    "e2": ["I saw", "three", "cats"],
+    "e3": ["in", "three", "days"],
+    "e4": ["I bought", "seven", "ten", "books"],
+    "e5": ["there are", "a thousand", "and four", "hundred", "and seven", "ten", "cats"],
+    "e6": ["indeed I", "I saw", "one", "ten", "stars"],
+    "e7": ["night", "of decree", "better", "than", "a thousand", "months"]
+  },
+  "translations": {
+    "e1": "There is **one** cat.",
+    "e2": "I saw **three cats**.",
+    "e3": "In **three days**.",
+    "e4": "I bought **seventeen books**.",
+    "e5": "There are **one thousand four hundred and seventeen cats**.",
+    "e6": "Indeed, I saw eleven stars.",
+    "e7": "The Night of Decree is better than a thousand months."
+  },
+  "questions": {
+    "q1": {
+      "prompt": "Which form is correct for 3 cats?",
+      "correct": "ثَلَاثُ قِطَطٍ",
+      "wrong": ["ثَلَاثَةُ قِطَطٍ", "ثَلَاثُ قِطَّةً", "ثَلَاثَةُ قِطَّةٍ"]
+    },
+    "q2": {
+      "prompt": "What form does the counted noun take after 11 to 99?",
+      "correct": "Singular منصوب (تمييز)",
+      "wrong": ["Plural مخفوض (مضاف إليه)", "Singular مخفوض (مضاف إليه)", "Plural منصوب"]
+    },
+    "q3": {
+      "prompt": "Which form is correct for 3 days (singular: يَوْمٌ)?",
+      "correct": "ثَلَاثَةُ أَيَّامٍ",
+      "wrong": ["ثَلَاثُ أَيَّامٍ", "ثَلَاثَةُ يَوْمًا", "ثَلَاثُ يَوْمٍ"]
+    },
+    "q4": { "prompt": "Tap the word that is a تمييز منصوب." },
+    "q5": { "prompt": "Tap the number word that opposes its noun." },
+    "q6": {
+      "text": "Complete: هُنَاكَ {ثَلَاثُ} {قِطَطٍ}",
+      "extra": ["ثَلَاثَةُ", "قِطَّةً"]
+    },
+    "q7": {
+      "text": "Complete: اشْتَرَيْتُ {سَبْعَةَ} {عَشَرَ} كِتَابًا",
+      "extra": ["سَبْعَ", "عَشْرَةَ"]
+    },
+    "q8": { "text": "Type the noun after 1,000: هُنَاكَ أَلْفُ {قِطَّةٍ/قطة}." },
+    "q9": {
+      "prompt": "In descending order for 1,417 cats, which word governs قِطَّةً?",
+      "correct": "The last number spoken (سَبْعَ عَشْرَةَ)",
+      "wrong": ["The first number spoken (أَلْفٌ)", "The middle number (أَرْبَعُمِئَةٍ)", "Always the largest number"]
+    },
+    "q10": {
+      "prompt": "Which form is correct for “in the year 1417”?",
+      "correct": "فِي سَنَةِ أَلْفٍ وَأَرْبَعِمِئَةٍ وَسَبْعَ عَشْرَةَ",
+      "wrong": [
+        "فِي سَنَةِ أَلْفٌ وَأَرْبَعُمِئَةٍ وَسَبْعَةَ عَشَرَ",
+        "فِي سَنَةِ أَلْفٍ وَأَرْبَعِمِئَةٍ وَسَبْعَةَ عَشَرَ",
+        "فِي سَنَةِ أَلْفٍ وَأَرْبَعُمِئَةٍ وَسَبْعَ عَشْرَةَ"
+      ]
+    }
+  },
+  "why": {
+    "q1": "قِطَّة is feminine, so 3 opposes it (ثَلَاثُ), and the noun is plural مخفوض (قِطَطٍ).",
+    "q2": "After 11–99 the counted noun is singular منصوب (تمييز).",
+    "q3": "The singular of أَيَّام is يَوْم (masculine), so 3 takes the feminine form ثَلَاثَةُ.",
+    "q4": "كِتَابًا is a singular منصوب تمييز after the compound number.",
+    "q5": "ثَلَاثَ is masculine because قِطَّة is feminine.",
+    "q6": "3 opposes feminine قِطَّة, and takes a plural مخفوض noun.",
+    "q7": "كِتَاب is masculine: سَبْعَةَ opposes, عَشَرَ agrees, and both stay frozen with fatḥa.",
+    "q8": "After 100 and 1,000, the counted noun is singular مخفوض (مضاف إليه).",
+    "q9": "The counted noun always obeys the last number spoken right before it.",
+    "q10": "سَنَة is feminine and makes the number مضاف إليه (مخفوض): أَلْفٍ and أَرْبَعِمِئَةٍ take خفض, while سَبْعَ opposes and عَشْرَةَ agrees."
+  },
+  "summary": [
+    {
+      "table": {
+        "head": ["Range", "Gender", "Counted noun"],
+        "rows": [
+          ["**1–2**", "Agrees", "Comes first (نعت)"],
+          ["**3–10**", "Opposes", "Plural مخفوض"],
+          ["**11–19**", "10 agrees", "Singular منصوب"],
+          ["**20–99**", "Tens neutral", "Singular منصوب"],
+          ["**100 / 1,000**", "Neutral", "Singular مخفوض"]
+        ]
+      }
+    },
+    {
+      "points": [
+        "Always check gender from the **singular** noun, never the plural.",
+        "In chained numbers, the noun obeys the **last number** spoken right before it.",
+        "After فِي سَنَةِ, the number is **مخفوض** and سَنَة is feminine (عَام is masculine)."
+      ]
+    }
+  ]
+}

@@ -261,5 +261,11 @@
   {"id": "mata", "lesson": "adawat-idha", "kind": "verb", "text": "مَاتَ", "forms": ["لمات"], "meaning": {"en": "died", "id": "meninggal, mati"}},
   {"id": "sahira", "lesson": "adawat-idha", "kind": "verb", "text": "سَهِرَ", "forms": ["سهرت"], "meaning": {"en": "stayed up at night", "id": "begadang"}},
   {"id": "hawa", "lesson": "adawat-idha", "kind": "noun", "text": "هَوَاء", "meaning": {"en": "air", "id": "udara"}},
-  {"id": "amal2", "lesson": "adawat-idha", "kind": "noun", "text": "أَمَل", "meaning": {"en": "hope", "id": "harapan"}}
+  {"id": "amal2", "lesson": "adawat-idha", "kind": "noun", "text": "أَمَل", "meaning": {"en": "hope", "id": "harapan"}},
+  {"id": "qitta", "lesson": "adad", "kind": "noun", "text": "قِطَّة", "forms": ["قطط"], "meaning": {"en": "cat", "id": "kucing"}},
+  {"id": "thalatha", "lesson": "adad", "kind": "noun", "text": "ثَلَاثَة", "forms": ["ثلاث"], "meaning": {"en": "three", "id": "tiga"}},
+  {"id": "sabaa", "lesson": "adad", "kind": "noun", "text": "سَبْعَة", "forms": ["سبع"], "meaning": {"en": "seven", "id": "tujuh"}},
+  {"id": "ashara2", "lesson": "adad", "kind": "noun", "text": "عَشَرَة", "forms": ["عشر"], "meaning": {"en": "ten", "id": "sepuluh"}},
+  {"id": "alf", "lesson": "adad", "kind": "noun", "text": "أَلْف", "meaning": {"en": "thousand", "id": "seribu"}},
+  {"id": "sana2", "lesson": "adad", "kind": "noun", "text": "سَنَة", "meaning": {"en": "year", "id": "tahun"}}
 ]

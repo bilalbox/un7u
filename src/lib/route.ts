@@ -17,6 +17,8 @@ export type Route =
   | { readonly name: 'examples'; readonly query: string }
   | { readonly name: 'practice'; readonly query: string }
   | { readonly name: 'drill'; readonly collection: Collection; readonly style?: DrillStyle }
+  | { readonly name: 'drill-numbers' }
+  | { readonly name: 'try-numbers' }
   | { readonly name: 'lesson-drill'; readonly id: string; readonly style?: DrillStyle }
   | { readonly name: 'words' }
   | { readonly name: 'words-review' }
@@ -59,6 +61,8 @@ export function parseHash(raw: string): Route {
   if (path === 'drills') return { name: 'drills' };
   if (path === 'examples') return { name: 'examples', query };
   if (path === 'practice') return { name: 'practice', query };
+  if (path === 'drill-numbers') return { name: 'drill-numbers' };
+  if (path === 'try-numbers') return { name: 'try-numbers' };
   const drill = /^drill-(quran|hadith|hikam)$/.exec(path);
   if (drill) {
     return style
@@ -94,6 +98,10 @@ export function formatHash(route: Route): string {
       return `#quiz-${route.id}`;
     case 'lesson-drill':
       return `#${withParams(`drill-lesson-${route.id}`, { style: route.style })}`;
+    case 'drill-numbers':
+      return '#drill-numbers';
+    case 'try-numbers':
+      return '#try-numbers';
     case 'drill':
       return `#${withParams(`drill-${route.collection}`, { style: route.style })}`;
     case 'try':

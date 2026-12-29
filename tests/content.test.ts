@@ -35,7 +35,7 @@ function wrongEndings(words: Word[]): string[] {
 }
 
 it('has the chapters in order, each with a unique id', () => {
-  expect(lessons.length).toBe(51);
+  expect(lessons.length).toBe(52);
   expect(new Set(lessons.map((l) => l.id)).size).toBe(lessons.length);
   expect(lessons.map((l) => l.unit)).toEqual(lessons.map((l) => l.unit).toSorted((a, b) => a - b));
 });

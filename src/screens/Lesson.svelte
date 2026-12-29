@@ -5,6 +5,7 @@
   import Example from '../components/Example.svelte';
   import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
+  import NumberComposer from '../components/NumberComposer.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import TopBar from '../components/TopBar.svelte';
@@ -113,6 +114,8 @@
             closed={current.closed}
             explain={current.explain}
           />
+        {:else if current.kind === 'composer'}
+          <NumberComposer />
         {:else if current.kind === 'summary'}
           <h2>{ui.summary}</h2>
           <Summary blocks={current.blocks} dir={current.dir} />

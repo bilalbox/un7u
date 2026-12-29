@@ -25,6 +25,10 @@ function screenName(at: Route, lesson: Lesson | undefined, { ui, term }: TitleCo
       const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
       return `${ui.drills}: ${ui.collections[at.collection]}${styleSuffix}`;
     }
+    case 'drill-numbers':
+      return `${ui.drills}: ${ui.numbers.title}`;
+    case 'try-numbers':
+      return ui.numbers.tryButton;
     case 'try': {
       const styleSuffix = at.style && at.style !== 'mixed' ? ` — ${ui.drillStyles[at.style]}` : '';
       return `${ui.tryAny}: ${at.from === 'found' ? ui.examples : ui.collections[at.from]}${styleSuffix}`;
