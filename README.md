@@ -259,6 +259,17 @@ the sentence, so `كِتَابٌ → كِتَابُ` runs left to right. In a co
 a bare string. Answers to choice questions are shuffled:
 never refer to them as "the first" or "the second" in `why`.
 
+## Reporting a mistake
+
+One small link stands at the foot of every screen, below everything else (`src/components/ReportLink.svelte`, drawn
+once in `src/App.svelte`). It opens an email to the developer in the learner's own email app, filled in with the app
+version and commit, the screen, what is on it, the language and display settings, whether an offline copy is stored and
+progress is saved, the window size and the browser, and ends with a line to replace with what is wrong. The email is
+written in the chosen interface language (the details in English), and a search is in it too when reporting from one.
+
+Nothing is sent until the learner sends it, and no progress is included. A new screen gets the link by itself; it may add
+`src/components/ReportAbout.svelte` to say what is on it, and how much room a panel pinned to the bottom needs.
+
 ## Storage
 
 See `docs/adr/0001-split-browser-storage.md` for why browser persistence is split across IndexedDB v1 and `localStorage`:

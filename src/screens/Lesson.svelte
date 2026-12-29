@@ -6,6 +6,7 @@
   import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import NumberComposer from '../components/NumberComposer.svelte';
+  import ReportAbout from '../components/ReportAbout.svelte';
   import Rich from '../components/Rich.svelte';
   import Summary from '../components/Summary.svelte';
   import Title from '../components/Title.svelte';
@@ -85,7 +86,9 @@
 {:then texts}
   {const stepView = $derived(study.view(texts[shownLocale()]!, settings.terms))}
   {const current = $derived(stepView.current)}
+  {const example = $derived(current.kind === 'example' ? ` ${current.example.id}` : '')}
 
+  <ReportAbout about={`step ${stepView.at + 1} of ${stepView.total}, ${current.kind}${example}`} />
   <main class="page">
     <TopBar done={stepView.at + 1} total={stepView.total} />
 

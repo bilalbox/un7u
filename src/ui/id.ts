@@ -266,4 +266,7 @@ export const id: Strings = {
   loading: 'Memuat…',
   loadFailed: 'Halaman ini gagal dimuat. Periksa koneksi Anda lalu coba lagi.',
   tryAgain: 'Coba lagi',
+  report: 'Laporkan kesalahan',
+  reportKeep: 'Rincian untuk pengembang. Mohon biarkan apa adanya:',
+  reportWrite: '>>> TULIS DI SINI menggantikan baris ini: apa yang salah, dan bagaimana seharusnya? <<<',
 };

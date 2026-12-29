@@ -2,6 +2,7 @@
   import { tick, untrack } from 'svelte';
   import type { VocabWord } from '../content/types';
   import Question from '../components/Question.svelte';
+  import ReportAbout from '../components/ReportAbout.svelte';
   import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic, type HelpLocale } from '../lib/display.svelte';
@@ -54,6 +55,7 @@
 
 <main class="page">
   {#if current}
+    <ReportAbout about={`word/${current.word.id}`} />
     <TopBar done={queue.solved} total={queue.total} {back} />
     <div class="step">
       <h1 class="visually-hidden"><Title title={heading} /></h1>

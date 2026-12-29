@@ -7,6 +7,7 @@
   import DrillStyleBar from '../components/DrillStyleBar.svelte';
   import FormulaTape from '../components/FormulaTape.svelte';
   import Mixed from '../components/Mixed.svelte';
+  import ReportAbout from '../components/ReportAbout.svelte';
   import SpotError from '../components/SpotError.svelte';
   import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
@@ -114,6 +115,7 @@
     <p class="note">{lesson ? ui.lessonDrillNotCovered : ui.drillsNotCovered}</p>
     <a class="button" href={href(backRoute)}>{backLabel}</a>
   {:else if !session.queue.done && shownAttempt}
+    <ReportAbout about={`drill/${shownAttempt.passage.id} ${style}`} />
     <TopBar
       done={session.queue.solved}
       total={session.queue.total}

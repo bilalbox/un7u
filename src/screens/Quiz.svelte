@@ -8,6 +8,7 @@
   import Loading from '../components/Loading.svelte';
   import Mixed from '../components/Mixed.svelte';
   import Question from '../components/Question.svelte';
+  import ReportAbout from '../components/ReportAbout.svelte';
   import Rich from '../components/Rich.svelte';
   import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
@@ -83,6 +84,14 @@
   const item = $derived(queue?.current);
   const grown = $derived(session ? session.masteryGrowth(wholePercent, 4) : []);
 
+  const about = $derived.by(() => {
+    if (!item) return null;
+    const { key, question } = item;
+    const name = key.endsWith(question.id) ? key : `${key} ${question.id}`;
+    const verdict = answered ? (answered.result?.correct ? ' answered right' : ' answered wrong') : '';
+    return `${name} ${question.type}${verdict}`;
+  });
+
   const stepContent = $derived.by(() => {
     void textAttempt;
     return session ? session.loadStepContent(pageLocales()) : null;
@@ -130,7 +139,7 @@
   </main>
 {:else if session && queue}
   {const uiMeta = $derived(session.presentation)}
-  <main class={['page', answered && 'answered']} style:--panel="{panelHeight}px">
+  <main class={['page', answered && 'answered']}>
     {#if queue.total === 0}
       <TopBar done={0} total={1} back={uiMeta.backRoute} />
       <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
@@ -152,6 +161,7 @@
       {#await stepContent}
         <Loading />
       {:then step}
+        <ReportAbout {about} clearance={answered ? panelHeight : 0} />
         {const active = $derived(step.explanations[shownLocale()])}
         {#key queue.at}
           <!-- A switch of language changes the question in place: what was picked or typed stays. -->
@@ -263,9 +273,9 @@
   .page {
     min-height: 100dvh;
   }
+  /* The report link below makes the room to scroll past the result panel. */
   .answered {
-    /* Room to scroll the question above the result panel. */
-    padding-bottom: calc(var(--panel) + 1.5rem);
+    padding-bottom: 1.5rem;
   }
   h1:not(.visually-hidden) {
     --gloss-size: var(--text-lead);

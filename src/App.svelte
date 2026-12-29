@@ -1,5 +1,6 @@
 <script lang="ts">
   import { appCurriculum } from './lib/curriculum';
+  import ReportLink from './components/ReportLink.svelte';
   import { announcedLocale, helpLocale, settings, shownLocale, switchLocale, term } from './lib/display.svelte';
   import { arrive } from './lib/focus';
   import { applyUpdate, pwa } from './lib/pwa.svelte';
@@ -102,6 +103,8 @@
     </main>
   {/if}
 {/key}
+
+<ReportLink route={at} />
 
 <style>
   h1 {

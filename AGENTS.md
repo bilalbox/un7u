@@ -23,12 +23,12 @@ The same four run in CI (`.github/workflows/ci.yml`) on every push to `master` a
 
 - **Plain-TypeScript domain cores** in `src/lib/` MUST contain zero Svelte runes (`$state`, `$derived`, `$effect`) and no unnecessary DOM/browser coupling:
   - `src/lib/irab.ts`, `src/lib/signed.ts`, `src/lib/tree.ts`, `src/lib/text.ts`
-  - `src/lib/storage.ts`, `src/lib/progress.ts`, `src/lib/session.ts`, `src/lib/lesson.ts`, `src/lib/display.ts`, `src/lib/route.ts`
+  - `src/lib/storage.ts`, `src/lib/progress.ts`, `src/lib/session.ts`, `src/lib/lesson.ts`, `src/lib/display.ts`, `src/lib/route.ts`, `src/lib/report.ts`
   - `src/lib/curriculum.ts`, `src/lib/words.ts`, `src/lib/examples.ts`, `src/lib/glossary.ts`
   - `src/lib/numbers.ts` (grammar), `src/lib/number-attempt.ts` (deck and attempts), `src/lib/number-session.ts`
   - `src/lib/drill-run.ts`, `src/lib/retry-queue.ts`, `src/lib/spot-error.ts`, `src/lib/passage-drill.ts`, `src/lib/passage-pool.ts`
   - `src/lib/question/attempt.ts`, `src/lib/question/builders.ts`, `src/lib/question/catalog.ts`, `src/lib/question/markup.ts`, `src/lib/question/types.ts`, `src/lib/question/index.ts`
-- **Thin reactive adapters** live in `*.svelte.ts`: `src/lib/progress.svelte.ts`, `src/lib/display.svelte.ts`, `src/lib/router.svelte.ts`, `src/lib/pwa.svelte.ts`, `src/lib/shapes.svelte.ts`, `src/lib/miss.svelte.ts`. Keep business logic in the plain-TS modules and subscribe/proxy via these adapters.
+- **Thin reactive adapters** live in `*.svelte.ts`: `src/lib/progress.svelte.ts`, `src/lib/display.svelte.ts`, `src/lib/router.svelte.ts`, `src/lib/pwa.svelte.ts`, `src/lib/shapes.svelte.ts`, `src/lib/miss.svelte.ts`, `src/lib/report.svelte.ts`. Keep business logic in the plain-TS modules and subscribe/proxy via these adapters.
 - **Classic service worker**: `src/sw.ts` is bundled as a classic service worker (no runtime `export` statements) and type-checked separately via `tsconfig.sw.json`.
 - **Build-time HarfBuzz plugin**: `build/shapes.ts` generates `virtual:shapes` glyph outlines at build time and is type-checked via `tsconfig.node.json`.
 

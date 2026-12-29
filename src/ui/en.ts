@@ -269,4 +269,7 @@ export const en: Strings = {
   loading: 'Loading…',
   loadFailed: 'Could not load this page. Check your connection and try again.',
   tryAgain: 'Try again',
+  report: 'Report a mistake',
+  reportKeep: 'Details for the developer. Please leave them as they are:',
+  reportWrite: '>>> WRITE HERE instead of this line: what is wrong, and what should it be? <<<',
 };

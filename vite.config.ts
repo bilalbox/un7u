@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { cloudflare } from '@cloudflare/vite-plugin';
@@ -59,10 +60,26 @@ function standalone(): Plugin {
   };
 }
 
+/** The version and the commit it was built from, so that a report says which build it is about. */
+function appVersion(): string {
+  const { version } = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string };
+  try {
+    const commit = execFileSync('git', ['describe', '--always', '--dirty', '--exclude=*', '--abbrev=7'], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    return `${version} (${commit})`;
+  } catch {
+    return version;
+  }
+}
+
 export default defineConfig(({ mode }) => {
+  const define = { __APP_VERSION__: JSON.stringify(appVersion()) };
   // `npm run build:single` makes one self-contained HTML file for quick sharing.
   if (mode === 'single') {
     return {
+      define,
       plugins: [standalone(), shapes(), svelte(), viteSingleFile()],
       publicDir: false as const,
       build: { outDir: 'dist-single', assetsInlineLimit: 1e8 },
@@ -70,6 +87,7 @@ export default defineConfig(({ mode }) => {
   }
   return {
     base: './',
+    define,
     plugins: [shapes(), svelte(), precache(), cloudflare()],
     build: {
       rollupOptions: {

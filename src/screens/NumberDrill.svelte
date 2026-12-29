@@ -7,6 +7,7 @@
   import Mixed from '../components/Mixed.svelte';
   import NumberAudit from '../components/NumberAudit.svelte';
   import NumberBuild from '../components/NumberBuild.svelte';
+  import ReportAbout from '../components/ReportAbout.svelte';
   import Title from '../components/Title.svelte';
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic } from '../lib/display.svelte';
@@ -58,6 +59,7 @@
 
 <main class="page num-page">
   {#if !session.queue.done && attempt}
+    <ReportAbout about={`${attempt.key} ${attempt.kind}`} />
     <TopBar done={session.queue.solved} total={session.queue.total} back={{ name: 'drills' }} />
     <h1 class="visually-hidden"><Title title={uiTitle((s) => s.numbers.title)} /></h1>
     {#if session.queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
