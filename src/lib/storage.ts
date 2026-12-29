@@ -39,7 +39,9 @@ export type StorageBucket = keyof StorageBuckets;
 
 export type StorageChange =
   | { readonly put: { readonly questions?: readonly QuestionRecord[]; readonly lessons?: readonly LessonRecord[] } }
-  | { readonly replace: Partial<StorageBuckets> };
+  | { readonly replace: Partial<StorageBuckets> }
+  /** Adds to what is saved, so that another open tab loses nothing. */
+  | { readonly merge: { readonly words?: Readonly<Record<string, WordState>>; readonly hints?: readonly string[] } };
 
 export interface Storage {
   /** False once browser persistence fails to open or rejects a write; session continues in memory. */
@@ -70,8 +72,12 @@ const LS_KEYS = {
 const txDone = (tx: IDBTransaction): Promise<void> =>
   new Promise((resolve, reject) => {
     tx.oncomplete = () => resolve();
-    tx.onerror = tx.onabort = () => reject(tx.error ?? new Error('IndexedDB transaction aborted'));
+    tx.onerror = tx.onabort = () =>
+      reject(tx.error ?? new DOMException('IndexedDB transaction aborted', 'AbortError'));
   });
+
+/** What a browser throws once it has dropped the connection, as Safari does in the background. */
+const LOST: ReadonlySet<string> = new Set(['InvalidStateError', 'UnknownError', 'AbortError']);
 
 const isPlainRecord = (v: unknown): v is Record<string, unknown> =>
   Boolean(v) && typeof v === 'object' && !Array.isArray(v);
@@ -99,10 +105,25 @@ function readLocalJson(key: string): { ok: boolean; value: unknown } {
   }
 }
 
+function parseWords(value: unknown): Record<string, WordState> {
+  const words: Record<string, WordState> = {};
+  if (isPlainRecord(value)) {
+    for (const [id, st] of Object.entries(value)) {
+      if (id === '__proto__' || id === 'constructor' || id === 'prototype') continue;
+      if (st === 'known' || st === 'missed') words[id] = st;
+    }
+  }
+  return words;
+}
+
+const parseHints = (value: unknown): string[] => (Array.isArray(value) ? value.map(String) : []);
+
 export function createBrowserStorage(): Storage {
   let durable = true;
   const listeners = new Set<(d: boolean) => void>();
   let dbPromise: Promise<IDBDatabase | null> | null = null;
+  /** The connection that `dbPromise` gave, until it is forgotten. */
+  let openedDb: IDBDatabase | null = null;
 
   function markUnavailable() {
     if (!durable) return;
@@ -123,7 +144,12 @@ export function createBrowserStorage(): Storage {
         request.onupgradeneeded = () => {
           for (const store of IDB_STORES) request.result.createObjectStore(store, { keyPath: 'key' });
         };
-        request.onsuccess = () => resolve(request.result);
+        request.onsuccess = () => {
+          const db = request.result;
+          openedDb = db;
+          db.onclose = () => forget(db);
+          resolve(db);
+        };
         request.onerror = fail;
         request.onblocked = fail;
       } catch {
@@ -133,12 +159,51 @@ export function createBrowserStorage(): Storage {
     return dbPromise;
   }
 
+  /** Drops a dead connection, so that the next use opens another. */
+  function forget(db: IDBDatabase) {
+    if (openedDb === db) {
+      openedDb = null;
+      dbPromise = null;
+    }
+    try {
+      db.close();
+    } catch {
+      // It is already gone.
+    }
+  }
+
+  /** Runs `use`; if the connection was lost, opens another and runs it once more. */
+  async function withDb<T>(use: (db: IDBDatabase) => Promise<T>): Promise<T | undefined> {
+    const db = await openDb();
+    if (!db) return undefined;
+    try {
+      return await use(db);
+    } catch (err) {
+      if (!LOST.has((err as { name?: string } | null)?.name ?? '')) throw err;
+      forget(db);
+      const again = await openDb();
+      if (!again) throw err;
+      return use(again);
+    }
+  }
+
   async function readIdbStore<T>(db: IDBDatabase, store: (typeof IDB_STORES)[number]): Promise<T[]> {
     return new Promise((resolve, reject) => {
       const req = db.transaction(store).objectStore(store).getAll();
       req.onsuccess = () => resolve(req.result as T[]);
       req.onerror = () => reject(req.error);
     });
+  }
+
+  /** Reads and writes in one synchronous stretch, so that no other tab's save falls between. */
+  function mergeLocal(key: string, add: (saved: unknown) => unknown) {
+    const { ok, value } = readLocalJson(key);
+    if (!ok) return markUnavailable();
+    try {
+      getLocalStorage().storage?.setItem(key, JSON.stringify(add(value)));
+    } catch {
+      markUnavailable();
+    }
   }
 
   return {
@@ -151,20 +216,19 @@ export function createBrowserStorage(): Storage {
     },
     async read<K extends StorageBucket>(buckets: readonly K[]): Promise<Pick<StorageBuckets, K>> {
       const out: Partial<StorageBuckets> = {};
-      const needIdb = buckets.some((b) => b === 'questions' || b === 'lessons');
-      const db = needIdb ? await openDb() : null;
-
       for (const b of buckets) {
         if (b === 'questions') {
           try {
-            out.questions = db ? cloneQuestions(await readIdbStore<QuestionRecord>(db, 'questions')) : [];
+            const found = await withDb((db) => readIdbStore<QuestionRecord>(db, 'questions'));
+            out.questions = cloneQuestions(found ?? []);
           } catch {
             markUnavailable();
             out.questions = [];
           }
         } else if (b === 'lessons') {
           try {
-            out.lessons = db ? cloneLessons(await readIdbStore<LessonRecord>(db, 'lessons')) : [];
+            const found = await withDb((db) => readIdbStore<LessonRecord>(db, 'lessons'));
+            out.lessons = cloneLessons(found ?? []);
           } catch {
             markUnavailable();
             out.lessons = [];
@@ -172,18 +236,11 @@ export function createBrowserStorage(): Storage {
         } else if (b === 'words') {
           const { ok, value } = readLocalJson(LS_KEYS.words);
           if (!ok) markUnavailable();
-          const words: Record<string, WordState> = {};
-          if (isPlainRecord(value)) {
-            for (const [id, st] of Object.entries(value)) {
-              if (id === '__proto__' || id === 'constructor' || id === 'prototype') continue;
-              if (st === 'known' || st === 'missed') words[id] = st;
-            }
-          }
-          out.words = words;
+          out.words = parseWords(value);
         } else if (b === 'hints') {
           const { ok, value } = readLocalJson(LS_KEYS.hints);
           if (!ok) markUnavailable();
-          out.hints = Array.isArray(value) ? value.map(String) : [];
+          out.hints = parseHints(value);
         } else if (b === 'settings') {
           const { ok, value } = readLocalJson(LS_KEYS.settings);
           if (!ok) markUnavailable();
@@ -200,17 +257,24 @@ export function createBrowserStorage(): Storage {
         if (questions?.length) stores.push('questions');
         if (lessons?.length) stores.push('lessons');
         if (!stores.length) return;
-        const db = await openDb();
-        if (!db) return;
         try {
-          const tx = db.transaction(stores, 'readwrite');
-          if (questions?.length) for (const r of questions) tx.objectStore('questions').put({ ...r });
-          if (lessons?.length) for (const r of lessons) tx.objectStore('lessons').put({ ...r });
-          await txDone(tx);
+          await withDb(async (db) => {
+            const tx = db.transaction(stores, 'readwrite');
+            if (questions?.length) for (const r of questions) tx.objectStore('questions').put({ ...r });
+            if (lessons?.length) for (const r of lessons) tx.objectStore('lessons').put({ ...r });
+            await txDone(tx);
+          });
         } catch (err) {
           markUnavailable();
           throw err;
         }
+        return;
+      }
+
+      if ('merge' in change) {
+        const { words, hints } = change.merge;
+        if (words) mergeLocal(LS_KEYS.words, (saved) => ({ ...parseWords(saved), ...words }));
+        if (hints) mergeLocal(LS_KEYS.hints, (saved) => [...new Set([...parseHints(saved), ...hints])]);
         return;
       }
 
@@ -225,8 +289,7 @@ export function createBrowserStorage(): Storage {
       if ('lessons' in rep) idbTargets.push('lessons');
 
       // Open IndexedDB before touching localStorage so an unavailable IDB never leaves split-brain state.
-      const db = idbTargets.length ? await openDb() : null;
-      if (idbTargets.length && !db) {
+      if (idbTargets.length && !(await openDb())) {
         if (lsTargets.length) throw new Error('IndexedDB unavailable');
         return;
       }
@@ -278,20 +341,25 @@ export function createBrowserStorage(): Storage {
         }
       }
 
-      if (idbTargets.length && db) {
+      if (idbTargets.length) {
         try {
-          const tx = db.transaction(idbTargets, 'readwrite');
-          if ('questions' in rep) {
-            const store = tx.objectStore('questions');
-            store.clear();
-            for (const r of rep.questions ?? []) store.put({ ...r });
-          }
-          if ('lessons' in rep) {
-            const store = tx.objectStore('lessons');
-            store.clear();
-            for (const r of rep.lessons ?? []) store.put({ ...r });
-          }
-          await txDone(tx);
+          const done = await withDb(async (db) => {
+            const tx = db.transaction(idbTargets, 'readwrite');
+            if ('questions' in rep) {
+              const store = tx.objectStore('questions');
+              store.clear();
+              for (const r of rep.questions ?? []) store.put({ ...r });
+            }
+            if ('lessons' in rep) {
+              const store = tx.objectStore('lessons');
+              store.clear();
+              for (const r of rep.lessons ?? []) store.put({ ...r });
+            }
+            await txDone(tx);
+            return true;
+          });
+          // The connection closed after the check above, and no other could be opened.
+          if (!done) throw new Error('IndexedDB unavailable');
         } catch (err) {
           restoreLs();
           throw err;
@@ -380,6 +448,11 @@ export function createMemoryStorage(seed: MemoryStorageSeed = {}): MemoryStorage
         return;
       }
       if (!durable) return;
+      if ('merge' in change) {
+        words = { ...words, ...change.merge.words };
+        hints = [...new Set([...hints, ...(change.merge.hints ?? [])])];
+        return;
+      }
       const rep = change.replace;
       if ('questions' in rep) questions = new Map((rep.questions ?? []).map((r) => [r.key, { ...r }]));
       if ('lessons' in rep) lessons = new Map((rep.lessons ?? []).map((r) => [r.key, { ...r }]));

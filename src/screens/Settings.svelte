@@ -28,10 +28,15 @@
   let picker = $state<HTMLInputElement>();
   let resetButton = $state<HTMLButtonElement>();
   let cancelButton = $state<HTMLButtonElement>();
+  /** A chosen copy that waits for a yes before it replaces the progress here. */
+  let pending = $state.raw<File>();
+  let importButton = $state<HTMLButtonElement>();
+  let keepButton = $state<HTMLButtonElement>();
 
   /** The buttons change places, so the focus goes to the one that is there now. */
   async function confirm(on: boolean) {
     confirming = on;
+    if (on) pending = undefined;
     await tick();
     (on ? cancelButton : resetButton)?.focus();
   }
@@ -43,9 +48,38 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  async function restore() {
+  /** Opens the question about `file`, or closes it when there is none. */
+  async function ask(file?: File) {
+    pending = file;
+    if (file) {
+      confirming = false;
+      message = undefined;
+    }
+    await tick();
+    (file ? keepButton : importButton)?.focus();
+  }
+
+  function hasProgress() {
+    const { lessons, overallMastery, words } = progress.snapshot();
+    return overallMastery > 0 || words.size > 0 || [...lessons.values()].some((l) => l.visited);
+  }
+
+  function chosen() {
     const file = picker?.files?.[0];
+    // Cleared so that the same file can be chosen again.
+    if (picker) picker.value = '';
     if (!file || busy) return;
+    // With nothing to lose, moving to a new device stays one step.
+    void (hasProgress() ? ask(file) : restore(file));
+  }
+
+  async function replace() {
+    if (!pending || busy) return;
+    await restore(pending);
+    await ask();
+  }
+
+  async function restore(file: File) {
     busy = true;
     try {
       if (file.size > MAX_BACKUP_BYTES) {
@@ -57,7 +91,6 @@
       message = 'importFailed';
     } finally {
       busy = false;
-      if (picker) picker.value = '';
     }
   }
 
@@ -144,8 +177,16 @@
     <div class="stack">
       {#if canExport}
         <button class="button quiet" onclick={save}>{ui.export}</button>
-        <button class="button quiet" disabled={busy} onclick={() => picker?.click()}>{ui.import}</button>
-        <input bind:this={picker} type="file" accept="application/json,.json" hidden onchange={restore} />
+        {#if pending}
+          <p id="import-sure">{ui.importSure}</p>
+          <div class="row" role="group" aria-labelledby="import-sure">
+            <button disabled={busy} onclick={replace}>{ui.importYes}</button>
+            <button bind:this={keepButton} disabled={busy} onclick={() => ask()}>{ui.cancel}</button>
+          </div>
+        {:else}
+          <button bind:this={importButton} class="button quiet" disabled={busy} onclick={() => picker?.click()}>{ui.import}</button>
+        {/if}
+        <input bind:this={picker} type="file" accept="application/json,.json" hidden onchange={chosen} />
       {/if}
       <p role="status">{message ? ui[message] : ''}</p>
       {#if confirming}
