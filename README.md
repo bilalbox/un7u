@@ -37,7 +37,8 @@ npm run deploy        # build and deploy
 
 `cloudflare.config.ts` sets the Worker's name and domain; `public/_headers` sets its caching and
 security headers. `sw.js` and the page are always checked for a new version, while files in `assets/`
-have hashed names and are cached forever.
+have hashed names and are cached for five minutes, so that a "not found" met while a deploy spreads does not
+stay in the browser. Later visits get them from the service worker.
 
 Any other static host works too, from a subfolder if needed: upload
 `.cloudflare/output/v1/workers/default/assets/`. HTTPS is required for offline use and installing.

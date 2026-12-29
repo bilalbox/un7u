@@ -11,5 +11,7 @@
 /manifest.webmanifest
   Cache-Control: no-cache
 
+# Short, although the names are hashed: this also covers "not found", which a new file can
+# get while a deploy spreads. The service worker keeps the files for later visits.
 /assets/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=300
