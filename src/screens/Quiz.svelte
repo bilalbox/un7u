@@ -139,7 +139,7 @@
   </main>
 {:else if session && queue}
   {const uiMeta = $derived(session.presentation)}
-  <main class={['page', answered && 'answered']}>
+  <main class={['page', answered && 'answered']} style:--panel="{answered ? panelHeight : 0}px">
     {#if queue.total === 0}
       <TopBar done={0} total={1} back={uiMeta.backRoute} />
       <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
@@ -273,8 +273,12 @@
   .page {
     min-height: 100dvh;
   }
-  /* The report link below makes the room to scroll past the result panel. */
+  /*
+   * The report link below makes the room to scroll past the result panel, so the screen gives that
+   * height back: a short question does not get longer when answered.
+   */
   .answered {
+    min-height: calc(100dvh - var(--panel));
     padding-bottom: 1.5rem;
   }
   h1:not(.visually-hidden) {
@@ -350,6 +354,7 @@
   }
   @media (max-height: 30rem) {
     .answered {
+      min-height: 100dvh;
       padding-bottom: 0;
     }
     .result {
