@@ -4,8 +4,8 @@ import type { Strings } from '.';
 export const id: Strings = {
   appName: 'اُنْحُ',
   appRest: 'هَذَا النَّحْوَ',
-  appGloss: 'Ikuti arah ini',
-  appLine: 'Dari kalimat sederhana sampai bab-bab الآجرومية',
+  appGloss: 'Ikuti arah ini!',
+  appLine: 'Nahwu Arab, langkah demi langkah',
   settings: 'Pengaturan',
   start: 'Mulai pelajaran',
   resume: 'Lanjutkan pelajaran',
@@ -121,7 +121,7 @@ export const id: Strings = {
       neutral: 'Netral',
       'chameleon-agree': '10 sama',
       'chameleon-oppose': '10 berlawanan',
-      noun: 'Benda',
+      noun: 'Kata benda',
       built: 'مبني',
     },
     rules: {

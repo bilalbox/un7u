@@ -1,9 +1,9 @@
 {
-  "goal": "Pelajari kata-kata kecil yang bekerja sebaliknya dari كَانَ: “sesungguhnya”, “tetapi”, “seakan-akan”, “andai”, “semoga”.",
+  "goal": "Pelajari partikel-partikel yang bekerja sebaliknya dari كَانَ: “sesungguhnya”, “tetapi”, “seakan-akan”, “andai”, “semoga”.",
   "cards": [
     {
       "title": "“Sesungguhnya …” mengubah kata pertama",
-      "body": "القَلْبُ وَاسِعٌ — Hati itu luas.\n**إِنَّ** القَلْب**َ** وَاسِعٌ — **Sesungguhnya** hati itu luas.\nMaknanya sama, hanya lebih kuat. Kata benda setelah إِنَّ menjadi منصوب: **اسم إِنَّ**. Keterangannya tetap مرفوع: **خبر إِنَّ**."
+      "body": "القَلْبُ وَاسِعٌ — Hati itu luas.\n**إِنَّ** القَلْب**َ** وَاسِعٌ — **Sesungguhnya** hati itu luas.\nMaknanya sama, hanya lebih kuat. Kata benda setelah إِنَّ menjadi منصوب: **اسم إِنَّ**. Predikatnya tetap مرفوع: **خبر إِنَّ**."
     },
     {
       "title": "إِنَّ dan saudara-saudaranya",
@@ -71,11 +71,11 @@
   "why": {
     "q13": "كَأَنَّ membandingkan: “seakan-akan Zaid itu dokter”. Mungkin ia bukan dokter.",
     "q14": "Menginginkan hal yang mustahil memakai لَيْتَ. كَانَ akan menghasilkan القَمَرُ, dan لَنْ hanya di depan kata kerja.",
-    "q15": "Kedua anak itu berubah menjadi ـَيْنِ, sedangkan keterangannya tetap ـَانِ. Dengan كَانَ terjadi sebaliknya.",
-    "q16": "صَدِيقَ berharakat ـَ: setelah إِنَّ, dialah yang dibicarakan. مُعَلِّمٌ berharakat ـٌ: itulah keterangannya. الطَّبِيبِ hanya menunjukkan teman siapa.",
-    "q17": "Sesungguhnya di langit ada bintang-bintang. “Di langit” adalah خبر yang didahulukan. Bintang adalah yang dibicarakan: اسم إِنَّ, منصوب.",
+    "q15": "Kedua anak itu berubah menjadi ـَيْنِ, sedangkan predikatnya tetap ـَانِ. Dengan كَانَ terjadi sebaliknya.",
+    "q16": "صَدِيقَ berharakat ـَ: setelah إِنَّ, dialah subjeknya. مُعَلِّمٌ berharakat ـٌ: itulah predikatnya. الطَّبِيبِ hanya menunjukkan teman siapa.",
+    "q17": "Sesungguhnya di langit ada bintang-bintang. “Di langit” adalah خبر yang didahulukan. Bintang adalah subjeknya: اسم إِنَّ, منصوب.",
     "q18": "Sesungguhnya hati ibu itu luas. وَاسِعٌ melengkapi makna dan berstatus مرفوع. الأُمِّ hanya menunjukkan hati siapa.",
-    "q19": "Semoga dokter itu dekat. Setelah لَعَلَّ kata bendanya berharakat ـَ, sedangkan keterangannya tetap ـٌ.",
+    "q19": "Semoga dokter itu dekat. Setelah لَعَلَّ kata bendanya berharakat ـَ, sedangkan predikatnya tetap ـٌ.",
     "q7": "Keduanya berlawanan: إِنَّ الجَوَّ بَارِدٌ (sesungguhnya cuaca dingin), كَانَ الجَوُّ بَارِدًا (tadi cuaca dingin).",
     "q8": "كَأَنَّ (seakan-akan) untuk التشبيه, membandingkan. النفي berarti “tidak”, dan القسم adalah sumpah.",
     "q9": "Huruf و berganti menjadi ا: أَبَاكَ.",
@@ -112,7 +112,7 @@
       "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
     },
     "q18": {
-      "prompt": "Ketuk خبر إِنَّ: keterangan tentang hati itu"
+      "prompt": "Ketuk خبر إِنَّ: predikat tentang hati itu"
     },
     "q19": {
       "prompt": "Ketuk اسم لَعَلَّ"

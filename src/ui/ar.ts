@@ -3,7 +3,7 @@ export const ar = {
   appName: 'اُنْحُ',
   appRest: 'هَذَا النَّحْوَ',
   appGloss: '',
-  appLine: 'من الجملة البسيطة إلى أبواب الآجرومية',
+  appLine: 'النحو العربي خطوةً بخطوة',
   settings: 'الإعدادات',
   start: 'ابدأ الدرس',
   resume: 'تابع الدرس',

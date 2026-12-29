@@ -1,5 +1,5 @@
 {
-  "goal": "Temukan apa yang dibicarakan (المبتدأ) dan keterangannya (الخبر), apa pun bentuknya.",
+  "goal": "Temukan subjek (المبتدأ) dan predikatnya (الخبر), apa pun bentuknya.",
   "cards": [
     {
       "title": "Apa yang dibicarakan?",
@@ -74,7 +74,7 @@
   },
   "questions": {
     "q12": {
-      "prompt": "Apa keterangan tentang ilmu? Ketuk خبر"
+      "prompt": "Apa predikat tentang ilmu? Ketuk خبر"
     },
     "q2": {
       "prompt": "Siapa yang dibicarakan? Ketuk مبتدأ"
@@ -128,7 +128,7 @@
   "summary": [
     {
       "diagram": {
-        "text": "الخبر: keterangannya",
+        "text": "الخبر: predikatnya",
         "children": [
           {
             "text": "satu kata (مفرد)",

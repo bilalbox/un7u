@@ -1,17 +1,17 @@
 {
-  "goal": "Jelaskan sifat sesuatu tanpa kata kerja (فعل). Temukan pokok pembicaraan (مبتدأ) dan keterangan tentangnya (خبر).",
+  "goal": "Jelaskan sifat sesuatu tanpa kata kerja (فعل). Temukan subjek (مبتدأ) dan predikatnya (خبر).",
   "cards": [
     {
-      "title": "Apa pokok pembicaraannya?",
-      "body": "«**البَيْتُ** كَبِيرٌ» — **Rumah itu** besar.\nApa yang besar? Rumah itu. Kata benda (اسم) di awal kalimat yang kita bicarakan disebut **pokok pembicaraan (مبتدأ)**."
+      "title": "Apa subjeknya?",
+      "body": "«**البَيْتُ** كَبِيرٌ» — **Rumah itu** besar.\nApa yang besar? Rumah itu. Kata benda (اسم) di awal kalimat yang kita bicarakan disebut **subjek (مبتدأ)**."
     },
     {
       "title": "Apa yang kita katakan tentangnya?",
-      "body": "«البَيْتُ **كَبِيرٌ**» — Rumah itu **besar**.\nKata “besar” menjelaskan sifat rumah itu. Keterangan tentang pokok pembicaraan ini disebut **خبر**. Seperti bahasa Indonesia, bahasa Arab di sini tidak memerlukan kata penghubung seperti “is” dalam bahasa Inggris."
+      "body": "«البَيْتُ **كَبِيرٌ**» — Rumah itu **besar**.\nKata “besar” menjelaskan sifat rumah itu. Predikat tentang subjek ini disebut **خبر**. Seperti bahasa Indonesia, bahasa Arab di sini tidak memerlukan kata penghubung seperti “is” dalam bahasa Inggris."
     },
     {
       "title": "Peran berbeda, status sama",
-      "body": "«الدَّرْسُ سَهْلٌ» — Pelajaran itu mudah.\nالدَّرْسُ menjadi pokok pembicaraan (مبتدأ). سَهْلٌ menjadi keterangannya (خبر). Keduanya berstatus **مرفوع**. Perhatikan ضمة pada **سُ** dan ضمة rangkap pada **لٌ** (un). Harakat akhir saja tidak cukup untuk membedakan kedua peran itu."
+      "body": "«الدَّرْسُ سَهْلٌ» — Pelajaran itu mudah.\nالدَّرْسُ menjadi subjek (مبتدأ). سَهْلٌ menjadi predikatnya (خبر). Keduanya berstatus **مرفوع**. Perhatikan ضمة pada **سُ** dan ضمة rangkap pada **لٌ** (un). Harakat akhir saja tidak cukup untuk membedakan kedua peran itu."
     },
     {
       "title": "Mengapa bentuk kata sifat berubah?",
@@ -54,16 +54,16 @@
     ]
   },
   "why": {
-    "q22": "Buku itu bermanfaat bagi siswa itu. Yang kita jelaskan adalah buku, bukan siswa. Jadi, الكِتَابُ menjadi pokok pembicaraan (مبتدأ).",
+    "q22": "Buku itu bermanfaat bagi siswa itu. Yang kita jelaskan adalah buku, bukan siswa. Jadi, الكِتَابُ menjadi subjek (مبتدأ).",
     "q23": "Pelajaran itu mudah bagi siswa itu. سَهْلٌ berarti “mudah”. Kata ini menjelaskan sifat pelajaran itu, jadi perannya adalah خبر.",
     "q15": "Pintu itu terbuka bagi siswa itu. مَفْتُوحٌ (“terbuka”) menjelaskan keadaan pintu, jadi kata itu menjadi خبر.",
     "q16": "Siswi itu masih kecil. Kata sifat perlu ة agar sesuai dengan bentuk feminin الطَّالِبَةُ dan ـٌ karena خبر berstatus مرفوع. Hanya صَغِيرَةٌ yang memiliki keduanya.",
     "q17": "Pelajaran itu bermanfaat. Kata “bermanfaat” menjelaskan pelajaran itu, jadi الدَّرْسُ menjadi مبتدأ.",
     "q18": "Guru itu rajin. المُعَلِّمُ menyebut orang yang kita gambarkan, jadi perannya adalah مبتدأ. Kalimat lain diawali kata kerja: datang, menulis, keluar.",
     "q7": "Pelajaran itu mudah. Di sini مبتدأ dan خبر sama-sama berstatus مرفوع. Tandanya ـُ pada الدَّرْسُ dan ـٌ pada سَهْلٌ.",
-    "q19": "“Siswi itu” baru menyebut pokok pembicaraan. Tambahkan مُجْتَهِدَةٌ (“rajin”) sebagai خبر, maka pernyataannya lengkap: “Siswi itu rajin.”",
+    "q19": "“Siswi itu” baru menyebut subjek. Tambahkan مُجْتَهِدَةٌ (“rajin”) sebagai خبر, maka pernyataannya lengkap: “Siswi itu rajin.”",
     "q20": "Yang kita bicarakan adalah anak laki-laki itu (الوَلَدُ), jadi kata ini menjadi مبتدأ. Kata “kecil” (صَغِيرٌ) menjelaskan anak itu, jadi perannya adalah خبر.",
-    "q10": "“Pintu itu terbuka”: البَابُ menyebut pokok pembicaraan dan مَفْتُوحٌ menjelaskan keadaannya. Perannya berbeda, tetapi ـُ dan ـٌ sama-sama menandai status مرفوع di sini.",
+    "q10": "“Pintu itu terbuka”: البَابُ menyebut subjek dan مَفْتُوحٌ menjelaskan keadaannya. Perannya berbeda, tetapi ـُ dan ـٌ sama-sama menandai status مرفوع di sini.",
     "q24": "Dalam “Rumah itu besar”, kita mulai dengan menyebut rumah (البَيْتُ). Peran itu disebut مبتدأ.",
     "q25": "Rumah itu kecil. صَغِيرٌ berarti “kecil”. Kata itu menjelaskan sifat rumah, jadi perannya adalah خبر."
   },
@@ -74,8 +74,8 @@
     "e4": "Dalam bahasa Arab ada bentuk feminin dan maskulin. Bisakah kamu menemukan ة pada kedua kata yang berbentuk feminin di sini?",
     "e5": "Apakah kalimat ini menceritakan seseorang membuka pintu atau menjelaskan keadaan pintu?",
     "e6": "Di awal kalimat, وَ berarti “dan”. Apa yang Allah firmankan tentang perdamaian (الصُّلْحُ)?",
-    "e7": "Di sini pokok pembicaraannya (مبتدأ) adalah kata ganti “Dia”, dan keterangannya (خبر) membawa harakat u tepat sebelum kata ganti yang menempel.",
-    "e8": "Apa yang dibicarakan hadis ini, dan apa yang dikatakan tentangnya? Baik pokok pembicaraan (مبتدأ) maupun keterangannya (خبر) berakhir dengan bunyi u."
+    "e7": "Di sini subjeknya (مبتدأ) adalah kata ganti “Dia”, dan predikatnya (خبر) membawa harakat u tepat sebelum kata ganti yang menempel.",
+    "e8": "Apa yang dibicarakan hadis ini, dan apa yang dikatakan tentangnya? Baik subjek (مبتدأ) maupun predikatnya (خبر) berakhir dengan bunyi u."
   },
   "questions": {
     "q22": {
@@ -91,10 +91,10 @@
       "prompt": "Lengkapi kalimat tentang siswi itu."
     },
     "q17": {
-      "prompt": "Apa pokok pembicaraan dalam «الدَّرْسُ مُفِيدٌ»?"
+      "prompt": "Apa subjek dalam «الدَّرْسُ مُفِيدٌ»?"
     },
     "q18": {
-      "prompt": "Kalimat mana yang diawali pokok pembicaraan (مبتدأ)?"
+      "prompt": "Kalimat mana yang diawali subjek (مبتدأ)?"
     },
     "q7": {
       "prompt": "Kalimat mana yang harakat akhirnya tepat?"
@@ -112,10 +112,10 @@
       "text": "«الوَلَدُ صَغِيرٌ» (Anak laki-laki itu masih kecil.) الوَلَدُ menjadi {مبتدأ} dan صَغِيرٌ menjadi {خبر}."
     },
     "q10": {
-      "text": "Pokok pembicaraan disebut {المبتدأ}. Keterangan tentangnya disebut {الخبر}. Keduanya berstatus {مرفوع}."
+      "text": "Subjek disebut {المبتدأ}. Predikatnya disebut {الخبر}. Keduanya berstatus {مرفوع}."
     },
     "q24": {
-      "text": "Ketik istilah Arab untuk pokok pembicaraan di awal kalimat. Petunjuk: huruf awalnya م dan huruf akhirnya أ. {المبتدأ/مبتدأ}"
+      "text": "Ketik istilah Arab untuk subjek di awal kalimat. Petunjuk: huruf awalnya م dan huruf akhirnya أ. {المبتدأ/مبتدأ}"
     },
     "q25": {
       "text": "Ketik kata yang menjadi خبر dalam «البَيْتُ صَغِيرٌ». Petunjuk: salin kata yang menjelaskan sifat rumah. {صغير}"
@@ -132,8 +132,8 @@
         "rows": [
           [
             "Pertanyaan",
-            "Apa pokok pembicaraannya?",
-            "Apa keterangannya?"
+            "Apa subjeknya?",
+            "Apa predikatnya?"
           ],
           [
             "Status",
@@ -156,14 +156,14 @@
     {
       "points": [
         "Seperti dalam “Rumah itu besar”, tidak perlu kata penghubung. Kedua kata berstatus مرفوع dengan tanda ـُ dan ـٌ.",
-        "Dalam contoh tentang satu siswa atau siswi, kata sifat mengikuti jenis pokok pembicaraan: مُجْتَهِدٌ (maskulin) atau مُجْتَهِدَةٌ (feminin). Keduanya berarti “rajin”."
+        "Dalam contoh tentang satu siswa atau siswi, kata sifat mengikuti jenis subjek: مُجْتَهِدٌ (maskulin) atau مُجْتَهِدَةٌ (feminin). Keduanya berarti “rajin”."
       ]
     }
   ],
   "glossary": {
     "اسم": "kata benda atau kata sifat di sini",
-    "فاعل": "pelaku tindakan",
-    "مفعول به": "orang atau benda yang dikenai tindakan",
+    "فاعل": "pelaku perbuatan",
+    "مفعول به": "orang atau benda yang dikenai perbuatan",
     "مرفوع": "status yang di sini ditandai dengan ـُ atau ـٌ",
     "منصوب": "status yang di sini ditandai dengan ـَ atau ـً"
   },

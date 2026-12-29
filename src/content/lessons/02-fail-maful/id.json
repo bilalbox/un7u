@@ -1,5 +1,5 @@
 {
-  "goal": "Baca harakat akhir untuk membedakan pelaku dan orang atau benda yang dikenai tindakan.",
+  "goal": "Baca harakat akhir untuk membedakan pelaku dan orang atau benda yang dikenai perbuatan.",
   "cards": [
     {
       "title": "Objek",
@@ -199,17 +199,17 @@
   },
   "glossary": {
     "فعل": "kata kerja: menunjukkan apa yang terjadi",
-    "فعل ماضٍ": "kata kerja untuk tindakan yang sudah terjadi",
-    "فعل مضارع": "kata kerja untuk tindakan sekarang atau nanti",
+    "فعل ماضٍ": "kata kerja untuk perbuatan yang sudah terjadi",
+    "فعل مضارع": "kata kerja untuk perbuatan sekarang atau nanti",
     "اسم": "kata benda: menyebut orang, benda, atau gagasan",
-    "فاعل": "pelaku: siapa atau apa yang melakukan tindakan",
+    "فاعل": "pelaku: siapa atau apa yang melakukan perbuatan",
     "مرفوع": "status pelaku, di sini ditandai dengan ضمة",
     "ضمة": "بُ (bu): bunyi u pendek di atas huruf",
     "فتحة": "بَ (ba): bunyi a pendek di atas huruf",
     "كسرة": "بِ (bi): bunyi i pendek di bawah huruf",
     "سكون": "بْ (b): tanpa vokal setelah konsonan",
-    "مفعول به": "objek: orang atau benda yang dikenai tindakan",
+    "مفعول به": "objek: orang atau benda yang dikenai perbuatan",
     "منصوب": "status objek, di sini ditandai dengan فتحة",
-    "حرف عطف": "kata penghubung, seperti وَ (dan)"
+    "حرف عطف": "kata sambung, seperti وَ (dan)"
   }
 }

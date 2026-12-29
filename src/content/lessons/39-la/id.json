@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "Tidak ada satu pun",
-      "body": "**لَا رَجُلَ** فِي البَيْتِ — **Tidak ada satu pun lelaki** di rumah itu.\nلَا ini meniadakan seluruh jenisnya: tidak ada lelaki sama sekali. Ia bekerja seperti إِنَّ: kata benda setelahnya menjadi **اسم** (نصب), dan keterangan tentangnya menjadi **خبر** (رفع).\nلَا كَاذِب**َ** مَحْبُوب**ٌ** — Tidak ada pembohong yang disukai."
+      "body": "**لَا رَجُلَ** فِي البَيْتِ — **Tidak ada satu pun lelaki** di rumah itu.\nلَا ini meniadakan seluruh jenisnya: tidak ada lelaki sama sekali. Ia bekerja seperti إِنَّ: kata benda setelahnya menjadi **اسم** (نصب), dan predikat tentangnya menjadi **خبر** (رفع).\nلَا كَاذِب**َ** مَحْبُوب**ٌ** — Tidak ada pembohong yang disukai."
     },
     {
       "title": "Kapan لَا bekerja?",
@@ -74,7 +74,7 @@
     "q4": "Zaid tidak ada di rumah, begitu pula Amr. Zaid adalah معرفة, jadi لَا tidak bekerja: رفع, dan لَا diulang.",
     "q5": "Tidak ada paksaan dalam agama. Yang lain berarti: **jangan** berbohong; orang mukmin **tidak** berbohong; Zaid berhasil, **bukan** Amr.",
     "q6": "Tidak ada kebaikan dalam kebohongan. خَيْرَ tepat setelah لَا, dengan ـَ yang tetap.",
-    "q15": "Tidak ada pencari kebaikan yang merugi. Apa keterangan tentang pencari kebaikan? Bahwa dia tidak merugi: خَاسِرٌ, dengan ـٌ.",
+    "q15": "Tidak ada pencari kebaikan yang merugi. Apa predikat tentang pencari kebaikan? Bahwa dia tidak merugi: خَاسِرٌ, dengan ـٌ.",
     "q8": "Jika hanya syarat terakhir yang tidak terpenuhi, yaitu لَا diulang, kamu boleh memilih: لَا رَجُلَ … وَلَا امْرَأَةَ atau لَا رَجُلٌ … وَلَا امْرَأَةٌ.",
     "q9": "Bentuk dua menunjukkan نصب dengan ي, jadi tetap dengan ي. مبني menerangkan akhirannya. في محل menerangkan posisinya.",
     "q16": "Kata ini اسم bagi لَا, jadi memakai akhiran نصب: ـِينَ. مُجْتَهِدِينَ.",

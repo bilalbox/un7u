@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "Mirip kalimat",
-      "body": "زَيْدٌ **فِي البَيْتِ** — Zaid **di rumah**.\n**شبه الجملة** berarti “sesuatu yang mirip kalimat”. Ada dua jenis: kata kecil dengan kata bendanya (**فِي البَيْتِ**, di rumah), dan **ظرف** (**أَمَامَ** البَابِ, di depan pintu).\nFrasa ini bermakna seperti kata kerja: “Zaid **berada** di rumah”."
+      "body": "زَيْدٌ **فِي البَيْتِ** — Zaid **di rumah**.\n**شبه الجملة** berarti “sesuatu yang mirip kalimat”. Ada dua jenis: partikel dengan kata bendanya (**فِي البَيْتِ**, di rumah), dan **ظرف** (**أَمَامَ** البَابِ, di depan pintu).\nFrasa ini bermakna seperti kata kerja: “Zaid **berada** di rumah”."
     },
     {
       "title": "Bergantung pada kata mana?",
@@ -67,7 +67,7 @@
   },
   "why": {
     "q1": "Anak kecil itu pergi ke sekolah. Apa yang “ke sekolah”? Perginya.",
-    "q15": "Meja itu di depan jendela. Tidak ada kata kerja. Frasa ini adalah keterangan tentang meja, jadi “berada” tersirat.",
+    "q15": "Meja itu di depan jendela. Tidak ada kata kerja. Frasa ini adalah predikat tentang meja, jadi “berada” tersirat.",
     "q11": "Aku membeli cincin **dari perak**. خَاتَمًا adalah نكرة, jadi frasa setelahnya menyifatinya.",
     "q4": "Cukuplah Allah sebagai saksi: كَفَى اللهُ bermakna sama. Yang lain mengikat sesuatu pada kata kerja: menulis **dengan** pena, duduk **di** rumah, keluar **dari** rumah.",
     "q12": "Ibu itu gembira dengan anaknya. Apa yang “dengan anaknya”? Kegembiraannya. مَسْرُورَةٌ bukan kata kerja, tetapi mengandung maknanya.",
@@ -106,7 +106,7 @@
       ]
     },
     "q4": {
-      "prompt": "Kata kecil mana yang tidak bergantung pada apa pun, karena maknanya sama tanpa kata itu?",
+      "prompt": "Partikel mana yang tidak bergantung pada apa pun, karena maknanya sama tanpa kata itu?",
       "correct": "بِـ dalam كَفَى بِاللهِ شَهِيدًا",
       "wrong": [
         "بِـ dalam كَتَبْتُ بِالقَلَمِ",

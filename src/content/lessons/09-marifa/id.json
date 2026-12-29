@@ -3,10 +3,10 @@
   "cards": [
     {
       "title": "Lelaki yang mana?",
-      "body": "رَأَيْتُ **رَجُلًا** — Aku melihat **seorang lelaki**. Lelaki yang mana? Belum diketahui. Kata ini **نكرة** (tak tentu).\nفَعَرَفَنِي **الرَّجُلُ** — lalu **lelaki itu** mengenaliku. Sekarang jelas: lelaki yang baru disebut. Kata ini **معرفة** (tentu)."
+      "body": "رَأَيْتُ **رَجُلًا** — Aku melihat **seorang lelaki**. Lelaki yang mana? Belum diketahui. Kata ini **نكرة** (umum).\nفَعَرَفَنِي **الرَّجُلُ** — lalu **lelaki itu** mengenaliku. Sekarang jelas: lelaki yang baru disebut. Kata ini **معرفة** (khusus)."
     },
     {
-      "title": "Lima jenis kata yang tentu",
+      "title": "Lima jenis kata yang khusus",
       "body": "**ضمير** — kata ganti: أَنَا (aku), هُوَ (dia)\n**علم** — nama: زَيْد (Zaid), مَكَّة (Makkah)\n**مبهم** — kata tunjuk dan penghubung: هَذَا (ini), الَّذِي (orang yang)\n**ال** — الرَّجُلُ (lelaki itu)\n**مضاف** — kata benda yang disandarkan pada salah satunya: كِتَابُ زَيْدٍ (buku Zaid). Kita tahu buku siapa."
     },
     {
@@ -65,7 +65,7 @@
   "why": {
     "q13": "“Mereka ini siswa.” هَؤُلَاءِ (mereka ini) menunjuk orang tertentu, jadi kita tahu siapa yang dimaksud. Penulis memasukkan kata tunjuk ke dalam المبهم.",
     "q14": "مَدِينَةٌ berarti “sebuah kota” dan bisa diberi ال. مَكَّةُ adalah nama, المَدِينَةُ berarti “kota itu”, dan مَدِينَتُنَا “kota kami”: semuanya tertentu.",
-    "q15": "بَابُ المَسْجِدِ — pintu masjid **itu**. Masjidnya diketahui, jadi pintunya juga. Pada بَابُ مَسْجِدٍ (pintu **sebuah** masjid) belum diketahui. البَابُ menjadi tentu karena ال miliknya sendiri.",
+    "q15": "بَابُ المَسْجِدِ — pintu masjid **itu**. Masjidnya diketahui, jadi pintunya juga. Pada بَابُ مَسْجِدٍ (pintu **sebuah** masjid) belum diketahui. البَابُ menjadi khusus karena ال miliknya sendiri.",
     "q16": "Pena siapa? Milik seorang siswa, entah siapa. Kata yang disandarkan pada نكرة tidak menjadi معرفة.",
     "q17": "Ali bepergian ke kota yang jauh. عَلِيٌّ adalah orang tertentu meskipun memiliki تنوين. Pada nama, تنوين tidak berarti “seorang”.",
     "q18": "Di rumah kami ada seorang tamu. Tamu yang mana? Belum disebutkan, dan kata ini bisa diberi ال: الضَّيْفُ. بَيْتِنَا (rumah kami) adalah معرفة karena disandarkan pada “kami”.",
@@ -111,7 +111,7 @@
       "prompt": "Ketuk kata ganti (ضمير)"
     },
     "q8": {
-      "text": "Ada lima jenis kata yang tentu: kata ganti (الضمير), nama ({^العلم}), kata seperti “ini” dan “yang” ({^المبهم}), kata dengan ال, dan kata yang disandarkan pada {معرفة}."
+      "text": "Ada lima jenis kata yang khusus: kata ganti (الضمير), nama ({^العلم}), kata seperti “ini” dan “yang” ({^المبهم}), kata dengan ال, dan kata yang disandarkan pada {معرفة}."
     },
     "q9": {
       "text": "نكرة bisa berarti yang mana saja dari jenisnya ({شائع}). Cirinya: bisa menerima ال ({الألف واللام})."

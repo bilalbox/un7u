@@ -57,7 +57,7 @@
   },
   "مفعول به": {
     "en": "direct object",
-    "id": "objek langsung"
+    "id": "objek"
   },
   "منصوب": {
     "en": "in the نصب case",
@@ -69,11 +69,11 @@
   },
   "مبتدأ": {
     "en": "what we’re talking about",
-    "id": "pokok pembicaraan"
+    "id": "subjek"
   },
   "خبر": {
     "en": "what we say about it",
-    "id": "keterangan tentang pokok pembicaraan"
+    "id": "predikat tentang subjek"
   },
   "مذكر": {
     "en": "masculine",
@@ -101,7 +101,7 @@
   },
   "خبر ثانٍ": {
     "en": "another predicate for the same topic",
-    "id": "keterangan kedua tentang pokok yang sama"
+    "id": "predikat kedua untuk subjek yang sama"
   },
   "وَ": {
     "en": "and",
@@ -133,7 +133,7 @@
   },
   "خبر المبتدأ": {
     "en": "what we say about the مبتدأ",
-    "id": "keterangan tentang مبتدأ"
+    "id": "predikat tentang مبتدأ"
   },
   "ظرف": {
     "en": "word for time or place, such as “when”",
@@ -201,11 +201,11 @@
   },
   "معرفة": {
     "en": "definite, like “the boy”",
-    "id": "tentu, seperti “anak itu”"
+    "id": "khusus, seperti “anak itu”"
   },
   "نكرة": {
     "en": "indefinite, like “a boy”",
-    "id": "tak tentu, seperti “seorang anak”"
+    "id": "umum, seperti “seorang anak”"
   },
   "ضمير": {
     "en": "pronoun: “he”, “you”, “me”",
@@ -273,7 +273,7 @@
   },
   "رفع": {
     "en": "the case of doers and topics; basic sign ـُ",
-    "id": "status pelaku dan pokok pembicaraan; tanda asalnya ـُ"
+    "id": "status pelaku dan subjek; tanda asalnya ـُ"
   },
   "نصب": {
     "en": "the case of objects; basic sign ـَ",
@@ -401,7 +401,7 @@
   },
   "اسم «كان»": {
     "en": "who or what the sentence is about, after كَانَ or a word like it",
-    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+    "id": "subjek, setelah كَانَ atau kata sejenisnya"
   },
   "حرف غاية": {
     "en": "says “until”",
@@ -449,7 +449,7 @@
   },
   "نائب فاعل": {
     "en": "what the action was done to, when the doer is not named",
-    "id": "yang dikenai tindakan, ketika pelakunya tidak disebut"
+    "id": "yang dikenai perbuatan, ketika pelakunya tidak disebut"
   },
   "مبني للمجهول": {
     "en": "passive: the doer is not mentioned",
@@ -469,7 +469,7 @@
   },
   "مبتدأ أول": {
     "en": "the first مبتدأ: what the whole sentence is about",
-    "id": "مبتدأ pertama: yang dibicarakan seluruh kalimat"
+    "id": "مبتدأ pertama: subjek seluruh kalimat"
   },
   "مبتدأ ثان": {
     "en": "a second مبتدأ inside the خبر",
@@ -477,7 +477,7 @@
   },
   "خبر المبتدأ الثاني": {
     "en": "what is said about the second مبتدأ",
-    "id": "keterangan tentang مبتدأ kedua"
+    "id": "predikat tentang مبتدأ kedua"
   },
   "ناسخ": {
     "en": "changes the case of a مبتدأ and خبر",
@@ -485,39 +485,39 @@
   },
   "خبر «كان»": {
     "en": "what is said about it, after كَانَ or a word like it",
-    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+    "id": "predikatnya, setelah كَانَ atau kata sejenisnya"
   },
   "اسم «أصبح»": {
     "en": "who or what the sentence is about, after كَانَ or a word like it",
-    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+    "id": "subjek, setelah كَانَ atau kata sejenisnya"
   },
   "خبر «أصبح»": {
     "en": "what is said about it, after كَانَ or a word like it",
-    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+    "id": "predikatnya, setelah كَانَ atau kata sejenisnya"
   },
   "اسم «ليس»": {
     "en": "who or what the sentence is about, after كَانَ or a word like it",
-    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+    "id": "subjek, setelah كَانَ atau kata sejenisnya"
   },
   "خبر «ليس»": {
     "en": "what is said about it, after كَانَ or a word like it",
-    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+    "id": "predikatnya, setelah كَانَ atau kata sejenisnya"
   },
   "اسم «صار»": {
     "en": "who or what the sentence is about, after كَانَ or a word like it",
-    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+    "id": "subjek, setelah كَانَ atau kata sejenisnya"
   },
   "خبر «صار»": {
     "en": "what is said about it, after كَانَ or a word like it",
-    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+    "id": "predikatnya, setelah كَانَ atau kata sejenisnya"
   },
   "خبر «كونوا»": {
     "en": "what is said about it, after كَانَ or a word like it",
-    "id": "keterangan tentangnya, setelah كَانَ atau kata sejenisnya"
+    "id": "predikatnya, setelah كَانَ atau kata sejenisnya"
   },
   "اسم «ما زال»": {
     "en": "who or what the sentence is about, after كَانَ or a word like it",
-    "id": "yang dibicarakan, setelah كَانَ atau kata sejenisnya"
+    "id": "subjek, setelah كَانَ atau kata sejenisnya"
   },
   "حرف توكيد": {
     "en": "particle that stresses the sentence",
@@ -525,11 +525,11 @@
   },
   "اسم «إنّ»": {
     "en": "who or what the sentence is about, after إِنَّ or a word like it",
-    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+    "id": "subjek, setelah إِنَّ atau kata sejenisnya"
   },
   "خبر «إنّ»": {
     "en": "what is said about it, after إِنَّ or a word like it",
-    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+    "id": "predikatnya, setelah إِنَّ atau kata sejenisnya"
   },
   "حرف تشبيه": {
     "en": "“as if”: compares two things",
@@ -537,11 +537,11 @@
   },
   "اسم «كأنّ»": {
     "en": "who or what the sentence is about, after إِنَّ or a word like it",
-    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+    "id": "subjek, setelah إِنَّ atau kata sejenisnya"
   },
   "خبر «كأنّ»": {
     "en": "what is said about it, after إِنَّ or a word like it",
-    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+    "id": "predikatnya, setelah إِنَّ atau kata sejenisnya"
   },
   "حرف ترج": {
     "en": "“perhaps”: hopes for something possible",
@@ -549,11 +549,11 @@
   },
   "اسم «لعلّ»": {
     "en": "who or what the sentence is about, after إِنَّ or a word like it",
-    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+    "id": "subjek, setelah إِنَّ atau kata sejenisnya"
   },
   "خبر «لعلّ»": {
     "en": "what is said about it, after إِنَّ or a word like it",
-    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+    "id": "predikatnya, setelah إِنَّ atau kata sejenisnya"
   },
   "حرف استدراك": {
     "en": "“but”: corrects what was said before",
@@ -561,11 +561,11 @@
   },
   "اسم «لكنّ»": {
     "en": "who or what the sentence is about, after إِنَّ or a word like it",
-    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+    "id": "subjek, setelah إِنَّ atau kata sejenisnya"
   },
   "خبر «لكنّ»": {
     "en": "what is said about it, after إِنَّ or a word like it",
-    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+    "id": "predikatnya, setelah إِنَّ atau kata sejenisnya"
   },
   "حرف تمن": {
     "en": "“if only”: wishes for something far off",
@@ -573,11 +573,11 @@
   },
   "اسم «ليت»": {
     "en": "who or what the sentence is about, after إِنَّ or a word like it",
-    "id": "yang dibicarakan, setelah إِنَّ atau kata sejenisnya"
+    "id": "subjek, setelah إِنَّ atau kata sejenisnya"
   },
   "خبر «ليت»": {
     "en": "what is said about it, after إِنَّ or a word like it",
-    "id": "keterangan tentangnya, setelah إِنَّ atau kata sejenisnya"
+    "id": "predikatnya, setelah إِنَّ atau kata sejenisnya"
   },
   "مفعول به أول": {
     "en": "the first object: whom or what it is about",
@@ -729,7 +729,7 @@
   },
   "خبر «لا»": {
     "en": "what is said about it",
-    "id": "keterangan tentangnya"
+    "id": "predikat tentangnya"
   },
   "منادى": {
     "en": "the person called: “O **Zayd**!”",

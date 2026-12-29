@@ -1,5 +1,5 @@
 {
-  "goal": "Temukan tindakan dan pelakunya dalam kalimat pendek bahasa Arab.",
+  "goal": "Temukan perbuatan dan pelakunya dalam kalimat pendek bahasa Arab.",
   "cards": [
     {
       "title": "Kalimat lengkap",
@@ -7,11 +7,11 @@
     },
     {
       "title": "Kata kerja",
-      "body": "**كَتَبَ** — Ia **sudah menulis**. Tindakannya sudah terjadi.\n**يَكْتُبُ** — Ia **sedang menulis** atau **akan menulis**. Tindakannya berlangsung sekarang atau nanti.\n**اكْتُبْ** — **Tulislah!** Ini perintah.\nKetiganya adalah kata kerja yang menunjukkan tindakan dan waktunya."
+      "body": "**كَتَبَ** — Ia **sudah menulis**. Perbuatannya sudah terjadi.\n**يَكْتُبُ** — Ia **sedang menulis** atau **akan menulis**. Perbuatannya berlangsung sekarang atau nanti.\n**اكْتُبْ** — **Tulislah!** Ini perintah.\nKetiganya adalah kata kerja yang menunjukkan perbuatan dan waktunya."
     },
     {
       "title": "Pelaku",
-      "body": "خَرَجَ **المُعَلِّمُ** — **Guru itu** keluar.\nSiapa yang keluar? Guru itu. Kata benda (اسم) yang menunjukkan siapa yang melakukan tindakan disebut pelaku (فاعل).\nKata ini berstatus مرفوع. Di sini tandanya adalah ضمة, harakat di atas huruf terakhir: **مُ** (mu)."
+      "body": "خَرَجَ **المُعَلِّمُ** — **Guru itu** keluar.\nSiapa yang keluar? Guru itu. Kata benda (اسم) yang menunjukkan siapa yang melakukan perbuatan disebut pelaku (فاعل).\nKata ini berstatus مرفوع. Di sini tandanya adalah ضمة, harakat di atas huruf terakhir: **مُ** (mu)."
     },
     {
       "title": "Cara menemukan pelaku",
@@ -56,15 +56,15 @@
     ]
   },
   "why": {
-    "q22": "Anak laki-laki itu keluar. خَرَجَ menunjukkan tindakannya dan الوَلَدُ menyebut pelakunya. Pilihan lain tidak memiliki kata kerja.",
+    "q22": "Anak laki-laki itu keluar. خَرَجَ menunjukkan perbuatannya dan الوَلَدُ menyebut pelakunya. Pilihan lain tidak memiliki kata kerja.",
     "q14": "Lelaki itu tertawa. الرَّجُلُ menyebut orang yang tertawa dan berakhir dengan لُ. Itulah فاعل.",
     "q15": "Siswa itu keluar dari rumah itu. الطَّالِبُ berakhir dengan بُ dan menyebut pelaku (فاعل). مِنَ البَيْتِ menunjukkan dari mana ia keluar.",
     "q16": "Anak laki-laki itu sedang tidur di rumah. يَنَامُ berarti “sedang tidur”, jadi itulah kata kerjanya.",
     "q17": "Ibu itu datang ke rumah. الأُمُّ menyebut orang yang datang. Harakat ضمة pada م menandakan bahwa فاعل ini berstatus مرفوع.",
-    "q18": "ضَحِكَ berarti “ia tertawa”, tindakan yang sudah terjadi. رَجُلٌ (seorang lelaki) dan بَيْتٌ (sebuah rumah) adalah kata benda. فِي berarti “di dalam”.",
+    "q18": "ضَحِكَ berarti “ia tertawa”, perbuatan yang sudah terjadi. رَجُلٌ (seorang lelaki) dan بَيْتٌ (sebuah rumah) adalah kata benda. فِي berarti “di dalam”.",
     "q19": "Guru itu datang. Guru adalah pelaku, jadi pilih المُعَلِّمُ dengan ضمة pada م sebagai tanda bahwa kata ini berstatus مرفوع.",
     "q20": "Siswa itu tidur. نَامَ berarti “tidur”. Pelakunya, الطَّالِبُ, berstatus مرفوع dengan tanda ضمة pada ب.",
-    "q21": "Guru itu tertawa. ضَحِكَ menunjukkan tindakan (فعل). المُعَلِّمُ menyebut orang yang tertawa (فاعل).",
+    "q21": "Guru itu tertawa. ضَحِكَ menunjukkan perbuatan (فعل). المُعَلِّمُ menyebut orang yang tertawa (فاعل).",
     "q10": "“Siapa yang melakukannya?” menanyakan pelaku, yaitu فاعل. “Kapan dilakukan?” menanyakan waktu, bukan pelaku.",
     "q11": "Dalam “Siswa itu menulis”, siswa itulah yang menulis. Kata الطَّالِبُ menyebut pelaku, jadi perannya فاعل.",
     "q12": "Siswa itu menulis. Suku kata terakhir بُ berbunyi “bu”. Harakatnya disebut ضمة, tanda bahwa kata ini berstatus مرفوع."
@@ -72,7 +72,7 @@
   "notice": {
     "e1": "Siapa yang menulis? Ketuk kata yang menunjukkan orangnya.",
     "e2": "Siapa yang keluar? Perhatikan huruf terakhir kata itu.",
-    "e3": "Siapa yang sedang tertawa? Kata mana yang menunjukkan tindakannya?",
+    "e3": "Siapa yang sedang tertawa? Kata mana yang menunjukkan perbuatannya?",
     "e4": "Siapa yang tidur? Apa harakat akhir kata yang menunjukkan pelaku?",
     "e5": "Siapa yang keluar? Kata-kata mana yang menunjukkan dari mana ia keluar?",
     "e6": "Apa yang telah datang? Pelaku tidak harus berupa orang.",
@@ -81,7 +81,7 @@
   },
   "questions": {
     "q22": {
-      "prompt": "Kalimat lengkap mana yang menyebut tindakan dan pelakunya?"
+      "prompt": "Kalimat lengkap mana yang menyebut perbuatan dan pelakunya?"
     },
     "q14": {
       "prompt": "Siapa yang tertawa dalam «ضَحِكَ الرَّجُلُ»? Pilih pelaku (فاعل).",
@@ -168,11 +168,11 @@
   },
   "glossary": {
     "فعل": "kata kerja: menunjukkan apa yang terjadi",
-    "فعل ماضٍ": "kata kerja untuk tindakan yang sudah terjadi",
-    "فعل مضارع": "kata kerja untuk tindakan sekarang atau nanti",
+    "فعل ماضٍ": "kata kerja untuk perbuatan yang sudah terjadi",
+    "فعل مضارع": "kata kerja untuk perbuatan sekarang atau nanti",
     "فعل أمر": "kata perintah: meminta seseorang melakukan sesuatu",
     "اسم": "kata benda: menyebut orang, benda, atau gagasan",
-    "فاعل": "pelaku: siapa atau apa yang melakukan tindakan",
+    "فاعل": "pelaku: siapa atau apa yang melakukan perbuatan",
     "مرفوع": "status pelaku, di sini ditandai dengan ضمة",
     "ضمة": "بُ (bu): bunyi u pendek di atas huruf",
     "فتحة": "بَ (ba): bunyi a pendek di atas huruf",

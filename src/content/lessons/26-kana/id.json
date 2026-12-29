@@ -3,7 +3,7 @@
   "cards": [
     {
       "title": "“Cuaca dingin” → “dahulu dingin”",
-      "body": "الجَوُّ بَارِد**ٌ** — Cuaca dingin.\nكَانَ الجَوُّ بَارِد**ًا** — **Tadi** cuaca dingin.\nKita masih berbicara tentang cuaca: ـُ. Namun, keterangannya kini memakai ـً.\nمبتدأ kini disebut **اسم كَانَ** dan tetap مرفوع. خبر disebut **خبر كَانَ** dan menjadi منصوب."
+      "body": "الجَوُّ بَارِد**ٌ** — Cuaca dingin.\nكَانَ الجَوُّ بَارِد**ًا** — **Tadi** cuaca dingin.\nKita masih berbicara tentang cuaca: ـُ. Namun, predikatnya kini memakai ـً.\nمبتدأ kini disebut **اسم كَانَ** dan tetap مرفوع. خبر disebut **خبر كَانَ** dan menjadi منصوب."
     },
     {
       "title": "كَانَ dan saudara-saudaranya",
@@ -68,20 +68,20 @@
     ]
   },
   "why": {
-    "q13": "Para guru tetap ـُونَ. Keterangannya berubah menjadi ـِينَ.",
-    "q14": "المُدِيرُ berharakat ـُ: kalimat ini tentang direktur. صَدِيقَ berharakat ـَ: itulah keterangannya, “teman dokter”.",
+    "q13": "Para guru tetap ـُونَ. Predikatnya berubah menjadi ـِينَ.",
+    "q14": "المُدِيرُ berharakat ـُ: kalimat ini tentang direktur. صَدِيقَ berharakat ـَ: itulah predikatnya, “teman dokter”.",
     "q15": "Ayahmu dahulu guru Zaid. أَبُوكَ memakai و, jadi kalimat ini tentang ayahmu meskipun disebut terakhir. مُعَلِّمَ berharakat ـَ: inilah خبر yang didahulukan.",
     "q2": "صَارَ المَاءُ بَارِدًا — Air itu menjadi dingin. لَيْسَ berarti “tidak/bukan”, بَاتَ “bermalam”, مَا دَامَ “selama”.",
     "q3": "Ada يَكُونُ, يُصْبِحُ, dan يَصِيرُ, tetapi لَيْسَ (tidak, bukan) hanya memiliki bentuk lampau (ماضٍ).",
     "q16": "Ayahmu tadi di kamar. Frasa “di kamar” adalah خبر yang didahulukan. أَبُوكَ tetap memakai و.",
-    "q17": "Anak kecil itu sedih semalaman di rumah. حَزِينًا adalah keterangan tentang anak itu: ـً.",
-    "q18": "Siapa yang sibuk? Aku: ـتُ. مَشْغُولًا adalah keterangannya, jadi خبر: ـً.",
+    "q17": "Anak kecil itu sedih semalaman di rumah. حَزِينًا adalah predikat tentang anak itu: ـً.",
+    "q18": "Siapa yang sibuk? Aku: ـتُ. مَشْغُولًا adalah predikatnya, jadi خبر: ـً.",
     "q19": "Kalimat ini tentang ayahmu: و. Keadaan barunya berstatus نصب.",
     "q8": "ترفع berarti “membuat berstatus رفع”, تنصب “membuat berstatus نصب”. Dua pelajaran berikutnya membahas إِنَّ dan kata kerja “mengira” yang bekerja berbeda.",
     "q20": "لَيْسَ mengubah خبر dari ـٌ menjadi ـً yang ditulis dengan ا: مُفِيدًا.",
     "q10": "Jamak seperti para siswa, dan منصوب sebagai خبر: مُجْتَهِدِينَ.",
     "q11": "ذُو termasuk lima kata khusus. Sebagai خبر كَانَ statusnya منصوب: ذَا.",
-    "q21": "Dahulu manusia berjalan ke pasar. “Berjalan ke pasar” adalah keterangannya, jadi inilah خبر كَانَ, dan posisinya منصوب."
+    "q21": "Dahulu manusia berjalan ke pasar. “Berjalan ke pasar” adalah predikatnya, jadi inilah خبر كَانَ, dan posisinya منصوب."
   },
   "questions": {
     "q13": {
@@ -115,7 +115,7 @@
       "prompt": "Siapa yang tadi di kamar? Ketuk اسم كَانَ"
     },
     "q17": {
-      "prompt": "Ketuk خبر: keterangan tentang anak itu"
+      "prompt": "Ketuk خبر: predikat tentang anak itu"
     },
     "q18": {
       "prompt": "كُنْتُ مَشْغُولًا — Aku tadi sibuk. Di mana اسم كَانَ?",

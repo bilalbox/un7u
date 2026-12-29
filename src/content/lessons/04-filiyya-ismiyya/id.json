@@ -1,13 +1,13 @@
 {
-  "goal": "Perhatikan awal kalimat bahasa Arab. Apakah kalimat itu menyebut tindakan atau pokok pembicaraan terlebih dahulu?",
+  "goal": "Perhatikan awal kalimat bahasa Arab. Apakah kalimat itu menyebut perbuatan atau subjek terlebih dahulu?",
   "cards": [
     {
       "title": "Kata kerja di awal",
       "body": "«**نَجَحَ** الطَّالِبُ» — Siswa itu **telah berhasil**.\nApa yang terjadi? نَجَحَ adalah kata kerja lampau (فعل ماضٍ). Siapa yang berhasil? Siswa itu pelakunya (فاعل). Kalimat yang diawali kata kerja disebut **kalimat verbal (جملة فعلية)**."
     },
     {
-      "title": "Pokok pembicaraan di awal",
-      "body": "«**الطَّالِبُ** نَاجِحٌ» — **Siswa itu** sukses.\nKali ini kalimat Arab diawali kata benda (اسم). Siswa itu menjadi pokok pembicaraan (مبتدأ) dan “sukses” menjadi keterangannya (خبر). Ini **kalimat nominal (جملة اسمية)**. Maknanya berkaitan, tetapi “telah berhasil” menceritakan peristiwa lampau. “Sukses” menggambarkan keadaan siswa itu sekarang."
+      "title": "Subjek di awal",
+      "body": "«**الطَّالِبُ** نَاجِحٌ» — **Siswa itu** sukses.\nKali ini kalimat Arab diawali kata benda (اسم). Siswa itu menjadi subjek (مبتدأ) dan “sukses” menjadi predikatnya (خبر). Ini **kalimat nominal (جملة اسمية)**. Maknanya berkaitan, tetapi “telah berhasil” menceritakan peristiwa lampau. “Sukses” menggambarkan keadaan siswa itu sekarang."
     },
     {
       "title": "Siapa yang menulis? Apa yang ditulis?",
@@ -15,7 +15,7 @@
     },
     {
       "title": "Bagaimana jika kalimat diawali وَ?",
-      "body": "«وَاللهُ غَفُورٌ رَحِيمٌ» — Dan Allah **Maha Pengampun** lagi **Maha Penyayang**.\nDi sini وَ (“dan”) menghubungkan pernyataan ini dengan bagian sebelumnya. Setelah وَ ada kata benda اللهُ, jadi ini kalimat nominal. Apa saja sifat Allah yang disebutkan? غَفُورٌ menjadi keterangan pertama (خبر) dan رَحِيمٌ menjadi keterangan kedua (خبر ثانٍ). Keduanya menerangkan pokok pembicaraan yang sama."
+      "body": "«وَاللهُ غَفُورٌ رَحِيمٌ» — Dan Allah **Maha Pengampun** lagi **Maha Penyayang**.\nDi sini وَ (“dan”) menghubungkan pernyataan ini dengan bagian sebelumnya. Setelah وَ ada kata benda اللهُ, jadi ini kalimat nominal. Apa saja sifat Allah yang disebutkan? غَفُورٌ menjadi predikat pertama (خبر) dan رَحِيمٌ menjadi predikat kedua (خبر ثانٍ). Keduanya menerangkan subjek yang sama."
     }
   ],
   "glosses": {
@@ -58,14 +58,14 @@
   "why": {
     "q13": "Anak laki-laki itu telah berhasil. Kalimat Arab diawali kata kerja نَجَحَ (“telah berhasil”), jadi ini جملة فعلية. Bandingkan dengan الوَلَدُ نَاجِحٌ: “Anak laki-laki itu sukses.”",
     "q14": "Pintu itu terbuka. Kalimat dimulai dengan البَابُ (“pintu itu”), lalu مَفْتُوحٌ (“terbuka”) menjelaskan keadaannya. Jadi ini جملة اسمية. Kalimat lain diawali kata kerja: telah membuka, sedang membuka, keluar.",
-    "q24": "“Siswi itu sukses” menggambarkan keadaannya sekarang. Mulailah dengan الطَّالِبَةُ, lalu gunakan kata sifat feminin نَاجِحَةٌ. Huruf ة menandai bentuk feminin yang sesuai dengan pokok pembicaraan. Tanda ـٌ menunjukkan bahwa خبر berstatus مرفوع.",
-    "q16": "Buku itu pokok pembicaraannya (مبتدأ). Kata “bermanfaat” memberi keterangan tentang buku itu (خبر). Kalimat ini tidak memerlukan kata kerja.",
+    "q24": "“Siswi itu sukses” menggambarkan keadaannya sekarang. Mulailah dengan الطَّالِبَةُ, lalu gunakan kata sifat feminin نَاجِحَةٌ. Huruf ة menandai bentuk feminin yang sesuai dengan subjek. Tanda ـٌ menunjukkan bahwa خبر berstatus مرفوع.",
+    "q16": "Buku itu subjeknya (مبتدأ). Kata “bermanfaat” menjadi predikat tentang buku itu (خبر). Kalimat ini tidak memerlukan kata kerja.",
     "q17": "Guru itu membaca buku itu. قَرَأَ adalah kata kerja (فعل). Guru (المُعَلِّمُ) yang membaca, jadi ia pelaku (فاعل). Apa yang ia baca? Buku (الكِتَابَ), jadi itulah objek (مفعول به).",
     "q18": "Anak laki-laki itu bertanya kepada pria itu. Fatah (فتحة) di akhir الرَّجُلَ menandai status منصوب. Pria itu menjadi objek (مفعول به) meskipun disebut sebelum pelaku, الوَلَدُ.",
-    "q19": "Anak laki-laki itu berhasil dalam pelajaran tersebut. نَاجِحٌ menjelaskan keadaan anak itu. Jadi الوَلَدُ menjadi pokok pembicaraan (مبتدأ), bukan pelaku suatu tindakan.",
+    "q19": "Anak laki-laki itu berhasil dalam pelajaran tersebut. نَاجِحٌ menjelaskan keadaan anak itu. Jadi الوَلَدُ menjadi subjek (مبتدأ), bukan pelaku suatu perbuatan.",
     "q20": "Guru itu membantu anak laki-laki itu. Di sini ـُ pada المُعَلِّمُ menandai pelaku (فاعل). Tanda ـَ pada الوَلَدَ menunjukkan objek meskipun letaknya tepat setelah kata kerja.",
     "q9": "نَجَحَ (“telah berhasil”) adalah kata kerja, jadi kalimat yang diawali kata itu disebut جملة فعلية. الطَّالِبُ (“siswa itu”) adalah kata benda, jadi kalimat yang diawali kata itu disebut جملة اسمية.",
-    "q10": "“Siswa itu telah berhasil”: siapa yang berhasil? Siswa itu, yaitu فاعل. “Siswa itu sukses”: apa keterangan tentang siswa itu? “Sukses”, yaitu خبر.",
+    "q10": "“Siswa itu telah berhasil”: siapa yang berhasil? Siswa itu, yaitu فاعل. “Siswa itu sukses”: apa predikat tentang siswa itu? “Sukses”, yaitu خبر.",
     "q25": "Anak laki-laki itu sedang tertawa. Kata pertama, يَضْحَكُ (“sedang tertawa”), berbentuk فعل مضارع, yaitu kata kerja untuk masa kini atau masa depan. Di sini waktunya masa kini. Karena diawali kata kerja, kalimat ini termasuk جملة فعلية.",
     "q26": "Rumah itu besar. Kata benda البَيْتُ (“rumah itu”) muncul di awal dan كَبِيرٌ (“besar”) menjelaskan sifatnya. Jadi ini جملة اسمية.",
     "q23": "Pria itu membantu guru itu. Saat urutannya ditukar, pertahankan ـُ pada الرَّجُلُ (pelaku) dan ـَ pada المُعَلِّمَ (objek). Jika ditulis المُعَلِّمُ dan الرَّجُلَ, justru guru yang membantu pria itu."
@@ -74,11 +74,11 @@
     "e1": "Mana yang muncul lebih dulu dalam bahasa Arab: peristiwa atau pelakunya? نَجَحَ menyatakan peristiwa lampau.",
     "e2": "Kata apa yang kini muncul di awal? نَاجِحٌ (“sukses”) menggambarkan siswa itu, bukan menceritakan peristiwa lampau.",
     "e3": "Temukan kata kerja (فعل). Siapa yang menulis (فاعل)? Apa yang ditulis (مفعول به)?",
-    "e4": "Bandingkan الدَّرْسَ tadi dengan الدَّرْسُ di sini. Apakah pelajaran itu masih menjadi objek atau sekarang menjadi pokok pembicaraan (مبتدأ)?",
+    "e4": "Bandingkan الدَّرْسَ tadi dengan الدَّرْسُ di sini. Apakah pelajaran itu masih menjadi objek atau sekarang menjadi subjek (مبتدأ)?",
     "e5": "اقْتَرَبَتِ berarti “telah mendekat”. Apakah kalimat Arab ini diawali kata kerja atau kata benda?",
-    "e6": "Lewati kata penghubung وَ (“dan”). Kata benda mana yang menjadi pokok pembicaraan? غَفُورٌ dan رَحِيمٌ sama-sama menerangkan Allah, jadi masing-masing menjadi خبر.",
+    "e6": "Lewati kata sambung وَ (“dan”). Kata benda mana yang menjadi subjek? غَفُورٌ dan رَحِيمٌ sama-sama menerangkan Allah, jadi masing-masing menjadi خبر.",
     "e7": "Apakah ayat ini diawali kata kerja atau kata benda? Pelakunya tersirat, dan kalimat ini adalah جملة فعلية.",
-    "e8": "Hadis ini diawali kata benda sehingga termasuk جملة اسمية. Kata mana di akhir yang menjadi keterangan (خبر)?"
+    "e8": "Hadis ini diawali kata benda sehingga termasuk جملة اسمية. Kata mana di akhir yang menjadi predikat (خبر)?"
   },
   "questions": {
     "q13": {
@@ -92,7 +92,7 @@
     },
     "q16": {
       "prompt": "Apa peran kedua kata dalam «الكِتَابُ مُفِيدٌ» (Buku itu bermanfaat)?",
-      "correct": "Pokok pembicaraan + keterangan (مبتدأ + خبر)",
+      "correct": "Subjek + predikat (مبتدأ + خبر)",
       "wrong": [
         "Kata kerja + pelaku (فعل + فاعل)",
         "Kata kerja + pelaku + objek (فعل + فاعل + مفعول به)",
@@ -103,7 +103,7 @@
       "prompt": "Apa peran setiap kata dalam «قَرَأَ المُعَلِّمُ الكِتَابَ»?",
       "correct": "Kata kerja + pelaku + objek (فعل + فاعل + مفعول به)",
       "wrong": [
-        "Pokok pembicaraan + keterangan (مبتدأ + خبر)",
+        "Subjek + predikat (مبتدأ + خبر)",
         "Kata kerja + pelaku (فعل + فاعل)",
         "Kata kerja + objek (فعل + مفعول به)"
       ]
@@ -121,7 +121,7 @@
       "text": "Kalimat yang diawali kata kerja (فعل) disebut جملة {فعلية}. Kalimat yang diawali kata benda (اسم) disebut جملة {اسمية}."
     },
     "q10": {
-      "text": "Dalam contoh kalimat verbal, kata kerja (فعل) memiliki pelaku yang disebut {فاعل}. Dalam kalimat nominal, pokok pembicaraan (مبتدأ) memiliki keterangan yang disebut {خبر}."
+      "text": "Dalam contoh kalimat verbal, kata kerja (فعل) memiliki pelaku yang disebut {فاعل}. Dalam kalimat nominal, subjek (مبتدأ) memiliki predikat yang disebut {خبر}."
     },
     "q25": {
       "text": "«يَضْحَكُ الوَلَدُ» (Anak laki-laki itu sedang tertawa.) Ketik bagian yang hilang dari nama jenis kalimat ini. Petunjuk: فعلية atau اسمية? جملة {فعلية}"
@@ -154,7 +154,7 @@
           },
           {
             "text": "الجملة الاسمية",
-            "note": "Kalimat nominal: pokok pembicaraan di awal",
+            "note": "Kalimat nominal: subjek di awal",
             "children": [
               {
                 "text": "مبتدأ + خبر",
@@ -167,20 +167,20 @@
     },
     {
       "points": [
-        "Di sini pelaku (فاعل), pokok pembicaraan (مبتدأ) dan keterangannya (خبر) berstatus **مرفوع** dengan tanda ـُ atau ـٌ. Objek (مفعول به) berstatus **منصوب** dengan tanda ـَ.",
-        "Jika وَ berarti “dan”, lihat kata setelahnya untuk menentukan jenis kalimat. Satu pokok pembicaraan bisa memiliki dua keterangan, seperti dalam “Dan Allah Maha Pengampun lagi Maha Penyayang.”"
+        "Di sini pelaku (فاعل), subjek (مبتدأ), dan predikatnya (خبر) berstatus **مرفوع** dengan tanda ـُ atau ـٌ. Objek (مفعول به) berstatus **منصوب** dengan tanda ـَ.",
+        "Jika وَ berarti “dan”, lihat kata setelahnya untuk menentukan jenis kalimat. Satu subjek bisa memiliki dua predikat, seperti dalam “Dan Allah Maha Pengampun lagi Maha Penyayang.”"
       ]
     }
   ],
   "glossary": {
     "اسم": "kata benda atau kata sifat di sini",
-    "فاعل": "pelaku tindakan",
-    "مفعول به": "orang atau benda yang dikenai tindakan",
+    "فاعل": "pelaku perbuatan",
+    "مفعول به": "orang atau benda yang dikenai perbuatan",
     "مرفوع": "status yang di sini ditandai dengan ـُ atau ـٌ",
     "منصوب": "status yang di sini ditandai dengan ـَ atau ـً",
     "جملة": "kalimat",
     "جملة فعلية": "kalimat verbal: diawali kata kerja",
-    "جملة اسمية": "kalimat nominal: di sini diawali pokok pembicaraan",
+    "جملة اسمية": "kalimat nominal: di sini diawali subjek",
     "مضارع": "bentuk kata kerja masa kini atau masa depan"
   },
   "translations": {

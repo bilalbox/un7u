@@ -11,7 +11,7 @@
     },
     {
       "title": "Apa yang harus sesuai?",
-      "body": "**Status إعراب**: فِي بَيْت**ٍ** جَدِيد**ٍ** — di rumah baru\n**Tentu atau tak tentu** (mis. dengan atau tanpa ال): **ال**بَيْتُ **ال**جَدِيدُ — rumah baru itu\n**Maskulin atau feminin, satu, dua, atau banyak**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — dua siswi yang rajin"
+      "body": "**Status إعراب**: فِي بَيْت**ٍ** جَدِيد**ٍ** — di rumah baru\n**Khusus atau umum** (mis. dengan atau tanpa ال): **ال**بَيْتُ **ال**جَدِيدُ — rumah baru itu\n**Maskulin atau feminin, satu, dua, atau banyak**: طَالِبَ**تَانِ** مُجْتَهِدَ**تَانِ** — dua siswi yang rajin"
     },
     {
       "title": "Lelaki **yang ibunya** dermawan",
@@ -19,7 +19,7 @@
     },
     {
       "title": "“Siswa yang rajin” atau “siswa itu rajin”?",
-      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — siswa yang rajin itu … Keduanya tentu (معرفة): نعت. Kita masih menunggu keterangannya.\nالطَّالِبُ مُجْتَهِدٌ — Siswa itu rajin. Hanya yang pertama tentu (معرفة): خبر. Kalimatnya sudah lengkap."
+      "body": "الطَّالِبُ **الـ**مُجْتَهِدُ — siswa yang rajin itu … Keduanya khusus (معرفة): نعت. Kita masih menunggu predikatnya.\nالطَّالِبُ مُجْتَهِدٌ — Siswa itu rajin. Hanya yang pertama khusus (معرفة): خبر. Kalimatnya sudah lengkap."
     }
   ],
   "matn": "نعت mengikuti منعوت dalam رفع, نصب, dan خفض, serta dalam keadaan معرفة atau نكرة. Kamu berkata «قَامَ زَيْدٌ العَاقِلُ» (Zaid yang bijak berdiri), «رَأَيْتُ زَيْدًا العَاقِلَ» (saya melihat Zaid yang bijak), dan «مَرَرْتُ بِزَيْدٍ العَاقِلِ» (saya melewati Zaid yang bijak).",
@@ -74,7 +74,7 @@
   "why": {
     "q12": "Anak itu membeli pakaian baru dari pasar. جَدِيدًا menerangkan ثَوْبًا dan meniru ـً padanya.",
     "q2": "Aku membaca kisah pendek itu. القَصِيرَةَ (pendek) menerangkan kisah itu.",
-    "q13": "Apel kecil itu untuk anak kecil. Kedua kata memakai ال: “apel kecil itu” adalah satu frasa. Keterangannya adalah “untuk anak kecil”.",
+    "q13": "Apel kecil itu untuk anak kecil. Kedua kata memakai ال: “apel kecil itu” adalah satu frasa. Predikatnya adalah “untuk anak kecil”.",
     "q14": "Apel itu kecil. صَغِيرَةٌ tidak memakai ال, jadi bukan bagian dari frasa “apel itu”. Kata ini melengkapi kalimat.",
     "q15": "Aku bertanya kepada pemilik baru rumah itu. الجَدِيدَ berharakat ـَ seperti صَاحِبَ (pemilik), bukan ـِ seperti البَيْتِ (rumah).",
     "q16": "Aku bertanya kepada pemilik rumah baru itu. الجَدِيدِ berharakat ـِ seperti البَيْتِ, jadi menerangkan rumah.",
@@ -124,7 +124,7 @@
       "prompt": "Mana yang berarti “rumah **yang kamar-kamarnya** luas” (نعت سببي)?"
     },
     "q7": {
-      "text": "نعت mengikuti kata bendanya dalam status ({الإعراب}), dan dalam tentu atau tak tentu ({التعريف} والتنكير). Jenis biasa juga mengikuti jenis kelamin (النوع) dan jumlah ({العدد})."
+      "text": "نعت mengikuti kata bendanya dalam status ({الإعراب}), dan dalam khusus atau umum ({التعريف} والتنكير). Jenis biasa juga mengikuti jenis kelamin (النوع) dan jumlah ({العدد})."
     },
     "q8": {
       "text": "أَكْرَمْتُ رَجُلًا كَرِيمًا — Aku memuliakan seorang lelaki dermawan. رَجُلًا adalah yang kumuliakan: {مفعول به}. كَرِيمًا menerangkan lelaki yang seperti apa: {نعت}. Kata ini meniru رَجُلًا, jadi berstatus {منصوب}."
@@ -159,7 +159,7 @@
             "ikut kata sebelumnya"
           ],
           [
-            "Tentu / tak tentu",
+            "Khusus / umum",
             "ikut kata sebelumnya",
             "ikut kata sebelumnya"
           ],

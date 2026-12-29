@@ -3,11 +3,11 @@
   "cards": [
     {
       "title": "Kalimat di dalam kalimat",
-      "body": "زَيْدٌ **صَادِقٌ** — Zaid **jujur**. Apa keterangan tentang Zaid? Satu kata.\nزَيْدٌ **يُكْرِمُ الضَّيْفَ** — Zaid **memuliakan tamu itu**. Apa keterangan tentangnya sekarang? Satu kalimat utuh, dengan kata kerja dan pelakunya sendiri.\nKeduanya mengisi tempat yang sama: خبر. Karena itulah kalimat, seperti kata, bisa punya إعراب."
+      "body": "زَيْدٌ **صَادِقٌ** — Zaid **jujur**. Apa predikat tentang Zaid? Satu kata.\nزَيْدٌ **يُكْرِمُ الضَّيْفَ** — Zaid **memuliakan tamu itu**. Apa predikat tentangnya sekarang? Satu kalimat utuh, dengan kata kerja dan pelakunya sendiri.\nKeduanya mengisi tempat yang sama: خبر. Karena itulah kalimat, seperti kata, bisa punya إعراب."
     },
     {
       "title": "Diawali kata benda atau kata kerja?",
-      "body": "زَيْدٌ حَاضِرٌ — Zaid hadir. Diawali kata benda: **اسمية**.\nحَضَرَ زَيْدٌ — Zaid datang. Diawali kata kerja: **فعلية**.\n**Yang dihitung adalah awal yang sebenarnya.** Kata kecil tidak dihitung: هَلْ حَضَرَ زَيْدٌ؟ — Apakah Zaid datang? Tetap فعلية. Objek yang didahulukan juga tidak dihitung: زَيْدًا أَكْرَمْتُ — Zaidlah yang kumuliakan. Tetap فعلية."
+      "body": "زَيْدٌ حَاضِرٌ — Zaid hadir. Diawali kata benda: **اسمية**.\nحَضَرَ زَيْدٌ — Zaid datang. Diawali kata kerja: **فعلية**.\n**Yang dihitung adalah awal yang sebenarnya.** Partikel tidak dihitung: هَلْ حَضَرَ زَيْدٌ؟ — Apakah Zaid datang? Tetap فعلية. Objek yang didahulukan juga tidak dihitung: زَيْدًا أَكْرَمْتُ — Zaidlah yang kumuliakan. Tetap فعلية."
     },
     {
       "title": "Besar dan kecil",
@@ -61,10 +61,10 @@
     "q11": "Obat itulah yang kuminum. ـَ menunjukkan bahwa الدَّوَاءَ adalah objek. Tempat aslinya setelah kata kerja: “aku minum obat”.",
     "q2": "Sesungguhnya ilmu adalah cahaya. Tanpa إِنَّ, kalimatnya diawali “ilmu”, kata benda. Dalam bahasa Arab tidak ada “kalimat partikel”.",
     "q12": "Pohon itu, buahnya matang. “Buahnya matang” adalah kalimat tersendiri. Pada “buah **pohon itu** matang” hanya ada satu مبتدأ.",
-    "q4": "Orang mukmin, lidahnya jujur. Apa keterangan tentang orang mukmin? “Lidahnya jujur.” Itulah kalimat kecilnya.",
+    "q4": "Orang mukmin, lidahnya jujur. Apa predikat tentang orang mukmin? “Lidahnya jujur.” Itulah kalimat kecilnya.",
     "q5": "“Jika hujan turun” … lalu apa? “Hujan turun” dan “hujan sedang turun” sudah lengkap. “Air hujan” bahkan bukan جملة: tidak ada خبر.",
     "q13": "Sekolah itu, pintu-pintunya terbuka. “Pintu-pintunya terbuka” adalah kalimat kecilnya, dan diawali أَبْوَابُهَا.",
-    "q7": "“Pada asalnya”, karena kata kecil di depan dan objek yang didahulukan tidak dihitung.",
+    "q7": "“Pada asalnya”, karena partikel di depan dan objek yang didahulukan tidak dihitung.",
     "q8": "Satu kata bisa menempati tempat itu, misalnya نُورٌ (cahaya), dan statusnya مرفوع.",
     "q9": "كبرى adalah bentuk feminin أَكْبَر, “lebih besar”. Yang di dalamnya adalah صغرى, “lebih kecil”.",
     "q10": "Tanpa هَلْ, kalimatnya diawali kata kerja يَنَامُ: فعلية."
@@ -81,7 +81,7 @@
     },
     "q2": {
       "prompt": "Jenis kalimat apakah ini?",
-      "correct": "اسمية: kata kecil sebelumnya tidak dihitung",
+      "correct": "اسمية: partikel sebelumnya tidak dihitung",
       "wrong": [
         "فعلية: إِنَّ mirip kata kerja",
         "شبه جملة: ini hanya frasa",

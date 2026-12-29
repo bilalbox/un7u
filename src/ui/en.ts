@@ -5,7 +5,7 @@ export const en: Strings = {
   appName: 'اُنْحُ',
   appRest: 'هَذَا النَّحْوَ',
   appGloss: 'Follow this way',
-  appLine: 'From simple sentences to the chapters of الآجرومية',
+  appLine: 'Arabic grammar, step by step',
   settings: 'Settings',
   start: 'Start the lesson',
   resume: 'Continue the lesson',

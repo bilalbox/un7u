@@ -1,5 +1,5 @@
 {
-  "goal": "Pelajari pengaruh kata kecil **dari, ke, di atas, di, dengan, seperti**, dan **demi** pada kata benda setelahnya.",
+  "goal": "Pelajari pengaruh partikel **dari, ke, di atas, di, dengan, seperti**, dan **demi** pada kata benda setelahnya.",
   "cards": [
     {
       "title": "Tiga sebab ـِ",
@@ -117,7 +117,7 @@
       "text": "مِنْ (dari) menunjukkan tempat mulai: {للابتداء}. إِلَى (ke) menunjukkan tempat berakhir: {للانتهاء}. عَلَى (di atas) menunjukkan posisi di atas: {للاستعلاء}. فِي (di) menunjukkan tempat atau waktu yang memuatnya: {للظرفية}."
     },
     "q8": {
-      "text": "Kata benda menjadi مخفوض karena salah satu dari tiga sebab. Ada kata kecil seperti “dari” sebelumnya, atau kata itu melengkapi kata benda lain (“pintu **rumah itu**”): {^بالحرف}, {^بالإضافة}. Atau mengikuti kata benda yang sudah مخفوض: ia {تابع}."
+      "text": "Kata benda menjadi مخفوض karena salah satu dari tiga sebab. Ada partikel seperti “dari” sebelumnya, atau kata itu melengkapi kata benda lain (“pintu **rumah itu**”): {^بالحرف}, {^بالإضافة}. Atau mengikuti kata benda yang sudah مخفوض: ia {تابع}."
     },
     "q9": {
       "text": "Aku memberi salam kepada **para guru**. Ubah المُعَلِّم menjadi jamak setelah عَلَى:\nسَلَّمْتُ عَلَى {المعلمين/معلمين}"
@@ -126,7 +126,7 @@
       "text": "Anak itu mengambil uang dari **ayahnya**. Gabungkan أَب dengan ـهُ (-nya):\nأَخَذَ الوَلَدُ المَالَ مِنْ {أبيه}"
     },
     "q16": {
-      "text": "Aku bertanya **tentang** jalan itu. Kata kecil mana yang berarti “tentang, menjauh dari”?\nسَأَلْتُ {عن} الطَّرِيقِ"
+      "text": "Aku bertanya **tentang** jalan itu. Partikel mana yang berarti “tentang, menjauh dari”?\nسَأَلْتُ {عن} الطَّرِيقِ"
     },
     "q17": {
       "prompt": "Apa fungsi dan status إعراب kata yang ditandai?"
