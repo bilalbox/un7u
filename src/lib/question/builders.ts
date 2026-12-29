@@ -328,6 +328,12 @@ const SIGNS = [
 const pickOther = (from: readonly string[], not: readonly string[], n: number, rng: Rng): string[] =>
   shuffle(from.filter((x) => !not.includes(x)), rng).slice(0, n);
 
+/** A sign that can be seen may be written with or without «الظاهرة»: both are one answer. */
+const sameSign = (sign: string): string[] => {
+  const base = sign.replace(/ الظاهرة$/, '');
+  return [base, `${base} الظاهرة`];
+};
+
 function drillParseQuestion(word: DrillWord, level: Fade, rng: Rng): ClozeQuestion | null {
   const clause = word.role && word.role !== 'verb' ? analyze(word).clause : null;
   if (!clause) return null;
@@ -336,7 +342,7 @@ function drillParseQuestion(word: DrillWord, level: Fade, rng: Rng): ClozeQuesti
 
   if (clause.kind === 'inflected') {
     text = `${clause.head.replace(clause.stateWord, `{${clause.stateWord}}`)}، وعلامة إعرابه {${clause.sign}}`;
-    extra.push(...pickOther(STATES, [clause.stateWord], 1, rng), ...pickOther(SIGNS, [clause.sign], 1, rng));
+    extra.push(...pickOther(STATES, [clause.stateWord], 1, rng), ...pickOther(SIGNS, sameSign(clause.sign), 1, rng));
   } else {
     text = clause.text.replace(`في محل ${clause.placeWord}`, `في محل {${clause.placeWord}}`);
     extra.push(...pickOther(PLACES, [clause.placeWord], 1, rng));
@@ -415,7 +421,7 @@ export function drillItemFor(
         prompt: { kind: 'key', key: 'sign' },
         sentence,
         correct: sign,
-        wrong: pickOther(SIGNS, [sign], 3, rng),
+        wrong: pickOther(SIGNS, sameSign(sign), 3, rng),
       },
     }));
   }
@@ -426,6 +432,10 @@ export function drillItemFor(
 
 // ---------------------------------------------------------------- warm-up words
 
+/** The meanings a translation lists: "boy, young man" has two. */
+const sensesOf = (meaning: string): string[] =>
+  meaning.replace(/\([^)]*\)/g, '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
+
 export function wordItemFor(
   word: VocabWord,
   locale: Exclude<Locale, 'ar'>,
@@ -433,7 +443,10 @@ export function wordItemFor(
   rng: Rng = Math.random,
 ): Item<AskedChoice> {
   const correct = word.meaning[locale];
-  const others = vocabulary.filter((w) => w.kind === word.kind && w.meaning[locale] !== correct);
+  const right = sensesOf(correct);
+  const others = vocabulary.filter(
+    (w) => w.kind === word.kind && !sensesOf(w.meaning[locale]).some((s) => right.includes(s)),
+  );
   const wrong = [...new Set(shuffle(others, rng).map((w) => w.meaning[locale]))].slice(0, 3);
   return {
     key: wordKey(word.id),

@@ -52,6 +52,20 @@ describe('word list', () => {
         expect(new Set([q.correct, ...q.wrong]).size, w.id).toBe(4);
       }
   });
+  it('offers no wrong meaning that shares a sense with the right one', () => {
+    const senses = (meaning: string) => meaning.replace(/\([^)]*\)/g, '').split(',').map((s) => s.trim().toLowerCase());
+    const off = new Set<string>();
+    for (const w of vocabulary)
+      for (const locale of ['en', 'id'] as const)
+        for (let i = 0; i < 40; i++) {
+          const { question: q } = catalog.wordItem(w, locale);
+          if (q.type !== 'choice') throw new Error('not a choice');
+          const right = senses(q.correct);
+          for (const wrong of q.wrong)
+            if (senses(wrong).some((s) => right.includes(s))) off.add(`${w.id}: ${q.correct} / ${wrong}`);
+        }
+    expect([...off]).toEqual([]);
+  });
 });
 
 describe.each(withWarmUp.map((l) => [l.id, l] as const))('words of %s', (id, lesson) => {

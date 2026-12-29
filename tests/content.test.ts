@@ -4,6 +4,7 @@ import type { Word, Branch, SummaryBlock } from '../src/content/types';
 import { appCurriculum } from '../src/lib/curriculum';
 import { resolveGlossary, wordBreakdown } from '../src/lib/glossary';
 import { analyze, type Fade } from '../src/lib/irab';
+import { normalizeDrillSign } from '../src/lib/passage-drill';
 import { createAttempt } from '../src/lib/question';
 import { bare, normalize, toJarr } from '../src/lib/text';
 import { layoutTree } from '../src/lib/tree';
@@ -293,6 +294,14 @@ it('can say جر for every خفض', async () => {
   expect(text).not.toMatch(/الخفض (هو|أو) الجر/);
 });
 
+/** A sign written without «الظاهرة», which has a second spelling. */
+const hasShortSign = (w: Word) => ['الضمة', 'الفتحة', 'الكسرة'].includes(analyze(w).sign ?? '');
+
+it('has drill words whose sign is written short', () => {
+  const words = Object.values(drills).flatMap((passages) => passages.flatMap((p) => p.words));
+  expect(words.filter((w) => w.role && hasShortSign(w)).length).toBeGreaterThan(0);
+});
+
 describe.each(Object.entries(drills))('drills: %s', (collection, passages) => {
   it('has unique ids, sources and known lessons', () => {
     expect(new Set(passages.map((p) => p.id)).size).toBe(passages.length);
@@ -336,6 +345,24 @@ describe.each(Object.entries(drills))('drills: %s', (collection, passages) => {
             }
           }
       });
+  });
+
+  it('offers no second spelling of the right sign as a wrong one', () => {
+    const off: string[] = [];
+    for (const p of passages)
+      p.words.forEach((w, n) => {
+        if (!w.role || !hasShortSign(w)) return;
+        for (let seen = 0; seen < 4; seen++)
+          for (let i = 0; i < 40; i++) {
+            const { question: q } = catalog.drillItem(collection as 'quran', p, n, { seen, level: 0, knownRoles: new Set() });
+            let choices: string[] = [];
+            if (q.type === 'choice') choices = [q.correct, ...q.wrong];
+            else if (q.type === 'cloze') choices = [...[...q.text.matchAll(/\{\^?([^/}]+)/g)].map((m) => m[1]!), ...q.extra];
+            if (new Set(choices.map(normalizeDrillSign)).size !== choices.length)
+              off.push(`${p.id}/${n} ${q.type}: ${choices.join('، ')}`);
+          }
+      });
+    expect(off).toEqual([]);
   });
 
   it.each(['en', 'id'] as const)('resolves glossary breakdowns in %s for every askable word', (locale) => {
