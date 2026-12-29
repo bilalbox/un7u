@@ -295,3 +295,115 @@ describe('Service Worker navigation scope', () => {
     expect(mockFetch).not.toHaveBeenCalled();
   });
 });
+
+describe('Service Worker install', () => {
+  let swLoadId = 0;
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  /** Node's `Request` refuses relative URLs. */
+  class MockRequest {
+    constructor(
+      readonly url: string,
+      readonly init: RequestInit = {},
+    ) {}
+    get cache(): RequestCache | undefined {
+      return this.init.cache;
+    }
+  }
+
+  const FILES = ['./', 'assets/same-aaaa.js', 'assets/new-bbbb.js', 'icon.svg', 'manifest.webmanifest'];
+
+  /** Installs the version `test` over the given caches, each a map from URL to response. */
+  async function install(
+    older: Record<string, Record<string, Response>> = {},
+    addAll: (requests: MockRequest[]) => Promise<void> = async () => {},
+  ) {
+    const listeners = new Map<string, (event: unknown) => void>();
+    const addAllSpy = vi.fn(addAll);
+    const put = vi.fn(async (_url: string, _response: Response) => {});
+    const open = vi.fn(async (name: string) => ({
+      addAll: addAllSpy,
+      put,
+      match: async (url: string) => older[name]?.[url],
+    }));
+
+    vi.stubGlobal('self', {
+      __PRECACHE__: FILES,
+      __VERSION__: 'test',
+      addEventListener: (type: string, listener: (event: unknown) => void) => {
+        listeners.set(type, listener);
+      },
+    });
+    vi.stubGlobal('caches', { open, keys: async () => [...Object.keys(older), 'nahw-test'] });
+    vi.stubGlobal('Request', MockRequest);
+
+    const swUrl = `${new URL('../src/sw.ts', import.meta.url).href}?install=${++swLoadId}`;
+    await import(/* @vite-ignore */ swUrl);
+
+    let installed: Promise<unknown> | undefined;
+    listeners.get('install')!({
+      waitUntil(promise: Promise<unknown>) {
+        installed = promise;
+      },
+    });
+
+    const fetched = () => addAllSpy.mock.calls.flatMap(([requests]) => requests);
+    return { installed: installed!, fetched, put };
+  }
+
+  it('fetches every file past the HTTP cache when there is no older version', async () => {
+    const { installed, fetched, put } = await install();
+    await installed;
+
+    expect(fetched().map((request) => request.url)).toEqual(FILES);
+    expect(fetched().every((request) => request.cache === 'reload')).toBe(true);
+    expect(put).not.toHaveBeenCalled();
+  });
+
+  it('copies an unchanged file of assets/ from the older version and fetches a new one', async () => {
+    const same = new Response('same');
+    const { installed, fetched, put } = await install({ 'nahw-old': { 'assets/same-aaaa.js': same } });
+    await installed;
+
+    expect(put.mock.calls).toEqual([['assets/same-aaaa.js', same]]);
+    const urls = fetched().map((request) => request.url);
+    expect(urls).not.toContain('assets/same-aaaa.js');
+    expect(urls).toContain('assets/new-bbbb.js');
+  });
+
+  it('always fetches the files that keep their names', async () => {
+    const { installed, fetched, put } = await install({
+      'nahw-old': {
+        './': new Response('old'),
+        'icon.svg': new Response('old'),
+        'manifest.webmanifest': new Response('old'),
+      },
+    });
+    await installed;
+
+    expect(put).not.toHaveBeenCalled();
+    expect(fetched().map((request) => request.url)).toEqual(FILES);
+  });
+
+  it('does not copy from a cache of another name, nor a response that is not ok', async () => {
+    const { installed, fetched, put } = await install({
+      'other-1': { 'assets/same-aaaa.js': new Response('other') },
+      'nahw-old': { 'assets/new-bbbb.js': new Response('missing', { status: 404 }) },
+    });
+    await installed;
+
+    expect(put).not.toHaveBeenCalled();
+    expect(fetched().map((request) => request.url)).toEqual(FILES);
+  });
+
+  it('fails the install if a file cannot be fetched', async () => {
+    const { installed } = await install({}, async () => {
+      throw new TypeError('Failed to fetch');
+    });
+
+    await expect(installed).rejects.toThrow('Failed to fetch');
+  });
+});
