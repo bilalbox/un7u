@@ -76,6 +76,7 @@ describe.each(locales)('screens in %s', (locale) => {
     screen(Settings, {});
     screen(Words, {});
     screen(Words, { review: true });
+    screen(Quiz, { mode: { kind: 'review' } });
     screen(Examples, {});
     screen(NumberDrill, { mode: 'free' });
     screen(NumberDrill, { mode: 'drill' });
@@ -87,7 +88,7 @@ describe.each(locales)('screens in %s', (locale) => {
     const failures: string[] = [];
     for (const lesson of lessons) {
       collect(failures, `${lesson.id} Lesson`, () => screen(Lesson, { lesson }));
-      collect(failures, `${lesson.id} Quiz`, () => screen(Quiz, { mode: { kind: 'review' } }));
+      collect(failures, `${lesson.id} Quiz`, () => screen(Quiz, { mode: { kind: 'lesson', lesson } }));
     }
     expect(failures).toEqual([]);
   });
