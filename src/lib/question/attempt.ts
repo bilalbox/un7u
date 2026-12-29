@@ -1,5 +1,6 @@
 import type { ClozeQuestion, Explanation, FindQuestion, TypeQuestion } from '../../content/types';
 import { ENDING_MARKS, type Ending } from '../irab';
+import { createNumberAuditAttempt, createNumberBuildAttempt, type NumberAttempt } from '../number-attempt';
 import { normalize, toJarr } from '../text';
 import { bankOf, clozeGroups, findTokens, parseBlanks, shuffle } from './markup';
 import type {
@@ -14,6 +15,7 @@ import type {
   FindAttempt,
   Item,
   LabelAttempt,
+  NumberItemAttempt,
   QuestionAttempt,
   QuestionKind,
   QuestionWay,
@@ -63,7 +65,7 @@ function projectItem(core: Item, explanation?: Explanation): Item {
   return question === core.question ? core : { ...core, question };
 }
 
-function wayOf(q: AskedQuestion): QuestionWay {
+function wayOf(q: Exclude<AskedQuestion, { type: 'number' }>): QuestionWay {
   return q.type === 'label' ? q.kind : q.type;
 }
 
@@ -417,6 +419,27 @@ function makeLabel(
   return self;
 }
 
+/** A number has no wording of its own to localize: its prompt is made where it is shown. */
+function makeNumber(item: Item, number: NumberAttempt, wording?: Explanation): NumberItemAttempt {
+  const answered = number.kind === 'build' ? number.finished : number.resolved;
+  const self: NumberItemAttempt = {
+    kind: 'number',
+    way: null,
+    item,
+    prompt: null,
+    sentence: null,
+    quran: false,
+    source: null,
+    answered,
+    canSubmit: false,
+    result: answered ? buildResult(item, wording, !number.missed, false, null) : null,
+    number,
+    update: (next) => (next === number ? self : makeNumber(item, next, wording)),
+    localize: (next) => (next === wording ? self : makeNumber(item, number, next)),
+  };
+  return self;
+}
+
 /** Starts an immutable Question Attempt with stable shuffle order across Help Language toggles. */
 export function createAttempt<Q extends AskedQuestion>(
   item: Item<Q>,
@@ -436,6 +459,13 @@ export function createAttempt<Q extends AskedQuestion>(
     }
     case 'type':
       return makeType(item, '', false, false, false, options.wording) as QuestionAttempt<Q['type']>;
+    case 'number': {
+      const number =
+        q.form === 'build'
+          ? createNumberBuildAttempt(q.preset, rng)
+          : createNumberAuditAttempt(q.preset, { clean: q.clean, rng });
+      return makeNumber(item, number, options.wording) as QuestionAttempt<Q['type']>;
+    }
     case 'label': {
       const asked = q.words.flatMap((w, i) => (w.answer === undefined ? [] : [i]));
       return makeLabel(item, asked, q.words.map(() => null), asked[0] ?? -1, null, options.wording) as QuestionAttempt<Q['type']>;

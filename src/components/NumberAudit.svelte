@@ -3,9 +3,11 @@
    * Minimal stateless view over a `NumberAuditAttempt` (Number Spot-the-Error ledger).
    */
   import { shownLocale, term } from '../lib/display.svelte';
-  import type { NumberAuditAttempt, NumberSpec } from '../lib/numbers';
-  import { digits, ui } from '../ui';
+  import { Miss } from '../lib/miss.svelte';
+  import type { NumberAuditAttempt } from '../lib/number-attempt';
+  import { numberPrompt } from '../ui';
   import Mixed from './Mixed.svelte';
+  import SpotDock from './SpotDock.svelte';
 
   let {
     attempt,
@@ -14,77 +16,29 @@
   }: {
     attempt: NumberAuditAttempt;
     onupdate: (next: NumberAuditAttempt, hit: boolean) => void;
-    onnext: () => void;
+    /** Left out inside a quiz, whose result panel goes on to the next question. */
+    onnext?: () => void;
   } = $props();
 
-  let shakeKey = $state<string | null>(null);
-  let shakeSeq = $state(0);
-  let autoTimer: ReturnType<typeof setTimeout> | null = null;
+  const miss = new Miss();
+  const dir = $derived<'rtl' | 'ltr'>(shownLocale() === 'ar' ? 'rtl' : 'ltr');
 
-  const locale = $derived(shownLocale());
-  const dir = $derived<'rtl' | 'ltr'>(locale === 'ar' ? 'rtl' : 'ltr');
-
-  $effect(() => () => {
-    if (autoTimer) clearTimeout(autoTimer);
-  });
-
-  function formatPrompt(spec: NumberSpec): string {
-    const n = digits(spec.value);
-    if (spec.mode === 'year-sana') return ui.numbers.promptYearSana(n);
-    if (spec.mode === 'year-aam') return ui.numbers.promptYearAam(n);
-    const nounText =
-      locale === 'ar'
-        ? spec.mode === 'ordinal'
-          ? spec.noun.label
-          : spec.value === 1
-            ? spec.noun.label
-            : spec.noun.plural.raf
-        : spec.value === 1 || spec.mode === 'ordinal'
-          ? spec.noun.gloss[locale]
-          : spec.noun.pluralGloss[locale];
-    if (spec.mode === 'ordinal') return ui.numbers.promptOrdinal(n, nounText);
-    return ui.numbers.promptCardinal(n, nounText, spec.order);
-  }
-
-  function bounce(key: string) {
-    shakeSeq++;
-    shakeKey = `${key}:${shakeSeq}`;
-  }
-
-  function tap(i: number) {
+  function tap(i: number, button: HTMLElement) {
     const res = attempt.tapToken(i);
-    if (!res.hit) bounce(`tok-${i}`);
+    miss.note(res.hit, `${i}`, button);
     onupdate(res.next, res.hit);
   }
 
-  function tapAllRight() {
-    if (attempt.resolved) {
-      if (autoTimer) {
-        clearTimeout(autoTimer);
-        autoTimer = null;
-      }
-      onnext();
-      return;
-    }
+  function allRight(): boolean {
     const res = attempt.tapAllRight();
-    if (!res.hit) bounce('all-ok');
     onupdate(res.next, res.hit);
-    if (res.autoAdvance) {
-      autoTimer = setTimeout(() => {
-        autoTimer = null;
-        onnext();
-      }, 480);
-    }
-  }
-
-  function isShaking(key: string): boolean {
-    return shakeKey !== null && shakeKey.startsWith(`${key}:`);
+    return res.hit;
   }
 </script>
 
 <div class="audit" lang="ar" dir="rtl">
   <div class="top">
-    <p class="prompt" {dir}><Mixed text={formatPrompt(attempt.spec)} {dir} /></p>
+    <p class="prompt" {dir}><Mixed text={numberPrompt(attempt.spec)} {dir} /></p>
 
     <ul class="ledger">
       {#if attempt.composed.prefix}
@@ -94,26 +48,24 @@
       {/if}
       {#each attempt.tokens as tok, i (`${tok.id}-${i}`)}
         <li class={['row', tok.hit && 'row-hit']}>
-          {#key isShaking(`tok-${i}`) ? shakeSeq : 0}
-            <button
-              type="button"
-              class={[
-                'tok-btn',
-                tok.hit && 'hit',
-                tok.dim && 'dim',
-                isShaking(`tok-${i}`) && 'shake',
-              ]}
-              onclick={() => tap(i)}
-              disabled={attempt.resolved}
-            >
-              {#if tok.hit}
-                <span class="strike">{tok.shown}</span>
-                <span class="fix">{tok.right}</span>
-              {:else}
-                <span class="word">{tok.shown}</span>
-              {/if}
-            </button>
-          {/key}
+          <button
+            type="button"
+            class={[
+              'tok-btn',
+              tok.hit && 'hit',
+              tok.dim && 'dim',
+              miss.is(`${i}`) && 'missed',
+            ]}
+            onclick={(e) => tap(i, e.currentTarget)}
+            disabled={attempt.resolved}
+          >
+            {#if tok.hit}
+              <span class="strike">{tok.shown}</span>
+              <span class="fix">{tok.right}</span>
+            {:else}
+              <span class="word">{tok.shown}</span>
+            {/if}
+          </button>
           {#if tok.hit}
             <p class="irab">{term(tok.irab)}</p>
           {/if}
@@ -122,29 +74,7 @@
     </ul>
   </div>
 
-  <div class="dock">
-    {#key isShaking('all-ok') ? shakeSeq : 0}
-      <button
-        type="button"
-        {dir}
-        class={[
-          'button action',
-          attempt.resolved && attempt.errorCount === 0 && 'all-ok-hit',
-          !attempt.resolved && 'quiet',
-          isShaking('all-ok') && 'shake',
-        ]}
-        onclick={tapAllRight}
-      >
-        {#if attempt.resolved}
-          {attempt.errorCount === 0 ? ui.numbers.correct : ui.numbers.next}
-        {:else if attempt.wrongAllRight}
-          {ui.numbers.wrongAllRight}
-        {:else}
-          {ui.numbers.allCorrect}
-        {/if}
-      </button>
-    {/key}
-  </div>
+  <SpotDock round={attempt} onallright={allRight} {onnext} />
 </div>
 
 <style>
@@ -189,20 +119,4 @@
   .strike { font: 400 1.25rem/1.2 var(--naskh); color: var(--wrong); text-decoration: line-through; }
   .fix { font: 700 1.85rem/1.4 var(--naskh); color: var(--right); }
   .irab { text-align: center; font-size: var(--text-small); color: var(--ink); padding: 0.25rem 0.5rem 0.4rem; max-width: none; }
-  .action { min-block-size: 3.45rem; }
-  .all-ok-hit { background: var(--right) !important; color: var(--on-ink) !important; box-shadow: none !important; }
-  .shake {
-    background: var(--wrong-tint) !important;
-    box-shadow: inset 0 0 0 1.5px var(--wrong) !important;
-    color: var(--wrong) !important;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .shake { animation: bounce-wrong 240ms ease-out; }
-  }
-  @keyframes bounce-wrong {
-    0%, 100% { translate: 0 0; }
-    25% { translate: 5px 0; }
-    55% { translate: -5px 0; }
-    80% { translate: 2px 0; }
-  }
 </style>

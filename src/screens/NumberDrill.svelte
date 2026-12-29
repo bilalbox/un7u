@@ -1,6 +1,6 @@
 <script lang="ts">
   /**
-   * Minimal flow-state screen powering `#drill-numbers`, `#try-numbers`, and `#quiz-adad`.
+   * Minimal flow-state screen powering `#drill-numbers` and `#try-numbers`.
    * Alternates Tap Build and Spot Error items via `createNumberSession()`.
    */
   import { untrack } from 'svelte';
@@ -10,17 +10,10 @@
   import TopBar from '../components/TopBar.svelte';
   import { backToArabic } from '../lib/display.svelte';
   import { arrive } from '../lib/focus';
-  import {
-    NUMBERS_LESSON_ID,
-    createNumberSession,
-    type NumberAttempt,
-    type NumberAuditAttempt,
-    type NumberBuildAttempt,
-    type NumberSession,
-    type NumberSessionMode,
-  } from '../lib/numbers';
+  import { createNumberSession, type NumberSession, type NumberSessionMode } from '../lib/number-session';
+  import type { NumberAttempt, NumberAuditAttempt, NumberBuildAttempt } from '../lib/number-attempt';
   import { progress } from '../lib/progress.svelte';
-  import { HOME_ROUTE, href, type Route } from '../lib/route';
+  import { HOME_ROUTE, href } from '../lib/route';
   import { digits, ui } from '../ui';
 
   let { mode }: { mode: NumberSessionMode } = $props();
@@ -33,16 +26,11 @@
     });
 
   let session = $state.raw<NumberSession>(untrack(build));
-  let attempt = $state.raw<NumberAttempt | null>(untrack(() => session.currentAttempt));
-
-  const backRoute = $derived<Route>(mode === 'quiz' ? HOME_ROUTE : { name: 'drills' });
-  const title = $derived(
-    mode === 'quiz' ? `${ui.quiz}: ${ui.numbers.title}` : ui.numbers.title,
-  );
+  let attempt = $state.raw<NumberAttempt | null>(untrack(() => session.attempt));
 
   function onBuildPick(next: NumberBuildAttempt) {
     attempt = next;
-    if (next.finished) session = session.commitAttempt(next);
+    if (next.finished) session = session.commit(next);
   }
 
   function onBuildInspect(next: NumberBuildAttempt) {
@@ -51,26 +39,26 @@
 
   function onAuditUpdate(next: NumberAuditAttempt) {
     attempt = next;
-    if (next.resolved) session = session.commitAttempt(next);
+    if (next.resolved) session = session.commit(next);
   }
 
   function nextItem() {
     session = session.advance();
-    attempt = session.currentAttempt;
+    attempt = session.attempt;
     window.scrollTo(0, 0);
   }
 
   function restart() {
     session = session.restart();
-    attempt = session.currentAttempt;
+    attempt = session.attempt;
     window.scrollTo(0, 0);
   }
 </script>
 
 <main class="page num-page">
   {#if !session.queue.done && attempt}
-    <TopBar done={session.queue.solved} total={session.queue.total} back={backRoute} />
-    <h1 class="visually-hidden">{title}</h1>
+    <TopBar done={session.queue.solved} total={session.queue.total} back={{ name: 'drills' }} />
+    <h1 class="visually-hidden">{ui.numbers.title}</h1>
     {#if session.queue.isRetry}<p class="retry">{ui.retryNote}</p>{/if}
 
     {#key session.queue.at}
@@ -91,28 +79,16 @@
     {/key}
   {:else}
     <div class="end" tabindex="-1" {@attach arrive}>
-      <h1 class="visually-hidden">{title}</h1>
+      <h1 class="visually-hidden">{ui.numbers.title}</h1>
       <p class="score">{ui.score(digits(session.queue.firstTry), digits(session.queue.total))}</p>
       <p>{ui.scoreLabel}</p>
       <p class="note">
-        <Mixed
-          text={mode === 'quiz'
-            ? session.passed
-              ? ui.passed
-              : ui.notPassed
-            : mode === 'free'
-              ? ui.numbers.tryDone
-              : ui.numbers.done}
-        />
+        <Mixed text={mode === 'free' ? ui.numbers.tryDone : ui.numbers.done} />
       </p>
       <button type="button" class="button" onclick={restart}>
-        {mode === 'quiz' ? ui.again : ui.drillAgain}
+        {ui.drillAgain}
       </button>
-      {#if mode === 'quiz' && !session.passed}
-        <a class="button quiet" href={href({ name: 'lesson', id: NUMBERS_LESSON_ID })}>{ui.lessonAgain}</a>
-      {:else if mode !== 'quiz'}
-        <a class="button quiet" href={href({ name: 'drills' })}>{ui.passageDrill.backToDrills}</a>
-      {/if}
+      <a class="button quiet" href={href({ name: 'drills' })}>{ui.passageDrill.backToDrills}</a>
       <a class="button quiet" href={href(HOME_ROUTE)}>{ui.home}</a>
     </div>
   {/if}

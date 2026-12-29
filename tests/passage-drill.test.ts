@@ -9,7 +9,11 @@ import {
   createPassageDrillSession,
   createTapeAttempt,
   parsePassage,
+  passageScore,
+  planAudits,
+  type AuditField,
 } from '../src/lib/passage-drill';
+import { ROLE_GROUPS } from '../src/lib/question/builders';
 import { createClock, openLearnerProgress } from '../src/lib/progress';
 import { createMemoryStorage } from '../src/lib/storage';
 
@@ -44,16 +48,15 @@ describe('passage-drill corpus invariants', () => {
     expect(skipped).toEqual(['q20-17/1']);
   });
 
-  it('never produces a no-op Spot Error mutation across any passage word or round index', () => {
+  it('never produces a no-op Spot Error mutation across any passage word or field', () => {
     for (const collection of collections) {
       for (const passage of drills[collection]) {
         const parsed = parsePassage(collection, passage);
         if (!parsed.askedIndices.length) continue;
 
-        for (let round = 0; round < 3; round++) {
-          const r = round === 2 ? 3 : round; // skip clean round index (r % 4 === 2)
-          const audit = createAuditAttempt(parsed, r, 1);
-          expect(audit.errorCount).toBe(1);
+        for (const wordIndex of parsed.askedIndices) for (const field of ['role', 'status', 'mark'] as const) {
+          const audit = createAuditAttempt(parsed, { wordIndex, field }, 1);
+          expect(audit.hasError).toBe(true);
           const mutated = audit.rows.filter((row) =>
             row.chips.some((chip) => {
               const w = parsed.words[row.wordIndex]!;
@@ -63,6 +66,27 @@ describe('passage-drill corpus invariants', () => {
             }),
           );
           expect(mutated).toHaveLength(1);
+        }
+      }
+    }
+  });
+
+  it('never counts as an error what is too close to call', () => {
+    const shortOf = new Map<string, string>();
+    for (const collection of collections)
+      for (const passage of drills[collection])
+        for (const w of parsePassage(collection, passage).words) if (w.roleRaw) shortOf.set(w.roleShort!, w.roleRaw);
+
+    for (const collection of collections) {
+      for (const passage of drills[collection]) {
+        const parsed = parsePassage(collection, passage);
+        for (const wordIndex of parsed.askedIndices) {
+          const word = parsed.words[wordIndex]!;
+          const shown = (field: AuditField) =>
+            createAuditAttempt(parsed, { wordIndex, field }).rows.find((r) => r.wordIndex === wordIndex)!.chips.find((c) => c.field === field)!.label;
+          const wrong = shortOf.get(shown('role'))!;
+          expect(ROLE_GROUPS.some((g) => g.includes(wrong) && g.includes(word.roleRaw!)), `${word.text}: ${word.roleRaw} / ${wrong}`).toBe(false);
+          if (word.mark === 'الفتح المقدر') expect(shown('mark')).not.toBe('الفتح');
         }
       }
     }
@@ -172,9 +196,8 @@ describe('AuditAttempt', () => {
 
   it('emits an outcome only for the mutated word on a clean or missed hit', () => {
     const parsed = parsePassage('hikam', m18);
-    // roundIndex = 0 -> target slot 0 (word 0), preferred field 'status' (raf -> nasb).
-    let audit = createAuditAttempt(parsed, 0, 1);
-    expect(audit.errorCount).toBe(1);
+    let audit = createAuditAttempt(parsed, { wordIndex: 0, field: 'status' }, 1); // raf -> nasb
+    expect(audit.hasError).toBe(true);
 
     // Tapping a valid chip soft-bounces and marks the mutated word dirty.
     let res = audit.tapChip(1, 'status');
@@ -198,12 +221,37 @@ describe('AuditAttempt', () => {
 
   it('emits empty outcomes on a clean round so untouched words never inflate mastery', () => {
     const parsed = parsePassage('hikam', m18);
-    const audit = createAuditAttempt(parsed, 2, 1); // 2 % 4 === 2 -> clean round
-    expect(audit.errorCount).toBe(0);
+    const audit = createAuditAttempt(parsed, null, 1);
+    expect(audit.hasError).toBe(false);
     const res = audit.tapAllRight();
     expect(res.hit).toBe(true);
-    expect(res.autoAdvance).toBe(true);
     expect(res.next.outcomes()).toEqual([]);
+  });
+});
+
+describe('planAudits', () => {
+  it('hides errors at no fixed round, word or field', () => {
+    const passages = drills.hikam.map((p) => parsePassage('hikam', p)).filter((p) => p.askedIndices.length > 1).slice(0, 8);
+    const cleanAt = new Set<number>();
+    const wordAt = new Set<number>();
+    const fieldAt = new Set<AuditField>();
+    for (let run = 0; run < 200; run++) {
+      const plans = planAudits(passages, Math.random);
+      expect(plans.filter((p) => p === null)).toHaveLength(2);
+      // Six errors: each field comes twice.
+      for (const field of ['role', 'status', 'mark']) expect(plans.filter((p) => p?.field === field)).toHaveLength(2);
+      plans.forEach((p, i) => {
+        if (!p) cleanAt.add(i);
+        else expect(passages[i]!.askedIndices).toContain(p.wordIndex);
+      });
+      if (plans[0]) {
+        wordAt.add(plans[0].wordIndex);
+        fieldAt.add(plans[0].field);
+      }
+    }
+    expect(cleanAt.size).toBe(8);
+    expect(wordAt.size).toBe(passages[0]!.askedIndices.length);
+    expect(fieldAt.size).toBe(3);
   });
 });
 
@@ -233,8 +281,8 @@ describe('createPassageDrillSession', () => {
       onStep: () => steps++,
     });
 
-    expect(session.total).toBeGreaterThan(0);
-    const first = session.currentPassage!;
+    expect(session.queue.total).toBeGreaterThan(0);
+    const first = session.queue.current!.passage;
     let tape = session.attempt as ReturnType<typeof createTapeAttempt>;
 
     // All asked words must be open in drill mode.
@@ -250,16 +298,16 @@ describe('createPassageDrillSession', () => {
       tape = tape.pick(value).next;
     }
 
-    session = session.commitPassage(tape);
+    session = session.commit(tape);
     expect(session.attempt).toBe(tape); // preserves finished attempt for inspect view
-    expect(session.cleanTotal).toBe(first.askedIndices.length);
+    expect(passageScore(session).clean).toBe(first.askedIndices.length);
     for (const idx of first.askedIndices) {
       expect(progress.question(`drill/${first.id}/${idx}`).box).toBe(1);
     }
 
     session = session.advance();
     expect(steps).toBe(1);
-    expect(session.index).toBe(1);
+    expect(session.queue.at).toBe(1);
 
     // Free mode asks all askable words but never writes progress for locked words.
     const freshProgress = await openLearnerProgress({
@@ -276,7 +324,7 @@ describe('createPassageDrillSession', () => {
       rng: fixedRng,
     });
     let freeTape = freeSession.attempt as ReturnType<typeof createTapeAttempt>;
-    const freePassage = freeSession.currentPassage!;
+    const freePassage = freeSession.queue.current!.passage;
     while (!freeTape.finished) {
       const w = freePassage.words[freeTape.activeWord!.index]!;
       const value =
@@ -304,8 +352,8 @@ describe('createPassageDrillSession', () => {
       progress,
       rng: fixedRng,
     });
-    expect(session.total).toBeGreaterThan(0);
-    const first = session.currentPassage!;
+    expect(session.queue.total).toBeGreaterThan(0);
+    const first = session.queue.current!.passage;
     for (const idx of first.askedIndices) {
       const w = first.words[idx]!.raw;
       expect(w.needs).toContain('mubtada');
@@ -327,6 +375,6 @@ describe('createPassageDrillSession', () => {
       progress,
       rng: fixedRng,
     });
-    expect(session.defaultFade).toBe(1);
+    expect(session.queue.current?.fade).toBe(1);
   });
 });

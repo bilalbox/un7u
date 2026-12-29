@@ -8,9 +8,12 @@ import {
   drillKey,
   labelsFor,
   lessonQuizFor,
+  numberItemFor,
   wordItemFor,
   wordKey,
 } from './builders';
+import { NUMBER_DRILLS, NUMBERS_LESSON_ID, numberKey } from '../number-attempt';
+import { cleanRounds } from '../spot-error';
 import { questionPlainTexts, shuffle as rawShuffle, spread as rawSpread } from './markup';
 import type {
   AskedChoice,
@@ -53,6 +56,14 @@ export function createQuestionCatalog(
     }
   }
 
+  // Numbers are to their lesson what Drill Passage words are to the others.
+  const numberByKey = new Map(
+    lessonsById.has(NUMBERS_LESSON_ID) ? NUMBER_DRILLS.map((p) => [numberKey(p.id), p] as const) : [],
+  );
+  if (numberByKey.size) {
+    drillKeysByLesson.set(NUMBERS_LESSON_ID, [...(drillKeysByLesson.get(NUMBERS_LESSON_ID) ?? []), ...numberByKey.keys()]);
+  }
+
   const authoredKeysByLesson = new Map(
     curriculum.lessons.map((l) => [l.id, l.questions.map((q) => authoredKey(l.id, q.id))] as const),
   );
@@ -72,6 +83,7 @@ export function createQuestionCatalog(
           if (w.role) set.add(drillKey(passage.id, n));
         });
       }
+      for (const key of numberByKey.keys()) set.add(key);
       cachedActive = set;
     }
     return cachedActive;
@@ -95,6 +107,8 @@ export function createQuestionCatalog(
           return authoredKey(target.lessonId, target.questionId);
         case 'drill':
           return drillKey(target.passageId, target.wordIndex);
+        case 'number':
+          return numberKey(target.presetId);
         case 'warmup':
           return wordKey(target.wordId);
       }
@@ -149,6 +163,11 @@ export function createQuestionCatalog(
           knownRoles: ctx.knownRoles ?? new Set<string>(),
           rng,
         });
+      }
+      const preset = numberByKey.get(key);
+      if (preset) {
+        const form = (ctx.seenOf?.(key) ?? 0) % 2 === 0 ? 'build' : 'audit';
+        return numberItemFor(preset, form, form === 'audit' && cleanRounds(1, rng)[0]!, lessonsById.get(NUMBERS_LESSON_ID));
       }
       if (parts.length !== 2) return undefined;
       const lesson = lessonsById.get(parts[0]!);

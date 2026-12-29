@@ -12,6 +12,7 @@ import type {
   VocabWord,
 } from '../../content/types';
 import type { Fade } from '../irab';
+import type { NumberAttempt, NumberDrillPreset, NumberQuestionKind } from '../number-attempt';
 
 export type Rng = () => number;
 export type LevelOf = (key: string) => Fade;
@@ -37,7 +38,16 @@ type Asked<T> = Omit<T, 'prompt'> & { readonly prompt: QuestionPrompt };
 export type AskedChoice = Asked<ChoiceQuestion>;
 export type AskedFind = Asked<FindQuestion>;
 export type AskedLabel = Asked<LabelQuestion>;
-export type AskedQuestion = AskedChoice | AskedFind | AskedLabel | ClozeQuestion | TypeQuestion;
+/** A number of `NUMBER_DRILLS` to build, or to find the error in. */
+export interface AskedNumber {
+  readonly id: string;
+  readonly type: 'number';
+  readonly preset: NumberDrillPreset;
+  readonly form: NumberQuestionKind;
+  /** Of a Spot Error: there is no error to find. */
+  readonly clean: boolean;
+}
+export type AskedQuestion = AskedChoice | AskedFind | AskedLabel | AskedNumber | ClozeQuestion | TypeQuestion;
 
 export type QuestionKind = AskedQuestion['type'];
 export type QuestionWay = 'choice' | 'find' | 'cloze' | 'type' | 'roles' | 'endings';
@@ -108,7 +118,8 @@ export interface ClozeGroup {
 
 interface AttemptCommon<K extends QuestionKind> {
   readonly kind: K;
-  readonly way: QuestionWay;
+  /** Which how-to explains it, or `null` where the question explains itself. */
+  readonly way: QuestionWay | null;
   readonly item: Item;
   readonly prompt: QuestionPrompt | null;
   /** Active sentence — automatically switches to `item.reveal` once `answered`. */
@@ -225,12 +236,19 @@ export interface LabelAttempt extends AttemptCommon<'label'> {
   submit(): LabelAttempt;
 }
 
+export interface NumberItemAttempt extends AttemptCommon<'number'> {
+  /** The Tap Build or Spot Error state, whose own taps give the next one for `update()`. */
+  readonly number: NumberAttempt;
+  update(next: NumberAttempt): NumberItemAttempt;
+}
+
 export type AttemptByKind = {
   choice: ChoiceAttempt;
   find: FindAttempt;
   cloze: ClozeAttempt;
   type: TypeAttempt;
   label: LabelAttempt;
+  number: NumberItemAttempt;
 };
 
 export type QuestionAttempt<K extends QuestionKind = QuestionKind> = AttemptByKind[K];
@@ -250,6 +268,7 @@ export interface CatalogOptions {
 export type KeyTarget =
   | { readonly kind: 'authored'; readonly lessonId: string; readonly questionId: string }
   | { readonly kind: 'drill'; readonly passageId: string; readonly wordIndex: number }
+  | { readonly kind: 'number'; readonly presetId: string }
   | { readonly kind: 'warmup'; readonly wordId: string };
 
 export interface DerivedOptions {
@@ -277,9 +296,10 @@ export interface QuestionCatalog {
   readonly activeKeys: ReadonlySet<string>;
   isActiveKey(key: string): boolean;
 
-  /** Canonical persisted key for an authored, Drill Passage, or Warm-Up target. */
+  /** Canonical persisted key for an authored, Drill Passage, number, or Warm-Up target. */
   keyOf(target: KeyTarget): string;
   authoredKeys(lessonId: string): readonly string[];
+  /** Keys practised outside the quiz that count for the lesson: Drill Passage words, or its numbers. */
   drillKeysForLesson(lessonId: string): readonly string[];
 
   /** Question generation for Practice Sessions. */
@@ -295,7 +315,7 @@ export interface QuestionCatalog {
   ): Item;
   wordItem(word: VocabWord, locale: Exclude<Locale, 'ar'>, options?: { readonly rng?: Rng }): Item<AskedChoice>;
 
-  /** Resolves any authored, derived, label, or Drill Passage key back into an Item. */
+  /** Resolves any authored, derived, label, Drill Passage, or number key back into an Item. */
   resolve(key: string, context?: ResolveContext): Item | undefined;
 
   /** Queue helpers using the catalog's RNG by default. */

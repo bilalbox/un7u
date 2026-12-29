@@ -1,6 +1,5 @@
 /**
  * Deep Practice Session module (plain TypeScript, zero Svelte runes):
- * - Shared RetryQueue state machine used by both Practice Session and Warm-Up
  * - Curriculum-injected session builders (zero global curriculum coupling)
  * - Mode presentation descriptors (title, empty/done notes, backRoute, end actions)
  * - Cached per-item localized content loading and QuestionAttempt answer localization
@@ -17,8 +16,10 @@ import { appCurriculum, type Curriculum } from './curriculum';
 import type { HelpLocale } from './display';
 import { loadIndex, loadPassageIndex, searchExamples } from './examples';
 import type { Fade } from './irab';
+import { drillPool, isOpenDrillWord, type PooledPassage } from './passage-pool';
 import { PASS, type LearnerProgress, type ProgressSnapshot } from './progress';
 import type { AskedChoice, AttemptResult, Item, QuestionAttempt, Rng } from './question';
+import { createRetryQueue, type RetryQueue } from './retry-queue';
 import { HOME_ROUTE, type Route, type SessionMode } from './route';
 
 export type { SessionMode };
@@ -30,68 +31,6 @@ const PER_PASSAGE = 4;
 
 /** Threshold above which a full verse/hadith translation starts collapsed in the quiz result panel. */
 export const LONG_TRANSLATION = 280;
-
-// ---------------------------------------------------------------- shared retry queue
-
-export interface RetryQueue<T> {
-  readonly queue: readonly T[];
-  readonly total: number;
-  readonly at: number;
-  readonly current: T | undefined;
-  readonly firstTry: number;
-  readonly answered: boolean;
-  readonly lastCorrect: boolean | null;
-  readonly isRetry: boolean;
-  readonly solved: number;
-  readonly done: boolean;
-  readonly isLast: boolean;
-  record(correct: boolean): RetryQueue<T>;
-  advance(): RetryQueue<T>;
-}
-
-function makeRetryQueue<T>(
-  queue: readonly T[],
-  total: number,
-  at: number,
-  firstTry: number,
-  answered: boolean,
-  lastCorrect: boolean | null,
-): RetryQueue<T> {
-  const isRetry = at >= total;
-  const solved = at - (queue.length - total) + (answered ? 1 : 0);
-  const current = queue[at];
-  const done = at >= queue.length;
-  const isLast = at + 1 >= queue.length;
-
-  const self: RetryQueue<T> = {
-    queue,
-    total,
-    at,
-    current,
-    firstTry,
-    answered,
-    lastCorrect,
-    isRetry,
-    solved,
-    done,
-    isLast,
-    record(correct: boolean) {
-      if (answered || current === undefined) return self;
-      const nextQueue = correct ? queue : [...queue, current];
-      const nextFirstTry = !isRetry && correct ? firstTry + 1 : firstTry;
-      return makeRetryQueue(nextQueue, total, at, nextFirstTry, true, correct);
-    },
-    advance() {
-      if (done) return self;
-      return makeRetryQueue(queue, total, at + 1, firstTry, false, null);
-    },
-  };
-  return self;
-}
-
-export function createRetryQueue<T>(items: readonly T[]): RetryQueue<T> {
-  return makeRetryQueue([...items], items.length, 0, 0, false, null);
-}
 
 // ---------------------------------------------------------------- session builders
 
@@ -150,13 +89,8 @@ export function buildPracticeQuiz(keys: readonly string[] | null, deps: SessionB
   return catalog.spread(catalog.shuffle(picked, deps.rng).sort((a, b) => rank(a) - rank(b)).slice(0, PRACTICE_SIZE), deps.rng);
 }
 
-const isOpenDrillWord = (word: DrillWord, progress: LearnerProgress, lessonId?: string): boolean =>
-  Boolean(word.role) &&
-  (!lessonId || (word.needs?.includes(lessonId) ?? false)) &&
-  progress.missingFor(word).length === 0;
-
 function packOpenDrillPassages(
-  pool: readonly { collection: Collection; passage: Passage }[],
+  pool: readonly PooledPassage[],
   deps: SessionBuildDeps,
   lessonId?: string,
 ): Item[] {
@@ -208,15 +142,9 @@ export function openLessonDrillCount(
   progress: LearnerProgress,
   curriculum: Pick<Curriculum, 'drills'> = appCurriculum,
 ): number {
-  let count = 0;
-  for (const list of Object.values(curriculum.drills)) {
-    for (const passage of list) {
-      for (const w of passage.words) {
-        if (isOpenDrillWord(w, progress, lesson.id)) count++;
-      }
-    }
-  }
-  return count;
+  return drillPool(curriculum.drills)
+    .flatMap(({ passage }) => passage.words)
+    .filter((w) => isOpenDrillWord(w, progress, lesson.id)).length;
 }
 
 /** Whether a lesson has unlocked Drill Passage words worth practising to raise Mastery. */
@@ -231,17 +159,13 @@ export function canDrillLesson(
 
 export function buildDrillQuiz(collection: Collection, deps: SessionBuildDeps): Item[] {
   const { drills } = deps.curriculum ?? appCurriculum;
-  const pool = drills[collection].map((passage) => ({ collection, passage }));
-  return packOpenDrillPassages(pool, deps);
+  return packOpenDrillPassages(drillPool(drills, collection), deps);
 }
 
 /** Builds up to DRILL_SIZE (10) i'rab items from unlocked Drill Passage words needing `lesson`. */
 export function buildLessonDrill(lesson: Lesson, deps: SessionBuildDeps): Item[] {
   const { drills } = deps.curriculum ?? appCurriculum;
-  const pool = (Object.entries(drills) as [Collection, readonly Passage[]][]).flatMap(([collection, list]) =>
-    list.map((passage) => ({ collection, passage })),
-  );
-  return packOpenDrillPassages(pool, deps, lesson.id);
+  return packOpenDrillPassages(drillPool(drills), deps, lesson.id);
 }
 
 export function buildFreeDrill(
@@ -254,10 +178,7 @@ export function buildFreeDrill(
   const levelOf = fadeOf(deps);
   const rng = deps.rng ?? Math.random;
   const wanted = from === 'found' && ids ? new Set(ids) : null;
-  const pool = (Object.entries(drills) as [Collection, readonly Passage[]][])
-    .filter(([collection]) => from === 'found' || from === collection)
-    .flatMap(([collection, list]) => list.map((passage) => ({ collection, passage })))
-    .filter(({ passage }) => !wanted || wanted.has(passage.id));
+  const pool = drillPool(drills, from === 'found' ? undefined : from).filter(({ passage }) => !wanted || wanted.has(passage.id));
 
   const items: Item[] = [];
   for (const { collection, passage } of catalog.shuffle(pool, rng)) {

@@ -12,6 +12,8 @@
   import Labels from './Labels.svelte';
   import Marked from './Marked.svelte';
   import Mixed from './Mixed.svelte';
+  import NumberAudit from './NumberAudit.svelte';
+  import NumberBuild from './NumberBuild.svelte';
   import Studied from './Studied.svelte';
 
   /**
@@ -37,14 +39,14 @@
     const justAnswered = !base.answered && next.answered;
     base = next;
     if (justAnswered) {
-      progress.record({ type: 'hint', hint: attempt.way });
+      if (attempt.way) progress.record({ type: 'hint', hint: attempt.way });
       onanswer(next);
     }
   }
 </script>
 
 {#snippet how()}
-  {#if !attempt.answered}<HowTo way={attempt.way} />{/if}
+  {#if !attempt.answered && attempt.way}<HowTo way={attempt.way} />{/if}
 {/snippet}
 
 {#snippet source()}
@@ -69,11 +71,17 @@
 {/snippet}
 
 <!-- Named by what is asked, or by how to answer where the text itself is the question. -->
-<div class="question" role="group" aria-label={prompt || ui.how[attempt.way]} tabindex="-1" {@attach arrive}>
+<div class="question" role="group" aria-label={prompt || (attempt.way ? ui.how[attempt.way] : ui.numbers.title)} tabindex="-1" {@attach arrive}>
 {#if attempt.kind === 'label'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {@render how()}
   <Labels {attempt} oncommit={commit} />
+{:else if attempt.kind === 'number'}
+  {#if attempt.number.kind === 'build'}
+    <NumberBuild attempt={attempt.number} onpick={(next) => commit(attempt.update(next))} oninspect={(next) => commit(attempt.update(next))} />
+  {:else}
+    <NumberAudit attempt={attempt.number} onupdate={(next) => commit(attempt.update(next))} />
+  {/if}
 {:else if attempt.kind === 'choice'}
   <h2 dir={dirOf(prompt)}><Mixed text={prompt} /></h2>
   {#if attempt.sentence}<Marked text={attempt.sentence} quran={attempt.quran} />{/if}

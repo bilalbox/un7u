@@ -308,6 +308,11 @@ a {
   background: var(--tint);
   color: var(--muted);
 }
+.missed {
+  background: var(--wrong-tint) !important;
+  box-shadow: inset 0 0 0 1.5px var(--wrong) !important;
+  color: var(--wrong) !important;
+}
 .button.quiet {
   background: none;
   color: var(--ink);

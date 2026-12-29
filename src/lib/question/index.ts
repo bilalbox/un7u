@@ -2,7 +2,7 @@
  * Deep Question & Attempt module:
  * - `createQuestionCatalog`: owns all question generation, key minting, active-key
  *   enumeration, resolution, queue spreading, and plain-text extraction.
- * - `createAttempt`: runs immutable interactive Question Attempts across all 5 kinds
+ * - `createAttempt`: runs immutable interactive Question Attempts across all 6 kinds
  *   with stable shuffle order across mid-question Help Language switches.
  */
 export { createAttempt } from './attempt';
@@ -11,6 +11,7 @@ export type {
   AskedChoice,
   AskedFind,
   AskedLabel,
+  AskedNumber,
   AskedQuestion,
   AttemptByKind,
   AttemptOptions,
@@ -34,6 +35,7 @@ export type {
   LabelOptionView,
   LabelWordView,
   LevelOf,
+  NumberItemAttempt,
   PromptKey,
   QuestionAttempt,
   QuestionCatalog,

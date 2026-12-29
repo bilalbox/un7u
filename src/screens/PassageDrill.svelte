@@ -15,6 +15,7 @@
   import type { Fade } from '../lib/irab';
   import {
     createPassageDrillSession,
+    passageScore,
     type AuditAttempt,
     type PassageAttempt,
     type PassageDrillSession,
@@ -54,7 +55,8 @@
   let attempt = $state.raw<PassageAttempt | null>(untrack(() => session.attempt));
   let fadeOverride = $state<Fade | null>(null);
 
-  const activeFade = $derived<Fade>(fadeOverride ?? session.defaultFade);
+  const activeFade = $derived<Fade>(fadeOverride ?? session.queue.current?.fade ?? 0);
+  const score = $derived(passageScore(session));
   const shownAttempt = $derived(attempt ? attempt.withFade(activeFade) : null);
   const backRoute = $derived<Route>(lesson ? { name: 'lesson', id: lesson.id } : { name: 'drills' });
   const backLabel = $derived(lesson ? ui.backToLesson : ui.passageDrill.backToDrills);
@@ -72,7 +74,7 @@
   function onTapePick(next: TapeAttempt) {
     attempt = next;
     if (next.finished) {
-      session = session.commitPassage(next);
+      session = session.commit(next);
     }
   }
 
@@ -83,7 +85,7 @@
   function onAuditUpdate(next: AuditAttempt) {
     attempt = next;
     if (next.resolved) {
-      session = session.commitPassage(next);
+      session = session.commit(next);
     }
   }
 
@@ -105,21 +107,21 @@
 </script>
 
 <main class="page drill-page">
-  {#if session.total === 0}
+  {#if session.queue.total === 0}
     <TopBar done={0} total={1} back={backRoute} />
     <h1 dir={dirOf(title)} tabindex="-1" {@attach arrive}><Mixed text={title} /></h1>
     <p class="note">{lesson ? ui.lessonDrillLocked : ui.drillsLocked}</p>
     <a class="button" href={href(backRoute)}>{backLabel}</a>
-  {:else if !session.done && shownAttempt}
+  {:else if !session.queue.done && shownAttempt}
     <TopBar
-      done={session.index + (shownAttempt.kind === 'tape' ? Number(shownAttempt.finished) : Number(shownAttempt.resolved))}
-      total={session.total}
+      done={session.queue.solved}
+      total={session.queue.total}
       back={backRoute}
     >
       {#snippet trailing()}
         <div class="right-meta">
-          {#if session.askedTotal > 0}
-            <span class="credit" aria-label={ui.scoreLabel}><bdi dir="ltr">+{digits(session.cleanTotal)}</bdi></span>
+          {#if score.asked > 0}
+            <span class="credit" aria-label={ui.scoreLabel}><bdi dir="ltr">+{digits(score.clean)}</bdi></span>
           {/if}
           <button
             type="button"
@@ -137,7 +139,7 @@
       <DrillStyleBar value={style} onselect={switchLessonStyle} />
     {/if}
 
-    {#key session.index}
+    {#key session.queue.at}
       {#if shownAttempt.kind === 'tape'}
         <FormulaTape
           attempt={shownAttempt}
@@ -159,8 +161,8 @@
     {#if lesson}
       <DrillStyleBar value={style} onselect={switchLessonStyle} />
     {/if}
-      {#if session.askedTotal > 0}
-        <p class="score">{ui.score(digits(session.cleanTotal), digits(session.askedTotal))}</p>
+      {#if score.asked > 0}
+        <p class="score">{ui.score(digits(score.clean), digits(score.asked))}</p>
         <p>{ui.scoreLabel}</p>
       {/if}
       <p class="note">

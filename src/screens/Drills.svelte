@@ -3,7 +3,7 @@
   import Mixed from '../components/Mixed.svelte';
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import type { Collection } from '../content/types';
-  import { numberDrillOverview } from '../lib/numbers';
+  import { numberDrillOverview } from '../lib/number-session';
   import { progress } from '../lib/progress.svelte';
   import { href, type DrillStyle } from '../lib/route';
   import { dirOf } from '../lib/text';

@@ -3,9 +3,9 @@
 A minimal, offline-first PWA for learning Arabic grammar, in Arabic or with
 English or Indonesian explanations. It opens with a
 unit of simple sentences, examples first, then follows the chapter order of *al-Ājurrūmiyyah* (with
-definite and indefinite nouns, and inflected and fixed words, brought forward), and ends with a unit on
-sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*: 51 short lessons in 9 units, 394 examples
-parsed word by word (including 102 closing Qur'an and hadith examples), and 604 written questions, plus i'rab practice generated from the examples. A
+definite and indefinite nouns, and inflected and fixed words, brought forward), then a unit on
+sentences and phrases after Ibn Hishām's *Qawāʿid al-Iʿrāb*, and one on numbers: 52 short lessons in 10 units, 401 examples
+parsed word by word (including 104 closing Qur'an and hadith examples), and 614 written questions, plus i'rab practice generated from the examples. A
 separate section drills i'rab on 262 passages from the Qur'an, hadith, and proverbs and wise sayings
 (895 words asked).
 

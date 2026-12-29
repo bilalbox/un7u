@@ -5,7 +5,6 @@ import { openLearnerProgress } from '../src/lib/progress';
 import { createAttempt } from '../src/lib/question';
 import {
   buildLessonDrill,
-  createRetryQueue,
   createWarmUpSession,
   openLessonDrillCount,
   openPracticeSession,
@@ -14,6 +13,7 @@ import { isKnown, vocabulary } from '../src/lib/words';
 import { wholePercent } from '../src/ui';
 
 const { catalog } = appCurriculum;
+import { createRetryQueue } from '../src/lib/retry-queue';
 
 describe('RetryQueue state machine', () => {
   it('tracks solved count, first-try score, and re-queues misses including repeated misses', () => {

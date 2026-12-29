@@ -1,4 +1,5 @@
 import type { Locale } from '../content/types';
+import type { NumberSpec } from '../lib/numbers';
 import type { QuestionPrompt } from '../lib/question';
 import { shownLocale } from '../lib/display.svelte';
 import { ar } from './ar';
@@ -33,6 +34,17 @@ export function resolvePrompt(prompt: QuestionPrompt | null, strings: Strings = 
 /** A number in the digits of the language shown now. */
 export const digits = (n: number): string =>
   n.toLocaleString(shownLocale() === 'ar' ? 'ar-EG' : 'en', { useGrouping: false });
+
+/** What a number drill asks for. In Arabic the noun is named as it is listed, so as not to give away its form. */
+export function numberPrompt({ value, noun, mode, order }: NumberSpec): string {
+  const n = digits(value);
+  if (mode === 'year-sana') return ui.numbers.promptYearSana(n);
+  if (mode === 'year-aam') return ui.numbers.promptYearAam(n);
+  const locale = shownLocale();
+  const one = value === 1 || mode === 'ordinal';
+  const name = locale === 'ar' ? noun.label : (one ? noun.gloss : noun.pluralGloss)[locale];
+  return mode === 'ordinal' ? ui.numbers.promptOrdinal(n, name) : ui.numbers.promptCardinal(n, name, order);
+}
 
 /** A share from 0 to 1 as whole percent: any start shows, and 100% only when it is full. */
 export const wholePercent = (share: number): number =>

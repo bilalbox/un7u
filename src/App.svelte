@@ -8,7 +8,6 @@
   import Drills from './screens/Drills.svelte';
   import Examples from './screens/Examples.svelte';
   import Home from './screens/Home.svelte';
-  import { NUMBERS_LESSON_ID } from './lib/numbers';
   import Lesson from './screens/Lesson.svelte';
   import NumberDrill from './screens/NumberDrill.svelte';
   import PassageDrill from './screens/PassageDrill.svelte';
@@ -92,8 +91,6 @@
     <NumberDrill mode="drill" />
   {:else if at.name === 'try-numbers'}
     <NumberDrill mode="free" />
-  {:else if at.name === 'quiz' && at.id === NUMBERS_LESSON_ID}
-    <NumberDrill mode="quiz" />
   {:else if at.name === 'lesson-drill' && lesson && (at.style === 'tape' || at.style === 'audit')}
     <PassageDrill style={at.style} {lesson} />
   {:else if sessionMode}

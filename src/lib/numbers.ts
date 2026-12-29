@@ -1,27 +1,19 @@
 /**
- * Deep Arabic Numbers & Counting module (`العدد والمعدود`).
- * Plain TypeScript, zero Svelte runes, zero DOM:
- * - Deterministic generator `composeNumber()` covering 0–999,999, cardinal,
- *   `سَنَة` / `عَام` years, ordinals, and descending/ascending reading orders
- * - Immutable `NumberBuildAttempt` (Tap Build) and `NumberAuditAttempt` (Spot Error)
- * - Alternating `createNumberSession()` with retry queue, Leitner ranking, and
- *   `quiz` completion for Lesson `adad` (`52-adad`) over IndexedDB v1 `questions`
+ * The grammar of Arabic numbers and what they count (`العدد والمعدود`), in plain TypeScript.
+ * `composeNumber()` words any number from 0 to 999,999, a year, or an ordinal, and gives
+ * for each word its i'rab and the wrong forms worth telling it from.
+ *
+ * «أَلْف» is counted by the same rule as any other noun, so 103,000 is made as 103 books is.
+ * The drills over these numbers are in `number-attempt.ts` and `number-session.ts`.
  *
  * All genitive terms use Kufan `خفض` (never `جر`).
  */
-import type { LearnerProgress } from './progress';
-import { PASS } from './progress';
-import { shuffle } from './question/markup';
-import type { Rng } from './question/types';
-import { createRetryQueue, type RetryQueue } from './session';
 
 export type CaseState = 'raf' | 'nasb' | 'khafd';
 export type Gender = 'm' | 'f';
 export type NumberMode = 'cardinal' | 'year-sana' | 'year-aam' | 'ordinal';
 export type ReadingOrder = 'descending' | 'ascending';
 export type Polarity = 'agree' | 'oppose' | 'neutral' | 'chameleon-agree' | 'chameleon-oppose' | 'noun';
-export type NumberQuestionKind = 'build' | 'audit';
-export type NumberSessionMode = 'drill' | 'free' | 'quiz';
 
 export interface CountedNoun {
   readonly id: string;
@@ -30,6 +22,8 @@ export interface CountedNoun {
   readonly singular: Record<CaseState, string>;
   readonly dual: Record<CaseState, string>;
   readonly plural: Record<CaseState, string>;
+  /** Sign of the plural in خفض when it is not a visible كسرة (diptotes such as دَرَاهِم). */
+  readonly pluralKhafdSign?: string;
   readonly gloss: { readonly en: string; readonly id: string };
   readonly pluralGloss: { readonly en: string; readonly id: string };
   /** True when the plural surface looks opposite to singular gender (e.g. أَيَّام, جُنَيْهَات). */
@@ -76,74 +70,9 @@ export interface ComposedNumber {
     | 'ordinalConj';
 }
 
-export interface NumberDrillPreset {
-  /** Stable key suffix persisted as `num/<id>`. Never renumber. */
-  readonly id: string;
-  readonly spec: NumberSpec;
-}
-
-export interface NumberBuildAttempt {
-  readonly kind: 'build';
-  readonly key: string;
-  readonly spec: NumberSpec;
-  readonly composed: ComposedNumber;
-  readonly slotPos: number;
-  readonly choices: readonly string[];
-  readonly missed: boolean;
-  readonly finished: boolean;
-  readonly inspectIndex: number;
-  pick(value: string): { readonly next: NumberBuildAttempt; readonly hit: boolean };
-  inspect(index: number): NumberBuildAttempt;
-}
-
-export interface NumberAuditTokenView {
-  readonly id: string;
-  readonly shown: string;
-  readonly right: string;
-  readonly wrong: boolean;
-  readonly hit: boolean;
-  readonly dim: boolean;
-  readonly irab: string;
-}
-
-export interface NumberAuditAttempt {
-  readonly kind: 'audit';
-  readonly key: string;
-  readonly spec: NumberSpec;
-  readonly composed: ComposedNumber;
-  readonly tokens: readonly NumberAuditTokenView[];
-  readonly errorCount: number;
-  readonly missed: boolean;
-  readonly resolved: boolean;
-  readonly wrongAllRight: boolean;
-  tapToken(index: number): { readonly next: NumberAuditAttempt; readonly hit: boolean };
-  tapAllRight(): { readonly next: NumberAuditAttempt; readonly hit: boolean; readonly autoAdvance?: boolean };
-}
-
-export type NumberAttempt = NumberBuildAttempt | NumberAuditAttempt;
-
-export interface NumberQueueEntry {
-  readonly preset: NumberDrillPreset;
-  readonly kind: NumberQuestionKind;
-  readonly seed: number;
-}
-
-export interface NumberSession {
-  readonly mode: NumberSessionMode;
-  readonly queue: RetryQueue<NumberQueueEntry>;
-  readonly currentAttempt: NumberAttempt | null;
-  readonly passed: boolean;
-  readonly share: number;
-  commitAttempt(attempt: NumberAttempt): NumberSession;
-  advance(): NumberSession;
-  restart(): NumberSession;
-}
-
-export interface NumberOverview {
-  readonly unlocked: boolean;
-  readonly answered: number;
-  readonly total: number;
-}
+/** What each mode can word; `composeNumber()` keeps to it. */
+export const numberRange = (mode: NumberMode): { readonly min: number; readonly max: number } =>
+  mode === 'ordinal' ? { min: 1, max: 99 } : { min: 0, max: 999_999 };
 
 // ---------------------------------------------------------------- curated noun deck
 
@@ -186,6 +115,7 @@ export const NUMBER_NOUNS: readonly CountedNoun[] = [
     singular: { raf: 'لَيْلَةٌ', nasb: 'لَيْلَةً', khafd: 'لَيْلَةٍ' },
     dual: { raf: 'لَيْلَتَانِ', nasb: 'لَيْلَتَيْنِ', khafd: 'لَيْلَتَيْنِ' },
     plural: { raf: 'لَيَالٍ', nasb: 'لَيَالِيَ', khafd: 'لَيَالٍ' },
+    pluralKhafdSign: 'الفتحة المقدرة على الياء المحذوفة لأنه لا ينصرف',
     gloss: { en: 'night', id: 'malam' },
     pluralGloss: { en: 'nights', id: 'malam' },
     trap: true,
@@ -208,26 +138,28 @@ export const NUMBER_NOUNS: readonly CountedNoun[] = [
     singular: { raf: 'دِرْهَمٌ', nasb: 'دِرْهَمًا', khafd: 'دِرْهَمٍ' },
     dual: { raf: 'دِرْهَمَانِ', nasb: 'دِرْهَمَيْنِ', khafd: 'دِرْهَمَيْنِ' },
     plural: { raf: 'دَرَاهِمُ', nasb: 'دَرَاهِمَ', khafd: 'دَرَاهِمَ' },
+    pluralKhafdSign: 'الفتحة لأنه لا ينصرف',
     gloss: { en: 'dirham', id: 'dirham' },
     pluralGloss: { en: 'dirhams', id: 'dirham' },
   },
 ];
 
 export const QUICK_NUMBERS = [1, 2, 3, 8, 10, 12, 17, 23, 300, 1417, 2026] as const;
-export const NUMBERS_LESSON_ID = 'adad';
-const SESSION_SIZE = 10;
 
-// ---------------------------------------------------------------- internals
+// ---------------------------------------------------------------- words and their signs
+
+/** A word and the sign it shows. */
+interface Form {
+  readonly text: string;
+  readonly sign: string;
+}
 
 const STATE_AR: Record<CaseState, string> = { raf: 'مرفوع', nasb: 'منصوب', khafd: 'مخفوض' };
 const PLACE_AR: Record<CaseState, string> = { raf: 'رفع', nasb: 'نصب', khafd: 'خفض' };
-const MARK_AR: Record<CaseState, string> = {
-  raf: 'الضمة الظاهرة',
-  nasb: 'الفتحة الظاهرة',
-  khafd: 'الكسرة الظاهرة',
-};
-const MARK_END: Record<CaseState, string> = { raf: 'ُ', nasb: 'َ', khafd: 'ِ' };
-const TANWIN_END: Record<CaseState, string> = { raf: 'ٌ', nasb: 'ًا', khafd: 'ٍ' };
+const SIGN_OF: Record<CaseState, string> = { raf: 'رفعه', nasb: 'نصبه', khafd: 'خفضه' };
+const VOWEL_AR: Record<CaseState, string> = { raf: 'الضمة', nasb: 'الفتحة', khafd: 'الكسرة' };
+const MARK_END: Record<CaseState, string> = { raf: '\u064f', nasb: '\u064e', khafd: '\u0650' };
+const TANWIN_END: Record<CaseState, string> = { raf: '\u064c', nasb: '\u064b\u0627', khafd: '\u064d' };
 
 const UNIT_STEM_M: Readonly<Record<number, string>> = {
   3: 'ثَلَاث',
@@ -236,6 +168,7 @@ const UNIT_STEM_M: Readonly<Record<number, string>> = {
   6: 'سِتّ',
   7: 'سَبْع',
   9: 'تِسْع',
+  10: 'عَشْر',
 };
 const UNIT_STEM_F: Readonly<Record<number, string>> = {
   3: 'ثَلَاثَة',
@@ -245,6 +178,7 @@ const UNIT_STEM_F: Readonly<Record<number, string>> = {
   7: 'سَبْعَة',
   8: 'ثَمَانِيَة',
   9: 'تِسْعَة',
+  10: 'عَشَرَة',
 };
 const TENS_STEM: Readonly<Record<number, string>> = {
   2: 'عِشْر',
@@ -304,852 +238,425 @@ const TEEN_ORD_F: Readonly<Record<number, string>> = {
 };
 
 const flip = (g: Gender): Gender => (g === 'm' ? 'f' : 'm');
-const withWa = (text: string): string => `وَ${text}`;
 const otherState = (s: CaseState): CaseState => (s === 'raf' ? 'nasb' : 'raf');
-const tenWord = (g: Gender): string => (g === 'm' ? 'عَشَرَ' : 'عَشْرَةَ');
-const tensWord = (t: number, state: CaseState): string => `${TENS_STEM[t]!}${state === 'raf' ? 'ُونَ' : 'ِينَ'}`;
+const visible = (state: CaseState): string => `${VOWEL_AR[state]} الظاهرة`;
+const hidden = (state: CaseState, on: string): string => `${VOWEL_AR[state]} المقدرة على ${on}`;
+const dualSign = (state: CaseState, kind: string): string => `${state === 'raf' ? 'الألف' : 'الياء'} لأنه ${kind}`;
 
-function unitForm(n: number, formGender: Gender, state: CaseState, tanwin: boolean): string {
-  if (n === 1) {
-    const base = formGender === 'm' ? 'وَاحِد' : 'وَاحِدَة';
-    const ending = tanwin ? (state === 'nasb' && formGender === 'f' ? 'ً' : TANWIN_END[state]) : MARK_END[state];
-    return base + ending;
-  }
+/** A stem with its vowel, or with تنوين when nothing follows it closely. */
+function ended(stem: string, state: CaseState, bound: boolean): string {
+  if (bound) return stem + MARK_END[state];
+  return stem + (state === 'nasb' && stem.endsWith('ة') ? '\u064b' : TANWIN_END[state]);
+}
+
+/** The form of a noun before what it is مضاف to: no تنوين, and no ن of the dual. */
+const construct = (text: string): string =>
+  text
+    .replace(/\u064b\u0627?$/, '\u064e')
+    .replace(/\u064c$/, '\u064f')
+    .replace(/\u064d$/, '\u0650')
+    .replace(/ن\u0650$/, '');
+
+/** The noun with «ال»: no تنوين, and شدة on a sun letter. */
+const definite = (text: string): string =>
+  `ال${construct(text).replace(/^([تثدذرزسشصضطظلن][\u064e-\u0650])(?!\u0651)/, '$1\u0651')}`;
+
+/** 1–10; `gender` is that of the form itself. */
+function unitForm(n: number, gender: Gender, state: CaseState, bound: boolean): Form {
+  if (n === 1) return { text: ended(gender === 'm' ? 'وَاحِد' : 'وَاحِدَة', state, bound), sign: visible(state) };
   if (n === 2) {
-    if (formGender === 'm') return state === 'raf' ? 'اثْنَانِ' : 'اثْنَيْنِ';
-    return state === 'raf' ? 'اثْنَتَانِ' : 'اثْنَتَيْنِ';
+    const stem = gender === 'm' ? 'اثْن' : 'اثْنَت';
+    return { text: stem + (state === 'raf' ? 'َانِ' : 'َيْنِ'), sign: dualSign(state, 'ملحق بالمثنى') };
   }
-  if (n === 8 && formGender === 'm') {
-    if (!tanwin) return state === 'nasb' ? 'ثَمَانِيَ' : 'ثَمَانِي';
-    return state === 'nasb' ? 'ثَمَانِيًا' : 'ثَمَانٍ';
+  if (n === 8 && gender === 'm') {
+    if (state === 'nasb') return { text: bound ? 'ثَمَانِيَ' : 'ثَمَانِيًا', sign: visible(state) };
+    // It keeps its ي before a noun, and drops it otherwise.
+    return bound ? { text: 'ثَمَانِي', sign: hidden(state, 'الياء') } : { text: 'ثَمَانٍ', sign: hidden(state, 'الياء المحذوفة') };
   }
-  const stem = formGender === 'm' ? UNIT_STEM_M[n]! : UNIT_STEM_F[n]!;
-  if (tanwin) {
-    return stem + (state === 'nasb' && formGender === 'f' ? 'ً' : TANWIN_END[state]);
-  }
-  return stem + MARK_END[state];
+  return { text: ended((gender === 'm' ? UNIT_STEM_M : UNIT_STEM_F)[n]!, state, bound), sign: visible(state) };
 }
 
-function unitCompound(n: number, formGender: Gender): string {
-  if (n === 8 && formGender === 'm') return 'ثَمَانِيَ';
-  return `${(formGender === 'm' ? UNIT_STEM_M[n] : UNIT_STEM_F[n])!}َ`;
-}
-
-function hundredWord(h: number, state: CaseState, construct: boolean): string {
-  if (h === 1) return construct ? `مِئَة${MARK_END[state]}` : `مِئَة${state === 'nasb' ? 'ً' : TANWIN_END[state]}`;
-  if (h === 2) return construct ? (state === 'raf' ? 'مِئَتَا' : 'مِئَتَي') : state === 'raf' ? 'مِئَتَانِ' : 'مِئَتَيْنِ';
-  const unit = h === 8 ? (state === 'nasb' ? 'ثَمَانِيَ' : 'ثَمَانِي') : `${UNIT_STEM_M[h]!}${MARK_END[state]}`;
-  return `${unit}${construct ? 'مِئَةِ' : 'مِئَةٍ'}`;
-}
-
-function distinctOptions(right: string, candidates: readonly string[], limit = 3): readonly string[] {
-  const out = [right];
-  for (const c of candidates) {
-    if (out.length >= limit) break;
-    if (c && c !== right && !out.includes(c)) out.push(c);
-  }
-  return out;
-}
-
-function roleLabel(state: CaseState, isFirst: boolean, mode: NumberMode): string {
-  if (mode === 'year-sana' || mode === 'year-aam') return isFirst ? 'مضاف إليه' : 'معطوف';
-  if (!isFirst) return 'معطوف';
-  return state === 'raf' ? 'مبتدأ مؤخر' : state === 'nasb' ? 'مفعول به' : 'اسم مخفوض';
-}
-
-function caseDesc(role: string, state: CaseState, built: boolean, sign?: string): string {
-  if (built) return `${role}، مبني على الفتح في محل ${PLACE_AR[state]}`;
-  return `${role} ${STATE_AR[state]}، وعلامة ${state === 'raf' ? 'رفعه' : state === 'nasb' ? 'نصبه' : 'خفضه'} ${sign ?? MARK_AR[state]}`;
-}
-
-function composeSmallBlock(
-  n: number,
-  nounGender: Gender,
-  state: CaseState,
-  isFirst: boolean,
-  governsNoun: boolean,
-  mode: NumberMode,
-  prefixWa: boolean,
-): NumberToken {
-  const role = roleLabel(state, isFirst, mode);
-  const wrap = (s: string) => (prefixWa ? withWa(s) : s);
-
-  if (n >= 1 && n <= 10) {
-    const formGender = n <= 2 ? nounGender : flip(nounGender);
-    const polarity: Polarity = n <= 2 ? 'agree' : n === 10 ? 'chameleon-oppose' : 'oppose';
-    const tanwin = !governsNoun || n <= 2;
-    const raw = unitForm(n, formGender, state, tanwin);
-    const opp = unitForm(n, flip(formGender), state, tanwin);
-    const wrongCase = unitForm(n, formGender, otherState(state), tanwin);
-    const text =
-      n === 10
-        ? `${formGender === 'f' ? 'عَشَرَة' : 'عَشْر'}${governsNoun ? MARK_END[state] : state === 'nasb' && formGender === 'f' ? 'ً' : TANWIN_END[state]}`
-        : raw;
-    const altTen =
-      n === 10
-        ? `${formGender === 'f' ? 'عَشْر' : 'عَشَرَة'}${governsNoun ? MARK_END[state] : state === 'nasb' && formGender === 'f' ? 'ً' : TANWIN_END[state]}`
-        : opp;
-    const sign =
-      n === 2
-        ? state === 'raf'
-          ? 'الألف (ملحق بالمثنى)'
-          : 'الياء (ملحق بالمثنى)'
-        : n === 8 && formGender === 'm' && state !== 'nasb'
-          ? state === 'raf'
-            ? 'الضمة المقدرة على الياء'
-            : 'الكسرة المقدرة على الياء'
-          : MARK_AR[state];
-    return {
-      id: `small-${n}`,
-      text: wrap(text),
-      role,
-      state,
-      built: false,
-      polarity,
-      governsNoun,
-      irab: `${caseDesc(role, state, false, sign)}${governsNoun && n >= 3 ? '، وهو مضاف' : ''}`,
-      contrasts: distinctOptions(wrap(text), [wrap(altTen), wrap(wrongCase)]),
-    };
-  }
-
-  if (n === 11) {
-    const text = nounGender === 'm' ? 'أَحَدَ عَشَرَ' : 'إِحْدَى عَشْرَةَ';
-    const wrongGender = nounGender === 'm' ? 'إِحْدَى عَشْرَةَ' : 'أَحَدَ عَشَرَ';
-    const wrongTen = nounGender === 'm' ? 'أَحَدَ عَشْرَةَ' : 'إِحْدَى عَشَرَ';
-    return {
-      id: 'n-11',
-      text: wrap(text),
-      role,
-      state,
-      built: true,
-      polarity: 'agree',
-      governsNoun,
-      irab: `${role}، عدد مركب مبني على فتح الجزأين في محل ${PLACE_AR[state]}`,
-      contrasts: distinctOptions(wrap(text), [wrap(wrongGender), wrap(wrongTen)]),
-    };
-  }
-
-  if (n === 12) {
-    const first = nounGender === 'm' ? (state === 'raf' ? 'اثْنَا' : 'اثْنَيْ') : state === 'raf' ? 'اثْنَتَا' : 'اثْنَتَيْ';
-    const wrongCase = nounGender === 'm' ? (state === 'raf' ? 'اثْنَيْ' : 'اثْنَا') : state === 'raf' ? 'اثْنَتَيْ' : 'اثْنَتَا';
-    const wrongGender = nounGender === 'm' ? (state === 'raf' ? 'اثْنَتَا' : 'اثْنَتَيْ') : state === 'raf' ? 'اثْنَا' : 'اثْنَيْ';
-    const second = tenWord(nounGender);
-    const text = `${first} ${second}`;
-    return {
-      id: 'n-12',
-      text: wrap(text),
-      role,
-      state,
-      built: false,
-      polarity: 'agree',
-      governsNoun,
-      irab: `الجزء الأول: ${caseDesc(role, state, false, state === 'raf' ? 'الألف (ملحق بالمثنى)' : 'الياء (ملحق بالمثنى)')} وحُذفت النون، والجزء الثاني: مبني على الفتح`,
-      contrasts: distinctOptions(wrap(text), [wrap(`${wrongCase} ${second}`), wrap(`${wrongGender} ${second}`)]),
-    };
-  }
-
-  if (n >= 13 && n <= 19) {
-    const u = n - 10;
-    const uGender = flip(nounGender);
-    const first = unitCompound(u, uGender);
-    const second = tenWord(nounGender);
-    const text = `${first} ${second}`;
-    const wrongGender = `${unitCompound(u, nounGender)} ${tenWord(flip(nounGender))}`;
-    const wrongTen = `${first} ${tenWord(flip(nounGender))}`;
-    return {
-      id: `teen-${n}`,
-      text: wrap(text),
-      role,
-      state,
-      built: true,
-      polarity: 'chameleon-agree',
-      governsNoun,
-      irab: `${role}، عدد مركب مبني على فتح الجزأين في محل ${PLACE_AR[state]}`,
-      contrasts: distinctOptions(wrap(text), [wrap(wrongGender), wrap(wrongTen)]),
-    };
-  }
-
-  const tens = Math.floor(n / 10);
-  const unit = n % 10;
-  const tensText = tensWord(tens, state);
-  const tensWrong = tensWord(tens, otherState(state));
-  if (unit === 0) {
-    return {
-      id: `tens-${n}`,
-      text: wrap(tensText),
-      role,
-      state,
-      built: false,
-      polarity: 'neutral',
-      governsNoun,
-      irab: caseDesc(role, state, false, state === 'raf' ? 'الواو (ملحق بجمع المذكر السالم)' : 'الياء (ملحق بجمع المذكر السالم)'),
-      contrasts: distinctOptions(wrap(tensText), [wrap(tensWrong)]),
-    };
-  }
-
-  const uGender = unit <= 2 ? nounGender : flip(nounGender);
-  const unitText = unitForm(unit, uGender, state, true);
-  const wrongUnitGender = unitForm(unit, flip(uGender), state, true);
-  const wrongUnitCase = unitForm(unit, uGender, otherState(state), true);
-  const text = `${unitText} وَ${tensText}`;
+function tensForm(tens: number, state: CaseState): Form {
   return {
-    id: `conj-${n}`,
-    text: wrap(text),
-    role,
-    state,
-    built: false,
-    polarity: unit <= 2 ? 'agree' : 'oppose',
-    governsNoun,
-    irab: `${unitText}: ${caseDesc(role, state, false)}، و${tensText}: معطوف ${STATE_AR[state]} وعلامة ${state === 'raf' ? 'رفعه الواو' : state === 'nasb' ? 'نصبه الياء' : 'خفضه الياء'}`,
-    contrasts: distinctOptions(wrap(text), [wrap(`${wrongUnitGender} وَ${tensText}`), wrap(`${wrongUnitCase} وَ${tensWrong}`)]),
+    text: TENS_STEM[tens]! + (state === 'raf' ? 'ُونَ' : 'ِينَ'),
+    sign: `${state === 'raf' ? 'الواو' : 'الياء'} لأنه ملحق بجمع المذكر السالم`,
   };
 }
 
-function composeHundredsBlock(
-  h: number,
-  state: CaseState,
-  isFirst: boolean,
-  governsNoun: boolean,
-  mode: NumberMode,
-  prefixWa: boolean,
-): NumberToken {
-  const role = roleLabel(state, isFirst, mode);
-  const wrap = (s: string) => (prefixWa ? withWa(s) : s);
-  const text = hundredWord(h, state, governsNoun);
-  const wrong1 = hundredWord(h, state === 'raf' ? 'khafd' : 'raf', governsNoun);
-  const wrong2 = hundredWord(h, state === 'nasb' ? 'khafd' : 'nasb', governsNoun);
-  const irab =
-    h === 1
-      ? `${caseDesc(role, state, false)}${governsNoun ? '، وهو مضاف' : ''}`
-      : h === 2
-        ? `${caseDesc(role, state, false, state === 'raf' ? 'الألف (مثنى)' : 'الياء (مثنى)')}${governsNoun ? '، وحُذفت النون للإضافة' : ''}`
-        : `${role} ${STATE_AR[state]}، و«مِئَة»: مضاف إليه مخفوض بالكسرة`;
+const teenUnit = (n: number, gender: Gender): string =>
+  n === 8 && gender === 'm' ? 'ثَمَانِيَ' : ended((gender === 'm' ? UNIT_STEM_M : UNIT_STEM_F)[n]!, 'nasb', true);
+const teenTen = (gender: Gender): string => (gender === 'm' ? 'عَشَرَ' : 'عَشْرَةَ');
+
+function hundredForm(h: number, state: CaseState, bound: boolean): Form {
+  if (h === 1) return { text: ended('مِئَة', state, bound), sign: visible(state) };
+  if (h === 2) {
+    const text = state === 'raf' ? 'مِئَتَانِ' : 'مِئَتَيْنِ';
+    return { text: bound ? construct(text) : text, sign: dualSign(state, 'مثنى') };
+  }
+  const unit = unitForm(h, 'm', state, true);
+  return { text: unit.text + ended('مِئَة', 'khafd', bound), sign: unit.sign };
+}
+
+/** The ordinal of 1–10; `joined` is for the 1 of 21, 31 and so on. */
+function ordinalForm(n: number, gender: Gender, state: CaseState, joined = false): Form {
+  if (n === 1 && gender === 'f' && !joined) return { text: ORDINAL_STEM_F[1]!, sign: hidden(state, 'الألف') };
+  if (n <= 2 && gender === 'm' && (n === 2 || joined)) {
+    const stem = n === 2 ? ORDINAL_STEM_M[2]! : 'الحَادِي';
+    return state === 'nasb' ? { text: stem + MARK_END.nasb, sign: visible(state) } : { text: stem, sign: hidden(state, 'الياء') };
+  }
+  const stem = n === 1 && joined ? 'الحَادِيَة' : (gender === 'm' ? ORDINAL_STEM_M : ORDINAL_STEM_F)[n]!;
+  return { text: stem + MARK_END[state], sign: visible(state) };
+}
+
+// ---------------------------------------------------------------- i'rab
+
+/** "فاعل مرفوع، وعلامة رفعه الضمة الظاهرة"; اسم مخفوض already names its state. */
+function signed(role: string, state: CaseState, sign: string): string {
+  const named = role.endsWith(STATE_AR[state]) ? role : `${role} ${STATE_AR[state]}`;
+  return `${named}، وعلامة ${SIGN_OF[state]} ${sign}`;
+}
+
+const BOUND = '، وهو مضاف';
+
+// ---------------------------------------------------------------- numbers from their parts
+
+/** A word of the number before it is known what it is in the sentence. */
+interface Draft extends Pick<NumberToken, 'id' | 'text' | 'state' | 'built' | 'polarity' | 'governsNoun'> {
+  /** Its own role, for a word whose number decides it; without one it has the role of the whole. */
+  readonly role?: string;
+  readonly irab: (role: string) => string;
+  readonly wrong: readonly string[];
+}
+
+/** Words that stand together; «و» joins one group to the next. */
+type Group = readonly Draft[];
+
+/** What is counted: a noun of the deck, or «أَلْف» itself. */
+type Counted = Pick<CountedNoun, 'gender' | 'singular' | 'dual' | 'plural' | 'pluralKhafdSign'>;
+
+const THOUSAND: Counted = {
+  gender: 'm',
+  singular: { raf: 'أَلْفٌ', nasb: 'أَلْفًا', khafd: 'أَلْفٍ' },
+  dual: { raf: 'أَلْفَانِ', nasb: 'أَلْفَيْنِ', khafd: 'أَلْفَيْنِ' },
+  plural: { raf: 'آلَافٌ', nasb: 'آلَافًا', khafd: 'آلَافٍ' },
+};
+
+const isOneOrTwo = (n: number): n is 1 | 2 => n === 1 || n === 2;
+
+function smallDraft(n: number, counted: Gender, state: CaseState, bound: boolean): Draft {
+  const base = { state, built: false, governsNoun: bound };
+  if (n <= 10) {
+    const agrees = n <= 2;
+    const gender = agrees ? counted : flip(counted);
+    const form = unitForm(n, gender, state, bound);
+    return {
+      ...base,
+      id: `unit-${n}`,
+      text: form.text,
+      polarity: agrees ? 'agree' : n === 10 ? 'chameleon-oppose' : 'oppose',
+      irab: (role) => signed(role, state, form.sign) + (bound ? BOUND : ''),
+      wrong: [unitForm(n, flip(gender), state, bound).text, unitForm(n, gender, otherState(state), bound).text],
+    };
+  }
+  if (n === 12) {
+    const first = (g: Gender, s: CaseState) => construct(unitForm(2, g, s, false).text);
+    const ten = teenTen(counted);
+    return {
+      ...base,
+      id: 'teen-12',
+      text: `${first(counted, state)} ${ten}`,
+      polarity: 'agree',
+      irab: (role) =>
+        `الجزء الأول: ${signed(role, state, dualSign(state, 'ملحق بالمثنى'))}، وحُذفت النون، والجزء الثاني: مبني على الفتح`,
+      wrong: [`${first(counted, otherState(state))} ${ten}`, `${first(flip(counted), state)} ${ten}`],
+    };
+  }
+  if (n < 20) {
+    const first = (g: Gender) => (n === 11 ? (g === 'm' ? 'أَحَدَ' : 'إِحْدَى') : teenUnit(n - 10, flip(g)));
+    return {
+      ...base,
+      id: `teen-${n}`,
+      text: `${first(counted)} ${teenTen(counted)}`,
+      built: true,
+      polarity: n === 11 ? 'agree' : 'chameleon-agree',
+      irab: (role) => `${role}، عدد مركب مبني على فتح الجزأين في محل ${PLACE_AR[state]}`,
+      wrong: [`${first(flip(counted))} ${teenTen(flip(counted))}`, `${first(counted)} ${teenTen(flip(counted))}`],
+    };
+  }
+  const tens = tensForm(Math.floor(n / 10), state);
+  const wrongTens = tensForm(Math.floor(n / 10), otherState(state)).text;
+  const unit = n % 10;
+  if (!unit) {
+    return {
+      ...base,
+      id: `tens-${n}`,
+      text: tens.text,
+      polarity: 'neutral',
+      irab: (role) => signed(role, state, tens.sign),
+      wrong: [wrongTens],
+    };
+  }
+  const gender = unit <= 2 ? counted : flip(counted);
+  const form = unitForm(unit, gender, state, false);
   return {
-    id: `h-${h}`,
-    text: wrap(text),
-    role,
+    ...base,
+    id: `conj-${n}`,
+    text: `${form.text} وَ${tens.text}`,
+    polarity: unit <= 2 ? 'agree' : 'oppose',
+    irab: (role) => `${form.text}: ${signed(role, state, form.sign)}، و${tens.text}: ${signed('معطوف', state, tens.sign)}`,
+    wrong: [
+      `${unitForm(unit, flip(gender), state, false).text} وَ${tens.text}`,
+      `${unitForm(unit, gender, otherState(state), false).text} وَ${wrongTens}`,
+    ],
+  };
+}
+
+function hundredDraft(h: number, state: CaseState, bound: boolean): Draft {
+  const form = hundredForm(h, state, bound);
+  const tail =
+    h <= 2
+      ? bound ? (h === 2 ? '، وحُذفت النون للإضافة' : BOUND) : ''
+      : `${BOUND}، و«مِئَة»: ${signed('مضاف إليه', 'khafd', visible('khafd'))}${bound ? BOUND : ''}`;
+  return {
+    id: `hundred-${h}`,
+    text: form.text,
     state,
     built: false,
     polarity: h <= 2 ? 'neutral' : 'oppose',
-    governsNoun,
-    irab,
-    contrasts: distinctOptions(wrap(text), [wrap(wrong1), wrap(wrong2)]),
+    governsNoun: bound,
+    irab: (role) => signed(role, state, form.sign) + tail,
+    wrong: [
+      hundredForm(h, state === 'raf' ? 'khafd' : 'raf', bound).text,
+      hundredForm(h, state === 'nasb' ? 'khafd' : 'nasb', bound).text,
+    ],
   };
 }
 
-function composeThousandsBlock(
-  k: number,
-  state: CaseState,
-  isFirst: boolean,
-  governsNoun: boolean,
-  mode: NumberMode,
-  prefixWa: boolean,
-): NumberToken {
-  const role = roleLabel(state, isFirst, mode);
-  const wrap = (s: string) => (prefixWa ? withWa(s) : s);
-
-  if (k === 1) {
-    const text = governsNoun ? `أَلْف${MARK_END[state]}` : `أَلْف${TANWIN_END[state]}`;
-    const alt1 = governsNoun ? `أَلْف${TANWIN_END[state]}` : `أَلْف${MARK_END[state]}`;
-    const alt2 = governsNoun ? `أَلْف${MARK_END[otherState(state)]}` : `أَلْف${TANWIN_END[otherState(state)]}`;
-    return {
-      id: 'k-1',
-      text: wrap(text),
-      role,
-      state,
-      built: false,
-      polarity: 'neutral',
-      governsNoun,
-      irab: `${caseDesc(role, state, false)}${governsNoun ? '، وهو مضاف' : ''}`,
-      contrasts: distinctOptions(wrap(text), [wrap(alt1), wrap(alt2)]),
-    };
-  }
-  if (k === 2) {
-    const text = governsNoun ? (state === 'raf' ? 'أَلْفَا' : 'أَلْفَي') : state === 'raf' ? 'أَلْفَانِ' : 'أَلْفَيْنِ';
-    const alt1 = governsNoun ? (state === 'raf' ? 'أَلْفَانِ' : 'أَلْفَيْنِ') : state === 'raf' ? 'أَلْفَا' : 'أَلْفَي';
-    const alt2 = governsNoun ? (state === 'raf' ? 'أَلْفَي' : 'أَلْفَا') : state === 'raf' ? 'أَلْفَيْنِ' : 'أَلْفَانِ';
-    return {
-      id: 'k-2',
-      text: wrap(text),
-      role,
-      state,
-      built: false,
-      polarity: 'neutral',
-      governsNoun,
-      irab: `${caseDesc(role, state, false, state === 'raf' ? 'الألف (مثنى)' : 'الياء (مثنى)')}${governsNoun ? '، وحُذفت النون للإضافة' : ''}`,
-      contrasts: distinctOptions(wrap(text), [wrap(alt1), wrap(alt2)]),
-    };
-  }
-  if (k <= 10) {
-    const u = k === 10 ? `عَشَرَة${MARK_END[state]}` : unitForm(k, 'f', state, false);
-    const wrongU = k === 10 ? `عَشْر${MARK_END[state]}` : unitForm(k, 'm', state, false);
-    const text = `${u} آلَاف${governsNoun ? 'ِ' : 'ٍ'}`;
-    return {
-      id: `k-${k}`,
-      text: wrap(text),
-      role,
-      state,
-      built: false,
-      polarity: 'oppose',
-      governsNoun,
-      irab: `${caseDesc(role, state, false)}، و«آلَاف»: مضاف إليه مخفوض بالكسرة${governsNoun ? '، وهو مضاف' : ''}`,
-      contrasts: distinctOptions(wrap(text), [wrap(`${wrongU} آلَاف${governsNoun ? 'ِ' : 'ٍ'}`), wrap(`${u} آلَاف${governsNoun ? 'ٍ' : 'ِ'}`)]),
-    };
-  }
-  const sub = composeCardinalTokens(k, 'm', state, mode, 'descending', isFirst);
-  const lastNoun = k % 100 >= 11 ? (governsNoun ? 'أَلْفَ' : 'أَلْفًا') : governsNoun ? 'أَلْفِ' : 'أَلْفٍ';
-  const joined = `${sub.map((t) => t.text).join(' ')} ${lastNoun}`;
-  return {
-    id: `k-${k}`,
-    text: wrap(joined),
-    role,
-    state,
-    built: false,
-    polarity: 'neutral',
-    governsNoun,
-    irab: `${role} (${k} ألفًا)${governsNoun ? '، مضاف للمعدود' : ''}`,
-    contrasts: distinctOptions(wrap(joined), [wrap(`${sub.map((t) => t.text).join(' ')} ${k % 100 >= 11 ? 'أَلْفٍ' : 'أَلْفًا'}`)]),
-  };
-}
-
-function composeCardinalTokens(
-  value: number,
-  nounGender: Gender,
-  state: CaseState,
-  mode: NumberMode,
-  order: ReadingOrder,
-  firstFlag = true,
-): NumberToken[] {
-  const k = Math.floor(value / 1000);
-  const h = Math.floor((value % 1000) / 100);
-  const rem = value % 100;
-
-  type PartKind = 'k' | 'h' | 'r';
-  const parts: PartKind[] = [];
-  if (order === 'descending') {
-    if (k) parts.push('k');
-    if (h) parts.push('h');
-    if (rem) parts.push('r');
-  } else {
-    if (rem) parts.push('r');
-    if (h) parts.push('h');
-    if (k) parts.push('k');
-  }
-
-  return parts.map((kind, i) => {
-    const isFirst = firstFlag && i === 0;
-    const isLast = i === parts.length - 1;
-    const governs = mode === 'cardinal' && isLast;
-    const wa = !isFirst;
-    if (kind === 'k') return composeThousandsBlock(k, state, isFirst, governs, mode, wa);
-    if (kind === 'h') return composeHundredsBlock(h, state, isFirst, governs, mode, wa);
-    return composeSmallBlock(rem, nounGender, state, isFirst, governs, mode, wa);
-  });
-}
-
-function nounTokenFor(value: number, noun: CountedNoun, state: CaseState): NumberToken {
-  const last100 = value % 100;
-  let form: string;
-  let rule: string;
-  let wrong1: string;
-  let wrong2: string;
-
-  if (last100 >= 11) {
-    form = noun.singular.nasb;
-    rule = 'تمييز مفرد منصوب وعلامة نصبه الفتحة الظاهرة';
-    wrong1 = noun.singular.khafd;
-    wrong2 = noun.plural.khafd;
-  } else if (last100 >= 3 && last100 <= 10) {
-    form = noun.plural.khafd;
-    rule = 'مضاف إليه جمع مخفوض وعلامة خفضه الكسرة الظاهرة';
-    wrong1 = noun.singular.nasb;
-    wrong2 = noun.singular.khafd;
-  } else if (last100 === 0 && value >= 100) {
-    form = noun.singular.khafd;
-    rule = 'مضاف إليه مفرد مخفوض وعلامة خفضه الكسرة الظاهرة';
-    wrong1 = noun.singular.nasb;
-    wrong2 = noun.plural.khafd;
-  } else if (value === 1) {
-    form = noun.singular[state];
-    rule = `المعدود (${STATE_AR[state]}) قبل العدد`;
-    wrong1 = noun.singular[otherState(state)];
-    wrong2 = noun.plural.khafd;
-  } else if (value === 2) {
-    form = noun.dual[state];
-    rule = `المعدود مثنى (${STATE_AR[state]})`;
-    wrong1 = noun.dual[otherState(state)];
-    wrong2 = noun.plural.khafd;
-  } else {
-    form = noun.singular.khafd;
-    rule = 'مضاف إليه مفرد مخفوض وعلامة خفضه الكسرة الظاهرة';
-    wrong1 = noun.singular.nasb;
-    wrong2 = noun.plural.khafd;
-  }
-
+/** One or two of a noun: the noun alone says how many. */
+function aloneDraft(n: 1 | 2, noun: Counted, state: CaseState): Draft {
+  const forms = n === 1 ? noun.singular : noun.dual;
+  const sign = n === 1 ? visible(state) : dualSign(state, 'مثنى');
   return {
     id: 'noun',
-    text: form,
-    role: last100 >= 11 ? 'تمييز' : value <= 2 ? 'موصوف' : 'مضاف إليه',
-    state: last100 >= 11 ? 'nasb' : value <= 2 ? state : 'khafd',
+    text: forms[state],
+    state,
     built: false,
     polarity: 'noun',
     governsNoun: false,
-    irab: rule,
-    contrasts: distinctOptions(form, [wrong1, wrong2]),
+    irab: (role) => signed(role, state, sign),
+    wrong: [forms[otherState(state)], noun.plural.khafd],
   };
 }
 
-function composeOrdinal(value: number, noun: CountedNoun, state: CaseState): ComposedNumber {
-  const n = Math.max(1, Math.min(99, value));
-  const g = noun.gender;
-  const defSingular = `ال${noun.singular[state].replace(/ًا$/, '\u064e').replace('\u064b', '\u064e').replace('\u064c', '\u064f').replace('\u064d', '\u0650')}`;
-  const cleanNounTok: NumberToken = {
-    id: 'ord-noun',
-    text: defSingular,
-    role: 'موصوف',
-    state,
-    built: false,
-    polarity: 'noun',
-    governsNoun: false,
-    irab: `الاسم الموصوف ${STATE_AR[state]}`,
-    contrasts: [],
-  };
-
-  let text: string;
-  let built = false;
-  let irab: string;
-  let contrasts: readonly string[];
-
-  if (n <= 10) {
-    const stem = g === 'm' ? ORDINAL_STEM_M[n]! : ORDINAL_STEM_F[n]!;
-    const end = n === 1 && g === 'f' ? '' : n === 2 && g === 'm' ? (state === 'nasb' ? 'َ' : '') : MARK_END[state];
-    text = stem + end;
-    const wrongGender = g === 'm' ? ORDINAL_STEM_F[n]! + (n === 1 ? '' : MARK_END[state]) : ORDINAL_STEM_M[n]! + MARK_END[state];
-    contrasts = distinctOptions(text, [wrongGender, stem + MARK_END[otherState(state)]]);
-    irab = `نعت ${STATE_AR[state]}، يطابق المعدود تذكيرًا وتأنيثًا`;
-  } else if (n <= 19) {
-    const u = n - 10;
-    const first = g === 'm' ? TEEN_ORD_M[u]! : TEEN_ORD_F[u]!;
-    const second = tenWord(g);
-    text = `${first} ${second}`;
-    built = true;
-    contrasts = distinctOptions(text, [
-      `${g === 'm' ? TEEN_ORD_F[u]! : TEEN_ORD_M[u]!} ${tenWord(flip(g))}`,
-      `${first} ${tenWord(flip(g))}`,
-    ]);
-    irab = `عدد ترتيبي مركب مبني على فتح الجزأين في محل ${PLACE_AR[state]} نعت`;
-  } else {
-    const t = Math.floor(n / 10);
-    const u = n % 10;
-    const tens = `ال${tensWord(t, state)}`;
-    if (u === 0) {
-      text = tens;
-      contrasts = distinctOptions(text, [`ال${tensWord(t, otherState(state))}`]);
-      irab = `نعت ${STATE_AR[state]}، وعلامة ${state === 'raf' ? 'رفعه الواو' : state === 'nasb' ? 'نصبه الياء' : 'خفضه الياء'}`;
-    } else {
-      const ordU =
-        u === 1
-          ? g === 'm'
-            ? `الحَادِي${state === 'nasb' ? 'َ' : ''}`
-            : `الحَادِيَة${MARK_END[state]}`
-          : `${g === 'm' ? ORDINAL_STEM_M[u]! : ORDINAL_STEM_F[u]!}${u === 2 && g === 'm' ? (state === 'nasb' ? 'َ' : '') : MARK_END[state]}`;
-      text = `${ordU} وَ${tens}`;
-      contrasts = distinctOptions(text, [
-        `${u === 1 ? (g === 'm' ? 'الحَادِيَةُ' : 'الحَادِي') : g === 'm' ? ORDINAL_STEM_F[u]! : ORDINAL_STEM_M[u]!} وَ${tens}`,
-        `${ordU} وَال${tensWord(t, otherState(state))}`,
-      ]);
-      irab = `نعت ${STATE_AR[state]} ومعطوف ${STATE_AR[state]} (يطابقان المعدود)`;
-    }
-  }
-
-  const ordTok: NumberToken = {
-    id: 'ord',
-    text,
-    role: 'نعت',
-    state,
-    built,
-    polarity: 'agree',
-    governsNoun: false,
-    irab,
-    contrasts,
-  };
-  const prefix = state === 'raf' ? (g === 'f' ? 'هٰذِهِ' : 'هٰذَا') : state === 'nasb' ? 'رَأَيْتُ' : 'فِي';
-  const tokens = [cleanNounTok, ordTok];
+/** One or two thousand; unlike a counted noun it is a number, so its تنوين or ن can be wrong too. */
+function aloneThousand(n: 1 | 2, state: CaseState, bound: boolean): Draft {
+  const forms = n === 1 ? THOUSAND.singular : THOUSAND.dual;
+  const form = (s: CaseState, b: boolean) => (b ? construct(forms[s]) : forms[s]);
+  const draft = aloneDraft(n, THOUSAND, state);
   return {
-    spec: { value: n, noun, state, mode: 'ordinal', order: 'descending' },
-    prefix,
-    tokens,
-    fullText: `${prefix} ${tokens.map((t) => t.text).join(' ')}`,
-    ruleKey: n <= 10 ? 'ordinalSmall' : n <= 19 ? 'ordinalCompound' : 'ordinalConj',
+    ...draft,
+    id: 'thousand',
+    text: form(state, bound),
+    polarity: 'neutral',
+    governsNoun: bound,
+    irab: (role) => draft.irab(role) + (bound ? (n === 2 ? '، وحُذفت النون للإضافة' : BOUND) : ''),
+    wrong: [form(state, !bound), form(otherState(state), bound)],
   };
 }
 
-/** Composes any Arabic number expression (0–999,999) with full `irab` and minimal-contrast distractors. */
-export function composeNumber(spec: NumberSpec): ComposedNumber {
-  const value = Math.max(0, Math.min(999_999, Math.floor(spec.value)));
-  if (spec.mode === 'ordinal') return composeOrdinal(value, spec.noun, spec.state);
-
-  if (spec.mode === 'year-sana' || spec.mode === 'year-aam') {
-    const gender: Gender = spec.mode === 'year-sana' ? 'f' : 'm';
-    const prefix = spec.mode === 'year-sana' ? 'فِي سَنَةِ' : 'فِي عَامِ';
-    const tokens =
-      value === 0
-        ? [{ id: 'zero', text: 'صِفْرٍ', role: 'مضاف إليه', state: 'khafd' as const, built: false, polarity: 'neutral' as const, governsNoun: false, irab: 'مضاف إليه مخفوض', contrasts: ['صِفْرٍ', 'صِفْرٌ', 'صِفْرًا'] }]
-        : composeCardinalTokens(value, gender, 'khafd', spec.mode, spec.order);
-    return {
-      spec: { ...spec, value, state: 'khafd' },
-      prefix,
-      tokens,
-      fullText: `${prefix} ${tokens.map((t) => t.text).join(' ')}`,
-      ruleKey: spec.mode === 'year-sana' ? 'yearSana' : 'yearAam',
-    };
-  }
-
-  const state = spec.state;
-  const prefix = state === 'raf' ? 'هُنَاكَ' : state === 'nasb' ? 'رَأَيْتُ' : 'فِي';
-  if (value === 0) {
-    const tok: NumberToken = {
-      id: 'zero',
-      text: `صِفْر${TANWIN_END[state]}`,
-      role: roleLabel(state, true, spec.mode),
-      state,
-      built: false,
-      polarity: 'neutral',
-      governsNoun: false,
-      irab: caseDesc(roleLabel(state, true, spec.mode), state, false),
-      contrasts: [`صِفْر${TANWIN_END[state]}`, `صِفْر${TANWIN_END[otherState(state)]}`],
-    };
-    return { spec: { ...spec, value }, prefix, tokens: [tok], fullText: `${prefix} ${tok.text}`, ruleKey: 'zero' };
-  }
-
-  if (value === 1 || value === 2) {
-    const nounTok = nounTokenFor(value, spec.noun, state);
-    const numTok = composeSmallBlock(value, spec.noun.gender, state, true, true, spec.mode, false);
-    const tokens = [
-      nounTok,
-      { ...numTok, role: 'نعت', irab: value === 1 ? `نعت ${STATE_AR[state]} يطابق المعدود` : `نعت مثنى ${STATE_AR[state]} يطابق المعدود` },
-    ];
-    return { spec: { ...spec, value }, prefix, tokens, fullText: `${prefix} ${tokens.map((t) => t.text).join(' ')}`, ruleKey: 'oneTwo' };
-  }
-
-  const rem100 = value % 100;
-  if (value >= 100 && (rem100 === 1 || rem100 === 2) && spec.order === 'descending') {
-    const base = value - rem100;
-    const baseTokens = composeCardinalTokens(base, spec.noun.gender, state, 'cardinal', 'descending');
-    const nounHead: NumberToken = {
-      id: 'noun',
-      text: spec.noun.singular.khafd,
-      role: 'مضاف إليه',
-      state: 'khafd',
-      built: false,
-      polarity: 'noun',
-      governsNoun: false,
-      irab: 'مضاف إليه مفرد مخفوض بعد المئة أو الألف',
-      contrasts: distinctOptions(spec.noun.singular.khafd, [spec.noun.singular.nasb, spec.noun.plural.khafd]),
-    };
-    const tailText =
-      rem100 === 1
-        ? `وَ${spec.noun.singular[state]} ${unitForm(1, spec.noun.gender, state, true)}`
-        : `وَ${spec.noun.dual[state]}`;
-    const tailTok: NumberToken = {
-      id: `tail-${rem100}`,
-      text: tailText,
-      role: 'معطوف',
-      state,
-      built: false,
-      polarity: 'agree',
-      governsNoun: false,
-      irab: rem100 === 1 ? 'الواحد بعد المئة أو الألف يُعطف بالمعدود مفردًا' : 'الاثنان بعد المئة أو الألف يُعطفان بالمعدود مثنًّى',
-      contrasts: [tailText, `وَ${unitForm(rem100, spec.noun.gender, state, true)}`],
-    };
-    const tokens = [...baseTokens, nounHead, tailTok];
-    return { spec: { ...spec, value }, prefix, tokens, fullText: `${prefix} ${tokens.map((t) => t.text).join(' ')}`, ruleKey: 'thousandTail' };
-  }
-
-  const numberTokens = composeCardinalTokens(value, spec.noun.gender, state, spec.mode, spec.order);
-  const nounTok =
-    spec.order === 'ascending' && value >= 100
-      ? {
-          id: 'noun',
-          text: spec.noun.singular.khafd,
-          role: 'مضاف إليه',
-          state: 'khafd' as const,
-          built: false,
-          polarity: 'noun' as const,
-          governsNoun: false,
-          irab: 'مضاف إليه مفرد مخفوض لأن آخر عدد نُطق هو المئة أو الألف',
-          contrasts: distinctOptions(spec.noun.singular.khafd, [spec.noun.singular.nasb, spec.noun.plural.khafd]),
-        }
-      : nounTokenFor(value, spec.noun, state);
-
-  const tokens = [...numberTokens, nounTok];
-  const ruleKey: ComposedNumber['ruleKey'] =
-    spec.order === 'ascending' && value >= 100
-      ? 'ascendingHundredPlus'
-      : rem100 >= 11
-        ? 'elevenNinetyNine'
-        : rem100 >= 3 && rem100 <= 10
-          ? 'threeTen'
-          : 'hundredPlus';
-
-  return { spec: { ...spec, value }, prefix, tokens, fullText: `${prefix} ${tokens.map((t) => t.text).join(' ')}`, ruleKey };
-}
-
-// ---------------------------------------------------------------- stable drill presets
-
-const nounById = (id: string): CountedNoun => NUMBER_NOUNS.find((n) => n.id === id) ?? NUMBER_NOUNS[0]!;
-const card = (id: string, value: number, noun: string, state: CaseState, order: ReadingOrder = 'descending'): NumberDrillPreset => ({
-  id,
-  spec: { value, noun: nounById(noun), state, mode: 'cardinal', order },
-});
-
-/** Stable persisted drill deck (`num/<id>`). Never renumber or delete IDs. */
-export const NUMBER_DRILLS: readonly NumberDrillPreset[] = [
-  card('p01', 1, 'cat', 'nasb'),
-  card('p02', 2, 'book', 'raf'),
-  card('p03', 3, 'cat', 'raf'),
-  card('p04', 3, 'day', 'raf'),
-  card('p05', 3, 'pound', 'raf'),
-  card('p06', 8, 'night', 'khafd'),
-  card('p07', 10, 'book', 'nasb'),
-  card('p08', 10, 'cat', 'raf'),
-  card('p09', 11, 'book', 'nasb'),
-  card('p10', 12, 'cat', 'raf'),
-  card('p11', 12, 'book', 'nasb'),
-  card('p12', 17, 'book', 'nasb'),
-  card('p13', 23, 'cat', 'raf'),
-  card('p14', 28, 'cat', 'nasb'),
-  card('p15', 300, 'dirham', 'raf'),
-  card('p16', 1001, 'cat', 'raf'),
-  card('p17', 1417, 'cat', 'raf', 'descending'),
-  card('p18', 1417, 'cat', 'raf', 'ascending'),
-  { id: 'p19', spec: { value: 1417, noun: nounById('cat'), state: 'khafd', mode: 'year-sana', order: 'descending' } },
-  { id: 'p20', spec: { value: 1417, noun: nounById('book'), state: 'khafd', mode: 'year-aam', order: 'descending' } },
-  { id: 'p21', spec: { value: 2026, noun: nounById('cat'), state: 'khafd', mode: 'year-sana', order: 'descending' } },
-  { id: 'p22', spec: { value: 1, noun: nounById('cat'), state: 'raf', mode: 'ordinal', order: 'descending' } },
-  { id: 'p23', spec: { value: 17, noun: nounById('book'), state: 'raf', mode: 'ordinal', order: 'descending' } },
-  { id: 'p24', spec: { value: 22, noun: nounById('book'), state: 'khafd', mode: 'ordinal', order: 'descending' } },
-];
-
-export const numberKey = (presetId: string): string => `num/${presetId}`;
-
-// ---------------------------------------------------------------- Tap Build state machine
-
-function rotatedChoices(token: NumberToken | undefined, seed: number, slotPos: number): readonly string[] {
-  if (!token) return [];
-  const list = [...token.contrasts];
-  const shift = (seed + slotPos) % Math.max(1, list.length);
-  return [...list.slice(shift), ...list.slice(0, shift)];
-}
-
-function makeBuildAttempt(
-  preset: NumberDrillPreset,
-  composed: ComposedNumber,
-  seed: number,
-  slotPos: number,
-  missed: boolean,
-  finished: boolean,
-  inspectIndex: number,
-): NumberBuildAttempt {
-  const activeTok = finished ? undefined : composed.tokens[slotPos];
-  const self: NumberBuildAttempt = {
-    kind: 'build',
-    key: numberKey(preset.id),
-    spec: preset.spec,
-    composed,
-    slotPos,
-    choices: rotatedChoices(activeTok, seed, slotPos),
-    missed,
-    finished,
-    inspectIndex,
-    pick(value: string) {
-      if (finished || !activeTok) return { next: self, hit: false };
-      if (value !== activeTok.text) {
-        return { next: makeBuildAttempt(preset, composed, seed, slotPos, true, false, -1), hit: false };
-      }
-      const last = slotPos + 1 >= composed.tokens.length;
-      return {
-        next: makeBuildAttempt(preset, composed, seed, last ? slotPos : slotPos + 1, missed, last, -1),
-        hit: true,
-      };
-    },
-    inspect(index: number) {
-      if (!finished || index < 0 || index >= composed.tokens.length) return self;
-      return makeBuildAttempt(preset, composed, seed, slotPos, missed, true, inspectIndex === index ? -1 : index);
-    },
+/** The noun after its number; `last` is the last number said before it, from 0 (a hundred or thousand) to 99. */
+function countedDraft(last: number, noun: Counted, bound: boolean): Draft {
+  const [text, role, sign, wrong] =
+    last >= 11
+      ? ([noun.singular.nasb, 'تمييز مفرد', visible('nasb'), [noun.singular.khafd, noun.plural.khafd]] as const)
+      : last >= 3
+        ? ([noun.plural.khafd, 'مضاف إليه جمع', noun.pluralKhafdSign ?? visible('khafd'), [noun.singular.nasb, noun.singular.khafd]] as const)
+        : ([noun.singular.khafd, 'مضاف إليه مفرد', visible('khafd'), [noun.singular.nasb, noun.plural.khafd]] as const);
+  const state = last >= 11 ? 'nasb' : 'khafd';
+  const form = (t: string) => (bound ? construct(t) : t);
+  return {
+    id: 'noun',
+    text: form(text),
+    role: last >= 11 ? 'تمييز' : 'مضاف إليه',
+    state,
+    built: false,
+    polarity: 'noun',
+    governsNoun: bound,
+    irab: () => signed(role, state, sign) + (bound ? BOUND : ''),
+    wrong: wrong.map(form),
   };
-  return self;
 }
 
-export function createNumberBuildAttempt(preset: NumberDrillPreset, seed = 0): NumberBuildAttempt {
-  const composed = composeNumber(preset.spec);
-  // Skip non-interactive ordinal noun token (0 contrasts).
-  const firstPos = composed.tokens.findIndex((t) => t.contrasts.length >= 2);
-  const start = firstPos >= 0 ? firstPos : 0;
-  return makeBuildAttempt(preset, composed, seed, start, false, composed.tokens.length === 0, -1);
+/** The number itself; `bound` when what it counts follows at once. */
+function numberGroups(n: number, gender: Gender, state: CaseState, order: ReadingOrder, bound: boolean): Group[] {
+  const thousands = Math.floor(n / 1000);
+  const hundreds = Math.floor((n % 1000) / 100);
+  const small = n % 100;
+  const places: ((bound: boolean) => Group[])[] = [];
+  if (thousands) places.push((b) => thousandGroups(thousands, state, b));
+  if (hundreds) places.push((b) => [[hundredDraft(hundreds, state, b)]]);
+  if (small) places.push((b) => [[smallDraft(small, gender, state, b)]]);
+  if (order === 'ascending') places.reverse();
+  return places.flatMap((groups, i) => groups(bound && i === places.length - 1));
 }
 
-// ---------------------------------------------------------------- Spot Error state machine
+const withNoun = (groups: readonly Group[], noun: Draft): Group[] => [...groups.slice(0, -1), [...groups.at(-1)!, noun]];
 
-interface AuditTokenSpec {
-  readonly id: string;
-  readonly shown: string;
-  readonly right: string;
-  readonly wrong: boolean;
-  readonly irab: string;
+/** So many thousands, counted as any noun is, always from the largest place down. */
+function thousandGroups(n: number, state: CaseState, bound: boolean): Group[] {
+  if (isOneOrTwo(n)) return [[aloneThousand(n, state, bound)]];
+  const rest = n % 100;
+  if (isOneOrTwo(rest)) return [...thousandGroups(n - rest, state, false), [aloneThousand(rest, state, bound)]];
+  return withNoun(numberGroups(n, THOUSAND.gender, state, 'descending', true), countedDraft(rest, THOUSAND, bound));
 }
 
-function makeAuditAttempt(
-  preset: NumberDrillPreset,
-  composed: ComposedNumber,
-  specs: readonly AuditTokenSpec[],
-  errorCount: number,
-  missed: boolean,
-  resolved: boolean,
-  hitIndex: number,
-  wrongAllRight: boolean,
-): NumberAuditAttempt {
-  const tokens: NumberAuditTokenView[] = specs.map((s, i) => ({
-    ...s,
-    hit: resolved && hitIndex === i,
-    dim: resolved && hitIndex !== i,
-  }));
-
-  const self: NumberAuditAttempt = {
-    kind: 'audit',
-    key: numberKey(preset.id),
-    spec: preset.spec,
-    composed,
-    tokens,
-    errorCount,
-    missed,
-    resolved,
-    wrongAllRight,
-    tapToken(index: number) {
-      if (resolved) return { next: self, hit: false };
-      const tok = specs[index];
-      if (!tok) return { next: self, hit: false };
-      if (tok.wrong) {
-        return {
-          next: makeAuditAttempt(preset, composed, specs, errorCount, missed, true, index, wrongAllRight),
-          hit: true,
-        };
-      }
-      return {
-        next: makeAuditAttempt(preset, composed, specs, errorCount, true, false, -1, wrongAllRight),
-        hit: false,
-      };
-    },
-    tapAllRight() {
-      if (resolved) return { next: self, hit: false };
-      if (errorCount === 0) {
-        return {
-          next: makeAuditAttempt(preset, composed, specs, errorCount, missed, true, -1, false),
-          hit: true,
-          autoAdvance: true,
-        };
-      }
-      return {
-        next: makeAuditAttempt(preset, composed, specs, errorCount, true, false, -1, true),
-        hit: false,
-      };
-    },
+/** «وَقِطَّةٌ وَاحِدَةٌ» or «وَقِطَّتَانِ»: how 1 and 2 follow a hundred or a thousand. */
+function trailingDraft(n: 1 | 2, noun: Counted, state: CaseState): Draft {
+  const alone = aloneDraft(n, noun, state);
+  if (n === 2) return { ...alone, id: 'trailing', polarity: 'agree', wrong: [noun.dual[otherState(state)], noun.plural[state]] };
+  const one = unitForm(1, noun.gender, state, false);
+  return {
+    ...alone,
+    id: 'trailing',
+    text: `${alone.text} ${one.text}`,
+    polarity: 'agree',
+    irab: (role) => `${alone.irab(role)}، و«${one.text}»: ${signed('نعت', state, one.sign)}`,
+    wrong: [
+      `${alone.text} ${unitForm(1, flip(noun.gender), state, false).text}`,
+      `${noun.singular[otherState(state)]} ${unitForm(1, noun.gender, otherState(state), false).text}`,
+    ],
   };
-  return self;
 }
 
-export function createNumberAuditAttempt(preset: NumberDrillPreset, seed = 0): NumberAuditAttempt {
-  const composed = composeNumber(preset.spec);
-  const candidates = composed.tokens.map((t, i) => ({ t, i })).filter(({ t }) => t.contrasts.length >= 2);
-  const isClean = candidates.length === 0 || seed % 4 === 2;
-  const pick = isClean ? null : candidates[seed % candidates.length]!;
-  const specs: AuditTokenSpec[] = composed.tokens.map((t, i) =>
-    pick && pick.i === i
-      ? { id: t.id, shown: t.contrasts[1]!, right: t.text, wrong: true, irab: t.irab }
-      : { id: t.id, shown: t.text, right: t.text, wrong: false, irab: t.irab },
+/** Puts groups in a sentence: the first has the role of the whole, and the others are joined to it. */
+function inSentence(groups: readonly Group[], role: string): NumberToken[] {
+  return groups
+    .flatMap((group, g) =>
+      group.map((draft, i) => {
+        const join = (text: string) => (g > 0 && i === 0 ? `وَ${text}` : text);
+        const own = draft.role ?? (g > 0 ? 'معطوف' : role);
+        const text = join(draft.text);
+        return { ...draft, text, role: own, irab: draft.irab(own), contrasts: [...new Set([text, ...draft.wrong.map(join)])].slice(0, 3) };
+      }),
+    )
+    .map(({ wrong: _, ...token }, i) => ({ ...token, id: `${i}-${token.id}` }));
+}
+
+// ---------------------------------------------------------------- the whole phrase
+
+type Phrase = Pick<ComposedNumber, 'prefix' | 'ruleKey'> & { readonly tokens: NumberToken[] };
+
+const ROLE: Record<CaseState, string> = { raf: 'مبتدأ مؤخر', nasb: 'مفعول به', khafd: 'اسم مخفوض' };
+const PREFIX: Record<CaseState, string> = { raf: 'هُنَاكَ', nasb: 'رَأَيْتُ', khafd: 'فِي' };
+
+function zero(state: CaseState, role: string): NumberToken[] {
+  const wrong = (['raf', 'nasb', 'khafd'] as const).filter((s) => s !== state).map((s) => ended('صِفْر', s, false));
+  return inSentence(
+    [[{ id: 'zero', text: ended('صِفْر', state, false), state, built: false, polarity: 'neutral', governsNoun: false, irab: (r) => signed(r, state, visible(state)), wrong }]],
+    role,
   );
-  return makeAuditAttempt(preset, composed, specs, pick ? 1 : 0, false, false, -1, false);
 }
 
-// ---------------------------------------------------------------- alternating session runner
-
-export interface NumberSessionInput {
-  readonly mode: NumberSessionMode;
-  readonly progress: LearnerProgress;
-  readonly rng?: Rng;
-  readonly onStep?: () => void;
-}
-
-function makeAttemptFor(entry: NumberQueueEntry): NumberAttempt {
-  return entry.kind === 'build'
-    ? createNumberBuildAttempt(entry.preset, entry.seed)
-    : createNumberAuditAttempt(entry.preset, entry.seed);
-}
-
-function buildNumberSession(
-  input: NumberSessionInput,
-  queue: RetryQueue<NumberQueueEntry>,
-  attempt: NumberAttempt | null,
-): NumberSession {
-  const share = queue.total > 0 ? queue.firstTry / queue.total : 0;
-  const passed = share >= PASS;
-
-  const self: NumberSession = {
-    mode: input.mode,
-    queue,
-    currentAttempt: attempt,
-    passed,
-    share,
-    commitAttempt(finishedAttempt: NumberAttempt) {
-      if (queue.answered || !queue.current) return self;
-      const correct = !finishedAttempt.missed;
-      if (input.mode !== 'free' && !queue.isRetry) {
-        input.progress.record({ type: 'answer', key: finishedAttempt.key, correct });
-      }
-      return buildNumberSession(input, queue.record(correct), finishedAttempt);
-    },
-    advance() {
-      if (queue.done) return self;
-      input.onStep?.();
-      const nextQueue = queue.advance();
-      if (nextQueue.done && input.mode === 'quiz' && nextQueue.total > 0) {
-        input.progress.record({
-          type: 'quiz',
-          lessonId: NUMBERS_LESSON_ID,
-          share: nextQueue.firstTry / nextQueue.total,
-        });
-      }
-      return buildNumberSession(input, nextQueue, nextQueue.current ? makeAttemptFor(nextQueue.current) : null);
-    },
-    restart() {
-      input.onStep?.();
-      return createNumberSession(input);
-    },
+function composeYear(value: number, mode: 'year-sana' | 'year-aam', order: ReadingOrder): Phrase {
+  const sana = mode === 'year-sana';
+  return {
+    prefix: sana ? 'فِي سَنَةِ' : 'فِي عَامِ',
+    ruleKey: sana ? 'yearSana' : 'yearAam',
+    tokens: value ? inSentence(numberGroups(value, sana ? 'f' : 'm', 'khafd', order, false), 'مضاف إليه') : zero('khafd', 'مضاف إليه'),
   };
-  return self;
 }
 
-export function createNumberSession(input: NumberSessionInput): NumberSession {
-  const rng = input.rng ?? Math.random;
-  const ranked = shuffle(NUMBER_DRILLS, rng).sort((a, b) => {
-    if (input.mode !== 'drill') return 0;
-    return input.progress.question(numberKey(a.id)).rank - input.progress.question(numberKey(b.id)).rank;
-  });
-  const picked = ranked.slice(0, SESSION_SIZE);
-  const entries: NumberQueueEntry[] = picked.map((preset, i) => ({
-    preset,
-    // Alternate Tap Build and Spot Error strictly across the session.
-    kind: i % 2 === 0 ? 'build' : 'audit',
-    seed: i,
-  }));
-  const queue = createRetryQueue(entries);
-  return buildNumberSession(input, queue, queue.current ? makeAttemptFor(queue.current) : null);
+function composeCardinal(value: number, noun: Counted, state: CaseState, order: ReadingOrder): Phrase {
+  const role = ROLE[state];
+  const prefix = PREFIX[state];
+  if (!value) return { prefix, ruleKey: 'zero', tokens: zero(state, role) };
+  if (isOneOrTwo(value)) {
+    const number = smallDraft(value, noun.gender, state, false);
+    const adjective: Draft = { ...number, role: 'نعت', governsNoun: true, irab: (r) => `${number.irab(r)}، يطابق المعدود` };
+    return { prefix, ruleKey: 'oneTwo', tokens: inSentence([[aloneDraft(value, noun, state), adjective]], role) };
+  }
+
+  const small = value % 100;
+  const groups = (n: number, last: number) => withNoun(numberGroups(n, noun.gender, state, order, true), countedDraft(last, noun, false));
+  if (order === 'ascending' && value > 100) {
+    // The hundred or the thousand is said last, so it decides.
+    const single = value < 1000 ? !small : !(value % 1000);
+    return { prefix, ruleKey: single ? 'hundredPlus' : 'ascendingHundredPlus', tokens: inSentence(groups(value, 0), role) };
+  }
+  if (isOneOrTwo(small)) {
+    return { prefix, ruleKey: 'thousandTail', tokens: inSentence([...groups(value - small, 0), [trailingDraft(small, noun, state)]], role) };
+  }
+  const ruleKey = small >= 11 ? 'elevenNinetyNine' : small ? 'threeTen' : 'hundredPlus';
+  return { prefix, ruleKey, tokens: inSentence(groups(value, small), role) };
 }
 
-/** Returns unlock & progress stats for the 4th card in `#drills`. */
-export function numberDrillOverview(progress: LearnerProgress): NumberOverview {
-  const snap = progress.snapshot();
-  const unlocked = Boolean(snap.lessons.get(NUMBERS_LESSON_ID)?.done);
-  const answered = NUMBER_DRILLS.filter((p) => progress.question(numberKey(p.id)).box > 0).length;
-  return { unlocked, answered, total: NUMBER_DRILLS.length };
+function composeOrdinal(n: number, noun: Counted, state: CaseState): Phrase {
+  const g = noun.gender;
+  const unit = n % 10;
+  const base = { id: 'ordinal', role: 'نعت', state, built: false, polarity: 'agree', governsNoun: false } as const;
+  let ordinal: Draft;
+  if (n <= 10) {
+    const form = ordinalForm(n, g, state);
+    ordinal = {
+      ...base,
+      text: form.text,
+      irab: (role) => `${signed(role, state, form.sign)}، يطابق المعدود تذكيرًا وتأنيثًا`,
+      wrong: [
+        ordinalForm(n, flip(g), state).text,
+        // «الأُولَى» looks the same in every state.
+        n === 1 && g === 'f' ? `الأَوَّلَة${MARK_END[state]}` : ordinalForm(n, g, otherState(state)).text,
+      ],
+    };
+  } else if (n < 20) {
+    const first = (gender: Gender) => (gender === 'm' ? TEEN_ORD_M : TEEN_ORD_F)[unit]!;
+    ordinal = {
+      ...base,
+      text: `${first(g)} ${teenTen(g)}`,
+      built: true,
+      irab: (role) => `${role}، عدد ترتيبي مركب مبني على فتح الجزأين في محل ${PLACE_AR[state]}`,
+      wrong: [`${first(flip(g))} ${teenTen(flip(g))}`, `${first(g)} ${teenTen(flip(g))}`],
+    };
+  } else {
+    const tens = (s: CaseState): Form => {
+      const form = tensForm(Math.floor(n / 10), s);
+      return { ...form, text: definite(form.text) };
+    };
+    const right = tens(state);
+    const form = unit ? ordinalForm(unit, g, state, true) : null;
+    ordinal = form
+      ? {
+          ...base,
+          text: `${form.text} وَ${right.text}`,
+          irab: (role) => `${form.text}: ${signed(role, state, form.sign)}، و${right.text}: ${signed('معطوف', state, right.sign)}`,
+          wrong: [`${ordinalForm(unit, flip(g), state, true).text} وَ${right.text}`, `${form.text} وَ${tens(otherState(state)).text}`],
+        }
+      : { ...base, text: right.text, irab: (role) => signed(role, state, right.sign), wrong: [tens(otherState(state)).text] };
+  }
+  // The noun is given, not asked.
+  const head: Draft = { ...aloneDraft(1, noun, state), text: definite(noun.singular[state]), wrong: [] };
+  return {
+    prefix: state === 'raf' ? (g === 'f' ? 'هٰذِهِ' : 'هٰذَا') : PREFIX[state],
+    ruleKey: n <= 10 ? 'ordinalSmall' : n < 20 ? 'ordinalCompound' : 'ordinalConj',
+    tokens: inSentence([[head, ordinal]], state === 'raf' ? 'خبر' : ROLE[state]),
+  };
+}
+
+/** Words a number in its phrase; a value outside `numberRange()` is brought to its nearest end. */
+export function composeNumber(input: NumberSpec): ComposedNumber {
+  const { noun, mode } = input;
+  const { min, max } = numberRange(mode);
+  const value = Math.max(min, Math.min(max, Math.floor(input.value)));
+  const isYear = mode === 'year-sana' || mode === 'year-aam';
+  const spec: NumberSpec = {
+    ...input,
+    value,
+    state: isYear ? 'khafd' : input.state,
+    order: mode === 'ordinal' ? 'descending' : input.order,
+  };
+  const phrase = isYear
+    ? composeYear(value, mode, spec.order)
+    : mode === 'ordinal'
+      ? composeOrdinal(value, noun, spec.state)
+      : composeCardinal(value, noun, spec.state, spec.order);
+  return { spec, ...phrase, fullText: [phrase.prefix, ...phrase.tokens.map((t) => t.text)].join(' ') };
 }

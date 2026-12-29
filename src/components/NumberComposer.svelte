@@ -8,6 +8,7 @@
     NUMBER_NOUNS,
     QUICK_NUMBERS,
     composeNumber,
+    numberRange,
     type CaseState,
     type NumberMode,
     type ReadingOrder,
@@ -23,7 +24,10 @@
   let selectedId = $state<string | null>(null);
 
   const noun = $derived(NUMBER_NOUNS.find((n) => n.id === nounId) ?? NUMBER_NOUNS[0]!);
-  const composed = $derived(composeNumber({ value, noun, state: caseState, mode, order }));
+  const range = $derived(numberRange(mode));
+  /** The number worded: the one entered, unless this mode cannot word it. */
+  const shown = $derived(Math.max(range.min, Math.min(range.max, value)));
+  const composed = $derived(composeNumber({ value: shown, noun, state: caseState, mode, order }));
   const activeToken = $derived(
     selectedId ? composed.tokens.find((t) => t.id === selectedId) ?? null : null,
   );
@@ -32,13 +36,17 @@
   const dir = $derived<'rtl' | 'ltr'>(shownLocale() === 'ar' ? 'rtl' : 'ltr');
 
   function setValue(n: number) {
-    value = Math.max(0, Math.min(999_999, Math.floor(Number.isFinite(n) ? n : 0)));
+    value = n;
     selectedId = null;
   }
 
-  function onInput(e: Event) {
-    const raw = (e.currentTarget as HTMLInputElement).value.replace(/[^\d]/g, '');
-    setValue(raw === '' ? 0 : Number(raw));
+  function onInput(e: Event & { currentTarget: HTMLInputElement }) {
+    const digitsOnly = e.currentTarget.value.replace(/[^\d]/g, '');
+    // An emptied field waits for the next number.
+    if (!digitsOnly) return;
+    const n = Number(digitsOnly);
+    setValue(Math.min(range.max, n));
+    if (n > range.max) e.currentTarget.value = String(shown);
   }
 </script>
 
@@ -85,10 +93,12 @@
         id="num-composer-input"
         type="number"
         inputmode="numeric"
-        min="0"
-        max="999999"
-        value={value}
+        min={range.min}
+        max={range.max}
+        value={shown}
         oninput={onInput}
+        onblur={(e) => (e.currentTarget.value = String(shown))}
+        aria-describedby={mode === 'ordinal' ? 'num-composer-range' : undefined}
         dir="ltr"
       />
       {#if canFlipOrder}
@@ -102,9 +112,13 @@
       {/if}
     </div>
 
+    {#if mode === 'ordinal'}
+      <p class="hint" id="num-composer-range" {dir}><Mixed text={ui.numbers.ordinalRange} {dir} /></p>
+    {/if}
+
     <div class="quick" dir="ltr">
-      {#each QUICK_NUMBERS as n (n)}
-        <button type="button" class={['chip', value === n && 'on']} onclick={() => setValue(n)}>
+      {#each QUICK_NUMBERS.filter((n) => n >= range.min && n <= range.max) as n (n)}
+        <button type="button" class={['chip', shown === n && 'on']} onclick={() => setValue(n)}>
           {digits(n)}
         </button>
       {/each}
@@ -215,6 +229,7 @@
   }
   .irab-panel strong { font: 700 var(--naskh-item)/1.4 var(--naskh); }
   .irab-panel p { font-size: var(--text-small); line-height: 1.6; max-width: none; }
+  .hint { max-width: none; font-size: var(--text-small); color: var(--muted); text-align: center; }
   .irab-panel .hint { color: var(--muted); text-align: center; }
 
   .controls {

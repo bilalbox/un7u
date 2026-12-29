@@ -3,8 +3,9 @@
    * Minimal stateless view over a `NumberBuildAttempt` (Tap Build minimal-contrast assembler).
    */
   import { shownLocale, term } from '../lib/display.svelte';
-  import type { NumberBuildAttempt, NumberSpec } from '../lib/numbers';
-  import { digits, ui } from '../ui';
+  import { Miss } from '../lib/miss.svelte';
+  import type { NumberBuildAttempt } from '../lib/number-attempt';
+  import { numberPrompt, ui } from '../ui';
   import Mixed from './Mixed.svelte';
 
   let {
@@ -16,50 +17,23 @@
     attempt: NumberBuildAttempt;
     onpick: (next: NumberBuildAttempt, hit: boolean) => void;
     oninspect: (next: NumberBuildAttempt) => void;
-    onnext: () => void;
+    /** Left out inside a quiz, whose result panel goes on to the next question. */
+    onnext?: () => void;
   } = $props();
 
-  let shakeKey = $state<string | null>(null);
-  let shakeSeq = $state(0);
+  const miss = new Miss();
+  const dir = $derived<'rtl' | 'ltr'>(shownLocale() === 'ar' ? 'rtl' : 'ltr');
 
-  const locale = $derived(shownLocale());
-  const dir = $derived<'rtl' | 'ltr'>(locale === 'ar' ? 'rtl' : 'ltr');
-
-  function formatPrompt(spec: NumberSpec): string {
-    const n = digits(spec.value);
-    if (spec.mode === 'year-sana') return ui.numbers.promptYearSana(n);
-    if (spec.mode === 'year-aam') return ui.numbers.promptYearAam(n);
-    const nounText =
-      locale === 'ar'
-        ? spec.mode === 'ordinal'
-          ? spec.noun.label
-          : spec.value === 1
-            ? spec.noun.label
-            : spec.noun.plural.raf
-        : spec.value === 1 || spec.mode === 'ordinal'
-          ? spec.noun.gloss[locale]
-          : spec.noun.pluralGloss[locale];
-    if (spec.mode === 'ordinal') return ui.numbers.promptOrdinal(n, nounText);
-    return ui.numbers.promptCardinal(n, nounText, spec.order);
-  }
-
-  function pick(val: string) {
-    const res = attempt.pick(val);
-    if (!res.hit) {
-      shakeSeq++;
-      shakeKey = `${val}:${shakeSeq}`;
-    }
+  function pick(value: string, button: HTMLElement) {
+    const res = attempt.pick(value);
+    miss.note(res.hit, value, button);
     onpick(res.next, res.hit);
-  }
-
-  function isShaking(val: string): boolean {
-    return shakeKey !== null && shakeKey.startsWith(`${val}:`);
   }
 </script>
 
 <div class="build" lang="ar" dir="rtl">
   <section class="stage">
-    <p class="prompt" {dir}><Mixed text={formatPrompt(attempt.spec)} {dir} /></p>
+    <p class="prompt" {dir}><Mixed text={numberPrompt(attempt.spec)} {dir} /></p>
     {#if attempt.finished}
       <p class="rule" {dir}><Mixed text={ui.numbers.rules[attempt.composed.ruleKey]} {dir} /></p>
     {/if}
@@ -100,19 +74,17 @@
 
   <div class="dock">
     {#if attempt.finished}
-      <button type="button" class="button next-btn" {dir} onclick={onnext}>{ui.numbers.next}</button>
+      {#if onnext}<button type="button" class="button next-btn" {dir} onclick={onnext}>{ui.next}</button>{/if}
     {:else}
       <div class="choices">
         {#each attempt.choices as opt (opt)}
-          {#key isShaking(opt) ? shakeSeq : 0}
-            <button
-              type="button"
-              class={['key', isShaking(opt) && 'shake']}
-              onclick={() => pick(opt)}
-            >
-              {opt}
-            </button>
-          {/key}
+          <button
+            type="button"
+            class={['key', miss.is(opt) && 'missed']}
+            onclick={(e) => pick(opt, e.currentTarget)}
+          >
+            {opt}
+          </button>
         {/each}
       </div>
     {/if}
@@ -193,19 +165,4 @@
   }
   .key:active { scale: 0.97; background: var(--tint); }
   .next-btn { min-block-size: 3.45rem; }
-
-  .shake {
-    background: var(--wrong-tint) !important;
-    box-shadow: inset 0 0 0 1.5px var(--wrong) !important;
-    color: var(--wrong) !important;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .shake { animation: bounce-wrong 240ms ease-out; }
-  }
-  @keyframes bounce-wrong {
-    0%, 100% { translate: 0 0; }
-    25% { translate: 5px 0; }
-    55% { translate: -5px 0; }
-    80% { translate: 2px 0; }
-  }
 </style>

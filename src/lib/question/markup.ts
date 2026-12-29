@@ -112,7 +112,7 @@ export function sentences(words: readonly Word[], level: Fade, marks: Record<num
   };
 }
 
-export const noteOf = (word: Word): string => `**${word.text}**: ${word.irab}`;
+export const noteOf = (word: Pick<Word, 'text' | 'irab'>): string => `**${word.text}**: ${word.irab}`;
 
 /** "Which word governs this one?", if exactly one word of the sentence does. */
 export function governor(words: readonly Word[], n: number, level: Fade): { question: AskedFind; reveal: string } | null {
@@ -134,5 +134,7 @@ export function questionPlainTexts(q: Question | AskedQuestion): string[] {
   }
   if (q.type === 'find') return [stripMarkup(q.sentence)];
   if (q.type === 'cloze' || q.type === 'type') return [stripMarkup(q.text)];
+  // A number is made, not quoted.
+  if (q.type === 'number') return [];
   return q.words.map((w) => w.text);
 }

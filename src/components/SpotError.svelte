@@ -5,9 +5,9 @@
    * `src/lib/passage-drill.ts`.
    */
   import { term } from '../lib/display.svelte';
+  import { Miss } from '../lib/miss.svelte';
   import type { AuditAttempt, AuditField } from '../lib/passage-drill';
-  import { dirOf } from '../lib/text';
-  import { ui } from '../ui';
+  import SpotDock from './SpotDock.svelte';
 
   let {
     attempt,
@@ -19,47 +19,18 @@
     onnext: () => void;
   } = $props();
 
-  let shakeKey = $state<string | null>(null);
-  let shakeSeq = $state(0);
-  let autoTimer: ReturnType<typeof setTimeout> | null = null;
+  const miss = new Miss();
 
-  $effect(() => () => {
-    if (autoTimer) clearTimeout(autoTimer);
-  });
-
-  function bounce(key: string) {
-    shakeSeq++;
-    shakeKey = `${key}:${shakeSeq}`;
-  }
-
-  function tapChip(wordIndex: number, field: AuditField) {
+  function tapChip(wordIndex: number, field: AuditField, button: HTMLElement) {
     const res = attempt.tapChip(wordIndex, field);
-    if (!res.hit) bounce(`${wordIndex}-${field}`);
+    miss.note(res.hit, `${wordIndex}-${field}`, button);
     onupdate(res.next, res.hit);
   }
 
-  function tapAllRight() {
-    if (attempt.resolved) {
-      if (autoTimer) {
-        clearTimeout(autoTimer);
-        autoTimer = null;
-      }
-      onnext();
-      return;
-    }
+  function allRight(): boolean {
     const res = attempt.tapAllRight();
-    if (!res.hit) bounce('all-right');
     onupdate(res.next, res.hit);
-    if (res.autoAdvance) {
-      autoTimer = setTimeout(() => {
-        autoTimer = null;
-        onnext();
-      }, 480);
-    }
-  }
-
-  function isShaking(key: string): boolean {
-    return shakeKey !== null && shakeKey.startsWith(`${key}:`);
+    return res.hit;
   }
 </script>
 
@@ -77,27 +48,25 @@
           <span class="w">{row.text}</span>
           <div class="chips">
             {#each row.chips as chip (chip.field)}
-              {#key isShaking(`${row.wordIndex}-${chip.field}`) ? shakeSeq : 0}
-                <button
-                  type="button"
-                  class={[
-                    'chip',
-                    chip.statusTone,
-                    chip.hit && 'hit',
-                    chip.dim && 'dim',
-                    isShaking(`${row.wordIndex}-${chip.field}`) && 'shake',
-                  ]}
-                  onclick={() => tapChip(row.wordIndex, chip.field)}
-                  disabled={attempt.resolved}
-                >
-                  {#if chip.hit && chip.fixLabel}
-                    <span class="strike">{term(chip.label)}</span>
-                    <span class="fix">{term(chip.fixLabel)}</span>
-                  {:else}
-                    {term(chip.label)}
-                  {/if}
-                </button>
-              {/key}
+              <button
+                type="button"
+                class={[
+                  'chip',
+                  chip.statusTone,
+                  chip.hit && 'hit',
+                  chip.dim && 'dim',
+                  miss.is(`${row.wordIndex}-${chip.field}`) && 'missed',
+                ]}
+                onclick={(e) => tapChip(row.wordIndex, chip.field, e.currentTarget)}
+                disabled={attempt.resolved}
+              >
+                {#if chip.hit && chip.fixLabel}
+                  <span class="strike">{term(chip.label)}</span>
+                  <span class="fix">{term(chip.fixLabel)}</span>
+                {:else}
+                  {term(chip.label)}
+                {/if}
+              </button>
             {/each}
           </div>
         </li>
@@ -105,29 +74,7 @@
     </ul>
   </div>
 
-  <div class="dock">
-    {#key isShaking('all-right') ? shakeSeq : 0}
-      <button
-        type="button"
-        dir={dirOf(ui.passageDrill.allCorrect)}
-        class={[
-          'button action',
-          attempt.resolved && attempt.errorCount === 0 && 'all-ok-hit',
-          !attempt.resolved && 'quiet',
-          isShaking('all-right') && 'shake',
-        ]}
-        onclick={tapAllRight}
-      >
-        {#if attempt.resolved}
-          {attempt.errorCount === 0 ? ui.passageDrill.correct : ui.passageDrill.next}
-        {:else if attempt.wrongAllRight}
-          {ui.passageDrill.wrongAllRight}
-        {:else}
-          {ui.passageDrill.allCorrect}
-        {/if}
-      </button>
-    {/key}
-  </div>
+  <SpotDock round={attempt} onallright={allRight} {onnext} />
 </div>
 
 <style>
@@ -216,30 +163,5 @@
   .fix {
     color: var(--right);
     font-weight: 600;
-  }
-
-  .action {
-    min-block-size: 3.45rem;
-  }
-  .all-ok-hit {
-    background: var(--right) !important;
-    color: var(--on-ink) !important;
-    box-shadow: none !important;
-  }
-  .shake {
-    background: var(--wrong-tint) !important;
-    box-shadow: inset 0 0 0 1.5px var(--wrong) !important;
-    color: var(--wrong) !important;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .shake {
-      animation: bounce-wrong 240ms ease-out;
-    }
-  }
-  @keyframes bounce-wrong {
-    0%, 100% { translate: 0 0; }
-    25% { translate: 5px 0; }
-    55% { translate: -5px 0; }
-    80% { translate: 2px 0; }
   }
 </style>

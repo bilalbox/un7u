@@ -6,6 +6,7 @@
    */
   import { shownLocale, term } from '../lib/display.svelte';
   import { wordBreakdown } from '../lib/glossary';
+  import { Miss } from '../lib/miss.svelte';
   import type { TapeAttempt } from '../lib/passage-drill';
   import { digits, ui } from '../ui';
   import Mixed from './Mixed.svelte';
@@ -22,20 +23,12 @@
     onnext: () => void;
   } = $props();
 
-  let shakeKey = $state<string | null>(null);
-  let shakeSeq = $state(0);
+  const miss = new Miss();
 
-  function pick(value: string) {
+  function pick(value: string, button: HTMLElement) {
     const res = attempt.pick(value);
-    if (!res.hit) {
-      shakeSeq++;
-      shakeKey = `${value}:${shakeSeq}`;
-    }
+    miss.note(res.hit, value, button);
     onpick(res.next, res.hit);
-  }
-
-  function isShaking(value: string): boolean {
-    return shakeKey !== null && shakeKey.startsWith(`${value}:`);
   }
 
   const breakdown = $derived(
@@ -135,35 +128,31 @@
 
   <div class="dock">
     {#if attempt.finished}
-      <button type="button" class="button next-btn" onclick={onnext}>{ui.passageDrill.next}</button>
+      <button type="button" class="button next-btn" onclick={onnext}>{ui.next}</button>
     {:else if attempt.slot === 'status'}
       <div class="kb-status">
         {#each attempt.options as opt (opt.value)}
-          {#key isShaking(opt.value) ? shakeSeq : 0}
-            <button
-              type="button"
-              class={['key status-key', opt.tone, isShaking(opt.value) && 'shake']}
-              onclick={() => pick(opt.value)}
-            >
-              {#if opt.sub}<span class="sub" aria-hidden="true">{opt.sub}</span>{/if}
-              <span>{term(opt.label)}</span>
-            </button>
-          {/key}
+          <button
+            type="button"
+            class={['key status-key', opt.tone, miss.is(opt.value) && 'missed']}
+            onclick={(e) => pick(opt.value, e.currentTarget)}
+          >
+            {#if opt.sub}<span class="sub" aria-hidden="true">{opt.sub}</span>{/if}
+            <span>{term(opt.label)}</span>
+          </button>
         {/each}
       </div>
     {:else}
       <div class="kb-grid">
         {#each attempt.options as opt (opt.value)}
-          {#key isShaking(opt.value) ? shakeSeq : 0}
-            <button
-              type="button"
-              class={['key', attempt.slot === 'mark' && 'mark-key', isShaking(opt.value) && 'shake']}
-              onclick={() => pick(opt.value)}
-            >
-              {#if opt.sub}<span class="sub" aria-hidden="true">{opt.sub}</span>{/if}
-              <span>{term(opt.label)}</span>
-            </button>
-          {/key}
+          <button
+            type="button"
+            class={['key', attempt.slot === 'mark' && 'mark-key', miss.is(opt.value) && 'missed']}
+            onclick={(e) => pick(opt.value, e.currentTarget)}
+          >
+            {#if opt.sub}<span class="sub" aria-hidden="true">{opt.sub}</span>{/if}
+            <span>{term(opt.label)}</span>
+          </button>
         {/each}
       </div>
     {/if}
@@ -346,22 +335,5 @@
 
   .next-btn {
     min-block-size: 3.45rem;
-  }
-
-  .shake {
-    background: var(--wrong-tint) !important;
-    box-shadow: inset 0 0 0 1.5px var(--wrong) !important;
-    color: var(--wrong) !important;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .shake {
-      animation: bounce-wrong 240ms ease-out;
-    }
-  }
-  @keyframes bounce-wrong {
-    0%, 100% { translate: 0 0; }
-    25% { translate: 5px 0; }
-    55% { translate: -5px 0; }
-    80% { translate: 2px 0; }
   }
 </style>

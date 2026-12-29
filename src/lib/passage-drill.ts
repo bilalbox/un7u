@@ -10,11 +10,14 @@
  */
 import type { Collection, DrillWord, Passage } from '../content/types';
 import { appCurriculum, type Curriculum } from './curriculum';
+import { startDrill, type DrillRun } from './drill-run';
 import { analyze, fadeWord, type Fade, type State } from './irab';
+import { drillPool, isOpenDrillWord } from './passage-pool';
 import type { LearnerProgress } from './progress';
 import { ROLE_GROUPS } from './question/builders';
 import { shuffle } from './question/markup';
 import type { Rng } from './question/types';
+import { cleanRounds, pickOne, startHunt, type Hunt, type HuntStep } from './spot-error';
 
 export type DrillStyle = 'mixed' | 'tape' | 'audit';
 export type PassageDrillStyle = Exclude<DrillStyle, 'mixed'>;
@@ -128,7 +131,6 @@ export interface AuditWordView {
 export interface AuditTapResult {
   readonly next: AuditAttempt;
   readonly hit: boolean;
-  readonly autoAdvance?: boolean;
 }
 
 export interface AuditAttempt {
@@ -137,7 +139,7 @@ export interface AuditAttempt {
   readonly fade: Fade;
   readonly words: readonly AuditWordView[];
   readonly rows: readonly AuditRowView[];
-  readonly errorCount: number;
+  readonly hasError: boolean;
   readonly resolved: boolean;
   readonly wrongAllRight: boolean;
   readonly cleanCount: number;
@@ -147,6 +149,9 @@ export interface AuditAttempt {
   withFade(fade: Fade): AuditAttempt;
   outcomes(): readonly WordOutcome[];
 }
+
+/** Where the error of a Spot Error round hides, or `null` for a round without one. */
+export type AuditPlan = { readonly wordIndex: number; readonly field: AuditField } | null;
 
 export type PassageAttempt = TapeAttempt | AuditAttempt;
 
@@ -162,23 +167,20 @@ export interface PassageDrillSessionInput {
   readonly onStep?: () => void;
 }
 
-export interface PassageDrillSession {
-  readonly style: PassageDrillStyle;
-  readonly collection?: Collection;
-  readonly lessonId?: string;
-  readonly free: boolean;
-  readonly index: number;
-  readonly total: number;
-  readonly done: boolean;
-  readonly cleanTotal: number;
-  readonly askedTotal: number;
-  readonly currentPassage: ParsedPassage | null;
-  readonly defaultFade: Fade;
-  readonly attempt: PassageAttempt | null;
-  commitPassage(attempt: PassageAttempt): PassageDrillSession;
-  advance(): PassageDrillSession;
-  restart(): PassageDrillSession;
+export interface PassageRound {
+  readonly passage: ParsedPassage;
+  /** For Spot Error only. */
+  readonly plan: AuditPlan;
+  readonly fade: Fade;
 }
+
+export type PassageDrillSession = DrillRun<PassageRound, PassageAttempt>;
+
+/** How many words were right at once, of those that count. */
+export const passageScore = ({ finished }: PassageDrillSession): { readonly clean: number; readonly asked: number } => ({
+  clean: finished.reduce((n, a) => n + a.cleanCount, 0),
+  asked: finished.reduce((n, a) => n + a.totalCount, 0),
+});
 
 // ---------------------------------------------------------------- canonical vocab & fixed pads
 
@@ -288,9 +290,13 @@ const EXTRA_ROLE_POOL: readonly string[] = [
   'فعل مضارع مرفوع',
 ];
 
+/**
+ * A wrong role for each right one. Never one of its own `ROLE_GROUPS`: those are too
+ * close to call (حال or تمييز, بدل or توكيد) to be counted as an error.
+ */
 const SWAP_ROLE: Readonly<Record<string, string>> = {
-  مبتدأ: 'خبر المبتدأ',
-  'خبر المبتدأ': 'مبتدأ',
+  مبتدأ: 'فاعل',
+  'خبر المبتدأ': 'فاعل',
   فاعل: 'مفعول به',
   'مفعول به': 'فاعل',
   'نائب فاعل': 'فاعل',
@@ -301,16 +307,13 @@ const SWAP_ROLE: Readonly<Record<string, string>> = {
   'اسم «لا» النافية للجنس': 'خبر «لا» النافية للجنس',
   'خبر «لا» النافية للجنس': 'اسم «لا» النافية للجنس',
   'مفعول مطلق': 'مفعول به',
-  'مفعول لأجله': 'حال',
+  'مفعول لأجله': 'مفعول به',
   ظرف: 'مفعول به',
-  حال: 'تمييز',
-  تمييز: 'حال',
+  حال: 'مفعول به',
+  تمييز: 'مفعول به',
   مستثنى: 'مفعول به',
   منادى: 'مبتدأ',
   نعت: 'حال',
-  معطوف: 'نعت',
-  توكيد: 'نعت',
-  بدل: 'توكيد',
   'اسم مخفوض بحرف': 'مفعول به',
   'مضاف إليه': 'نعت',
   'فعل ماضٍ': 'فعل مضارع مرفوع',
@@ -319,6 +322,19 @@ const SWAP_ROLE: Readonly<Record<string, string>> = {
   'فعل مضارع منصوب': 'فعل مضارع مجزوم',
   'فعل مضارع مجزوم': 'فعل مضارع مرفوع',
 };
+
+/** معطوف, توكيد and بدل follow another word, so what they can be mistaken for goes by their status. */
+const SWAP_FOLLOWER: Readonly<Record<StatusChoice, string>> = {
+  raf: 'خبر المبتدأ',
+  nasb: 'تمييز',
+  khafd: 'مضاف إليه',
+  jazm: 'خبر المبتدأ',
+  mabni: 'خبر المبتدأ',
+};
+const FOLLOWERS = new Set(['معطوف', 'توكيد', 'بدل']);
+
+const wrongRoleFor = (role: string, status: StatusChoice): string | undefined =>
+  FOLLOWERS.has(role) ? SWAP_FOLLOWER[status] : SWAP_ROLE[role];
 
 const SWAP_STATUS: Readonly<Record<StatusChoice, StatusChoice>> = {
   raf: 'nasb',
@@ -346,7 +362,8 @@ const SWAP_SIGN: Readonly<Record<string, string>> = {
 
 const SWAP_BUILT_ON: Readonly<Record<string, string>> = {
   الفتح: 'السكون',
-  'الفتح المقدر': 'الفتح',
+  // Not الفتح, which is right as far as it goes.
+  'الفتح المقدر': 'السكون',
   السكون: 'الفتح',
   الضم: 'الفتح',
   الكسر: 'السكون',
@@ -596,12 +613,7 @@ interface AuditState {
   readonly passage: ParsedPassage;
   readonly fade: Fade;
   readonly rows: readonly AuditRowSpec[];
-  readonly errorCount: number;
-  readonly mutatedWordIndex: number | null;
-  readonly missed: readonly number[];
-  readonly foundField: { readonly wordIndex: number; readonly field: AuditField } | null;
-  readonly resolved: boolean;
-  readonly wrongAllRight: boolean;
+  readonly hunt: Hunt;
 }
 
 function mutateWord(
@@ -612,8 +624,8 @@ function mutateWord(
   const rightStatus = word.status!;
   const rightMark = word.mark!;
 
-  if (preferred === 'role' && word.roleRaw && SWAP_ROLE[word.roleRaw]) {
-    const wrongFull = SWAP_ROLE[word.roleRaw]!;
+  const wrongFull = word.roleRaw ? wrongRoleFor(word.roleRaw, rightStatus) : undefined;
+  if (preferred === 'role' && wrongFull) {
     return {
       field: 'role',
       shownRole: shortRoleLabel(wrongFull),
@@ -643,42 +655,38 @@ function mutateWord(
   };
 }
 
+const AUDIT_FIELDS: readonly AuditField[] = ['role', 'status', 'mark'];
+
 function buildAuditAttempt(s: AuditState): AuditAttempt {
+  const { hunt } = s;
+  const { resolved } = hunt;
   const words: AuditWordView[] = s.passage.words.map((w) => ({
     index: w.index,
-    text: s.resolved ? w.text : fadeWord(w.raw, s.fade),
+    text: resolved ? w.text : fadeWord(w.raw, s.fade),
     asked: s.passage.askedIndices.includes(w.index),
   }));
 
-  const rows: AuditRowView[] = s.rows.map((r) => {
-    const isRowHit = s.foundField?.wordIndex === r.word.index;
-    const fields: readonly AuditField[] = ['role', 'status', 'mark'];
-    const chips: AuditChipView[] = fields.map((field) => {
-      const label =
-        field === 'role' ? r.shownRole : field === 'status' ? STATUS_LABELS[r.shownStatus] : r.shownMark;
-      const isHit = isRowHit && s.foundField?.field === field;
+  const rows: AuditRowView[] = s.rows.map((r) => ({
+    wordIndex: r.word.index,
+    text: resolved ? r.word.text : fadeWord(r.word.raw, s.fade),
+    hit: resolved && r.mutatedField !== null,
+    chips: AUDIT_FIELDS.map((field) => {
+      const hit = resolved && r.mutatedField === field;
       return {
         field,
-        label,
-        statusTone: field === 'status' && !isHit ? r.shownStatus : null,
-        hit: isHit,
-        fixLabel: isHit ? r.rightLabel : null,
-        dim: s.resolved && !isHit,
+        label: field === 'role' ? r.shownRole : field === 'status' ? STATUS_LABELS[r.shownStatus] : r.shownMark,
+        statusTone: field === 'status' && !hit ? r.shownStatus : null,
+        hit,
+        fixLabel: hit ? r.rightLabel : null,
+        dim: resolved && !hit,
       };
-    });
-    return {
-      wordIndex: r.word.index,
-      text: s.resolved ? r.word.text : fadeWord(r.word.raw, s.fade),
-      hit: isRowHit,
-      chips,
-    };
-  });
+    }),
+  }));
 
-  const mutatedOpen =
-    s.mutatedWordIndex !== null && Boolean(s.passage.words[s.mutatedWordIndex]?.open);
-  const totalCount = mutatedOpen ? 1 : 0;
-  const cleanCount =
-    mutatedOpen && s.mutatedWordIndex !== null && !s.missed.includes(s.mutatedWordIndex) ? 1 : 0;
+  // Strict Mastery: only the word with the error is verified, so a clean round counts for nothing.
+  const verified = s.rows.find((r) => r.mutatedField !== null)?.word;
+  const counts = Boolean(verified?.open);
+  const after = ({ next, hit }: HuntStep): AuditTapResult => ({ next: next === hunt ? self : buildAuditAttempt({ ...s, hunt: next }), hit });
 
   const self: AuditAttempt = {
     kind: 'audit',
@@ -686,106 +694,56 @@ function buildAuditAttempt(s: AuditState): AuditAttempt {
     fade: s.fade,
     words,
     rows,
-    errorCount: s.errorCount,
-    resolved: s.resolved,
-    wrongAllRight: s.wrongAllRight,
-    cleanCount,
-    totalCount,
-    tapChip(wordIndex: number, field: AuditField): AuditTapResult {
-      if (s.resolved) return { next: self, hit: false };
+    hasError: hunt.hasError,
+    resolved,
+    wrongAllRight: hunt.wrongAllRight,
+    cleanCount: counts && !hunt.missed ? 1 : 0,
+    totalCount: counts ? 1 : 0,
+    tapChip(wordIndex, field) {
       const row = s.rows.find((r) => r.word.index === wordIndex);
-      if (!row) return { next: self, hit: false };
-      if (row.mutatedField === field) {
-        return {
-          next: buildAuditAttempt({ ...s, foundField: { wordIndex, field }, resolved: true }),
-          hit: true,
-        };
-      }
-      const markDirty = s.mutatedWordIndex ?? wordIndex;
-      const missed = s.missed.includes(markDirty) ? s.missed : [...s.missed, markDirty];
-      return { next: buildAuditAttempt({ ...s, missed }), hit: false };
+      return row ? after(hunt.tap(row.mutatedField === field)) : { next: self, hit: false };
     },
-    tapAllRight(): AuditTapResult {
-      if (s.resolved) return { next: self, hit: false };
-      if (s.errorCount === 0) {
-        return { next: buildAuditAttempt({ ...s, resolved: true }), hit: true, autoAdvance: true };
-      }
-      const markDirty = s.mutatedWordIndex ?? -1;
-      const missed =
-        markDirty >= 0 && !s.missed.includes(markDirty) ? [...s.missed, markDirty] : s.missed;
-      return { next: buildAuditAttempt({ ...s, missed, wrongAllRight: true }), hit: false };
-    },
-    withFade(fade: Fade): AuditAttempt {
-      return fade === s.fade ? self : buildAuditAttempt({ ...s, fade });
-    },
-    outcomes(): readonly WordOutcome[] {
-      // Strict Mastery: only verify the mutated word (never inflate untouched words on clean rounds).
-      if (!s.resolved || s.mutatedWordIndex === null) return [];
-      const word = s.passage.words[s.mutatedWordIndex];
-      if (!word?.open) return [];
-      return [
-        {
-          key: wordKey(s.passage.id, s.mutatedWordIndex),
-          wordIndex: s.mutatedWordIndex,
-          correct: !s.missed.includes(s.mutatedWordIndex),
-        },
-      ];
-    },
+    tapAllRight: () => after(hunt.tapAllRight()),
+    withFade: (fade) => (fade === s.fade ? self : buildAuditAttempt({ ...s, fade })),
+    outcomes: () =>
+      resolved && verified?.open
+        ? [{ key: wordKey(s.passage.id, verified.index), wordIndex: verified.index, correct: !hunt.missed }]
+        : [],
   };
   return self;
 }
 
-export function createAuditAttempt(
-  passage: ParsedPassage,
-  roundIndex: number,
-  fade: Fade = 1,
-): AuditAttempt {
-  const isClean = passage.askedIndices.length === 0 || roundIndex % 4 === 2;
-  const targetSlot = isClean ? -1 : roundIndex % passage.askedIndices.length;
-  const targetIdx = targetSlot >= 0 ? passage.askedIndices[targetSlot]! : -1;
-  const preferred: AuditField = (['status', 'role', 'mark'] as const)[roundIndex % 3]!;
-
-  let errorCount = 0;
-  let mutatedWordIndex: number | null = null;
-  const rows: AuditRowSpec[] = passage.askedIndices.map((idx) => {
+export function createAuditAttempt(passage: ParsedPassage, plan: AuditPlan, fade: Fade = 1): AuditAttempt {
+  const rows = passage.askedIndices.map((idx): AuditRowSpec => {
     const word = passage.words[idx]!;
-    if (idx !== targetIdx) {
-      return {
-        word,
-        shownRole: word.roleShort!,
-        shownStatus: word.status!,
-        shownMark: word.mark!,
-        mutatedField: null,
-        rightLabel: null,
-      };
+    if (idx === plan?.wordIndex) {
+      const { field, ...shown } = mutateWord(word, plan.field);
+      return { word, ...shown, mutatedField: field };
     }
-    const mutated = mutateWord(word, preferred);
-    errorCount = 1;
-    mutatedWordIndex = idx;
     return {
       word,
-      shownRole: mutated.shownRole,
-      shownStatus: mutated.shownStatus,
-      shownMark: mutated.shownMark,
-      mutatedField: mutated.field,
-      rightLabel: mutated.rightLabel,
+      shownRole: word.roleShort!,
+      shownStatus: word.status!,
+      shownMark: word.mark!,
+      mutatedField: null,
+      rightLabel: null,
     };
   });
-
-  return buildAuditAttempt({
-    passage,
-    fade,
-    rows,
-    errorCount,
-    mutatedWordIndex,
-    missed: [],
-    foundField: null,
-    resolved: false,
-    wrongAllRight: false,
-  });
+  return buildAuditAttempt({ passage, fade, rows, hunt: startHunt(rows.some((r) => r.mutatedField !== null)) });
 }
 
 // ---------------------------------------------------------------- session runner
+
+/** Plans the errors of a session at random, with each field coming up about equally often. */
+export function planAudits(passages: readonly ParsedPassage[], rng: Rng): readonly AuditPlan[] {
+  const clean = cleanRounds(passages.length, rng);
+  let fields: AuditField[] = [];
+  return passages.map((passage, i) => {
+    if (clean[i] || !passage.askedIndices.length) return null;
+    if (!fields.length) fields = shuffle<AuditField>(['role', 'status', 'mark'], rng);
+    return { wordIndex: pickOne(passage.askedIndices, rng), field: fields.pop()! };
+  });
+}
 
 function defaultFadeFor(
   passage: ParsedPassage,
@@ -800,113 +758,45 @@ function defaultFadeFor(
   return style === 'audit' && minFade < 1 ? 1 : minFade;
 }
 
-function packPassages(input: PassageDrillSessionInput): readonly ParsedPassage[] {
-  const curriculum = input.curriculum ?? appCurriculum;
-  const rng = input.rng ?? Math.random;
-  const lessonId = input.lessonId;
-  const pool: { collection: Collection; passage: Passage }[] = lessonId
-    ? (Object.entries(curriculum.drills) as [Collection, readonly Passage[]][]).flatMap(([collection, list]) =>
-        list.map((passage) => ({ collection, passage })),
-      )
-    : input.collection
-      ? curriculum.drills[input.collection].map((passage) => ({ collection: input.collection!, passage }))
-      : [];
-  const isOpen = (w: DrillWord) =>
-    (!lessonId || (w.needs?.includes(lessonId) ?? false)) && input.progress.missingFor(w).length === 0;
-
+function packPassages(input: PassageDrillSessionInput, rng: Rng): readonly ParsedPassage[] {
+  const { drills } = input.curriculum ?? appCurriculum;
+  const { lessonId, collection, progress, free } = input;
+  const isOpen = (w: DrillWord) => isOpenDrillWord(w, progress, lessonId);
   const candidates = shuffle(
-    pool
-      .map(({ collection, passage }) => parsePassage(collection, passage, { free: input.free, isOpen }))
+    // A lesson takes its words from every collection.
+    drillPool(drills, lessonId ? undefined : collection)
+      .map((p) => parsePassage(p.collection, p.passage, { free, isOpen }))
       .filter((p) => p.askedIndices.length > 0),
     rng,
   );
-
-  if (input.free) return candidates.slice(0, SESSION_PASSAGES);
+  if (free) return candidates.slice(0, SESSION_PASSAGES);
 
   return candidates
-    .map((p) => {
-      const ranks = p.askedIndices.map((i) => input.progress.question(wordKey(p.id, i)).rank);
-      return { p, best: Math.min(...ranks) };
-    })
+    .map((p) => ({ p, best: Math.min(...p.askedIndices.map((i) => progress.question(wordKey(p.id, i)).rank)) }))
     .sort((a, b) => a.best - b.best || b.p.askedIndices.length - a.p.askedIndices.length)
     .slice(0, SESSION_PASSAGES)
     .map((x) => x.p);
 }
 
-function makeAttempt(
-  style: PassageDrillStyle,
-  passage: ParsedPassage,
-  index: number,
-  fade: Fade,
-): PassageAttempt {
-  return style === 'tape' ? createTapeAttempt(passage, fade) : createAuditAttempt(passage, index, fade);
-}
-
-function buildSession(
-  input: PassageDrillSessionInput,
-  passages: readonly ParsedPassage[],
-  index: number,
-  committed: boolean,
-  cleanTotal: number,
-  askedTotal: number,
-  currentAttempt?: PassageAttempt | null,
-): PassageDrillSession {
-  const done = index >= passages.length;
-  const currentPassage = done ? null : passages[index]!;
-  const defaultFade = currentPassage
-    ? defaultFadeFor(currentPassage, input.style, input.harakat, input.progress)
-    : 0;
-  const attempt =
-    currentAttempt !== undefined
-      ? currentAttempt
-      : currentPassage
-        ? makeAttempt(input.style, currentPassage, index, defaultFade)
-        : null;
-
-  const self: PassageDrillSession = {
-    style: input.style,
-    collection: input.collection,
-    lessonId: input.lessonId,
-    free: input.free,
-    index,
-    total: passages.length,
-    done,
-    cleanTotal,
-    askedTotal,
-    currentPassage,
-    defaultFade,
-    attempt,
-    commitPassage(finishedAttempt: PassageAttempt): PassageDrillSession {
-      if (committed || done) return self;
-      const outcomes = finishedAttempt.outcomes();
-      for (const o of outcomes) {
-        input.progress.record({ type: 'answer', key: o.key, correct: o.correct });
-      }
-      return buildSession(
-        input,
-        passages,
-        index,
-        true,
-        cleanTotal + finishedAttempt.cleanCount,
-        askedTotal + finishedAttempt.totalCount,
-        finishedAttempt,
-      );
-    },
-    // `packPassages` filters open words; `createPassageDrillSession` passes `index = 0`.
-    advance(): PassageDrillSession {
-      if (done) return self;
-      input.onStep?.();
-      return buildSession(input, passages, index + 1, false, cleanTotal, askedTotal);
-    },
-    restart(): PassageDrillSession {
-      input.onStep?.();
-      return createPassageDrillSession(input);
-    },
-  };
-  return self;
-}
-
 export function createPassageDrillSession(input: PassageDrillSessionInput): PassageDrillSession {
-  const passages = packPassages(input);
-  return buildSession(input, passages, 0, false, 0, 0);
+  const { style, harakat, progress, rng = Math.random, onStep } = input;
+  return startDrill<PassageRound, PassageAttempt>({
+    onStep,
+    entries() {
+      const passages = packPassages(input, rng);
+      const plans = style === 'audit' ? planAudits(passages, rng) : [];
+      return passages.map((passage, i) => ({
+        passage,
+        plan: plans[i] ?? null,
+        fade: defaultFadeFor(passage, style, harakat, progress),
+      }));
+    },
+    start: ({ passage, plan, fade }) =>
+      style === 'tape' ? createTapeAttempt(passage, fade) : createAuditAttempt(passage, plan, fade),
+    finish(attempt) {
+      for (const { key, correct } of attempt.outcomes()) progress.record({ type: 'answer', key, correct });
+      // Passages are long: a missed word comes back in review, not at the end.
+      return true;
+    },
+  });
 }

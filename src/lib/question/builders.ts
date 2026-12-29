@@ -12,12 +12,22 @@ import type {
   Word,
 } from '../../content/types';
 import { ENDINGS, analyze, fadeWord, type Fade } from '../irab';
+import {
+  NUMBER_QUIZ_DRILLS,
+  NUMBERS_LESSON_ID,
+  numberKey,
+  type NumberDrillPreset,
+  type NumberQuestionKind,
+} from '../number-attempt';
+import { composeNumber } from '../numbers';
+import { cleanRounds } from '../spot-error';
 import { bare } from '../text';
 import { STAR, governor, noteOf, sentences, shuffle, spread } from './markup';
 import type {
   AskedChoice,
   AskedFind,
   AskedLabel,
+  AskedNumber,
   AskedQuestion,
   DerivedKind,
   DrillItemOptions,
@@ -238,12 +248,45 @@ export function derivedFor(
   return items;
 }
 
+// ---------------------------------------------------------------- numbers
+
+const QUIZ_NUMBERS = 5;
+
+export function numberItemFor(
+  preset: NumberDrillPreset,
+  form: NumberQuestionKind,
+  clean: boolean,
+  lesson?: Lesson,
+): Item<AskedNumber> {
+  return {
+    key: numberKey(preset.id),
+    lesson,
+    solutionDisplay: 'in-note',
+    note: composeNumber(preset.spec).tokens.map(noteOf).join('\n'),
+    question: { id: preset.id, type: 'number', preset, form, clean },
+  };
+}
+
+/** Numbers to build and to find the error in, in turn. */
+function quizNumbers(lesson: Lesson, rng: Rng): Item[] {
+  const clean = cleanRounds(Math.floor(QUIZ_NUMBERS / 2), rng);
+  return shuffle(NUMBER_QUIZ_DRILLS, rng)
+    .slice(0, QUIZ_NUMBERS)
+    .map((preset, i) =>
+      i % 2 === 0
+        ? numberItemFor(preset, 'build', false, lesson)
+        : numberItemFor(preset, 'audit', clean[(i - 1) / 2]!, lesson),
+    );
+}
+
 export function lessonQuizFor(
   lesson: Lesson,
   met: ReadonlySet<string>,
   levelOf: LevelOf = plainLevel,
   rng: Rng = Math.random,
 ): Item[] {
+  // The numbers take the place of the questions made from the examples.
+  if (lesson.id === NUMBERS_LESSON_ID) return spread([...authoredFor(lesson), ...quizNumbers(lesson, rng)], rng);
   const extra = shuffle(derivedFor(lesson, met, levelOf, rng), rng);
   const one = (kinds: readonly DerivedKind[]) =>
     extra.filter((i) => i.derivedKind !== undefined && kinds.includes(i.derivedKind)).slice(0, 1);
