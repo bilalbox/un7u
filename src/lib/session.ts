@@ -220,7 +220,7 @@ export type SessionTitle =
   | { readonly kind: 'examples' }
   | { readonly kind: 'review' };
 
-export type SessionEmptyKey = 'drillsLocked' | 'lessonDrillLocked' | 'practiseNone' | 'reviewEmpty';
+export type SessionEmptyKey = 'drillsNotCovered' | 'lessonDrillNotCovered' | 'practiseNone' | 'reviewEmpty';
 export type SessionDoneKey = 'drillDone' | 'tryDone' | 'practiceDone' | 'reviewDone' | 'passed' | 'notPassed';
 export type SessionBackLabelKey = 'backToExamples' | 'backToLesson' | 'home';
 
@@ -315,9 +315,9 @@ export function sessionTitleOf(mode: SessionMode): SessionTitle {
 function emptyKeyOf(mode: SessionMode): SessionEmptyKey {
   switch (mode.kind) {
     case 'drill':
-      return 'drillsLocked';
+      return 'drillsNotCovered';
     case 'lesson-drill':
-      return 'lessonDrillLocked';
+      return 'lessonDrillNotCovered';
     case 'practice':
       return 'practiseNone';
     default:

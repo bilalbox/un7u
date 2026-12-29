@@ -111,7 +111,7 @@
   {#if session.queue.total === 0}
     <TopBar done={0} total={1} back={backRoute} />
     <h1 tabindex="-1" {@attach arrive}><Title {title} /></h1>
-    <p class="note">{lesson ? ui.lessonDrillLocked : ui.drillsLocked}</p>
+    <p class="note">{lesson ? ui.lessonDrillNotCovered : ui.drillsNotCovered}</p>
     <a class="button" href={href(backRoute)}>{backLabel}</a>
   {:else if !session.queue.done && shownAttempt}
     <TopBar

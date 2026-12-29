@@ -19,7 +19,7 @@
   const rows = $derived(
     (['quran', 'hadith', 'hikam'] satisfies Collection[]).map((id) => ({ id, ...snap.drills[id] })),
   );
-  const unlock = $derived(snap.nextUnlock);
+  const coming = $derived(snap.nextUnlock);
   const numbersLesson = appCurriculum.getLesson(NUMBERS_LESSON_ID)!;
 </script>
 
@@ -27,15 +27,15 @@
   <ScreenHeader>
     {#snippet title()}<Title title={uiTitle((s) => s.drills)} />{/snippet}
   </ScreenHeader>
-  <p class="note"><Mixed text={ui.drillsNote} /></p>
+  {#if rows.some((row) => row.open)}<p class="note"><Mixed text={ui.drillsNote} /></p>{/if}
 
   <DrillStyleBar value={style} showNote onselect={(next) => (style = next)} />
 
-  {#if unlock}
+  {#if coming}
     <p class="note"><Mixed text={ui.tryNote} /></p>
-    <p class="unlock">
-      {ui.unlock(digits(unlock.words))}
-      {#each unlock.lessons as lesson, i}{i ? ui.listComma : ' '}<a href={href({ name: 'lesson', id: lesson.id })}><Title title={lessonTitle(lesson)} inline /></a>{/each}
+    <p class="prepare">
+      {ui.coverMore(digits(coming.words))}
+      {#each coming.lessons as lesson, i}{i ? ui.listComma : ' '}<a href={href({ name: 'lesson', id: lesson.id })}><Title title={lessonTitle(lesson)} inline /></a>{/each}
     </p>
   {/if}
 
@@ -43,11 +43,11 @@
     <section>
       <h2><Title title={uiTitle((s) => s.collections[row.id])} /></h2>
       {#if row.open}
-        <p>{ui.wordsOpen(digits(row.open), digits(row.total))}</p>
+        <p>{ui.wordsCovered(digits(row.open), digits(row.total))}</p>
         <p>{ui.wordsKnown(digits(row.known))}</p>
         <a class="button" href={href({ name: 'drill', collection: row.id, style: withStyle() })}>{ui.practise}</a>
       {:else}
-        <p>{ui.drillsLocked}</p>
+        <p>{ui.drillsNotCovered}</p>
       {/if}
       {#if row.open < row.total}<a class="button quiet" href={href({ name: 'try', from: row.id, query: '', style: withStyle() })}>{ui.tryAny}</a>{/if}
     </section>
@@ -59,7 +59,7 @@
       <p>{ui.numbers.answered(digits(numOverview.answered), digits(numOverview.total))}</p>
       <a class="button" href={href({ name: 'drill-numbers' })}>{ui.practise}</a>
     {:else}
-      <p class="unlock">{ui.numbers.locked} <a href={href({ name: 'lesson', id: numbersLesson.id })}><Title title={lessonTitle(numbersLesson)} inline /></a></p>
+      <p class="prepare">{ui.numbers.notCovered} <a href={href({ name: 'lesson', id: numbersLesson.id })}><Title title={lessonTitle(numbersLesson)} inline /></a></p>
       <a class="button quiet" href={href({ name: 'try-numbers' })}>{ui.numbers.tryButton}</a>
     {/if}
   </section>
@@ -72,10 +72,10 @@
   .button + .button {
     margin-top: 0.625rem;
   }
-  .unlock {
+  .prepare {
     margin-top: 0.75rem;
   }
-  .unlock a {
+  .prepare a {
     display: inline-block;
     padding-block: 0.35rem;
     font-weight: 600;
@@ -92,7 +92,7 @@
     margin-bottom: 0.25rem;
     font: 700 var(--naskh-verse)/1.7 var(--naskh);
   }
-  section p:not(.unlock) {
+  section p:not(.prepare) {
     color: var(--muted);
   }
   .button {
