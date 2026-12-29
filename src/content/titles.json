@@ -12,9 +12,9 @@
     "10": { "en": "Numbers and what they count", "id": "Bilangan dan yang dihitung" }
   },
   "lessons": {
-    "fil-fail": { "en": "A sentence made of a verb and its doer", "id": "Kalimat dari kata kerja dan pelakunya" },
+    "fil-fail": { "en": "A sentence made of a verb and its doer", "id": "Kalimat yang terdiri atas kata kerja dan pelaku" },
     "fail-maful": { "en": "The doer and the direct object", "id": "Pelaku dan objek" },
-    "mubtada-khabar": { "en": "A sentence made of a topic and what is said about it", "id": "Kalimat dari subjek dan predikat" },
+    "mubtada-khabar": { "en": "A sentence made of a topic and what is said about it", "id": "Kalimat yang terdiri atas subjek dan predikat" },
     "filiyya-ismiyya": { "en": "Sentences that begin with a verb or a noun", "id": "Kalimat yang diawali kata kerja atau kata benda" },
     "kalam": { "en": "Complete speech", "id": "Ucapan yang lengkap" },
     "aqsam": { "en": "The kinds of word", "id": "Jenis-jenis kata" },
