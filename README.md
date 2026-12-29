@@ -270,7 +270,8 @@ See `docs/adr/0001-split-browser-storage.md` for why browser persistence is spli
 - localStorage (`nahw-words`): which words of the warm-ups are known or missed. It is apart from IndexedDB so that
   an earlier version of the app can still open the progress.
 - Cache Storage (`nahw-<version>`): the whole app, filled on the first visit by `src/sw.ts`. When a
-  new build is deployed, the app offers to update on the home screen.
+  new build is deployed, the app offers to update on the home screen. An update copies the files of `assets/`
+  that did not change from the version before, and downloads the rest.
 
 Missed questions are due at once. After each success the wait grows: 1, 3, 7, 16, then 35 days.
 A lesson is complete at 80% right on the first try, whether it was read or tested out of, and mastered when its

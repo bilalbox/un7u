@@ -11,9 +11,26 @@ const CACHE = `nahw-${self.__VERSION__}`;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) =>
-      cache.addAll(FILES.map((url) => new Request(url, { cache: 'reload' }))),
-    ),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      const before = await Promise.all(
+        (await caches.keys()).filter((key) => key.startsWith('nahw-') && key !== CACHE).map((key) => caches.open(key)),
+      );
+      /** Only names in `assets/` carry a hash of the content, so only there does the same name mean the same file. */
+      const copied = async (url: string): Promise<boolean> => {
+        if (!url.startsWith('assets/')) return false;
+        for (const old of before) {
+          const hit = await old.match(url, { ignoreVary: true });
+          if (hit?.ok) {
+            await cache.put(url, hit);
+            return true;
+          }
+        }
+        return false;
+      };
+      const here = await Promise.all(FILES.map(copied));
+      await cache.addAll(FILES.filter((_, i) => !here[i]).map((url) => new Request(url, { cache: 'reload' })));
+    })(),
   );
 });
 
