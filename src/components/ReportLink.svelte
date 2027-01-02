@@ -3,7 +3,7 @@
   import { settings, shownLocale } from '../lib/display.svelte';
   import { progress } from '../lib/progress.svelte';
   import { pwa } from '../lib/pwa.svelte';
-  import { REPORT_EMAIL, reportMailto } from '../lib/report';
+  import { REPORT_EMAIL, reportHref } from '../lib/report';
   import { report } from '../lib/report.svelte';
   import type { Route } from '../lib/route';
   import { stringsFor, ui } from '../ui';
@@ -16,8 +16,8 @@
       : 'unknown',
   );
 
-  const mailto = $derived(
-    reportMailto(
+  const link = $derived(
+    reportHref(
       {
         version: __APP_VERSION__,
         build: import.meta.env.MODE === 'single' ? 'single file' : 'web',
@@ -32,13 +32,19 @@
       },
       // In the language the learner chose, even while the help language is shown.
       stringsFor(settings.locale),
+      { online: globalThis.navigator?.onLine ?? true },
     ),
   );
 </script>
 
 <!-- The address in the title helps where no email app is set up. -->
 <footer style:--clearance="{report.clearance}px">
-  <a href={mailto} title={REPORT_EMAIL}>{ui.report}</a>
+  <a
+    href={link.href}
+    target={link.external ? '_blank' : undefined}
+    rel={link.external ? 'noopener noreferrer' : undefined}
+    title={link.external ? undefined : REPORT_EMAIL}>{ui.report}</a
+  >
 </footer>
 
 <style>

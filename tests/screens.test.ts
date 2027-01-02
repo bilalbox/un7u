@@ -137,11 +137,11 @@ describe.each(locales)('screens in %s', (locale) => {
   });
 });
 
-/** The link's text, and the email it opens. */
-function reportLink(route: Route): { text: string; email: string } {
+/** The link's text, and the feedback page URL it opens. */
+function reportLink(route: Route): { text: string; url: URL } {
   const body = html(ReportLink, { route });
-  const address = /href="(mailto:dev@23p\.dev\?[^"]*)"/.exec(body)![1]!.replaceAll('&amp;', '&');
-  return { text: shown(body).trim(), email: decodeURIComponent(address) };
+  const address = /href="(https:\/\/feedback\.23p\.dev\/\?[^"]*)"/.exec(body)![1]!.replaceAll('&amp;', '&');
+  return { text: shown(body).trim(), url: new URL(address) };
 }
 
 describe.each(locales)('the report link in %s', (locale) => {
@@ -157,9 +157,10 @@ describe.each(locales)('the report link in %s', (locale) => {
       { name: 'options' },
     ];
     for (const route of routes) {
-      const { text, email } = reportLink(route);
+      const { text, url } = reportLink(route);
       expect(text).toBe(stringsFor(locale).report);
-      expect(email).toContain(stringsFor(locale).reportWrite);
+      expect(url.searchParams.get('app')).toBe('un7u');
+      expect(url.searchParams.get('lang')).toBe(locale);
     }
   });
 });
@@ -179,10 +180,10 @@ describe('the report link while the help language is shown', () => {
   });
 
   it('reads in the help language and writes the email in the chosen one', () => {
-    const { text, email } = reportLink({ name: 'home' });
+    const { text, url } = reportLink({ name: 'home' });
     expect(text).toBe(stringsFor('en').report);
-    expect(email).toContain(stringsFor('ar').reportWrite);
-    expect(email).toContain('Language: ar, help en, shown en');
+    expect(url.searchParams.get('lang')).toBe('ar');
+    expect(url.searchParams.get('details')).toContain('Language: ar, help en, shown en');
   });
 });
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { devicePixelRatio, innerHeight, innerWidth } from 'svelte/reactivity/window';
   import { tick } from 'svelte';
   import { locales } from '../content';
   import samples from '../content/samples.json';
@@ -6,12 +7,13 @@
   import ScreenHeader from '../components/ScreenHeader.svelte';
   import Signed from '../components/Signed.svelte';
   import Title from '../components/Title.svelte';
-  import { chooseHelp, chooseLocale, settings, updateSettings, type Help } from '../lib/display.svelte';
+  import { chooseHelp, chooseLocale, settings, shownLocale, updateSettings, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
   import { progress } from '../lib/progress.svelte';
   import { applyUpdate, checkForUpdate, pwa } from '../lib/pwa.svelte';
+  import { REPORT_EMAIL, reportHref } from '../lib/report';
   import { langOf } from '../lib/text';
-  import { LANGUAGE_NAMES, ui, uiTitle } from '../ui';
+  import { LANGUAGE_NAMES, stringsFor, ui, uiTitle } from '../ui';
 
   const states: State[] = ['raf', 'nasb', 'khafd', 'jazm'];
   /** What a colour is on when the word has no sign to colour. */
@@ -24,6 +26,29 @@
 
   const updateOffered = $derived(pwa.update === 'ready' || pwa.update === 'applying');
   const updateBusy = $derived(['checking', 'downloading', 'applying'].includes(pwa.update));
+  const windowSize = $derived(
+    innerWidth.current && innerHeight.current && devicePixelRatio.current
+      ? `${innerWidth.current}x${innerHeight.current} @${devicePixelRatio.current}`
+      : 'unknown',
+  );
+  const feedbackLink = $derived(
+    reportHref(
+      {
+        version: __APP_VERSION__,
+        build: import.meta.env.MODE === 'single' ? 'single file' : 'web',
+        route: { name: 'options' },
+        about: null,
+        settings,
+        shown: shownLocale(),
+        offline: pwa.offlineReady,
+        saved: progress.durable,
+        window: windowSize,
+        browser: globalThis.navigator?.userAgent ?? 'unknown',
+      },
+      stringsFor(settings.locale),
+      { online: globalThis.navigator?.onLine ?? true },
+    ),
+  );
 
   let message = $state<'imported' | 'importFailed' | 'resetFailed'>();
   let busy = $state(false);
@@ -169,25 +194,6 @@
   </section>
 
   <section>
-    <h2>{ui.version}</h2>
-    <p><bdi dir="ltr">{__APP_VERSION__}</bdi></p>
-    {#if pwa.update !== 'unavailable'}
-      <p role="status">{pwa.update === 'idle' ? '' : ui.updateStates[pwa.update]}</p>
-      <div class="stack">
-        <button class="button quiet" disabled={updateBusy} onclick={updateOffered ? applyUpdate : checkForUpdate}>
-          {updateOffered ? ui.updateNow : ui.updateCheck}
-        </button>
-      </div>
-    {/if}
-  </section>
-
-  <section>
-    <h2>{ui.sources}</h2>
-    <p><Mixed text={ui.sourcesNote} /></p>
-    <p><Mixed text={ui.sourcesDrills} /></p>
-  </section>
-
-  <section>
     <h2>{ui.progress}</h2>
     {#if !progress.durable}<p>{ui.progressMemory}</p>{:else if canExport}<p>{ui.progressNote}</p>{/if}
     <div class="stack">
@@ -215,6 +221,43 @@
         <button bind:this={resetButton} class="danger" disabled={busy} onclick={() => confirm(true)}>{ui.reset}</button>
       {/if}
     </div>
+  </section>
+
+  <section class="about">
+    <h2>{ui.about}</h2>
+    <div class="about-row">
+      <div>
+        <span class="about-label">{ui.version}</span>
+        <p><bdi dir="ltr">{__APP_VERSION__}</bdi></p>
+        {#if pwa.update !== 'unavailable' && pwa.update !== 'idle'}
+          <p role="status">{ui.updateStates[pwa.update]}</p>
+        {/if}
+      </div>
+      {#if pwa.update !== 'unavailable'}
+        <button class="button quiet" disabled={updateBusy} onclick={updateOffered ? applyUpdate : checkForUpdate}>
+          {updateOffered ? ui.updateNow : ui.updateCheck}
+        </button>
+      {/if}
+    </div>
+
+    <div class="stack">
+      <a
+        class="button quiet about-link"
+        href={feedbackLink.href}
+        target={feedbackLink.external ? '_blank' : undefined}
+        rel={feedbackLink.external ? 'noopener noreferrer' : undefined}
+        title={feedbackLink.external ? undefined : REPORT_EMAIL}>{ui.feedback}</a
+      >
+      <p class="about-note">{ui.feedbackNote}</p>
+    </div>
+
+    <details class="sources">
+      <summary>{ui.sources}</summary>
+      <p><Mixed text={ui.sourcesNote} /></p>
+      <p><Mixed text={ui.sourcesDrills} /></p>
+    </details>
+
+    <p class="about-privacy">{ui.privacyNote}</p>
   </section>
 </main>
 
@@ -298,5 +341,51 @@
   }
   [role='status']:empty {
     display: none;
+  }
+  .about {
+    display: grid;
+    gap: 1rem;
+  }
+  .about h2 {
+    margin-bottom: 0;
+  }
+  .about-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+  }
+  .about-label {
+    font-size: var(--text-small);
+    font-weight: 600;
+  }
+  .about-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    text-decoration: none;
+  }
+  .about-note,
+  .about-privacy {
+    font-size: var(--text-small);
+  }
+  .about .stack {
+    margin-top: 0;
+    gap: 0.4rem;
+  }
+  .sources {
+    border-top: 1px solid var(--line);
+    padding-top: 0.875rem;
+  }
+  .sources summary {
+    cursor: pointer;
+    font-weight: 600;
+    min-height: 2.75rem;
+    display: list-item;
+  }
+  .sources p {
+    margin-top: 0.5rem;
   }
 </style>

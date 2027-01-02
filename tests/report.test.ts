@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Locale } from '../src/content/types';
 import { normalizeSettings } from '../src/lib/display';
-import { REPORT_EMAIL, reportMailto, type ReportDetails } from '../src/lib/report';
+import { REPORT_EMAIL, reportHref, reportMailto, type ReportDetails } from '../src/lib/report';
 import { ar } from '../src/ui/ar';
 import { en } from '../src/ui/en';
 import { id } from '../src/ui/id';
@@ -96,5 +96,24 @@ describe.each(locales)('the report email in %s', (locale) => {
   it('cuts a long address of a screen', () => {
     const { lines } = read(reportMailto(details({ route: { name: 'lesson', id: 'x'.repeat(300) } }), words));
     expect(lines).toContain(`Screen: #lesson-${'x'.repeat(72)}`);
+  });
+
+  it('uses the hosted feedback page when online and falls back to mailto offline or single file', () => {
+    const online = reportHref(details(), words, { online: true });
+    expect(online.external).toBe(true);
+    expect(online.href.startsWith('https://feedback.23p.dev/?')).toBe(true);
+    const parsed = new URL(online.href);
+    expect(parsed.searchParams.get('app')).toBe('un7u');
+    expect(parsed.searchParams.get('lang')).toBe('ar');
+    expect(parsed.searchParams.get('screen')).toBe('#quiz-hal');
+    expect(parsed.searchParams.get('item')).toBe('drill/q12-7/3 sign choice');
+
+    const offline = reportHref(details(), words, { online: false });
+    expect(offline.external).toBe(false);
+    expect(offline.href.startsWith(`mailto:${REPORT_EMAIL}`)).toBe(true);
+
+    const single = reportHref(details({ build: 'single file' }), words, { online: true });
+    expect(single.external).toBe(false);
+    expect(single.href.startsWith(`mailto:${REPORT_EMAIL}`)).toBe(true);
   });
 });

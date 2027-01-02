@@ -277,6 +277,10 @@ export const id: Strings = {
   loadFailed: 'Halaman ini gagal dimuat. Periksa koneksi Anda lalu coba lagi.',
   tryAgain: 'Coba lagi',
   report: 'Laporkan kesalahan',
+  about: 'Tentang',
+  feedback: 'Kirim masukan',
+  feedbackNote: 'Laporkan kesalahan atau sampaikan saran.',
+  privacyNote: 'Semuanya tetap di perangkat ini. Tanpa akun atau pelacakan.',
   reportKeep: 'Rincian untuk pengembang. Mohon biarkan apa adanya:',
   reportWrite: '>>> TULIS DI SINI menggantikan baris ini: apa yang salah, dan bagaimana seharusnya? <<<',
 };
