@@ -9,7 +9,7 @@
   import { chooseHelp, chooseLocale, settings, updateSettings, type Help } from '../lib/display.svelte';
   import type { State } from '../lib/irab';
   import { progress } from '../lib/progress.svelte';
-  import { pwa } from '../lib/pwa.svelte';
+  import { applyUpdate, checkForUpdate, pwa } from '../lib/pwa.svelte';
   import { langOf } from '../lib/text';
   import { LANGUAGE_NAMES, ui, uiTitle } from '../ui';
 
@@ -21,6 +21,9 @@
   const canExport = import.meta.env.MODE !== 'single';
 
   const MAX_BACKUP_BYTES = 5 * 1024 * 1024;
+
+  const updateOffered = $derived(pwa.update === 'ready' || pwa.update === 'applying');
+  const updateBusy = $derived(['checking', 'downloading', 'applying'].includes(pwa.update));
 
   let message = $state<'imported' | 'importFailed' | 'resetFailed'>();
   let busy = $state(false);
@@ -163,6 +166,19 @@
   <section>
     <h2>{ui.offline}</h2>
     <p>{pwa.offlineReady ? ui.offlineYes : ui.offlineNo}</p>
+  </section>
+
+  <section>
+    <h2>{ui.version}</h2>
+    <p><bdi dir="ltr">{__APP_VERSION__}</bdi></p>
+    {#if pwa.update !== 'unavailable'}
+      <p role="status">{pwa.update === 'idle' ? '' : ui.updateStates[pwa.update]}</p>
+      <div class="stack">
+        <button class="button quiet" disabled={updateBusy} onclick={updateOffered ? applyUpdate : checkForUpdate}>
+          {updateOffered ? ui.updateNow : ui.updateCheck}
+        </button>
+      </div>
+    {/if}
   </section>
 
   <section>

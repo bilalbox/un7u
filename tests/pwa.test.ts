@@ -50,120 +50,72 @@ function asContainer(mock: MockContainer): ServiceWorkerContainer {
   return mock as unknown as ServiceWorkerContainer;
 }
 
-describe('PWA multi-tab update lifecycle', () => {
-  it('reloads on controllerchange and clears updateReady when another tab activates an update', async () => {
-    const oldWorker = new MockServiceWorker('activated');
-    const container = new MockContainer(oldWorker);
+/** The rules of an update are tested in pwakit. This is how the app is wired to them. */
+describe('PWA updates', () => {
+  async function attach(container: MockContainer) {
     const reload = vi.fn();
+    await attachPwa(asContainer(container), {
+      container,
+      page: Object.assign(new EventTarget(), { visibilityState: 'visible' }),
+      online: () => true,
+      reload,
+    });
+    return reload;
+  }
 
-    await attachPwa(asContainer(container), reload);
-    expect(pwa.offlineReady).toBe(true);
-    expect(pwa.updateReady).toBe(false);
-
-    const nextWorker = new MockServiceWorker('installing');
-    container.registration.triggerUpdateFound(nextWorker);
-    expect(pwa.updateReady).toBe(false);
-
-    nextWorker.setState('installed');
-    expect(pwa.updateReady).toBe(true);
-
-    // Another tab clicked "Update now": waiting worker becomes activated without applyUpdate() here.
-    nextWorker.setState('activated');
-    expect(pwa.updateReady).toBe(false);
-
-    // applyUpdate() should now be a no-op because waiting was cleared.
-    applyUpdate();
-    expect(nextWorker.postMessage).not.toHaveBeenCalled();
-
-    container.emitControllerChange(nextWorker);
-    expect(reload).toHaveBeenCalledTimes(1);
-
-    // Duplicate controllerchange cannot reload twice.
-    container.emitControllerChange(nextWorker);
-    expect(reload).toHaveBeenCalledTimes(1);
-  });
-
-  it('clears updateReady if a waiting worker becomes redundant', async () => {
-    const oldWorker = new MockServiceWorker('activated');
-    const waitingWorker = new MockServiceWorker('installed');
+  function withActive(): MockContainer {
+    const worker = new MockServiceWorker('activated');
     const registration = new MockRegistration();
-    registration.waiting = waitingWorker;
-    const container = new MockContainer(oldWorker, registration);
+    registration.active = worker;
+    return new MockContainer(worker, registration);
+  }
 
-    await attachPwa(asContainer(container), vi.fn());
-    expect(pwa.updateReady).toBe(true);
-
-    waitingWorker.setState('redundant');
-    expect(pwa.updateReady).toBe(false);
-
-    applyUpdate();
-    expect(waitingWorker.postMessage).not.toHaveBeenCalled();
-  });
-
-  it('does not reload on first-visit controllerchange from clients.claim()', async () => {
+  it('stores the app on a first visit, without an update or a reload', async () => {
     const container = new MockContainer(null);
-    const reload = vi.fn();
+    const reload = await attach(container);
+    expect(pwa).toMatchObject({ offlineReady: true, update: 'idle' });
 
-    await attachPwa(asContainer(container), reload);
-
-    const firstWorker = new MockServiceWorker('installing');
-    container.registration.triggerUpdateFound(firstWorker);
-    firstWorker.setState('installed');
-    expect(pwa.updateReady).toBe(false);
-
-    firstWorker.setState('activated');
-    container.emitControllerChange(firstWorker);
+    const worker = new MockServiceWorker('installing');
+    container.registration.triggerUpdateFound(worker);
+    worker.setState('installed');
+    container.registration.active = worker;
+    container.emitControllerChange(worker);
+    worker.setState('activated');
+    expect(pwa.update).toBe('idle');
     expect(reload).not.toHaveBeenCalled();
   });
 
-  it('posts skip-waiting when applyUpdate() is called with a waiting worker', async () => {
-    const oldWorker = new MockServiceWorker('activated');
-    const container = new MockContainer(oldWorker);
-    const reload = vi.fn();
-
-    await attachPwa(asContainer(container), reload);
-
-    const nextWorker = new MockServiceWorker('installing');
-    container.registration.triggerUpdateFound(nextWorker);
-    nextWorker.setState('installed');
-    expect(pwa.updateReady).toBe(true);
+  it('offers an update, and reloads once when it is accepted', async () => {
+    const container = withActive();
+    const reload = await attach(container);
+    const next = new MockServiceWorker('installing');
+    container.registration.triggerUpdateFound(next);
+    container.registration.waiting = next;
+    next.setState('installed');
+    expect(pwa.update).toBe('ready');
 
     applyUpdate();
-    expect(nextWorker.postMessage).toHaveBeenCalledWith('skip-waiting');
-
-    container.emitControllerChange(nextWorker);
+    expect(next.postMessage).toHaveBeenCalledWith({ type: 'SKIP_WAITING' });
+    container.emitControllerChange(next);
+    next.setState('activated');
     expect(reload).toHaveBeenCalledTimes(1);
   });
 
-  it('is a no-op when applyUpdate() is called with no waiting worker', async () => {
-    const container = new MockContainer(new MockServiceWorker('activated'));
-    const reload = vi.fn();
-
-    await attachPwa(asContainer(container), reload);
-    applyUpdate();
-
+  it('does not cut a lesson short when another tab updates', async () => {
+    const container = withActive();
+    const reload = await attach(container);
+    container.emitControllerChange(new MockServiceWorker('activated'));
     expect(reload).not.toHaveBeenCalled();
+    expect(pwa.update).toBe('ready');
+    applyUpdate();
+    expect(reload).toHaveBeenCalledTimes(1);
   });
 
-  it('reloads via fallback listener if update arrives after a first-visit install', async () => {
-    const container = new MockContainer(null);
-    const reload = vi.fn();
-
-    await attachPwa(asContainer(container), reload);
-    const firstWorker = new MockServiceWorker('activated');
-    container.emitControllerChange(firstWorker);
-    expect(reload).not.toHaveBeenCalled();
-
-    const secondWorker = new MockServiceWorker('installing');
-    container.registration.triggerUpdateFound(secondWorker);
-    secondWorker.setState('installed');
-    expect(pwa.updateReady).toBe(true);
-
-    applyUpdate();
-    expect(secondWorker.postMessage).toHaveBeenCalledWith('skip-waiting');
-
-    container.emitControllerChange(secondWorker);
-    expect(reload).toHaveBeenCalledTimes(1);
+  it('has no update to offer where registering fails', async () => {
+    const container = withActive();
+    container.register.mockRejectedValueOnce(new Error('blocked'));
+    await attach(container);
+    expect(pwa).toMatchObject({ offlineReady: false, update: 'unavailable' });
   });
 });
 
@@ -240,8 +192,19 @@ describe('Service Worker navigation scope', () => {
       return { response, request };
     }
 
-    return { dispatchFetch, matchSpy, mockFetch, indexResponse, assetResponse, networkResponse };
+    return { listeners, mockSelf, dispatchFetch, matchSpy, mockFetch, indexResponse, assetResponse, networkResponse };
   }
+
+  it('takes over when asked, in the words of this version and of earlier ones', async () => {
+    const { listeners, mockSelf } = await loadSw();
+    const say = (data: unknown) => listeners.get('message')!({ data });
+    say({ type: 'other' });
+    say(undefined);
+    expect(mockSelf.skipWaiting).not.toHaveBeenCalled();
+    say({ type: 'SKIP_WAITING' });
+    say('skip-waiting');
+    expect(mockSelf.skipWaiting).toHaveBeenCalledTimes(2);
+  });
 
   it('serves cached ./ for app root and index.html navigations within scope', async () => {
     for (const url of [

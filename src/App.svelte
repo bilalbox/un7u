@@ -62,10 +62,10 @@
 {const announced = $derived(announcedLocale())}
 <p class="visually-hidden" role="status" lang={announced}>{announced ? LANGUAGE_NAMES[announced] : ''}</p>
 
-{#if pwa.updateReady && at.name === 'home'}
+{#if (pwa.update === 'ready' || pwa.update === 'applying') && at.name === 'home'}
   <div class="update" role="status">
     <span>{ui.update}</span>
-    <button onclick={applyUpdate}>{ui.updateNow}</button>
+    <button disabled={pwa.update === 'applying'} onclick={applyUpdate}>{ui.updateNow}</button>
   </div>
 {/if}
 

@@ -1,61 +1,24 @@
 /** Offline support: registers the service worker and reports its state. */
+import { AppUpdates, type UpdateEnvironment, type UpdateStatus } from '../pwakit/update';
 
 export const pwa = $state({
   /** The whole app is stored on the device. */
   offlineReady: false,
-  /** A newer version is downloaded and waiting. */
-  updateReady: false,
+  /** Whether a newer version is there, or is being looked for. */
+  update: 'unavailable' as UpdateStatus,
 });
 
-let waiting: ServiceWorker | null = null;
-let activeContainer: ServiceWorkerContainer | null = null;
-let reloadOnce: (() => void) | null = null;
-let hasControllerListener = false;
+let updates = new AppUpdates();
 
-export async function attachPwa(container: ServiceWorkerContainer, reload: () => void): Promise<void> {
-  waiting = null;
+/** `env` is for tests: without it the browser's own page, connection and reload are used. */
+export async function attachPwa(container: ServiceWorkerContainer, env?: UpdateEnvironment): Promise<void> {
   pwa.offlineReady = false;
-  pwa.updateReady = false;
-  activeContainer = container;
-
-  let reloading = false;
-  reloadOnce = () => {
-    if (reloading) return;
-    reloading = true;
-    reload();
-  };
-
-  const hadController = Boolean(container.controller);
-  hasControllerListener = hadController;
-  if (hadController) {
-    container.addEventListener('controllerchange', reloadOnce, { once: true });
-  }
-
+  updates = new AppUpdates();
+  updates.subscribe((status) => {
+    pwa.update = status;
+  });
   try {
-    const registration = await container.register('./sw.js', { updateViaCache: 'none' });
-
-    const follow = (worker: ServiceWorker | null) => {
-      if (!worker) return;
-      const check = () => {
-        if (worker.state === 'installed') {
-          if (container.controller) {
-            waiting = worker;
-            pwa.updateReady = true;
-          }
-          return;
-        }
-        if ((worker.state === 'activated' || worker.state === 'redundant') && waiting === worker) {
-          waiting = null;
-          pwa.updateReady = false;
-        }
-      };
-      check();
-      worker.addEventListener('statechange', check);
-    };
-    follow(registration.waiting);
-    follow(registration.installing);
-    registration.addEventListener('updatefound', () => follow(registration.installing));
-
+    updates.watch(await container.register('./sw.js', { updateViaCache: 'none' }), env);
     await container.ready;
     pwa.offlineReady = true;
   } catch {
@@ -72,14 +35,8 @@ export async function startPwa(): Promise<void> {
   ) {
     return;
   }
-  await attachPwa(navigator.serviceWorker, () => location.reload());
+  await attachPwa(navigator.serviceWorker);
 }
 
-export function applyUpdate(): void {
-  if (!waiting) return;
-  if (activeContainer && !hasControllerListener && reloadOnce) {
-    hasControllerListener = true;
-    activeContainer.addEventListener('controllerchange', reloadOnce, { once: true });
-  }
-  waiting.postMessage('skip-waiting');
-}
+export const applyUpdate = (): void => updates.apply();
+export const checkForUpdate = (): Promise<void> => updates.check();

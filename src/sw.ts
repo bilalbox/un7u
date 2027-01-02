@@ -45,9 +45,10 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-// The page asks for this when the learner accepts an update.
+// The page asks for this when the learner accepts an update. Pages of versions before pwakit send the
+// bare string, and it is the newer worker that hears them.
 self.addEventListener('message', (event) => {
-  if (event.data === 'skip-waiting') void self.skipWaiting();
+  if (event.data?.type === 'SKIP_WAITING' || event.data === 'skip-waiting') void self.skipWaiting();
 });
 
 self.addEventListener('fetch', (event) => {
